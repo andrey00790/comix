@@ -5,9 +5,9 @@
   "author": "Андрей Яров",
   "language": "ru",
   "updated_at": "2026-12-07",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scope": "Полная адаптация авторской книги в постраничный цветной комикс; текущий пакет — исходники и рабочий процесс, а не готовое полное издание.",
-  "phase": "production_ready",
+  "phase": "chapter_01_ready_for_author_review",
   "handoff_ready": true,
   "full_comic_completed": false,
   "print_ready": false,
@@ -42,7 +42,35 @@
     "epilogue_count": 1,
     "workflow_cli": "scripts/comic_workflow.py",
     "first_task": "CODEX_FIRST_TASK.md",
-    "next_action": "Подготовить сценарий всей главы 1 (физические PDF 3–8) и миниатюрную раскадровку в одном PDF для автора, сохранив пилот и принятые мастера."
+    "next_action": "Авторский просмотр сценария и миниатюр главы 1; ждать замечаний или явного утверждения. До решения не начинать финальную отрисовку.",
+    "current_author_review": {
+      "chapter_id": "CH01",
+      "version": "v01",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "source_pdf_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "proposed_comic_pages": 14,
+      "panel_count": 59,
+      "review_pdf_pages": 25,
+      "review_pdf": "exports/chapter_01_script_and_thumbnails_review.pdf",
+      "review_pdf_sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb",
+      "script_json": "storyboards/chapter_01_script_v01.json",
+      "script_markdown": "storyboards/chapter_01_script_v01.md",
+      "source_map": "storyboards/chapter_01_source_map_v01.json",
+      "thumbnails": "storyboards/chapter_01_thumbnails_v01",
+      "thumbnail_kind": "editable_schematics_not_final_art",
+      "qa": "qa/chapter_01_script_and_thumbnails_v01.json",
+      "existing_pilot_pages_preserved": 3,
+      "new_final_art_pages": 0,
+      "next_action": "Авторский просмотр сценария и миниатюр главы 1; ждать замечаний или явного утверждения. До решения не начинать финальную отрисовку."
+    }
   },
   "pilot": {
     "pages": 3,
@@ -112,7 +140,8 @@
     "checked_on": "2026-12-07",
     "submission_authorized": false,
     "payments_authorized": false,
-    "acceptance_guaranteed": false
+    "acceptance_guaranteed": false,
+    "package_status": "profiles_directory_absent_in_imported_archive; research reports present; deferred until release phase"
   },
   "capabilities": {
     "required_paid_api": false,
@@ -130,6 +159,16 @@
   "delivery": {
     "manifest": "CODEX_PACKAGE_MANIFEST.json",
     "guide": "CODEX_START_HERE.md",
-    "current_review_archive_role": "Historical checkpoint before the latest author approval; this Codex project supersedes it for production."
+    "current_review_archive_role": "Historical checkpoint before the latest author approval; this Codex project supersedes it for production.",
+    "original_package_commit": "0be5b97"
+  },
+  "repository": {
+    "github": "andrey00790/comix",
+    "default_branch": "main",
+    "working_branch": "chapter-01-script-storyboard",
+    "preserve_history": true,
+    "commit_push_authorized": true,
+    "merge_authorized": false,
+    "decision_id": "CODEX_GITHUB_RESUMED_CH01_REVIEW"
   }
 }

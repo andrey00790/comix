@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="400" height="600" preserveAspectRatio="xMinYMin meet" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>P007 · Кто я?</title>
+	<desc>Условная редактируемая схема кадрирования, позиций, взглядов, предметов и зон набора. Не рисунок.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="400" height="600"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-600)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="400" height="600" style="stroke: rgb(12%,17%,19%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="10.0" y="309.29999999999995" width="183.2" height="280.70000000000005" style="stroke: rgb(19%,36%,37%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(91%,93%,92%); fill-rule: evenodd;"/>
+			<rect x="10.0" y="570.0" width="183.2" height="20.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,17%,19%); fill-rule: evenodd;"/>
+			<text x="15.0" y="575.0" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1150) scale(1,-1)">1</text>
+			<text x="170.002734375" y="575.0" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1150) scale(1,-1)">КП</text>
+			<circle cx="40.98" cy="387.58299999999997" r="15.09568" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<text x="29.821186523437497" y="383.90799999999996" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,767) scale(1,-1)">C01</text>
+			<path d="M 58.07568,387.583 L 64.07568,387.583 Z" style="stroke: rgb(20%,30%,37%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="64.07568 387.583, 61.07568 389.583, 61.07568 385.583" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<circle cx="115.45599999999999" cy="402.74499999999995" r="20.5184" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(60%,34%,27%); fill-rule: evenodd;"/>
+			<text x="104.29718652343749" y="399.06999999999994" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,798) scale(1,-1)">C11</text>
+			<path d="M 92.9376,402.745 L 86.9376,402.745 Z" style="stroke: rgb(60%,34%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="86.9376 402.745, 89.9376 400.745, 89.9376 404.745" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,34%,27%); fill-rule: evenodd;"/>
+			<ellipse cx="175.0333333333333" cy="557.5" rx="14.166666666666657" ry="7.5" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,90%,80%); fill-rule: evenodd; stroke-dasharray: 2, 1;"/>
+			<text x="169.0393391927083" y="554.1" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,1108) scale(1,-1)">Т1</text>
+			<rect x="92.172" y="329.4889999999999" width="5.0" height="5.0" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="67.9210234375" y="316.29999999999995" style="font-family: DejaVu Sans, sans-serif; font-size: 9.2px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,632) scale(1,-1)">край стола</text>
+			<rect x="206.79999999999998" y="309.29999999999995" width="183.20000000000002" height="280.70000000000005" style="stroke: rgb(19%,36%,37%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(91%,93%,92%); fill-rule: evenodd;"/>
+			<rect x="206.79999999999998" y="570.0" width="183.20000000000002" height="20.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,17%,19%); fill-rule: evenodd;"/>
+			<text x="211.79999999999998" y="575.0" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1150) scale(1,-1)">2</text>
+			<text x="366.802734375" y="575.0" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1150) scale(1,-1)">КП</text>
+			<circle cx="260.296" cy="392.637" r="18.466559999999998" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<text x="249.1371865234375" y="388.962" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,777) scale(1,-1)">C01</text>
+			<path d="M 280.76256,392.637 L 286.76256,392.637 Z" style="stroke: rgb(20%,30%,37%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="286.7626 392.637, 283.7626 394.637, 283.7626 390.637" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<circle cx="343.432" cy="392.637" r="18.17344" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(60%,34%,27%); fill-rule: evenodd;"/>
+			<text x="332.2731865234375" y="388.962" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,777) scale(1,-1)">C11</text>
+			<path d="M 323.25856,392.637 L 317.25856,392.637 Z" style="stroke: rgb(60%,34%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="317.2586 392.637, 320.2586 390.637, 320.2586 394.637" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,34%,27%); fill-rule: evenodd;"/>
+			<ellipse cx="225.63333333333333" cy="557.5" rx="14.833333333333343" ry="7.5" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,90%,80%); fill-rule: evenodd; stroke-dasharray: 2, 1;"/>
+			<text x="219.63933919270832" y="554.1" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,1108) scale(1,-1)">Т1</text>
+			<ellipse cx="371.33333333333337" cy="440.15" rx="14.666666666666686" ry="7.5" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,90%,80%); fill-rule: evenodd; stroke-dasharray: 2, 1;"/>
+			<text x="365.3393391927084" y="436.75" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,873) scale(1,-1)">Т2</text>
+			<rect x="10.0" y="10.000000000000032" width="183.2" height="280.7" style="stroke: rgb(19%,36%,37%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(91%,93%,92%); fill-rule: evenodd;"/>
+			<rect x="10.0" y="270.70000000000005" width="183.2" height="20.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,17%,19%); fill-rule: evenodd;"/>
+			<text x="15.0" y="275.70000000000005" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,551) scale(1,-1)">3</text>
+			<text x="170.002734375" y="275.70000000000005" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,551) scale(1,-1)">КП</text>
+			<circle cx="101.6" cy="98.39100000000002" r="20.66496" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<text x="90.4411865234375" y="94.71600000000002" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,189) scale(1,-1)">C01</text>
+			<path d="M 124.26496,98.391 L 130.26496,98.391 Z" style="stroke: rgb(20%,30%,37%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="130.265 98.391, 127.265 100.391, 127.265 96.391" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<ellipse cx="30.833333333333332" cy="258.03333333333336" rx="16.833333333333332" ry="7.666666666666671" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,90%,80%); fill-rule: evenodd; stroke-dasharray: 2, 1;"/>
+			<text x="24.706139322916666" y="254.63333333333335" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 8.893333333333333px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,509) scale(1,-1)">Т1</text>
+			<rect x="206.79999999999998" y="10.000000000000032" width="183.20000000000002" height="280.7" style="stroke: rgb(19%,36%,37%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(91%,93%,92%); fill-rule: evenodd;"/>
+			<rect x="206.79999999999998" y="270.70000000000005" width="183.20000000000002" height="20.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,17%,19%); fill-rule: evenodd;"/>
+			<text x="211.79999999999998" y="275.70000000000005" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,551) scale(1,-1)">4</text>
+			<text x="366.802734375" y="275.70000000000005" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,551) scale(1,-1)">КП</text>
+			<circle cx="246.44" cy="75.64800000000004" r="15.681919999999998" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<text x="235.2811865234375" y="71.97300000000004" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,143) scale(1,-1)">C01</text>
+			<path d="M 264.12192,75.648 L 270.12192,75.648 Z" style="stroke: rgb(20%,30%,37%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="270.1219 75.648, 267.1219 77.648, 267.1219 73.648" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,30%,37%); fill-rule: evenodd;"/>
+			<circle cx="336.50399999999996" cy="95.86400000000002" r="19.492479999999997" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(60%,34%,27%); fill-rule: evenodd;"/>
+			<text x="325.34518652343746" y="92.18900000000002" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,184) scale(1,-1)">C11</text>
+			<path d="M 321.306522,80.666522 L 317.063881,76.423881 Z" style="stroke: rgb(60%,34%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="317.0639 76.42388, 320.5994 77.13099, 317.771 79.95941" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,34%,27%); fill-rule: evenodd;"/>
+			<ellipse cx="225.46666666666664" cy="258.20000000000005" rx="14.666666666666657" ry="7.5" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,90%,80%); fill-rule: evenodd; stroke-dasharray: 2, 1;"/>
+			<text x="219.47267252604163" y="254.80000000000004" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,509) scale(1,-1)">Т1</text>
+			<ellipse cx="229.13333333333333" cy="140.85000000000005" rx="18.333333333333343" ry="7.966666666666669" style="stroke: rgb(58%,34%,20%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,90%,80%); fill-rule: evenodd; stroke-dasharray: 2, 1;"/>
+			<text x="222.76637955729166" y="137.45000000000005" style="font-family: DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.241333333333333px;fill: rgb(58%,34%,20%); stroke:none;" transform="translate(0,274) scale(1,-1)">Т2</text>
+		</g>
+	</g>
+</svg>

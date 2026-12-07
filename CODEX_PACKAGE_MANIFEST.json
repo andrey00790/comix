@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "project": "Незакрытый счёт",
-  "project_version": "1.0.0",
+  "project_version": "1.1.0",
   "created_on": "2026-12-07",
   "archive_filename": "Nezakryty_Schet_Codex_Project.zip",
   "payload_ready": true,
   "full_comic_completed": false,
   "print_ready": false,
-  "files_count": 1157,
-  "payload_bytes": 521328076,
+  "files_count": 1178,
+  "payload_bytes": 525041384,
   "reference_sheets": {
     "total": 116,
     "approved": 116,
@@ -18,13 +18,14 @@
   "chapters": 11,
   "epilogue": 1,
   "pilot_pages": 3,
-  "package_verification": "qa/codex_handoff/PACKAGE_VERIFICATION.json",
+  "package_verification": "qa/chapter_01_script_and_thumbnails_v01.json",
   "history": "review/HISTORICAL_ARTIFACTS.json",
   "not_in_payload": [
     "Obsolete/rejected binary image versions; current masters and textual history are included.",
     "Duplicate pilot PDFs, regenerated previews, temporary extraction directories.",
     "One-time historical integration/approval scripts, paid APIs, credentials or signed transfer URLs.",
-    "Completed future story pages or publisher approval that do not yet exist."
+    "Completed future story pages or publisher approval that do not yet exist.",
+    "Original archive also omitted publishing/ (research reports remain; restore/verify publisher profiles before release)."
   ],
   "manifest_self_hash_excluded": true,
   "files": [
@@ -170,33 +171,33 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 26028,
-      "sha256": "c7dcef6e1fb85a0e923756512304866ab1979e00d7fa9bfb2539af1b3789ad05"
+      "bytes": 27559,
+      "sha256": "eac82f0d3dc44c9659b465c7ec6dbc6cf0e276de0b0ae583e46aa027e489b5cd"
     },
     {
       "path": "APPROVAL_PLAN.md",
-      "bytes": 14332,
-      "sha256": "b1722640f364aec5edfa15858421592c2dedf587158f30533b8820114d4fdfc1"
+      "bytes": 14483,
+      "sha256": "0aa8d497606e48736283b57b3046fa52447fdd470654104c7512c3581f186c0a"
     },
     {
       "path": "BUILD.md",
-      "bytes": 6262,
-      "sha256": "b0cb3f4a8465eb126270df585b452b15097d56db824dea84d4a9c3acb689fc3e"
+      "bytes": 7240,
+      "sha256": "e80fe8bf042ca5d3729fa1077f050ba4fc4cc43c8c93476bc9224040870a7fb9"
     },
     {
       "path": "CODEX_FIRST_TASK.md",
-      "bytes": 17041,
-      "sha256": "70e22e8d831f0706deeab545570c8cb873449b164f23cbcfe3eda1a5f9991483"
+      "bytes": 17707,
+      "sha256": "15d825b84e63e861a6ad4acbacd62d58cfce2c1918f2fe0393c4bf0f58f509b7"
     },
     {
       "path": "CODEX_START_HERE.md",
-      "bytes": 5510,
-      "sha256": "177996cca67a2afcaa056e655ae63a8bb009360515eeb029e632abef35830f0c"
+      "bytes": 6259,
+      "sha256": "42717ad7506281bd001a9b9d919f56f8a37a53938a0f3d4b93570f41f983c4b2"
     },
     {
       "path": "README.md",
-      "bytes": 3570,
-      "sha256": "4149bef1df46f69b1720251c4a7a8377fca60587537e0fd9b96e49e035eab4c0"
+      "bytes": 4335,
+      "sha256": "cde2ce30bc307b5e47b93faefe45a937d4d1e617bc36110bde9e14348707f38e"
     },
     {
       "path": "REVIEW_STATE_README.md",
@@ -210,8 +211,8 @@
     },
     {
       "path": "START_HERE.md",
-      "bytes": 6579,
-      "sha256": "7106dade84ca642f8c231e8b03ee4d6659e56b2d751877895c6b57957328ea4d"
+      "bytes": 6950,
+      "sha256": "c5fad86914b2a8cb1a6c3f9676faf987a87cd7fa3dae1cc4553ff650a17e42e5"
     },
     {
       "path": "WORKFLOW.md",
@@ -260,8 +261,8 @@
     },
     {
       "path": "bible/STYLE_GUIDE.md",
-      "bytes": 29195,
-      "sha256": "f0cf09c39297f2ee87d2ea01d18ff775a7327f1b54d6ff34430ad2fd3d869fac"
+      "bytes": 29366,
+      "sha256": "689993a728095afcff5646492d39573091ff77c75760479b1a12b064c3a99e35"
     },
     {
       "path": "bible/STYLE_LOCK.md",
@@ -275,13 +276,13 @@
     },
     {
       "path": "bible/author_decisions.json",
-      "bytes": 78453,
-      "sha256": "91f15b026b4328faf1ab7a2691514ecb32dfd23ab05385b95c69f035496b206c"
+      "bytes": 80181,
+      "sha256": "c61061d99e83268739012c2b2c822b7b7f6ee46fe26bbf1e8c480f243b010790"
     },
     {
       "path": "comic_project.json",
-      "bytes": 4913,
-      "sha256": "b279e576bfc52ae05e7e7cbb477cc42b147770da359242a87a1fc7305b254044"
+      "bytes": 6630,
+      "sha256": "f5414d6baf544cc3972e35e6c0c9af9d7de03fbac8f9f444f0bb48271992ab8b"
     },
     {
       "path": "exports/Nezakryty_Schet_Codex_Start.pdf",
@@ -297,6 +298,11 @@
       "path": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
       "bytes": 37637943,
       "sha256": "9a9b0a8a1fe935e244c77d5fe13623d58fca038b534b22d9c039fde74cec4fd1"
+    },
+    {
+      "path": "exports/chapter_01_script_and_thumbnails_review.pdf",
+      "bytes": 2955357,
+      "sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb"
     },
     {
       "path": "exports/xfiles_style_test/build_manifest.json",
@@ -345,8 +351,8 @@
     },
     {
       "path": "production/chapters.json",
-      "bytes": 19653,
-      "sha256": "5f3126ff4f0e2cab6f387c09117c864b02f3033a43de3ddcf48909d82c1483d8"
+      "bytes": 21125,
+      "sha256": "bee828a6b78ccc57f246d5d12c2e0376399b89279434ecee87f75fcaa3f25936"
     },
     {
       "path": "production/packs/CH01/source_v001/README.md",
@@ -375,8 +381,8 @@
     },
     {
       "path": "progress.json",
-      "bytes": 30699,
-      "sha256": "34b4d3c42d2505c79e60e8185815222d64cb149cf4daf01ef1609ee0a2868b9e"
+      "bytes": 32627,
+      "sha256": "24b7a2598e09756a628b9aedfc8e592daa31c9c558701aa349f1312a3668709b"
     },
     {
       "path": "prompts/00_script_and_storyboard.md",
@@ -2129,6 +2135,11 @@
       "sha256": "25dc55b6b479ba8d5f95067a99c8d0edfb39f6f025dd6248f51cfe62519033c0"
     },
     {
+      "path": "qa/chapter_01_script_and_thumbnails_v01.json",
+      "bytes": 48282,
+      "sha256": "169cf6c64173b0e670502743179fdd2d34e98443c97941265b63bedc5bcf2df0"
+    },
+    {
       "path": "qa/character_audit/part1.json",
       "bytes": 47948,
       "sha256": "fc822bf6330da4e7e6904c129a8b355944dc931d81b634eda6ef99365c838272"
@@ -3865,13 +3876,13 @@
     },
     {
       "path": "review/APPROVAL_PROGRESS.json",
-      "bytes": 170760,
-      "sha256": "0e77bdad284c51dc9d158f50889f99c25cfab99633558f9fef08ad382a439990"
+      "bytes": 172309,
+      "sha256": "4f6826c0b0a5cd7d07df8790de0fd4137d6fc0ce310f325e949e0ebbb72a1fcd"
     },
     {
       "path": "review/APPROVAL_PROGRESS.md",
-      "bytes": 19163,
-      "sha256": "6e622f05dc7a0c60daf4cf4319b3dad6acf8dbadc4f56de07e7afa912024d147"
+      "bytes": 19494,
+      "sha256": "a101379dbe53ad59b64033089591e23ff29fd9044548027359195f688f96d6e9"
     },
     {
       "path": "review/ARCHIVE_README.md",
@@ -3940,8 +3951,8 @@
     },
     {
       "path": "review/EDITORIAL_DECISIONS.json",
-      "bytes": 97725,
-      "sha256": "8613b82c0353d3256e9fb068180253804a58dd8017f0d04757f909576d11441c"
+      "bytes": 98192,
+      "sha256": "276502ca5ed307ab06598b84ebf4dbf239509aa750d72ea518f97abbcc771188"
     },
     {
       "path": "review/EXTRA_CHARACTERS_QA.md",
@@ -4045,8 +4056,8 @@
     },
     {
       "path": "review/OPEN_STORY_DECISIONS.md",
-      "bytes": 15222,
-      "sha256": "83ff441a56bbd33eb48a54f97fd8703e31e7d8429cb1d957ae13d29f1d963863"
+      "bytes": 15238,
+      "sha256": "1fca716933b71b1814b6ba1bfdc0f9183a77e1d0a136f36e0cef80806122d838"
     },
     {
       "path": "review/PHYSICS_CHARACTERS_AUDIT.json",
@@ -4095,8 +4106,8 @@
     },
     {
       "path": "review/REVIEW_INDEX.md",
-      "bytes": 16205,
-      "sha256": "974a086ea01afcaf4c97929f5ecdd16cb3b992f8adb26a37d6fc8fbd4c99893d"
+      "bytes": 16584,
+      "sha256": "d44889afa5ddaedcabad9fcbeb850eaca9e05d37af48c0fc0d449d5c80217611"
     },
     {
       "path": "review/REVIEW_STATE_MANIFEST.json",
@@ -4105,8 +4116,8 @@
     },
     {
       "path": "review/REVIEW_SUMMARY.md",
-      "bytes": 4817,
-      "sha256": "105fcaedbb8de358611b112488bd55c9c3997842bd9d44b2a7be64d500793673"
+      "bytes": 5196,
+      "sha256": "e71078bcbb81ddedee91838b8675603fc3812b0454b6e5dc776ecdb7a389f920"
     },
     {
       "path": "review/REVISION_2026_12_07_REQUEST.json",
@@ -4800,8 +4811,8 @@
     },
     {
       "path": "review/checkpoint.json",
-      "bytes": 9804,
-      "sha256": "d637cd1ff0731b83b802aac4fe5e1109f94505ef2631dfa62195f89363ecceb6"
+      "bytes": 11370,
+      "sha256": "3d56676c8eab184dacab8d35dd0e8779e4790591d30f22dc6b507a150dcc4cc2"
     },
     {
       "path": "review/complete_manifest.json",
@@ -5664,9 +5675,14 @@
       "sha256": "4a378f93d8b03e40a45b82df93617acf2417f355d491c74802b079942e730f34"
     },
     {
+      "path": "scripts/build_chapter_01_review.py",
+      "bytes": 48867,
+      "sha256": "18fb4a948e0afe90c98532cf50fb556edb1eeea6bfd296681b79e7d9e241744c"
+    },
+    {
       "path": "scripts/build_codex_start_guide.py",
-      "bytes": 36077,
-      "sha256": "e4463bc291e05dd780e55be815ce5fb4b258187ffc24b1cf57809a4eb2933255"
+      "bytes": 36163,
+      "sha256": "4580581843940eedad8281c92b3aa68ddc15b6f399132c19b4c0eed900107efd"
     },
     {
       "path": "scripts/build_comic.py",
@@ -5732,6 +5748,96 @@
       "path": "source/manifest.json",
       "bytes": 973,
       "sha256": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482"
+    },
+    {
+      "path": "storyboards/chapter_01_script_v01.json",
+      "bytes": 229215,
+      "sha256": "6cd7b16c64c648fc0ab9350f8f537f740690e3f1d0875179674bccbefc4780a8"
+    },
+    {
+      "path": "storyboards/chapter_01_script_v01.md",
+      "bytes": 97307,
+      "sha256": "02e47a395db5d42b06a231c7588e7c29fb979fc3696ec6d8a41e0652abca25a6"
+    },
+    {
+      "path": "storyboards/chapter_01_source_map_v01.json",
+      "bytes": 130575,
+      "sha256": "87e7967e8a48894ff2381bc1f86dc21ac5bfa57d8af807ee914814e34b6f4460"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/README.md",
+      "bytes": 1850,
+      "sha256": "1407629e8935a047721751406b6bcd0a5bcf0dacc653ecfefd65b9cdb89fcd3c"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p001.svg",
+      "bytes": 12293,
+      "sha256": "996cc7ed82614b5960f4030c430b113e18f89c7b259ae750b7a6dab4f2a56d3d"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p002.svg",
+      "bytes": 13048,
+      "sha256": "165c03ed053926acc7d009b6eae8f0bbb0ddbff14c3d99051f9b2e0c0529f1a2"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p003.svg",
+      "bytes": 14031,
+      "sha256": "26e9385fdb1b4dd67c833a62c3e56afd9cb1205dbef19085397b8191e40a49ff"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p004.svg",
+      "bytes": 14267,
+      "sha256": "91ec1beeeff9d20224b063f6e586fc1ca8c939d1d18947a4567c24718accc3c4"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p005.svg",
+      "bytes": 8447,
+      "sha256": "0a072ad3b3a008d99b38aca7d05550bbb5e882bfc500de9bb4d7c6608769fc4c"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p006.svg",
+      "bytes": 11795,
+      "sha256": "7be5b9678749f42ce8453401449303f72cb20aa60bd8adcb105c3374971c8960"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p007.svg",
+      "bytes": 12393,
+      "sha256": "963d32b9a832dbea250a0a30abd038f767d6f2b47eddd50f80e4f5c7f455f168"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p008.svg",
+      "bytes": 16107,
+      "sha256": "8d7f9cf8e86491310255204183122437d999c7703c4f34b5a29706ff38d6ae89"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p009.svg",
+      "bytes": 14753,
+      "sha256": "1f8f8083d376b7596dd00c73bf3d8236602db7dc7952acce172816da7f9790b8"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p010.svg",
+      "bytes": 13690,
+      "sha256": "f869e5e84106624e767f4e4300ae4c2c8bd293358a3693ff2edcf2a6f8dcfd8d"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p011.svg",
+      "bytes": 15483,
+      "sha256": "383f78b21ecb9c2483d5cd874cf590d613d4feb62ba2ab1eb9c5917cff246277"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p012.svg",
+      "bytes": 12936,
+      "sha256": "47890b31d0c7ad318f8ec439a1b69643522d6820676a028affb8435e6f835b44"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p013.svg",
+      "bytes": 9798,
+      "sha256": "d318671fce52570c03c90572ebaf803a0e92c4eb8026fccc9d042e263046973f"
+    },
+    {
+      "path": "storyboards/chapter_01_thumbnails_v01/p014.svg",
+      "bytes": 15814,
+      "sha256": "cadef86beac9c3f5fdb83c947b327dc50564a90aeb6685360dbd43d11c608ae1"
     },
     {
       "path": "storyboards/pilot_layout.json",
@@ -5813,5 +5919,30 @@
       "bytes": 9961,
       "sha256": "b99b16dc0fc3c8cf4fb7a5dd34ed02ab7a90caea256dded1fe2cfc8d5a7bd282"
     }
-  ]
+  ],
+  "package_kind": "git_working_revision",
+  "archive_filename_role": "Original import archive; current manifest describes working revision, not original ZIP.",
+  "original_package": {
+    "version": "1.0.0",
+    "git_commit": "0be5b97",
+    "manifest_sha256": "a2e106be11734550bde8be21b2c9de0de9f29071a8d23e08e4dc1912264294e2",
+    "verified_files": 1157
+  },
+  "current_chapter_01_review": {
+    "status": "ready_for_author_review",
+    "author_approved": false,
+    "source_physical_pdf_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "proposed_comic_pages": 14,
+    "panels": 59,
+    "review_pdf_physical_pages": 25,
+    "file": "exports/chapter_01_script_and_thumbnails_review.pdf",
+    "sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb"
+  }
 }

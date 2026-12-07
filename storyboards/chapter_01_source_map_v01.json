@@ -1,0 +1,2579 @@
+{
+  "schema_version": "1.0",
+  "chapter_id": "CH01",
+  "version": "v01",
+  "status": "ready_for_author_review",
+  "book": {
+    "file": "source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "events": [
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-01",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Герой сидит, сжавшись от боли, с закрытыми глазами; правая рука у виска.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "Волна боли прокатилась от затылка к вискам. Тело сжалось само собой."
+        }
+      ],
+      "visual_translation": "Герой сидит, сжавшись от боли, с закрытыми глазами; правая рука у виска.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-02",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Официантка останавливается у правого края стола и обращается к герою; он слегка поворачивает голову к голосу, ещё не открывая глаз.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "Пожалуй, хватит на сегодня?"
+        }
+      ],
+      "visual_translation": "Официантка останавливается у правого края стола и обращается к герою; он слегка поворачивает голову к голосу, ещё не открывая глаз.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-03",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Официантка ставит один цилиндрический бокал с тёмным ягодным напитком перед правой рукой героя.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "Что-то появилось на столе. По звуку — бокал."
+        }
+      ],
+      "visual_translation": "Официантка ставит один цилиндрический бокал с тёмным ягодным напитком перед правой рукой героя.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-04",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Герой анатомически правой рукой подносит тот же бокал к губам и допивает напиток; глаза ещё закрыты. Реплика официантки читается первой, как короткое заверение непосредственно перед глотком.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "С мыслью, что хуже уже не будет, он опустошил его."
+        }
+      ],
+      "visual_translation": "Герой анатомически правой рукой подносит тот же бокал к губам и допивает напиток; глаза ещё закрыты. Реплика официантки читается первой, как короткое заверение непосредственно перед глотком.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-01",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "После короткого промежутка времени герой осторожно открывает глаза.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "Он вытер пот со лба и снова осторожно решился открыть глаза."
+        }
+      ],
+      "visual_translation": "После короткого промежутка времени герой осторожно открывает глаза.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-02",
+      "book_physical_pages": [
+        3,
+        4
+      ],
+      "event_summary": "Открывается пространство того же бара: спокойные посетители, свободные проходы, антресоль и стойка из эталона.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "Первым делом взгляд сам пошёл по выходам."
+        },
+        {
+          "book_physical_page": 4,
+          "source_excerpt": "Потом зал: человек сорок, ровный гул, явной угрозы нет."
+        }
+      ],
+      "visual_translation": "Открывается пространство того же бара: спокойные посетители, свободные проходы, антресоль и стойка из эталона.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные. Панорама служит первым поисковым взглядом; отдельный кадр стены делает отсутствие выхода явным после панорамы. Это унаследованный монтаж, хотя мысль в книге сформулирована раньше оценки зала."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-03",
+      "book_physical_pages": [
+        3,
+        4
+      ],
+      "event_summary": "Взгляд ищет выход и упирается в непрерывные стены: никаких окон наружу, дверной створки, щели света или нового прохода.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 3,
+          "source_excerpt": "Ни двери наружу, ни окон, ни щели"
+        },
+        {
+          "book_physical_page": 4,
+          "source_excerpt": "А ещё — что выходов нет. Совсем."
+        }
+      ],
+      "visual_translation": "Взгляд ищет выход и упирается в непрерывные стены: никаких окон наружу, дверной створки, щели света или нового прохода.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные. Панорама служит первым поисковым взглядом; отдельный кадр стены делает отсутствие выхода явным после панорамы. Это унаследованный монтаж, хотя мысль в книге сформулирована раньше оценки зала."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-04",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Герой автоматически оценивает людей и свободные проходы, сам удивляясь привычке, происхождения которой не помнит.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 4,
+          "source_excerpt": "И только потом пришло удивление: тело уже всё это сделало, а он так и не вспомнил, откуда у него эта привычка."
+        }
+      ],
+      "visual_translation": "Герой автоматически оценивает людей и свободные проходы, сам удивляясь привычке, происхождения которой не помнит.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-01",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Официантка наклоняется к герою; от неожиданного голоса он вздрагивает и задевает локтем край стола.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 4,
+          "source_excerpt": "Он дёрнулся и ударился локтем о стол."
+        }
+      ],
+      "visual_translation": "Официантка наклоняется к герою; от неожиданного голоса он вздрагивает и задевает локтем край стола.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-02",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Герой благодарит, и официантка отвечает сухой шуткой о баре.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 4,
+          "source_excerpt": "Спасибо. Думал, на тот свет отправлюсь."
+        }
+      ],
+      "visual_translation": "Герой благодарит, и официантка отвечает сухой шуткой о баре.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Герой просит счёт. Официантка отвечает и только затем начинает разворачиваться для ухода.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Нет, хватит. Можно рассчитаться?"
+        }
+      ],
+      "visual_translation": "Герой просит счёт. Официантка отвечает и только затем начинает разворачиваться для ухода.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-04",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "После ухода официантки герой понимает масштаб пустоты в памяти.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Он помнил только последние минуты."
+        }
+      ],
+      "visual_translation": "После ухода официантки герой понимает масштаб пустоты в памяти.",
+      "adaptation_note": "Исторический пилот: сохраняется его ранее набранный текст и порядок кадров; нынешний сценарий не принимает эти страницы как финальные."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-01",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Пытается успокоиться; ощупывает голову, нет следов травмы. В сознании всплывает слово «амнезия».",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Спокойно. Дыши. Жив. Видимых повреждений нет."
+        }
+      ],
+      "visual_translation": "Пытается успокоиться; ощупывает голову, нет следов травмы. В сознании всплывает слово «амнезия».",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-02",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Встаёт и направляется во внутренний туалет.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Он поднялся из-за стола и прошёл в туалет."
+        }
+      ],
+      "visual_translation": "Встаёт и направляется во внутренний туалет.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "На тумбочке предметы из карманов: жвачка, салфетка, платок, перчатки, ключи с магнитным брелоком, зажигалка, пачка сигарет, кошелёк с наличными, конверт.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Выложил на тумбочку содержимое карманов: жвачка, салфетка, платок, перчатки. Ключи с магнитным брелоком — похоже, от квартиры. Зажигалка, пачка сигарет, кошелёк с наличными. Письмо."
+        }
+      ],
+      "visual_translation": "На тумбочке предметы из карманов: жвачка, салфетка, платок, перчатки, ключи с магнитным брелоком, зажигалка, пачка сигарет, кошелёк с наличными, конверт.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-04",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Смотрит на вещи: ни телефона, ни удостоверения.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Ни телефона, ни документов — ничего, что назвало бы имя. Будто кто-то заранее выгреб всё лишнее."
+        }
+      ],
+      "visual_translation": "Смотрит на вещи: ни телефона, ни удостоверения.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-05",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Выбирает повреждённый конверт из вещей; пятно и расплывшийся адрес без марки.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Адрес на конверте расплылся: чернила смыло водой. Маслянистое пятно делало его неразборчивым. Марки не было."
+        }
+      ],
+      "visual_translation": "Выбирает повреждённый конверт из вещей; пятно и расплывшийся адрес без марки.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-01",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Вынимает сложенное письмо из конверта; отдельный ключ Макса остаётся рядом с конвертом.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Мужчина достал письмо и прочитал:"
+        }
+      ],
+      "visual_translation": "Вынимает сложенное письмо из конверта; отдельный ключ Макса остаётся рядом с конвертом.",
+      "adaptation_note": "Материальный ключ показывается при открытии конверта по содержанию письма; операция распечатывания — монтажная конкретизация, не новый сюжет."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-02",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Читает письмо. Полный текст письма без сокращений; впервые открывается имя и имя Макса.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "Артём,"
+        }
+      ],
+      "visual_translation": "Читает письмо. Полный текст письма без сокращений; впервые открывается имя и имя Макса.",
+      "adaptation_note": "Полное письмо сохранено; переносы строк и дефисы нормализованы. Адрес на обороте не показывается читаемым: точный адрес не указан в этой сцене."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Он повторяет имя, не чувствуя отклика.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 5,
+          "source_excerpt": "«Артём», — он повторил имя несколько раз, надеясь, что внутри что-то отзовётся. Ничего."
+        }
+      ],
+      "visual_translation": "Он повторяет имя, не чувствуя отклика.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P006",
+      "panel_id": "P006-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "В зеркале видит незнакомца: красные глаза, тёмные круги; тянет край косухи, под ней футболка.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Из зеркала смотрел незнакомец лет тридцати пяти: красные глаза, тёмные круги, сухое жилистое тело."
+        }
+      ],
+      "visual_translation": "В зеркале видит незнакомца: красные глаза, тёмные круги; тянет край косухи, под ней футболка.",
+      "adaptation_note": "Не делать зрительную копию второго героя: обе фигуры — один человек/отражение."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P006",
+      "panel_id": "P006-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Замечает засохшую кровь на сбитых костяшках, затем прекращает разглядывать себя.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "На сбитых костяшках засохшая кровь. Драки ему, похоже, были не в новинку."
+        }
+      ],
+      "visual_translation": "Замечает засохшую кровь на сбитых костяшках, затем прекращает разглядывать себя.",
+      "adaptation_note": "Это предположение повествования, а не новая биография."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P006",
+      "panel_id": "P006-03",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Герой вернулся; официантка с правой стороны подвигает чашу-череп со счётом.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Вернувшись за стол, он попытался понять, что делать, но снова появилась официантка и придвинула чашу в форме черепа со счётом."
+        }
+      ],
+      "visual_translation": "Герой вернулся; официантка с правой стороны подвигает чашу-череп со счётом.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P006",
+      "panel_id": "P006-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Расплачивается наличными, кладёт чаевые; поднимает взгляд и задаёт вопрос.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Артём расплатился, добавил чаевые и поднял на неё взгляд:"
+        }
+      ],
+      "visual_translation": "Расплачивается наличными, кладёт чаевые; поднимает взгляд и задаёт вопрос.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Несколько секунд смотрит на Артёма, затем подтверждает, что он пришёл один.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Она несколько секунд смотрела на него, потом кивнула:"
+        }
+      ],
+      "visual_translation": "Несколько секунд смотрит на Артёма, затем подтверждает, что он пришёл один.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Он спрашивает о времени. Официантка не говорит.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "А сколько я тут провёл?"
+        }
+      ],
+      "visual_translation": "Он спрашивает о времени. Официантка не говорит.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-03",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Сообщает об амнезии.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Я не помню, кто я и как сюда попал."
+        }
+      ],
+      "visual_translation": "Сообщает об амнезии.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Официантка спокойно советует обратиться к врачу или вещам прошлой жизни. В конце взглядывает вниз к запястью героя.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Такое здесь случается, — кивнула официантка. — Врач или вещи из прошлой жизни могут помочь."
+        }
+      ],
+      "visual_translation": "Официантка спокойно советует обратиться к врачу или вещам прошлой жизни. В конце взглядывает вниз к запястью героя.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Герой прослеживает её взгляд и замечает у неё самой знак. Она отвечает с холодной улыбкой.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "У неё самой под ключицами виднелся рисунок — звезда в пламени и льду."
+        }
+      ],
+      "visual_translation": "Герой прослеживает её взгляд и замечает у неё самой знак. Она отвечает с холодной улыбкой.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Первое явное раскрытие: пять меток на его левом запястье, выстроенных в ряд.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Он опустил глаза на левое запястье. Пять пентаграмм, выстроенных в ряд. Они должны были что-то значить."
+        }
+      ],
+      "visual_translation": "Первое явное раскрытие: пять меток на его левом запястье, выстроенных в ряд.",
+      "adaptation_note": "Роман называет знаки пентаграммами; по последнему утверждённому решению рисунок — лучистые звёзды без пентаграмм. Текст о форме заменён изображением, смысл сохранён."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-03",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Официантка прощается и уходит; герой остаётся за столом.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Удачи, — сказала девушка. — Надеюсь, вы найдёте то, что нужно."
+        }
+      ],
+      "visual_translation": "Официантка прощается и уходит; герой остаётся за столом.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Смотрит на свою косуху, где письмо и ключ; решает искать выход.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Единственная зацепка — письмо. Ну, и ключ."
+        }
+      ],
+      "visual_translation": "Смотрит на свою косуху, где письмо и ключ; решает искать выход.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-05",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Последний участок обхода бара; герой останавливается на оклике.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 6,
+          "source_excerpt": "Обошёл бар по кругу — безрезультатно. И только тогда услышал голос:"
+        }
+      ],
+      "visual_translation": "Последний участок обхода бара; герой останавливается на оклике.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "У стойки впервые виден бармен C12: спокойно протирает бокал; герой поворачивается к нему.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "За стойкой стоял бармен и протирал бокал. Смотрел спокойно. Слишком спокойно."
+        }
+      ],
+      "visual_translation": "У стойки впервые виден бармен C12: спокойно протирает бокал; герой поворачивается к нему.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём объясняет, что не может найти выхода.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Я не могу найти выход."
+        }
+      ],
+      "visual_translation": "Артём объясняет, что не может найти выхода.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен спрашивает про счёт; Артём отвечает «Да».",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "А по счёту расплатился?"
+        }
+      ],
+      "visual_translation": "Бармен спрашивает про счёт; Артём отвечает «Да».",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен смотрит на запястье и уточняет, что имеет в виду другой счёт.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Бармен скосил взгляд на его запястье."
+        }
+      ],
+      "visual_translation": "Бармен смотрит на запястье и уточняет, что имеет в виду другой счёт.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Уточняет, где другой счёт.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Где он?"
+        }
+      ],
+      "visual_translation": "Уточняет, где другой счёт.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен спокойно отвечает, указывая взглядом, не пальцем.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "На тебе."
+        }
+      ],
+      "visual_translation": "Бармен спокойно отвечает, указывая взглядом, не пальцем.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой смотрит на левое запястье и спрашивает, что это значит; бармен отвечает.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Артём опустил взгляд на запястье."
+        }
+      ],
+      "visual_translation": "Герой смотрит на левое запястье и спрашивает, что это значит; бармен отвечает.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём хочет знать за что; бармен не сообщает.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "За что?"
+        }
+      ],
+      "visual_translation": "Артём хочет знать за что; бармен не сообщает.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-05",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём реагирует сухой иронией и раздражением.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Удобно. Я не помню, кто я, а платить всё равно должен."
+        }
+      ],
+      "visual_translation": "Артём реагирует сухой иронией и раздражением.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен пожимает плечами, наливает тёмную настойку и придвигает её к герою.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Бармен пожал плечами. Потом, не меняя выражения лица, плеснул в бокал тёмной настойки и придвинул к нему:"
+        }
+      ],
+      "visual_translation": "Бармен пожимает плечами, наливает тёмную настойку и придвигает её к герою.",
+      "adaptation_note": "Пожатие плечами и наливание подразумеваются монтажно до момента придвигания; отдельный сосуд ясно отличим."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём не берёт настойку; бармен задаёт новый вопрос.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Артём не притронулся."
+        }
+      ],
+      "visual_translation": "Артём не берёт настойку; бармен задаёт новый вопрос.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой называет цель; бармен указывает путь.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Да. Квартира друга."
+        }
+      ],
+      "visual_translation": "Герой называет цель; бармен указывает путь.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём оборачивается: обычная дверь под оленьей головой; здесь до этого была стена.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Артём обернулся. Дверь находилась там, где её точно не было раньше."
+        }
+      ],
+      "visual_translation": "Артём оборачивается: обычная дверь под оленьей головой; здесь до этого была стена.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой замирает на секунду, возвращая самообладание.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Горло сжалось. Он не закричал — просто секунду стоял, пока пол снова не стал полом."
+        }
+      ],
+      "visual_translation": "Герой замирает на секунду, возвращая самообладание.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой снова смотрит на бармена и спрашивает о двери и возможном пути.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Её не было. И откуда ты знаешь, что я дойду?"
+        }
+      ],
+      "visual_translation": "Герой снова смотрит на бармена и спрашивает о двери и возможном пути.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен произносит предостережение, не объясняя больше книги.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Не знаю. Если дорога вернёт тебя сюда, посмотри на руки. Дверь появляется, пока есть куда — или к кому — идти."
+        }
+      ],
+      "visual_translation": "Бармен произносит предостережение, не объясняя больше книги.",
+      "adaptation_note": "Дословная реплика разбита на два бабла, без потери текста."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен произносит фразу о втором шансе. Артём после паузы обращается к двери.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 7,
+          "source_excerpt": "Ещё секунду Артём смотрел на него, потом на дверь. Спорить было бессмысленно."
+        }
+      ],
+      "visual_translation": "Бармен произносит фразу о втором шансе. Артём после паузы обращается к двери.",
+      "adaptation_note": "Последнюю реплику соединяем в одном бабле; слова сохранены, убран внешний глагол речи, изменена пунктуация."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P013",
+      "panel_id": "P013-01",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Артём пересекает порог, из тёплого бара в мокрый переулок; дверь видима в момент выхода.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Он вышел. За дверью был переулок — узкий, выложенный старым булыжником, мокрым от ночного дождя."
+        }
+      ],
+      "visual_translation": "Артём пересекает порог, из тёплого бара в мокрый переулок; дверь видима в момент выхода.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P013",
+      "panel_id": "P013-02",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Проходит три шага от двери; сырость, старая прелая листва и капли.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Между кирпичных стен тянуло сыростью и прелой листвой. Где-то наверху капала вода, отсчитывая секунды."
+        }
+      ],
+      "visual_translation": "Проходит три шага от двери; сырость, старая прелая листва и капли.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P013",
+      "panel_id": "P013-03",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "На третьем шаге оборачивается.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Артём сделал три шага и обернулся."
+        }
+      ],
+      "visual_translation": "На третьем шаге оборачивается.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P013",
+      "panel_id": "P013-04",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Место двери занимает глухая кирпичная стена; пожарная лестница ведёт в никуда.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "За спиной осталась глухая стена — ни двери, ни вывески, только пожарная лестница, ведущая в никуда."
+        }
+      ],
+      "visual_translation": "Место двери занимает глухая кирпичная стена; пожарная лестница ведёт в никуда.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-01",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Артём выходит на весеннюю улицу: сталинские пятиэтажки, трещины фасадов, старые лыжи и банки на балконах; пекарня напротив, вдали кирпичная водонапорная башня с заколоченными окнами.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Переулок вывел его на улицу. Стояло весеннее утро."
+        }
+      ],
+      "visual_translation": "Артём выходит на весеннюю улицу: сталинские пятиэтажки, трещины фасадов, старые лыжи и банки на балконах; пекарня напротив, вдали кирпичная водонапорная башня с заколоченными окнами.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-02",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Читаемые табличка улицы и маркерная надпись ниже, на том же месте.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "На углу — ржавая табличка: «ул. Кольцевая». Ниже кто-то приписал маркером: «Затонск — город на автопилоте»."
+        }
+      ],
+      "visual_translation": "Читаемые табличка улицы и маркерная надпись ниже, на том же месте.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-03",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Уставший герой достаёт конверт и смотрит на урну, думает о чистом листе; не бросает его.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Усталость накрыла его сразу. Мелькнула глупая мысль: может, выбросить письмо в ближайшую урну и просто жить дальше — кем угодно, с чистого листа?"
+        }
+      ],
+      "visual_translation": "Уставший герой достаёт конверт и смотрит на урну, думает о чистом листе; не бросает его.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-04",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Ещё раз смотрит на адрес, убирает письмо во внутренний карман; не выбрасывает.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Имя на конверте жгло пальцы. «Артём». «Макс». Служба. Десять лет. Пустота не стала меньше — но выбросить конверт рука не поднялась."
+        }
+      ],
+      "visual_translation": "Ещё раз смотрит на адрес, убирает письмо во внутренний карман; не выбрасывает.",
+      "adaptation_note": "Книга упоминает имя на конверте и повторный взгляд на адрес, хотя ранее адрес конверта неразборчив, а имя сообщено письмом. Не показываем читаемых надписей; сохраняем факт просмотра и решения."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-05",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Уходит вдоль улицы, ощущая чужой взгляд. Не оборачивается; личность наблюдателя неизвестна.",
+      "approval_status": "ready_for_author_review",
+      "event_sources": [
+        {
+          "book_physical_page": 8,
+          "source_excerpt": "Артём почувствовал, что кто-то смотрит ему вслед, но не обернулся. Чужой взгляд лежал между лопаток — и не отпускал."
+        }
+      ],
+      "visual_translation": "Уходит вдоль улицы, ощущая чужой взгляд. Не оборачивается; личность наблюдателя неизвестна.",
+      "adaptation_note": "Действие/реакция переданы изображением по указанному тексту."
+    }
+  ],
+  "texts": [
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-01",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Герой сидит, сжавшись от боли, с закрытыми глазами; правая рука у виска.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P001-01-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Глубокий вдох. Медленный выдох.",
+      "source_excerpt": "Глубокий вдох. Медленный выдох.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-02",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Официантка останавливается у правого края стола и обращается к герою; он слегка поворачивает голову к голосу, ещё не открывая глаз.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P001-02-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Пожалуй, хватит на сегодня?",
+      "source_excerpt": "Пожалуй, хватит на сегодня?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-03",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Официантка ставит один цилиндрический бокал с тёмным ягодным напитком перед правой рукой героя.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P001-03-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Выпей. Полегчает.",
+      "source_excerpt": "Выпей. Полегчает.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P001",
+      "panel_id": "P001-04",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "Герой анатомически правой рукой подносит тот же бокал к губам и допивает напиток; глаза ещё закрыты. Реплика официантки читается первой, как короткое заверение непосредственно перед глотком.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P001-04-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Да не отравлено, пей.",
+      "source_excerpt": "Да не отравлено, пей, — с усмешкой сказала обладательница голоса.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-01",
+      "book_physical_pages": [
+        3
+      ],
+      "event_summary": "После короткого промежутка времени герой осторожно открывает глаза.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P002-01-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Боли больше не было.",
+      "source_excerpt": "Боли больше не было.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-02",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Открывается пространство того же бара: спокойные посетители, свободные проходы, антресоль и стойка из эталона.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P002-02-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "До стойки — шесть шагов.",
+      "source_excerpt": "До стойки — шесть шагов.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-03",
+      "book_physical_pages": [
+        3,
+        4
+      ],
+      "event_summary": "Взгляд ищет выход и упирается в непрерывные стены: никаких окон наружу, дверной створки, щели света или нового прохода.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P002-03-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Ни двери наружу, ни окон, ни щели.",
+      "source_excerpt": "Ни двери наружу, ни окон, ни щели — стены сомкнулись раньше, чем успела сложиться мысль.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P002",
+      "panel_id": "P002-04",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Герой автоматически оценивает людей и свободные проходы, сам удивляясь привычке, происхождения которой не помнит.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P002-04-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Что за человек так думает?",
+      "source_excerpt": "Что за человек так думает?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-01",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Официантка наклоняется к герою; от неожиданного голоса он вздрагивает и задевает локтем край стола.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P003-01-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Ну как, отпустило?",
+      "source_excerpt": "Ну как, отпустило?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-02",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Герой благодарит, и официантка отвечает сухой шуткой о баре.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P003-02-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Спасибо. Думал, на тот свет отправлюсь.",
+      "source_excerpt": "Спасибо. Думал, на тот свет отправлюсь.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-02",
+      "book_physical_pages": [
+        4
+      ],
+      "event_summary": "Герой благодарит, и официантка отвечает сухой шуткой о баре.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P003-02-T2",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Тогда вы выбрали не тот бар.",
+      "source_excerpt": "Тогда вы выбрали не тот бар.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Герой просит счёт. Официантка отвечает и только затем начинает разворачиваться для ухода.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P003-03-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Можно рассчитаться?",
+      "source_excerpt": "Нет, хватит. Можно рассчитаться?",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Герой просит счёт. Официантка отвечает и только затем начинает разворачиваться для ухода.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P003-03-T2",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Конечно. Надеюсь, вы хорошо провели время.",
+      "source_excerpt": "Конечно. Надеюсь, вы хорошо провели время.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S01",
+      "comic_page_id": "P003",
+      "panel_id": "P003-04",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "После ухода официантки герой понимает масштаб пустоты в памяти.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P003-04-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Не помнил ничего: ни имени, ни лиц, ни прошлого.",
+      "source_excerpt": "Не помнил ничего: ни имени, ни лиц, ни прошлого.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-01",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Пытается успокоиться; ощупывает голову, нет следов травмы. В сознании всплывает слово «амнезия».",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P004-01-T1",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "Спокойно. Дыши. Жив. Видимых повреждений нет.",
+      "source_excerpt": "Спокойно. Дыши. Жив. Видимых повреждений нет.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-01",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Пытается успокоиться; ощупывает голову, нет следов травмы. В сознании всплывает слово «амнезия».",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P004-01-T2",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "амнезия",
+      "source_excerpt": "В мыслях всплыло слово: амнезия.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-04",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Смотрит на вещи: ни телефона, ни удостоверения.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P004-04-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Ни телефона, ни документов — ничего, что назвало бы имя.",
+      "source_excerpt": "Ни телефона, ни документов — ничего, что назвало бы имя.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P004",
+      "panel_id": "P004-05",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Выбирает повреждённый конверт из вещей; пятно и расплывшийся адрес без марки.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P004-05-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Адрес на конверте расплылся: чернила смыло водой.",
+      "source_excerpt": "Адрес на конверте расплылся: чернила смыло водой.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-02",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Читает письмо. Полный текст письма без сокращений; впервые открывается имя и имя Макса.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P005-02-T1",
+      "speaker_id": "source_object",
+      "text_kind": "inscription",
+      "text": "Артём,\nМы не виделись десять лет — со времён нашей совместной службы. Много воды утекло. Слышал, ты теперь занимаешься частными делами, и мне нужна твоя помощь. Больше не к кому обратиться — здесь твои навыки пригодятся как нельзя лучше.",
+      "source_excerpt": "Артём,\nМы не виделись десять лет — со времён нашей совместной службы. Много воды утекло. Слышал, ты теперь занимаешься частными делами, и мне нужна твоя помощь. Больше не к кому обратиться — здесь твои навыки пригодятся как нельзя лучше.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-02",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Читает письмо. Полный текст письма без сокращений; впервые открывается имя и имя Макса.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P005-02-T2",
+      "speaker_id": "source_object",
+      "text_kind": "inscription",
+      "text": "Прости за внезапность. Дело срочное, детали расскажу при встрече. В конверте ключ от моей квартиры-кабинета. Если меня там не будет — значит, я начал действовать сам. Координаты оставлю внутри.\nЗа оплату не переживай. Старого друга не обижу.\nАдрес на обороте.\nМакс.",
+      "source_excerpt": "Прости за внезапность. Дело срочное, детали расскажу при встрече. В конверте ключ от моей квартиры-кабинета. Если меня там не будет — значит, я начал действовать сам. Координаты оставлю внутри.\nЗа оплату не переживай. Старого друга не обижу.\nАдрес на обороте.\nМакс.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Он повторяет имя, не чувствуя отклика.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P005-03-T1",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "Артём",
+      "source_excerpt": "«Артём», — он повторил имя несколько раз",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P005",
+      "panel_id": "P005-03",
+      "book_physical_pages": [
+        5
+      ],
+      "event_summary": "Он повторяет имя, не чувствуя отклика.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P005-03-T2",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "Ладно. Артём так Артём.",
+      "source_excerpt": "Ладно. Артём так Артём.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P006",
+      "panel_id": "P006-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Замечает засохшую кровь на сбитых костяшках, затем прекращает разглядывать себя.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P006-02-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Драки ему, похоже, были не в новинку.",
+      "source_excerpt": "Драки ему, похоже, были не в новинку.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S02",
+      "comic_page_id": "P006",
+      "panel_id": "P006-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Расплачивается наличными, кладёт чаевые; поднимает взгляд и задаёт вопрос.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P006-04-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Может прозвучать странно, но… я был здесь один?",
+      "source_excerpt": "Может прозвучать странно, но… я был здесь один?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Несколько секунд смотрит на Артёма, затем подтверждает, что он пришёл один.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P007-01-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Да. Вы пришли один.",
+      "source_excerpt": "Да. Вы пришли один.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Он спрашивает о времени. Официантка не говорит.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P007-02-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "А сколько я тут провёл?",
+      "source_excerpt": "А сколько я тут провёл?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Он спрашивает о времени. Официантка не говорит.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P007-02-T2",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Этого сказать не могу.",
+      "source_excerpt": "Этого сказать не могу.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-03",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Сообщает об амнезии.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P007-03-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Я не помню, кто я и как сюда попал.",
+      "source_excerpt": "Я не помню, кто я и как сюда попал.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Официантка спокойно советует обратиться к врачу или вещам прошлой жизни. В конце взглядывает вниз к запястью героя.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P007-04-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Такое здесь случается.",
+      "source_excerpt": "Такое здесь случается, — кивнула официантка.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P007",
+      "panel_id": "P007-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Официантка спокойно советует обратиться к врачу или вещам прошлой жизни. В конце взглядывает вниз к запястью героя.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P007-04-T2",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Врач или вещи из прошлой жизни могут помочь.",
+      "source_excerpt": "Врач или вещи из прошлой жизни могут помочь.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Герой прослеживает её взгляд и замечает у неё самой знак. Она отвечает с холодной улыбкой.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-01-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Понятно.",
+      "source_excerpt": "Понятно, — сказал Артём",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Герой прослеживает её взгляд и замечает у неё самой знак. Она отвечает с холодной улыбкой.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-01-T2",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "У тебя тоже интересная.",
+      "source_excerpt": "У тебя тоже интересная.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-01",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Герой прослеживает её взгляд и замечает у неё самой знак. Она отвечает с холодной улыбкой.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-01-T3",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Спасибо.",
+      "source_excerpt": "Спасибо.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-02",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Первое явное раскрытие: пять меток на его левом запястье, выстроенных в ряд.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-02-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Они должны были что-то значить.",
+      "source_excerpt": "Они должны были что-то значить.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-03",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Официантка прощается и уходит; герой остаётся за столом.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-03-T1",
+      "speaker_id": "waitress",
+      "text_kind": "speech",
+      "text": "Удачи. Надеюсь, вы найдёте то, что нужно.",
+      "source_excerpt": "Удачи, — сказала девушка. — Надеюсь, вы найдёте то, что нужно.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-04",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Смотрит на свою косуху, где письмо и ключ; решает искать выход.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-04-T1",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "Единственная зацепка — письмо. Ну, и ключ.",
+      "source_excerpt": "Единственная зацепка — письмо. Ну, и ключ.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S03",
+      "comic_page_id": "P008",
+      "panel_id": "P008-05",
+      "book_physical_pages": [
+        6
+      ],
+      "event_summary": "Последний участок обхода бара; герой останавливается на оклике.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P008-05-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Приятель, помощь нужна?",
+      "source_excerpt": "Приятель, помощь нужна?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "У стойки впервые виден бармен C12: спокойно протирает бокал; герой поворачивается к нему.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P009-01-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Смотрел спокойно. Слишком спокойно.",
+      "source_excerpt": "Смотрел спокойно. Слишком спокойно.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём объясняет, что не может найти выхода.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P009-02-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Я не могу найти выход.",
+      "source_excerpt": "Я не могу найти выход.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен спрашивает про счёт; Артём отвечает «Да».",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P009-03-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "А по счёту расплатился?",
+      "source_excerpt": "А по счёту расплатился?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен спрашивает про счёт; Артём отвечает «Да».",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P009-03-T2",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Да.",
+      "source_excerpt": "Да.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P009",
+      "panel_id": "P009-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен смотрит на запястье и уточняет, что имеет в виду другой счёт.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P009-04-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Я про другой счёт.",
+      "source_excerpt": "Я про другой счёт.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Уточняет, где другой счёт.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-01-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Где он?",
+      "source_excerpt": "Где он?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен спокойно отвечает, указывая взглядом, не пальцем.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-02-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "На тебе.",
+      "source_excerpt": "На тебе.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой смотрит на левое запястье и спрашивает, что это значит; бармен отвечает.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-03-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "И что это значит?",
+      "source_excerpt": "И что это значит?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой смотрит на левое запястье и спрашивает, что это значит; бармен отвечает.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-03-T2",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Что однажды придётся расплатиться.",
+      "source_excerpt": "Что однажды придётся расплатиться.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём хочет знать за что; бармен не сообщает.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-04-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "За что?",
+      "source_excerpt": "За что?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём хочет знать за что; бармен не сообщает.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-04-T2",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Вот это тебе и предстоит понять.",
+      "source_excerpt": "Вот это тебе и предстоит понять.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P010",
+      "panel_id": "P010-05",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём реагирует сухой иронией и раздражением.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P010-05-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Удобно. Я не помню, кто я, а платить всё равно должен.",
+      "source_excerpt": "Удобно. Я не помню, кто я, а платить всё равно должен.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-01",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен пожимает плечами, наливает тёмную настойку и придвигает её к герою.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P011-01-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "За счёт заведения.",
+      "source_excerpt": "За счёт заведения.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Артём не берёт настойку; бармен задаёт новый вопрос.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P011-02-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Есть куда идти?",
+      "source_excerpt": "Есть куда идти?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой называет цель; бармен указывает путь.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P011-03-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Да. Квартира друга.",
+      "source_excerpt": "Да. Квартира друга.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P011",
+      "panel_id": "P011-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой называет цель; бармен указывает путь.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P011-03-T2",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Тогда удачи. Выход левее стойки. Под головой оленя.",
+      "source_excerpt": "Тогда удачи. Выход левее стойки. Под головой оленя.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-02",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Герой снова смотрит на бармена и спрашивает о двери и возможном пути.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P012-02-T1",
+      "speaker_id": "artem",
+      "text_kind": "speech",
+      "text": "Её не было. И откуда ты знаешь, что я дойду?",
+      "source_excerpt": "Её не было. И откуда ты знаешь, что я дойду?",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен произносит предостережение, не объясняя больше книги.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P012-03-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Не знаю. Если дорога вернёт тебя сюда, посмотри на руки.",
+      "source_excerpt": "Не знаю. Если дорога вернёт тебя сюда, посмотри на руки. Дверь появляется, пока есть куда — или к кому — идти.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-03",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен произносит предостережение, не объясняя больше книги.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P012-03-T2",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Дверь появляется, пока есть куда — или к кому — идти.",
+      "source_excerpt": "Дверь появляется, пока есть куда — или к кому — идти.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S04",
+      "comic_page_id": "P012",
+      "panel_id": "P012-04",
+      "book_physical_pages": [
+        7
+      ],
+      "event_summary": "Бармен произносит фразу о втором шансе. Артём после паузы обращается к двери.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P012-04-T1",
+      "speaker_id": "bartender",
+      "text_kind": "speech",
+      "text": "Каждый заслуживает второй шанс, но почти никто не понимает, чем за него платит.",
+      "source_excerpt": "Каждый заслуживает второй шанс, — сказал бармен. — Но почти никто не понимает, чем за него платит.",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-01",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Артём выходит на весеннюю улицу: сталинские пятиэтажки, трещины фасадов, старые лыжи и банки на балконах; пекарня напротив, вдали кирпичная водонапорная башня с заколоченными окнами.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-01-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Стояло весеннее утро.",
+      "source_excerpt": "Стояло весеннее утро.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-02",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Читаемые табличка улицы и маркерная надпись ниже, на том же месте.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-02-T1",
+      "speaker_id": "source_object",
+      "text_kind": "inscription",
+      "text": "ул. Кольцевая",
+      "source_excerpt": "ул. Кольцевая",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-02",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Читаемые табличка улицы и маркерная надпись ниже, на том же месте.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-02-T2",
+      "speaker_id": "source_object",
+      "text_kind": "inscription",
+      "text": "Затонск — город на автопилоте",
+      "source_excerpt": "Затонск — город на автопилоте",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-03",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Уставший герой достаёт конверт и смотрит на урну, думает о чистом листе; не бросает его.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-03-T1",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "Может, выбросить письмо в ближайшую урну и просто жить дальше — кем угодно, с чистого листа?",
+      "source_excerpt": "Усталость накрыла его сразу. Мелькнула глупая мысль: может, выбросить письмо в ближайшую урну и просто жить дальше — кем угодно, с чистого листа?",
+      "quotation_type": "abridged",
+      "adaptation_note": "Цитатный фрагмент, разделение/сокращение либо смена пунктуации по исходнику; не новое утверждение автора."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-04",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Ещё раз смотрит на адрес, убирает письмо во внутренний карман; не выбрасывает.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-04-T1",
+      "speaker_id": "artem",
+      "text_kind": "thought",
+      "text": "«Артём». «Макс». Служба. Десять лет.",
+      "source_excerpt": "«Артём». «Макс». Служба. Десять лет.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-04",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Ещё раз смотрит на адрес, убирает письмо во внутренний карман; не выбрасывает.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-04-T2",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Что-то в нём не умело оставлять начатое.",
+      "source_excerpt": "Что-то в нём не умело оставлять начатое.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    },
+    {
+      "chapter_id": "CH01",
+      "scene_id": "S05",
+      "comic_page_id": "P014",
+      "panel_id": "P014-05",
+      "book_physical_pages": [
+        8
+      ],
+      "event_summary": "Уходит вдоль улицы, ощущая чужой взгляд. Не оборачивается; личность наблюдателя неизвестна.",
+      "approval_status": "ready_for_author_review",
+      "text_id": "P014-05-T1",
+      "speaker_id": "narrator",
+      "text_kind": "caption",
+      "text": "Чужой взгляд лежал между лопаток — и не отпускал.",
+      "source_excerpt": "Чужой взгляд лежал между лопаток — и не отпускал.",
+      "quotation_type": "verbatim",
+      "adaptation_note": "Дословно; нормализованы издательские пробелы и переносы."
+    }
+  ],
+  "scene_coverage": [
+    {
+      "id": "S01",
+      "title": "Пробуждение и бар без выхода",
+      "book_physical_pages": [
+        3,
+        4,
+        5
+      ],
+      "comic_pages": [
+        "P001",
+        "P002",
+        "P003"
+      ],
+      "beats": [
+        "Боль → напиток → облегчение.",
+        "Нет наружных выходов; автоматическая оценка окружения и отсутствие воспоминаний.",
+        "Разговор, просьба рассчитаться, осознание амнезии."
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Единственная улика",
+      "book_physical_pages": [
+        5,
+        6
+      ],
+      "comic_pages": [
+        "P004",
+        "P005",
+        "P006"
+      ],
+      "beats": [
+        "Проверка головы, туалет, вещи без документов и телефона.",
+        "Письмо Макса, ключ и открытие имени; зеркало и возвращение.",
+        "Чаша со счётом, оплата и чаевые."
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Знаки и поиски",
+      "book_physical_pages": [
+        6
+      ],
+      "comic_pages": [
+        "P007",
+        "P008"
+      ],
+      "beats": [
+        "Официантка подтверждает одиночное прибытие; время неизвестно.",
+        "Амнезия; её совет; её одна звезда и пять его меток.",
+        "Прощание, поиски выхода, оклик."
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Другой счёт",
+      "book_physical_pages": [
+        7
+      ],
+      "comic_pages": [
+        "P009",
+        "P010",
+        "P011",
+        "P012"
+      ],
+      "beats": [
+        "Бармен: оплата бара не равна второму счёту.",
+        "Неизвестный долг, не выпитая настойка, квартира друга.",
+        "Дверь появляется, условие возвращения, второй шанс; решение уйти."
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Затонск",
+      "book_physical_pages": [
+        8
+      ],
+      "comic_pages": [
+        "P013",
+        "P014"
+      ],
+      "beats": [
+        "Выход, три шага, глухая стена и лестница вместо двери.",
+        "Весеннее утро, табличка, улица и башня.",
+        "Искушение выбросить письмо → сохраняет его; ощущение чужого взгляда."
+      ]
+    }
+  ],
+  "abridgements": [
+    {
+      "id": "A01",
+      "panels": [
+        "P001-01",
+        "P001-02",
+        "P001-03",
+        "P001-04"
+      ],
+      "book_physical_pages": [
+        3
+      ],
+      "source_excerpt": "Волна боли прокатилась от затылка к вискам. … Сквозь гул в голове пробивались звуки: звон посуды, голоса, музыка. … голос добавил что-то про анальгетик. … Напиток оказался терпким, ягодным. Назад не пошёл.",
+      "proposed_change": "Унаследованная пилотная адаптация: боль, звуки, духота, подача и питьё переданы изображением; неразобранная фраза про анальгетик и вкусовые подробности не выделены набором.",
+      "reason": "Сохранение темпа пробуждения и уже созданной последовательности. D04.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A02",
+      "panels": [
+        "P002-02",
+        "P002-03",
+        "P002-04"
+      ],
+      "book_physical_pages": [
+        3,
+        4
+      ],
+      "source_excerpt": "Первым делом взгляд сам пошёл по выходам. Их не было. … Потом зал: человек сорок, ровный гул, явной угрозы нет. … До стойки — шесть шагов.",
+      "proposed_change": "Унаследованный монтаж: панорама поискового взгляда с фразой про стойку, затем конкретизация глухой стены. На уровне действия сначала ищет выход; отсутствие отдельно проясняется после общего плана.",
+      "reason": "Не перерисовывать пилот. Порядок мысленных акцентов отличается от прозы, указан для просмотра.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A03",
+      "panels": [
+        "P003-02",
+        "P003-03"
+      ],
+      "book_physical_pages": [
+        4,
+        5
+      ],
+      "source_excerpt": "Почему? — Мне почём знать. Что-нибудь ещё? Кухня закрывается через полчаса. Потом — только безалкогольные напитки. А из них у нас одна вода. — Нет, хватит. Можно рассчитаться?",
+      "proposed_change": "Оставлены шутка про бар и просьба рассчитаться. Вопрос «Почему?», ответ и предложение кухни/воды, «Нет, хватит» опущены как в пилоте.",
+      "reason": "Ускорить ритм; кухня/вода не меняют событий главы. D04. Автору отдельно подтвердить сохранение или возвращение.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A04",
+      "panels": [
+        "P002-02",
+        "P003-01",
+        "P008-02"
+      ],
+      "book_physical_pages": [
+        4,
+        6
+      ],
+      "source_excerpt": "картины, изображающие сцены пыток и демонов … Посетителей хватало: от студентов до людей солидного возраста … За спиной каждой болтались декоративные хвосты … Пять пентаграмм, выстроенных в ряд.",
+      "proposed_change": "Уже утверждённые визуальные изменения: стены без картин/рам; молодые взрослые посетители, накладные рожки без хвостов; пять лучистых звёзд вместо пяти пентаграмм; C11 одна звезда в пламени и льду.",
+      "reason": "Решения автора B10 / STYLE_LOCK; не новые предложения. Книга неизменна.",
+      "approval_status": "author_approved_visual_override"
+    },
+    {
+      "id": "A05",
+      "panels": [
+        "P004-03",
+        "P004-04",
+        "P004-05",
+        "P005-01",
+        "P005-02",
+        "P005-03",
+        "P006-01",
+        "P006-03"
+      ],
+      "book_physical_pages": [
+        5,
+        6
+      ],
+      "source_excerpt": "Он поднялся из-за стола и прошёл в туалет. … Мужчина достал письмо и прочитал. … «Артём», — он повторил имя несколько раз … Из зеркала смотрел незнакомец … Вернувшись за стол…",
+      "proposed_change": "Инвентарь, отсутствие телефона/документов, конверт, зеркало и возврат переданы действием. Возврат вещей в карманы — монтажный пропуск; письмо оставлено целиком, без новых адресов.",
+      "reason": "Сохранить улику и раскрытие имени, не дублировать видимые вещи текстом.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A06",
+      "panels": [
+        "P007-04",
+        "P008-01",
+        "P008-03",
+        "P012-03",
+        "P012-04"
+      ],
+      "book_physical_pages": [
+        6,
+        7
+      ],
+      "source_excerpt": "Такое здесь случается, — кивнула официантка. — Врач или вещи из прошлой жизни могут помочь. … Удачи, — сказала девушка. — Надеюсь, вы найдёте то, что нужно. … Не знаю. Если дорога вернёт тебя сюда, посмотри на руки. Дверь появляется, пока есть куда — или к кому — идти. … Каждый заслуживает второй шанс, — сказал бармен. — Но почти никто не понимает, чем за него платит.",
+      "proposed_change": "Удалены внешние слова о говорящем; реплики набраны в раздельных либо объединённых баблах с сохранёнными словами; изменена пунктуация при соединении.",
+      "reason": "В комиксе говорящий виден, паузы задаются кадрами.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A07",
+      "panels": [
+        "P011-01",
+        "P011-02"
+      ],
+      "book_physical_pages": [
+        7
+      ],
+      "source_excerpt": "Бармен пожал плечами. Потом, не меняя выражения лица, плеснул в бокал тёмной настойки и придвинул к нему: … Артём не притронулся.",
+      "proposed_change": "Ставим акцент на пододвинутом полном отдельном бокале, предыдущие жесты подразумеваются монтажно. Следующий кадр ясно показывает отсутствие прикосновения.",
+      "reason": "Один момент в кадре; сохранить два напитка как независимые события.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A08",
+      "panels": [
+        "P013-01",
+        "P013-02",
+        "P013-03",
+        "P013-04",
+        "P014-01",
+        "P014-02",
+        "P014-05"
+      ],
+      "book_physical_pages": [
+        8
+      ],
+      "source_excerpt": "Между кирпичных стен тянуло сыростью и прелой листвой. Где-то наверху капала вода, отсчитывая секунды. … Затонск пах бензином, тополиной корой и горячим хлебом из пекарни напротив. … Артём почувствовал, что кто-то смотрит ему вслед, но не обернулся.",
+      "proposed_change": "Мокрый камень, старая листва, капли, город, пекарня, башня и движение переданы рисунком; запахи обозначены видимым окружением (без буквенного повтора). Финальный взгляд передан подписью и общей композицией без показанного наблюдателя.",
+      "reason": "Ритм переулка и улицы; не раскрывать наблюдателя.",
+      "approval_status": "proposed_for_author_review"
+    },
+    {
+      "id": "A09",
+      "panels": [
+        "P014-03",
+        "P014-04"
+      ],
+      "book_physical_pages": [
+        8
+      ],
+      "source_excerpt": "Усталость накрыла его сразу. Мелькнула глупая мысль: может, выбросить письмо в ближайшую урну и просто жить дальше — кем угодно, с чистого листа? … Имя на конверте жгло пальцы. … Он ещё раз глянул на адрес и убрал конверт во внутренний карман.",
+      "proposed_change": "Искушение дано мыслью, не броском; итог — видимый жест спрятать конверт, отдельные мысли об имени и службе, подпись о характере.",
+      "reason": "Не утверждать, что он вспомнил прошлое; сохранено решение.",
+      "approval_status": "proposed_for_author_review"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q01",
+      "decision_id": "D04",
+      "panels": [
+        "P003-02",
+        "P003-03"
+      ],
+      "question": "Оставляем пилотное сокращение разговора о кухне, воде и реплики «Почему?» или в будущем возвращаем их отдельным кадром/баблами?",
+      "recommended": "Оставить текущий темп, как в пилоте, без переписывания исторических файлов. При желании вернуть при финальной пагинации."
+    },
+    {
+      "id": "Q02",
+      "decision_id": "D04/D11",
+      "panels": [
+        "P002-02",
+        "P002-03"
+      ],
+      "question": "Оставляем пилотную панораму с оценкой стойки перед явной фразой об отсутствии выхода или при финальном наборе переставляем смысловые акценты как в книге: сначала отсутствие выхода, затем оценка зала?",
+      "recommended": "Оставить неизменную пробу как материал стиля; при этом в постановке P002-02 взгляд уже ищет выход."
+    },
+    {
+      "id": "Q03",
+      "decision_id": "D04/D11",
+      "panels": [
+        "P005-02",
+        "P014-04"
+      ],
+      "question": "Подтверждаем постановку адреса: конверт повреждён, точный адрес не читаем; письмо содержит указание «Адрес на обороте», герой знает направление. В финале он смотрит на адрес, но зрителю его не раскрываем.",
+      "recommended": "Не вводить новые адресные данные или объяснения смытых чернил. Если автор подразумевает конкретный читаемый участок конверта, уточнить при рисовании."
+    }
+  ],
+  "notes": "Все страницы — физические номера PDF. Новые сценарные и композиционные решения ещё не утверждены. Фрагменты книги нормализованы для набора (переносы, неразрывные пробелы). Многоточия в журнале сокращений обозначают пропуски текста между фрагментами."
+}

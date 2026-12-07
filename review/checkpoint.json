@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "status": "codex_project_ready",
+  "status": "chapter_01_ready_for_author_review",
   "author_approved": [
     "C01",
     "C02",
@@ -120,7 +120,7 @@
     "K01"
   ],
   "pending_boards": [],
-  "next_action": "Подготовить сценарий всей главы 1 (физические PDF 3–8) и миниатюрную раскадровку в одном PDF для автора, сохранив пилот и принятые мастера.",
+  "next_action": "Авторский просмотр сценария и миниатюр главы 1; ждать замечаний или явного утверждения. До решения не начинать финальную отрисовку.",
   "final_codex_package_ready": true,
   "final_review_document": {
     "sha256": "78931638374d0fb27f058a07a68ab36fffd8ddb032e379033a7d8fc129623eaf",
@@ -355,8 +355,40 @@
     "pilot_build_verified": true,
     "workflow_cli_verified": true,
     "publisher_profiles": "publishing/profiles.json",
-    "package_manifest": "CODEX_PACKAGE_MANIFEST.json"
+    "package_manifest": "CODEX_PACKAGE_MANIFEST.json",
+    "repository": "andrey00790/comix",
+    "active_branch": "chapter-01-script-storyboard",
+    "imported_package_files_verified": 1157,
+    "known_missing_publisher_files": "Каталог publishing/ отсутствует в исходном ZIP и манифесте; выпуск отложен, сценарная работа не заблокирована."
   },
   "current_package_manifest": "CODEX_PACKAGE_MANIFEST.json",
-  "package_validation": "qa/codex_handoff/PACKAGE_VERIFICATION.json"
+  "package_validation": "qa/chapter_01_script_and_thumbnails_v01.json",
+  "current_author_review": {
+    "chapter_id": "CH01",
+    "version": "v01",
+    "status": "ready_for_author_review",
+    "author_approved": false,
+    "source_pdf_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "proposed_comic_pages": 14,
+    "panel_count": 59,
+    "review_pdf_pages": 25,
+    "review_pdf": "exports/chapter_01_script_and_thumbnails_review.pdf",
+    "review_pdf_sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb",
+    "script_json": "storyboards/chapter_01_script_v01.json",
+    "script_markdown": "storyboards/chapter_01_script_v01.md",
+    "source_map": "storyboards/chapter_01_source_map_v01.json",
+    "thumbnails": "storyboards/chapter_01_thumbnails_v01",
+    "thumbnail_kind": "editable_schematics_not_final_art",
+    "qa": "qa/chapter_01_script_and_thumbnails_v01.json",
+    "existing_pilot_pages_preserved": 3,
+    "new_final_art_pages": 0,
+    "next_action": "Авторский просмотр сценария и миниатюр главы 1; ждать замечаний или явного утверждения. До решения не начинать финальную отрисовку."
+  }
 }

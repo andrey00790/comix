@@ -151,19 +151,19 @@
         8
       ],
       "source_index_status": "indexed",
-      "production_status": "planned",
+      "production_status": "ready_for_author_review",
       "stages": {
         "source_index": "indexed",
-        "adaptation": "planned",
-        "script": "partial_pilot_draft",
-        "storyboard": "partial_pilot",
+        "adaptation": "ready_for_author_review",
+        "script": "ready_for_author_review",
+        "storyboard": "ready_for_author_review",
         "art": "partial_pilot",
         "lettering": "partial_pilot",
-        "qa": "pilot_only",
-        "author_review": "not_submitted",
+        "qa": "script_and_schematic_storyboard_checked; final_art_pilot_only",
+        "author_review": "ready_for_author_review",
         "publishing": "not_ready"
       },
-      "planned_comic_page_count": null,
+      "planned_comic_page_count": 14,
       "completed_full_chapter": false,
       "publication_ready_comic_pages": 0,
       "scene_files": [],
@@ -174,8 +174,36 @@
         "P002",
         "P003"
       ],
-      "next_action": "Подготовить сценарий всей главы (PDF 3–8) с картой источников и миниатюрную раскадровку в одном PDF; сохранить исторический пилот. См. CODEX_FIRST_TASK.md.",
-      "notes": "Три страницы пробы показывают только начало главы; история и границы авторского согласования в текущих реестрах."
+      "next_action": "Авторский просмотр сценария и миниатюр главы 1; ждать замечаний или явного утверждения. До решения не начинать финальную отрисовку.",
+      "notes": "Полный сценарный черновик и схемы главы на просмотре; три страницы исторического пилота сохранены. Новых финальных страниц нет. Глава и публикация не завершены.",
+      "current_author_review": {
+        "chapter_id": "CH01",
+        "version": "v01",
+        "status": "ready_for_author_review",
+        "author_approved": false,
+        "source_pdf_pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "proposed_comic_pages": 14,
+        "panel_count": 59,
+        "review_pdf_pages": 25,
+        "review_pdf": "exports/chapter_01_script_and_thumbnails_review.pdf",
+        "review_pdf_sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb",
+        "script_json": "storyboards/chapter_01_script_v01.json",
+        "script_markdown": "storyboards/chapter_01_script_v01.md",
+        "source_map": "storyboards/chapter_01_source_map_v01.json",
+        "thumbnails": "storyboards/chapter_01_thumbnails_v01",
+        "thumbnail_kind": "editable_schematics_not_final_art",
+        "qa": "qa/chapter_01_script_and_thumbnails_v01.json",
+        "existing_pilot_pages_preserved": 3,
+        "new_final_art_pages": 0,
+        "next_action": "Авторский просмотр сценария и миниатюр главы 1; ждать замечаний или явного утверждения. До решения не начинать финальную отрисовку."
+      }
     },
     {
       "id": "CH02",

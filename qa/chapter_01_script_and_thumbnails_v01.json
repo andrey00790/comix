@@ -1,0 +1,1287 @@
+{
+  "schema_version": "1.0",
+  "chapter_id": "CH01",
+  "version": "v01",
+  "checked_at": "2026-12-07T10:50:13.803746+00:00",
+  "status": "qa_checked_ready_for_author_review",
+  "author_approved": false,
+  "package": {
+    "import_commit": "0be5b97",
+    "original_main_commit": "3f2e84cf9bb32206119e1691eb08264de9dd51e6",
+    "original_archive": "Nezakryty_Schet_Codex_Project.zip",
+    "original_manifest_sha256": "a2e106be11734550bde8be21b2c9de0de9f29071a8d23e08e4dc1912264294e2",
+    "original_files_verified": 1157,
+    "restored_missing_skill_files": 28,
+    "remaining_manifest_mismatches_before_intentional_edits": 0,
+    "known_package_scope_gap": "Каталог publishing/ отсутствует в оригинальном ZIP и исходном манифесте. Исследования сохранены; перед выпуском восстановить и проверить отдельно.",
+    "workflow_validate": {
+      "schema_version": "1.0",
+      "command": "validate",
+      "checked_at": "2026-12-07T10:46:09+00:00",
+      "ok": true,
+      "book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "current_reference_sheets": 116,
+      "approved_reference_sheets": 116,
+      "individual_masters": 53,
+      "pending_visual_references": 0,
+      "narrative_units": 12,
+      "latest_exact_approvals_checked": 43,
+      "errors": [],
+      "limitations": [
+        "Проверка хешей и структуры не является художественным QA или авторским утверждением.",
+        "Индекс всех глав не означает готовность сценария или полного комикса."
+      ],
+      "approval_state_modified": false
+    },
+    "paid_api_used": false,
+    "new_subscription_used": false,
+    "local_dependencies": {
+      "Pillow": "13.0.0",
+      "reportlab": "4.4.9",
+      "PyMuPDF": "1.26.6",
+      "isolated_environment": true
+    }
+  },
+  "source": {
+    "book": "source/book.pdf",
+    "book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_pdf_pages": 194,
+    "chapter_physical_pdf_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "entire_chapter_read_and_source_pages_rendered": true,
+    "source_excerpt_pdf_identical_text_and_pixels": true,
+    "event_fragments_verified": 61,
+    "text_fragments_verified": 64,
+    "verbatim": 53,
+    "abridged": 11,
+    "proposed_new_lines": 0,
+    "independent_source_review": "Два независимых чтения по PDF 3–8: все 61 событийных и 64 исходных фрагмента найдены после нормализации переносов. Перепроверены исправления P002-03-T1 (PDF 3–4), P007-04-T1 и точное количество меток P014-04.",
+    "literal_source_check_exceptions_for_manual_review": []
+  },
+  "script": {
+    "pages": 14,
+    "panels": 59,
+    "text_items": 64,
+    "unique_ids_match_source_map": true,
+    "reference_ids_match_current_registry": true,
+    "selected_reference_hashes_verified": 12,
+    "panel_bounds_and_nonoverlap": true,
+    "text_reading_order_complete": true,
+    "adaptation_log_entries": 9,
+    "open_questions": [
+      {
+        "id": "Q01",
+        "decision_id": "D04",
+        "panels": [
+          "P003-02",
+          "P003-03"
+        ],
+        "question": "Оставляем пилотное сокращение разговора о кухне, воде и реплики «Почему?» или в будущем возвращаем их отдельным кадром/баблами?",
+        "recommended": "Оставить текущий темп, как в пилоте, без переписывания исторических файлов. При желании вернуть при финальной пагинации."
+      },
+      {
+        "id": "Q02",
+        "decision_id": "D04/D11",
+        "panels": [
+          "P002-02",
+          "P002-03"
+        ],
+        "question": "Оставляем пилотную панораму с оценкой стойки перед явной фразой об отсутствии выхода или при финальном наборе переставляем смысловые акценты как в книге: сначала отсутствие выхода, затем оценка зала?",
+        "recommended": "Оставить неизменную пробу как материал стиля; при этом в постановке P002-02 взгляд уже ищет выход."
+      },
+      {
+        "id": "Q03",
+        "decision_id": "D04/D11",
+        "panels": [
+          "P005-02",
+          "P014-04"
+        ],
+        "question": "Подтверждаем постановку адреса: конверт повреждён, точный адрес не читаем; письмо содержит указание «Адрес на обороте», герой знает направление. В финале он смотрит на адрес, но зрителю его не раскрываем.",
+        "recommended": "Не вводить новые адресные данные или объяснения смытых чернил. Если автор подразумевает конкретный читаемый участок конверта, уточнить при рисовании."
+      }
+    ]
+  },
+  "continuity_review": [
+    {
+      "status": "pass",
+      "panels": "P001–P003",
+      "note": "Имя, письмо, наружная дверь, звёзды и расчёт не показаны; ягодный бокал выпит до облегчения, затем пуст."
+    },
+    {
+      "status": "pass_with_declared_adaptation",
+      "panels": "P002–P003",
+      "note": "Порядок акцентов ранней панорамы и сокращённый диалог кухни/воды сохранены как пилотный монтаж, не новые принятые решения: вопросы Q01/Q02."
+    },
+    {
+      "status": "pass",
+      "panels": "P004–P006",
+      "note": "Вещи, отсутствие телефона/документов; письмо полностью, имя только в письме; зеркало, возврат, чаша-череп и реальная оплата."
+    },
+    {
+      "status": "pass",
+      "panels": "P007–P008",
+      "note": "Левое запястье не раскрывается преждевременно, затем 5 лучистых звёзд на анатомически левой руке; знак официантки не раскрыт раньше; нет хвостов."
+    },
+    {
+      "status": "pass",
+      "panels": "P009–P012",
+      "note": "Второй счёт после реального расчёта; отдельная настойка оставлена нетронутой; дверь левее стойки под оленем появляется только после подсказки. Фраза о втором шансе сохранена с отмеченной адаптацией."
+    },
+    {
+      "status": "pass",
+      "panels": "P013–P014",
+      "note": "Три шага, оборачивается и видит глухую стену; весеннее утро, старая листва, табличка, башня. Сохраняет письмо, не раскрывает наблюдателя; Q03 о повреждённом адресе."
+    }
+  ],
+  "protected_files": {
+    "count": 142,
+    "all_match_import": true,
+    "manifest_records": [
+      {
+        "file": "bible/asset_registry.json",
+        "sha256": "c1d2e1ee5509270a200dbbae451e86ff681f5d181be9fac8b88207b4bd0de7a5"
+      },
+      {
+        "file": "exports/xfiles_style_test/build_manifest.json",
+        "sha256": "6bf850dcb0e7e029bd134d21512defb77728c487b9123ad5b039d67a62774bca"
+      },
+      {
+        "file": "exports/xfiles_style_test/comic_pilot.pdf",
+        "sha256": "02235f9c789dc36acd8c4ddff23a32c931a8080c9da02428c913d77231f6a8e7"
+      },
+      {
+        "file": "pages/editable/xfiles_style_test/page_001.svg",
+        "sha256": "07c4109a87c85fdb39403c7990c362cab7043d24cfd285a1d4390c20d08ffeaf"
+      },
+      {
+        "file": "pages/editable/xfiles_style_test/page_002.svg",
+        "sha256": "4df98d302fd54b9f882c48781b5f3a6b626c18211d7059a9d00aa8bc4953b15d"
+      },
+      {
+        "file": "pages/editable/xfiles_style_test/page_003.svg",
+        "sha256": "1dc7149498c326e6e4b8ce264874ff065046b8c04cd0b44fc1211c50b7ab1f42"
+      },
+      {
+        "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+        "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e"
+      },
+      {
+        "file": "pages/raw/xfiles/page_002_xfiles_v01.png",
+        "sha256": "ed87bd5c7e0688f0c55d28597d8bf6fed68dd9e4fce73b7227743d34e98336d1"
+      },
+      {
+        "file": "pages/raw/xfiles/page_003_xfiles_v01.png",
+        "sha256": "cd67b6e8d30e5cd001ec373af32f85eec87d84987de9fe9194f1c60d2a99f1b7"
+      },
+      {
+        "file": "review/ACTIVE_REVIEW_BATCH.json",
+        "sha256": "bbdd32912a3f02d202367affaca45610e3694ffca0e96bf4096d427524265b63"
+      },
+      {
+        "file": "review/CURRENT_REFERENCE_REVIEW.json",
+        "sha256": "7f171e5936b2e3ffe16f60145b5da7dbaef2abf7a5c0c3abb6b08b6dcf29eaf0"
+      },
+      {
+        "file": "review/INK_RESTYLE_MANIFEST.json",
+        "sha256": "2a35fa623cc488f0d6f5491c0350a34c1e62a70584a38326913449cc3f25220d"
+      },
+      {
+        "file": "review/approval_2026_12_07_B10.json",
+        "sha256": "66204f55f97d04290f0debe06210d13b2833ba2e6c9ebd8a9d952307bdb5b1d6"
+      },
+      {
+        "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+        "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710"
+      },
+      {
+        "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+        "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7"
+      },
+      {
+        "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+        "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade"
+      },
+      {
+        "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+        "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c"
+      },
+      {
+        "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+        "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8"
+      },
+      {
+        "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+        "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b"
+      },
+      {
+        "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+        "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74"
+      },
+      {
+        "file": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+        "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8"
+      },
+      {
+        "file": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+        "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3"
+      },
+      {
+        "file": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+        "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8"
+      },
+      {
+        "file": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+        "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728"
+      },
+      {
+        "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+        "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e"
+      },
+      {
+        "file": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+        "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413"
+      },
+      {
+        "file": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+        "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee"
+      },
+      {
+        "file": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+        "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232"
+      },
+      {
+        "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+        "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8"
+      },
+      {
+        "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+        "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883"
+      },
+      {
+        "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+        "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b"
+      },
+      {
+        "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+        "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b"
+      },
+      {
+        "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+        "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878"
+      },
+      {
+        "file": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+        "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c"
+      },
+      {
+        "file": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+        "sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21"
+      },
+      {
+        "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+        "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8"
+      },
+      {
+        "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+        "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336"
+      },
+      {
+        "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+        "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3"
+      },
+      {
+        "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+        "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d"
+      },
+      {
+        "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+        "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71"
+      },
+      {
+        "file": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+        "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4"
+      },
+      {
+        "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+        "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef"
+      },
+      {
+        "file": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+        "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268"
+      },
+      {
+        "file": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+        "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8"
+      },
+      {
+        "file": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+        "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a"
+      },
+      {
+        "file": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+        "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b"
+      },
+      {
+        "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+        "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a"
+      },
+      {
+        "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+        "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da"
+      },
+      {
+        "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+        "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c"
+      },
+      {
+        "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+        "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb"
+      },
+      {
+        "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+        "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592"
+      },
+      {
+        "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+        "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da"
+      },
+      {
+        "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+        "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0"
+      },
+      {
+        "file": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+        "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185"
+      },
+      {
+        "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+        "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71"
+      },
+      {
+        "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+        "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f"
+      },
+      {
+        "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+        "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba"
+      },
+      {
+        "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+        "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9"
+      },
+      {
+        "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+        "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f"
+      },
+      {
+        "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+        "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e"
+      },
+      {
+        "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+        "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a"
+      },
+      {
+        "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+        "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183"
+      },
+      {
+        "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+        "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30"
+      },
+      {
+        "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+        "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50"
+      },
+      {
+        "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+        "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac"
+      },
+      {
+        "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+        "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d"
+      },
+      {
+        "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+        "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed"
+      },
+      {
+        "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+        "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512"
+      },
+      {
+        "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+        "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da"
+      },
+      {
+        "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+        "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898"
+      },
+      {
+        "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+        "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055"
+      },
+      {
+        "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+        "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f"
+      },
+      {
+        "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+        "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b"
+      },
+      {
+        "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+        "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba"
+      },
+      {
+        "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+        "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4"
+      },
+      {
+        "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+        "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79"
+      },
+      {
+        "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+        "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143"
+      },
+      {
+        "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+        "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d"
+      },
+      {
+        "file": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+        "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0"
+      },
+      {
+        "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+        "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827"
+      },
+      {
+        "file": "review/assets/style_tests/L01_plan_xfiles_ink_approved.png",
+        "sha256": "815f8e481cdd344d6bfd2403be9374d16f2d668b3cfbc302aaf8bba872b2b5bc"
+      },
+      {
+        "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+        "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6"
+      },
+      {
+        "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+        "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e"
+      },
+      {
+        "file": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+        "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d"
+      },
+      {
+        "file": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+        "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492"
+      },
+      {
+        "file": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+        "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8"
+      },
+      {
+        "file": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+        "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165"
+      },
+      {
+        "file": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+        "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421"
+      },
+      {
+        "file": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+        "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d"
+      },
+      {
+        "file": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+        "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77"
+      },
+      {
+        "file": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+        "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4"
+      },
+      {
+        "file": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+        "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969"
+      },
+      {
+        "file": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+        "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda"
+      },
+      {
+        "file": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+        "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd"
+      },
+      {
+        "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+        "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d"
+      },
+      {
+        "file": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+        "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9"
+      },
+      {
+        "file": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+        "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55"
+      },
+      {
+        "file": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+        "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e"
+      },
+      {
+        "file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+        "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3"
+      },
+      {
+        "file": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+        "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14"
+      },
+      {
+        "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+        "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1"
+      },
+      {
+        "file": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+        "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111"
+      },
+      {
+        "file": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+        "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4"
+      },
+      {
+        "file": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+        "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4"
+      },
+      {
+        "file": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+        "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645"
+      },
+      {
+        "file": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+        "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3"
+      },
+      {
+        "file": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+        "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac"
+      },
+      {
+        "file": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+        "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e"
+      },
+      {
+        "file": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+        "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7"
+      },
+      {
+        "file": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+        "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a"
+      },
+      {
+        "file": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+        "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9"
+      },
+      {
+        "file": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+        "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8"
+      },
+      {
+        "file": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+        "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff"
+      },
+      {
+        "file": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+        "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75"
+      },
+      {
+        "file": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+        "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712"
+      },
+      {
+        "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+        "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02"
+      },
+      {
+        "file": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+        "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7"
+      },
+      {
+        "file": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+        "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503"
+      },
+      {
+        "file": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+        "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6"
+      },
+      {
+        "file": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+        "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c"
+      },
+      {
+        "file": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+        "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11"
+      },
+      {
+        "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+        "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b"
+      },
+      {
+        "file": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+        "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4"
+      },
+      {
+        "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+        "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab"
+      },
+      {
+        "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+        "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe"
+      },
+      {
+        "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+        "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f"
+      },
+      {
+        "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+        "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7"
+      },
+      {
+        "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+        "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2"
+      },
+      {
+        "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+        "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b"
+      },
+      {
+        "file": "source/author_bar_reference.png",
+        "sha256": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c"
+      },
+      {
+        "file": "source/author_face.png",
+        "sha256": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e"
+      },
+      {
+        "file": "source/book.pdf",
+        "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19"
+      },
+      {
+        "file": "source/book_extracted.txt",
+        "sha256": "563ac6e3cff9660d1027a1e0846d52bad5a1aad13c547575265eb7daa9fb39fa"
+      },
+      {
+        "file": "source/chapter_01.txt",
+        "sha256": "f6ffbfbf919b751face45971d92ef361fc0c806c4fd2c4553bab089b54cee25d"
+      },
+      {
+        "file": "source/cover.psd",
+        "sha256": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8"
+      },
+      {
+        "file": "source/manifest.json",
+        "sha256": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482"
+      },
+      {
+        "file": "storyboards/pilot_layout.json",
+        "sha256": "f79dede2e49cb138c388012bbe505406e78f8b4a7e0d46e697df578b74084b1a"
+      },
+      {
+        "file": "storyboards/pilot_layout_build_check.json",
+        "sha256": "ae5c5314f91348d581c0f2add1c5946c154adf3309cf3e00a7e12891fa81ce5b"
+      },
+      {
+        "file": "storyboards/pilot_layout_xfiles_v01.json",
+        "sha256": "0772345da9ae3da3126d36c758c59d7ae3cea837814e8d53045647346c774a26"
+      },
+      {
+        "file": "storyboards/pilot_script.json",
+        "sha256": "ddcd27bfa54b4645b18f2856d8afb4d6ceaa6cd0c47bbf426e026ed1fffd072c"
+      },
+      {
+        "file": "storyboards/pilot_script.md",
+        "sha256": "41c9e419f056c40db8cc924d971106c5dff7d5796ca4f6e6ceefbde954304618"
+      },
+      {
+        "file": "storyboards/pilot_script_xfiles_v01.json",
+        "sha256": "4740f37021b583696ebb0eeea1f129ab0b759185cec2b4c7e93db7b0bc23b309"
+      }
+    ],
+    "current_ref_sheets_approved": 116,
+    "pilot_pages_preserved": 3,
+    "new_final_art_pages": 0
+  },
+  "limitations": [
+    "Это проверка сценария и схем, не художественная проверка ещё не созданного финального арта.",
+    "Все 116 существующих эталонов остаются принятыми; новый сценарий, схемы и конкретные сокращения ещё требуют решения автора.",
+    "Объём полного комикса и печатный формат не определены."
+  ],
+  "pdf_and_thumbnails": {
+    "status": "pass",
+    "file": "exports/chapter_01_script_and_thumbnails_review.pdf",
+    "sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb",
+    "physical_pages": 25,
+    "review_format": "A3 landscape; digital author review, not comic or print output size",
+    "schematic_pages": 14,
+    "panels": 59,
+    "text_items_present": 64,
+    "unmatched_scenario_text_ids": [],
+    "all_svg_xml_valid": true,
+    "svg_viewbox": "0 0 400 600",
+    "all_pdf_pages_rendered": true,
+    "visual_review": {
+      "status": "pass",
+      "checked_physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "method": "Полный рендер PDF PyMuPDF, визуальный просмотр всех листов/контактных листов и увеличенные просмотры сцен, письма, меток, финала и приложений. Отдельная проверка изменений после последней правки.",
+      "checks": [
+        "В читаемом порядке показаны 14 схем и 59 кадров; схемы отделены от исторического пилота.",
+        "Номера, расстановка маркеров участников/предметов и зон набора читаемы.",
+        "Все 64 текстовых элемента извлекаются из итогового PDF; кириллица не повреждена.",
+        "Карточки сценария, заголовки и подвал не перекрываются; текст не обрезан.",
+        "Ранее принятые визуальные решения отделены от новых вопросов и сокращений.",
+        "Финальная подпись P014-05 отодвинута в нижнее тихое поле; схема и сценарий согласованы."
+      ],
+      "defects_fixed": [
+        "Перекрытие мелких маркеров первых схем, лишние одиночные листы продолжения, машиночитаемые подписи в приложениях, размещение финальной подписи."
+      ],
+      "remaining_blocking_defects": []
+    },
+    "build_report": {
+      "pdf_pages": 25,
+      "comic_pages": 14,
+      "panels": 59,
+      "scenario_pages": [
+        {
+          "pdf_page": 4,
+          "comic_page": "P001",
+          "panels": [
+            "P001-01",
+            "P001-02",
+            "P001-03",
+            "P001-04"
+          ]
+        },
+        {
+          "pdf_page": 5,
+          "comic_page": "P002",
+          "panels": [
+            "P002-01",
+            "P002-02"
+          ]
+        },
+        {
+          "pdf_page": 6,
+          "comic_page": "P002",
+          "panels": [
+            "P002-03",
+            "P002-04"
+          ]
+        },
+        {
+          "pdf_page": 7,
+          "comic_page": "P003",
+          "panels": [
+            "P003-01",
+            "P003-02",
+            "P003-03",
+            "P003-04"
+          ]
+        },
+        {
+          "pdf_page": 8,
+          "comic_page": "P004",
+          "panels": [
+            "P004-01",
+            "P004-02",
+            "P004-03"
+          ]
+        },
+        {
+          "pdf_page": 9,
+          "comic_page": "P004",
+          "panels": [
+            "P004-04",
+            "P004-05"
+          ]
+        },
+        {
+          "pdf_page": 10,
+          "comic_page": "P005",
+          "panels": [
+            "P005-01",
+            "P005-02",
+            "P005-03"
+          ]
+        },
+        {
+          "pdf_page": 11,
+          "comic_page": "P006",
+          "panels": [
+            "P006-01",
+            "P006-02",
+            "P006-03",
+            "P006-04"
+          ]
+        },
+        {
+          "pdf_page": 12,
+          "comic_page": "P007",
+          "panels": [
+            "P007-01",
+            "P007-02",
+            "P007-03",
+            "P007-04"
+          ]
+        },
+        {
+          "pdf_page": 13,
+          "comic_page": "P008",
+          "panels": [
+            "P008-01",
+            "P008-02",
+            "P008-03"
+          ]
+        },
+        {
+          "pdf_page": 14,
+          "comic_page": "P008",
+          "panels": [
+            "P008-04",
+            "P008-05"
+          ]
+        },
+        {
+          "pdf_page": 15,
+          "comic_page": "P009",
+          "panels": [
+            "P009-01",
+            "P009-02",
+            "P009-03",
+            "P009-04"
+          ]
+        },
+        {
+          "pdf_page": 16,
+          "comic_page": "P010",
+          "panels": [
+            "P010-01",
+            "P010-02",
+            "P010-03"
+          ]
+        },
+        {
+          "pdf_page": 17,
+          "comic_page": "P010",
+          "panels": [
+            "P010-04",
+            "P010-05"
+          ]
+        },
+        {
+          "pdf_page": 18,
+          "comic_page": "P011",
+          "panels": [
+            "P011-01",
+            "P011-02",
+            "P011-03",
+            "P011-04"
+          ]
+        },
+        {
+          "pdf_page": 19,
+          "comic_page": "P012",
+          "panels": [
+            "P012-01",
+            "P012-02",
+            "P012-03",
+            "P012-04"
+          ]
+        },
+        {
+          "pdf_page": 20,
+          "comic_page": "P013",
+          "panels": [
+            "P013-01",
+            "P013-02",
+            "P013-03",
+            "P013-04"
+          ]
+        },
+        {
+          "pdf_page": 21,
+          "comic_page": "P014",
+          "panels": [
+            "P014-01",
+            "P014-02",
+            "P014-03"
+          ]
+        },
+        {
+          "pdf_page": 22,
+          "comic_page": "P014",
+          "panels": [
+            "P014-04",
+            "P014-05"
+          ]
+        }
+      ],
+      "sections": [
+        [
+          1,
+          "КАРТА ГЛАВЫ",
+          "Глава 1. Сценарий и постановка"
+        ],
+        [
+          2,
+          "РАСКАДРОВКА",
+          "Вся глава одним взглядом"
+        ],
+        [
+          3,
+          "ПРИНЯТЫЙ ВИЗУАЛЬНЫЙ ФОРМАТ",
+          "Три существующие страницы пилота"
+        ],
+        [
+          4,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P001 · Пробуждение"
+        ],
+        [
+          5,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P002 · Бар без выхода"
+        ],
+        [
+          6,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P002 · Бар без выхода · продолжение 2"
+        ],
+        [
+          7,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P003 · Пустота"
+        ],
+        [
+          8,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P004 · Вещи без имени"
+        ],
+        [
+          9,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P004 · Вещи без имени · продолжение 2"
+        ],
+        [
+          10,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P005 · Письмо"
+        ],
+        [
+          11,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P006 · Незнакомец и расчёт"
+        ],
+        [
+          12,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P007 · Кто я?"
+        ],
+        [
+          13,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P008 · Пять знаков"
+        ],
+        [
+          14,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P008 · Пять знаков · продолжение 2"
+        ],
+        [
+          15,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P009 · Другой счёт"
+        ],
+        [
+          16,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P010 · Долг"
+        ],
+        [
+          17,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P010 · Долг · продолжение 2"
+        ],
+        [
+          18,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P011 · Дверь"
+        ],
+        [
+          19,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P012 · Второй шанс"
+        ],
+        [
+          20,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P013 · Три шага"
+        ],
+        [
+          21,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P014 · Город на автопилоте"
+        ],
+        [
+          22,
+          "СЦЕНАРИЙ / СХЕМА",
+          "P014 · Город на автопилоте · продолжение 2"
+        ],
+        [
+          23,
+          "РЕДАКЦИЯ",
+          "Предложения по сокращению и визуальной адаптации"
+        ],
+        [
+          24,
+          "РЕДАКЦИЯ",
+          "Предложения по сокращению и визуальной адаптации · продолжение"
+        ],
+        [
+          25,
+          "РЕШЕНИЯ АВТОРА",
+          "Что необходимо решить в главе 1"
+        ]
+      ],
+      "geometry": [
+        {
+          "page": "P001",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P002",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P003",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P004",
+          "panels": 5,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P005",
+          "panels": 3,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P006",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P007",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P008",
+          "panels": 5,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P009",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P010",
+          "panels": 5,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P011",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P012",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P013",
+          "panels": 4,
+          "within_canvas": true,
+          "no_overlap": true
+        },
+        {
+          "page": "P014",
+          "panels": 5,
+          "within_canvas": true,
+          "no_overlap": true
+        }
+      ],
+      "pdf_text_characters": [
+        2165,
+        2267,
+        566,
+        3730,
+        2574,
+        2549,
+        3945,
+        2353,
+        1789,
+        2960,
+        2826,
+        2888,
+        2751,
+        1853,
+        2769,
+        1945,
+        1611,
+        2902,
+        2876,
+        2277,
+        2839,
+        2205,
+        3941,
+        2038,
+        1389
+      ],
+      "scenario_text_count": 64,
+      "unmatched_scenario_text_ids": [],
+      "pdf_sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb",
+      "thumbnail_svg_count": 14
+    },
+    "files": [
+      {
+        "file": "exports/chapter_01_script_and_thumbnails_review.pdf",
+        "sha256": "1262aa7b0f7d629852385b4a8f9a289d85168ae32baf84bf6fcb40c216b0ffbb"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p001.svg",
+        "sha256": "996cc7ed82614b5960f4030c430b113e18f89c7b259ae750b7a6dab4f2a56d3d"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p002.svg",
+        "sha256": "165c03ed053926acc7d009b6eae8f0bbb0ddbff14c3d99051f9b2e0c0529f1a2"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p003.svg",
+        "sha256": "26e9385fdb1b4dd67c833a62c3e56afd9cb1205dbef19085397b8191e40a49ff"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p004.svg",
+        "sha256": "91ec1beeeff9d20224b063f6e586fc1ca8c939d1d18947a4567c24718accc3c4"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p005.svg",
+        "sha256": "0a072ad3b3a008d99b38aca7d05550bbb5e882bfc500de9bb4d7c6608769fc4c"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p006.svg",
+        "sha256": "7be5b9678749f42ce8453401449303f72cb20aa60bd8adcb105c3374971c8960"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p007.svg",
+        "sha256": "963d32b9a832dbea250a0a30abd038f767d6f2b47eddd50f80e4f5c7f455f168"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p008.svg",
+        "sha256": "8d7f9cf8e86491310255204183122437d999c7703c4f34b5a29706ff38d6ae89"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p009.svg",
+        "sha256": "1f8f8083d376b7596dd00c73bf3d8236602db7dc7952acce172816da7f9790b8"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p010.svg",
+        "sha256": "f869e5e84106624e767f4e4300ae4c2c8bd293358a3693ff2edcf2a6f8dcfd8d"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p011.svg",
+        "sha256": "383f78b21ecb9c2483d5cd874cf590d613d4feb62ba2ab1eb9c5917cff246277"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p012.svg",
+        "sha256": "47890b31d0c7ad318f8ec439a1b69643522d6820676a028affb8435e6f835b44"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p013.svg",
+        "sha256": "d318671fce52570c03c90572ebaf803a0e92c4eb8026fccc9d042e263046973f"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/p014.svg",
+        "sha256": "cadef86beac9c3f5fdb83c947b327dc50564a90aeb6685360dbd43d11c608ae1"
+      },
+      {
+        "file": "storyboards/chapter_01_thumbnails_v01/README.md",
+        "sha256": "1407629e8935a047721751406b6bcd0a5bcf0dacc653ecfefd65b9cdb89fcd3c"
+      },
+      {
+        "file": "storyboards/chapter_01_script_v01.json",
+        "sha256": "6cd7b16c64c648fc0ab9350f8f537f740690e3f1d0875179674bccbefc4780a8"
+      },
+      {
+        "file": "storyboards/chapter_01_script_v01.md",
+        "sha256": "02e47a395db5d42b06a231c7588e7c29fb979fc3696ec6d8a41e0652abca25a6"
+      },
+      {
+        "file": "storyboards/chapter_01_source_map_v01.json",
+        "sha256": "87e7967e8a48894ff2381bc1f86dc21ac5bfa57d8af807ee914814e34b6f4460"
+      },
+      {
+        "file": "scripts/build_chapter_01_review.py",
+        "sha256": "18fb4a948e0afe90c98532cf50fb556edb1eeea6bfd296681b79e7d9e241744c"
+      }
+    ]
+  }
+}
