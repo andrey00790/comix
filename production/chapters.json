@@ -1,0 +1,533 @@
+{
+  "schema_version": "1.0",
+  "kind": "whole_book_production_tracker",
+  "project": "Незакрытый счёт",
+  "baseline_date": "2026-12-07",
+  "source": {
+    "file": "source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_page_count": 194,
+    "page_numbering": "physical_pdf_1_based",
+    "narrative_physical_range": [
+      3,
+      191
+    ],
+    "outside_chapter_index_ranges": [
+      [
+        1,
+        2
+      ],
+      [
+        192,
+        194
+      ]
+    ],
+    "outside_chapter_index_note": "Не относятся к данным 12 повествовательным разделам; не считать утраченной главой."
+  },
+  "authority": {
+    "reference_manifest": "review/INK_RESTYLE_MANIFEST.json",
+    "current_review": "review/CURRENT_REFERENCE_REVIEW.json",
+    "active_review": "review/ACTIVE_REVIEW_BATCH.json",
+    "asset_registry": "bible/asset_registry.json",
+    "source_manifest": "source/manifest.json",
+    "latest_approval": {
+      "file": "review/approval_2026_12_07_B10.json",
+      "sha256": "66204f55f97d04290f0debe06210d13b2833ba2e6c9ebd8a9d952307bdb5b1d6",
+      "decision_id": "INK_B10_ALL_43_APPROVED"
+    },
+    "expected_current_reference_count": 116,
+    "expected_approved_individual_master_count": 53,
+    "expected_pending_visual_count": 0
+  },
+  "counting_rules": {
+    "narrative_units": 12,
+    "numbered_chapters": 11,
+    "epilogues": 1,
+    "references_are_comic_pages": false,
+    "pilot_completes_chapter": false,
+    "whole_book_page_budget_is_known": false,
+    "whole_book_completion_percentage": null,
+    "editorial_decisions": "D01–D16 сохраняют свои статусы; это не 16 автоматических блокеров технической подготовки.",
+    "approval_policy": "Новая страница/сцена не утверждается автоматически. CLI ничего не принимает и не изменяет текущие реестры."
+  },
+  "pilot": {
+    "chapter_id": "CH01",
+    "physical_pdf_pages": [
+      3,
+      4,
+      5
+    ],
+    "comic_page_ids": [
+      "P001",
+      "P002",
+      "P003"
+    ],
+    "existing_comic_page_count": 3,
+    "coverage": "partial_chapter_opening",
+    "style_status": "author_approved_visual_format",
+    "full_chapter_complete": false,
+    "publication_ready": false,
+    "source_script": "storyboards/pilot_script_xfiles_v01.json",
+    "source_layout": "storyboards/pilot_layout_xfiles_v01.json",
+    "historical_metadata_note": "Восстановленные файлы содержат исторические статусы и ссылки. Приоритет актуального решения и текущих мастеров; не менять историю автоматически."
+  },
+  "style_anchors": [
+    {
+      "id": "PILOT001",
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "approved_pilot_drawing_style",
+      "approval_scope": "visual_format_and_drawing_style; not full-book completion",
+      "authority": "bible/STYLE_LOCK.md"
+    },
+    {
+      "id": "PILOT002",
+      "file": "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "sha256": "ed87bd5c7e0688f0c55d28597d8bf6fed68dd9e4fce73b7227743d34e98336d1",
+      "role": "approved_pilot_drawing_style",
+      "approval_scope": "visual_format_and_drawing_style; not full-book completion",
+      "authority": "bible/STYLE_LOCK.md"
+    },
+    {
+      "id": "PILOT003",
+      "file": "pages/raw/xfiles/page_003_xfiles_v01.png",
+      "sha256": "cd67b6e8d30e5cd001ec373af32f85eec87d84987de9fe9194f1c60d2a99f1b7",
+      "role": "approved_pilot_drawing_style",
+      "approval_scope": "visual_format_and_drawing_style; not full-book completion",
+      "authority": "bible/STYLE_LOCK.md"
+    },
+    {
+      "id": "C01",
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "version": "xfiles_ink_v02_stars",
+      "role": "approved_reference_and_style",
+      "authority": "review/INK_RESTYLE_MANIFEST.json"
+    },
+    {
+      "id": "C11",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "version": "xfiles_ink_v04_no_tail_celestial",
+      "role": "approved_reference_and_style",
+      "authority": "review/INK_RESTYLE_MANIFEST.json"
+    },
+    {
+      "id": "L01",
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "version": "xfiles_ink_v01",
+      "role": "approved_reference_and_style",
+      "authority": "review/INK_RESTYLE_MANIFEST.json"
+    }
+  ],
+  "default_prompt_style_anchor_ids": [
+    "PILOT001",
+    "C01",
+    "C11",
+    "L01"
+  ],
+  "context_files": [
+    "AGENTS.md",
+    "bible/STYLE_LOCK.md",
+    "bible/SCENE_CONTEXT_RULES.md",
+    "bible/PROFESSIONAL_COMIC_FINISH.md",
+    "bible/author_decisions.json",
+    "review/INK_RESTYLE_MANIFEST.json",
+    "review/CURRENT_REFERENCE_REVIEW.json",
+    "review/ACTIVE_REVIEW_BATCH.json",
+    "review/approval_2026_12_07_B10.json",
+    "bible/asset_registry.json",
+    "review/OPEN_STORY_DECISIONS.md"
+  ],
+  "chapters": [
+    {
+      "id": "CH01",
+      "kind": "chapter",
+      "number": 1,
+      "title": "Глава 1",
+      "physical_pdf_range": [
+        3,
+        8
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "partial_pilot_draft",
+        "storyboard": "partial_pilot",
+        "art": "partial_pilot",
+        "lettering": "partial_pilot",
+        "qa": "pilot_only",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [
+        "P001",
+        "P002",
+        "P003"
+      ],
+      "next_action": "Подготовить сценарий всей главы (PDF 3–8) с картой источников и миниатюрную раскадровку в одном PDF; сохранить исторический пилот. См. CODEX_FIRST_TASK.md.",
+      "notes": "Три страницы пробы показывают только начало главы; история и границы авторского согласования в текущих реестрах."
+    },
+    {
+      "id": "CH02",
+      "kind": "chapter",
+      "number": 2,
+      "title": "Глава 2",
+      "physical_pdf_range": [
+        9,
+        12
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH03",
+      "kind": "chapter",
+      "number": 3,
+      "title": "Глава 3",
+      "physical_pdf_range": [
+        13,
+        33
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH04",
+      "kind": "chapter",
+      "number": 4,
+      "title": "Глава 4",
+      "physical_pdf_range": [
+        34,
+        52
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH05",
+      "kind": "chapter",
+      "number": 5,
+      "title": "Глава 5",
+      "physical_pdf_range": [
+        53,
+        82
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH06",
+      "kind": "chapter",
+      "number": 6,
+      "title": "Глава 6",
+      "physical_pdf_range": [
+        83,
+        98
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH07",
+      "kind": "chapter",
+      "number": 7,
+      "title": "Глава 7",
+      "physical_pdf_range": [
+        99,
+        105
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH08",
+      "kind": "chapter",
+      "number": 8,
+      "title": "Глава 8",
+      "physical_pdf_range": [
+        106,
+        113
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH09",
+      "kind": "chapter",
+      "number": 9,
+      "title": "Глава 9",
+      "physical_pdf_range": [
+        114,
+        137
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH10",
+      "kind": "chapter",
+      "number": 10,
+      "title": "Глава 10",
+      "physical_pdf_range": [
+        138,
+        166
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "CH11",
+      "kind": "chapter",
+      "number": 11,
+      "title": "Глава 11",
+      "physical_pdf_range": [
+        167,
+        188
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    },
+    {
+      "id": "EPILOGUE",
+      "kind": "epilogue",
+      "number": null,
+      "title": "Эпилог",
+      "physical_pdf_range": [
+        189,
+        191
+      ],
+      "source_index_status": "indexed",
+      "production_status": "planned",
+      "stages": {
+        "source_index": "indexed",
+        "adaptation": "planned",
+        "script": "planned",
+        "storyboard": "planned",
+        "art": "planned",
+        "lettering": "planned",
+        "qa": "planned",
+        "author_review": "not_submitted",
+        "publishing": "not_ready"
+      },
+      "planned_comic_page_count": null,
+      "completed_full_chapter": false,
+      "publication_ready_comic_pages": 0,
+      "scene_files": [],
+      "panel_files": [],
+      "production_approval_records": [],
+      "pilot_comic_page_ids": [],
+      "next_action": "Извлечь главу, прочитать её целиком и составить сценическую разбивку с привязкой к PDF.",
+      "notes": "Индекс источника подготовлен; сценарий и страницы этой главы ещё не произведены."
+    }
+  ]
+}

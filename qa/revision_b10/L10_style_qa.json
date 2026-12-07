@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-07",
+  "id": "L10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+  "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-136359b3-75c6-4de5-b2d0-02bb4a6ee0c4.png",
+  "prompt_file": "prompts/style_tests/L10_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "9c36e40c9e6c63e40429c885d685b52f76896ac7959607a3f26d863b13a4c59a",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+    "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "actual_views": [
+    "Верх слева: исчезающая лесная тропа.",
+    "Верх справа: малый перевязанный пень.",
+    "Низ слева: центральный пень и сеть красных лент.",
+    "Низ справа: тот же центральный узел после освобождения."
+  ],
+  "book_evidence": [
+    "PDF 88-90: Сначала молодые берёзы и трава, далее плотные ели, старые стволы, перекрученные корни и тёмный мох. Тропы исчезают. Пни перевязаны выцветшими красными лентами, на коре вырезаны знаки.",
+    "PDF 91-92: В глубине огромный старый центральный пень с узловатыми корнями; много красных лент тянутся к соседним деревьям и обратно сетью. Последняя толстая лента проходит через корни.",
+    "PDF 90, 92, 94: После разрезания пут возвращаются ветер, движение ветвей, птицы и тропа; у корней под мхом скрыта книга."
+  ],
+  "design_proposals": [
+    "Четыре вида дают вход, малый узел пут, центральный узел до разрезания и тот же узел после.",
+    "Условные резные геометрические зарубки без читаемой письменности; точные магические символы ещё не утверждены.",
+    "Без фигуры Лешего: согласовывается среда, а его карточка создаётся отдельно.",
+    "Геометрические зарубки условны, не закрепляют магический алфавит; точный рисунок должен быть согласован с реквизитом."
+  ],
+  "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve disappearing forest path, smaller bound stump, huge central old stump with gnarled roots and red ribbon NETWORK tied to surrounding trees, and the SAME central knot AFTER the bindings have been cut. Keep the distinct before/after state and the underlying tree/root positions. Retain existing red ribbon routes, including the thick ribbon through the roots, and current simple bark notches; invent no new alphabet or pentagram. Do not add a visible Leshy or other creature. Graphic simplification of foliage must not erase the narrative bindings.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four forest views retained with path, small bound stump, central binding network and released state.",
+      "Red ribbon before/after logic and characteristic roots retained; no Leshy, new symbol or other figure added.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark.",
+      "Outdoor birches are now sparse young muted green foliage; dark old damp leaf litter remains plausible for spring. No new leaf-fall carpet or lush summer growth. Forest tree/root positions and intact versus cut binding states retained."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false,
+  "context_correction": "qa/revision_b10/L10_SEASON_CORRECTION.json",
+  "additional_source_pdf_pages": [
+    8
+  ]
+}

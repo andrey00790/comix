@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "result": "passed",
+  "explicit_author_quote": "да слушай мне нравится\nутверждаю",
+  "new_approved_registry_ids": [
+    "char_alexey",
+    "char_olga_fever",
+    "char_sergey"
+  ],
+  "core_approved": 12,
+  "additional_approved": 4,
+  "approved_registry_records": 17,
+  "unique_approved_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "E01",
+    "E03-W",
+    "L01"
+  ],
+  "next_review_id": "E02",
+  "other_new_approvals": 0,
+  "new_image_generation_calls": 0,
+  "all_approved_hashes_verified": true,
+  "master_path_fallbacks": [
+    {
+      "asset_id": "loc_bar",
+      "unrestored_master_path": "references/bar_v03_no_paintings.png",
+      "verified_identical_current_candidate": "review/assets/locations/L01_bar.png"
+    }
+  ],
+  "artifact_scope": "Character appearances only; Serёga amulet stays unapproved."
+}

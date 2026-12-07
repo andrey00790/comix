@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E11-B",
+  "registry_id": "char_smalltown_police_chief",
+  "name": "Начальник маленького участка",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "image": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+  "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-25b51fed-1ae1-4aac-98b2-ea49ebada4db.png",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E11.png",
+      "sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "region": "upper-right quadrant",
+      "role": "unapproved identity/costume proposal, only specified quadrant"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E11-B_xfiles_ink_v01.txt",
+  "prompt_sha256": "f5f37495d44425cdfd8f36b3465db30a7faf05de53e3265f0e6e1cbff478a55f",
+  "exact_prompt_saved_before_generation": true,
+  "source_pdf_pages": [
+    65,
+    66,
+    67,
+    68
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        65
+      ],
+      "fact": "За столом начальника сидит невысокий мужчина лет пятидесяти и пишет."
+    },
+    {
+      "pages": [
+        66
+      ],
+      "fact": "Поза закрытая: плечи слегка вперёд, прикрывают бумаги. Ручка дорогая личная; на запястье заметные дорогие часы."
+    },
+    {
+      "pages": [
+        67,
+        68
+      ],
+      "fact": "Говорит об Игоре и признаёт, что разрешил забрать его бумаги людям мэра. Показан отдельный местный начальник, не Виталий."
+    }
+  ],
+  "design_proposals": [
+    "Конкретные усы, волосы, лицо, жакет, рубашка и расположение часов/ручки наследуют неутверждённую E11.",
+    "Стоящий полный рост, брюки, обувь, профиль и мимика — новые предложения; точное звание/марки предметов не устанавливаются."
+  ],
+  "actual_views": [
+    "Слева сверху — крупный портрет 3/4",
+    "Верхняя середина — профиль",
+    "Слева снизу — этюд письма за поверхностью с бумагой",
+    "Нижняя середина — вторая мимика",
+    "Справа — полный рост с обеими ступнями"
+  ],
+  "visual_qa": {
+    "reviewed_by": "remaining_cast_b",
+    "reviewed": true,
+    "identity": "Сохранены мужчина около 50 лет, короткие редеющие волосы, небольшие усы, настороженное выражение, тёмная служебная куртка и серая рубашка.",
+    "specific": "Ручка с золотистыми деталями находится в правой руке, часы на левой; знаки точных званий и ведомственные эмблемы отсутствуют. Невысокий рост должен контролироваться относительно других людей в сценах.",
+    "physics": "В нижнем левом этюде перо касается бумаги, лист поддержан поверхностью, обе руки связаны с предплечьями. В ростовом виде правая кисть держит ручку, левая в кармане; обе ступни имеют опору.",
+    "lower_body_scope": "Тёмные брюки, ремень и чёрные туфли — проектный вариант, точный рост не задаётся отдельной карточкой.",
+    "style": "Чёткий рисунок тушью, крупные чёрные тени, плоские приглушённые тона, единая внешность и костюм во всех видах.",
+    "layout": "Пять отдельных видов; головы, полная фигура и обувь помещаются, надписи и логотипы отсутствуют.",
+    "blocking_issues": []
+  },
+  "limitations": [
+    "Исходный групповой дизайн и новый отдельный лист ещё не утверждены автором.",
+    "Карточка задаёт внешность; конкретные будущие действия и сценические состояния согласуются отдельно."
+  ],
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "generated",
+      "selected": true,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-25b51fed-1ae1-4aac-98b2-ea49ebada4db.png",
+      "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "prompt_file": "prompts/style_tests/E11-B_xfiles_ink_v01.txt"
+    }
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E11-B",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E11-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

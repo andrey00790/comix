@@ -1,0 +1,68 @@
+{
+  "review_id": "C04",
+  "character": "Виталий Сергеевич",
+  "use_case": "style-transfer",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-eafc64f7-45c7-402b-9b5f-39bcf07c8998.png",
+  "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/characters/C04_vitaly.png",
+      "role": "edit_target_author_approved_identity",
+      "sha256": "afe2c5cb754c7088e1a2fca2ad33dc9f7432f087e2c5eda403b032fefa553c0a"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C04_xfiles_ink_v01.txt",
+  "prompt_sha256": "69b7208ef614f3649f64f171cc3d7991cb044e4406d78e42692689b9e18d19a7",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC LOCK — C04, VITALY SERGEEVICH:\nImage 1 is the approved C04_vitaly sheet. Preserve THIS particular mature, tall, sturdy man: broad calm angular face, strong brow and jaw, short dark hair grey at the temples, natural mature facial lines, clean-shaven, controlled human expression. Do not copy the younger Artyom in Image 2. Keep the existing single OLD HEALED scar running from cheek towards chin, on the same anatomical side and with the same direction/length as the target; simplify its edge into drawn ink but never move, mirror, multiply or freshly open it. Preserve the target's dark long overcoat, grey tailored waistcoat and trousers, pale open-collar shirt and dark shoes, including all visible seams, lapels and fastenings. Preserve the right hand's quiet poised gesture, other hand in the pocket, and exact calm dignified standing pose. No weapons, no visible supernatural qualities, no demonic hints, no eyes glowing, no smoke, no new scars, no limp. Preserve the exact five-view composition: large three-quarter portrait upper left, large right-facing profile upper middle, full-length standing figure on the right, two smaller expressions below (watchful sideward glance; eyes lowered in thought). These are five views of one recognizable man. Convert the dark costume into decisive black ink shadow shapes and cool charcoal/grey flat planes while preserving the original face and age. Entire landscape 3:2 sheet, opaque light neutral-grey background, no text.\n",
+  "author_approved": true,
+  "status": "ready_for_author_review",
+  "qa": {
+    "method": "Visual inspection of both source references and generated image; copied result opened with view_image. File dimensions/mode/hash checked.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "drawn_ink_and_flat_colour": true,
+      "photographic_microtexture_removed": true,
+      "five_views_and_layout_preserved": true,
+      "recognizable_target_identity_age_hair": true,
+      "calm_human_appearance_no_demonic_reveal": true,
+      "old_scar_position_side_direction_preserved": true,
+      "overcoat_waistcoat_shirt_trousers_preserved": true,
+      "right_hand_gesture_and_full_figure_visible": true,
+      "no_new_weapons_injuries_symbols_text": true
+    },
+    "notes": [
+      "Получен выразительный тушевой контур, крупные чёрные тени и ограниченные цветовые плоскости; источник не просто обработан контурным фильтром.",
+      "Виден прежний заживший шрам от щеки к подбородку; источник и результат сравнивались по соответствующим ракурсам.",
+      "Седина, человеческое спокойное лицо, пальто/жилет и пять заданных ракурсов сохранены.",
+      "Это новая версия рисовки для утверждения автором; прежняя внешность C04 уже принята, новый файл не объявляется утверждённым."
+    ]
+  },
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "утверждаю все, дальше",
+    "decision_id": "INK_B01_C03_C07_APPROVED",
+    "batch_id": "INK-B01",
+    "accepted_scope": [
+      "C04: exact displayed ink_v01 character sheet in the five-card batch"
+    ],
+    "limitations": [
+      "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+    "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+  }
+}

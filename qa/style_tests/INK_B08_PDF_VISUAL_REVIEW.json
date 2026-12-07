@@ -1,0 +1,569 @@
+{
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "pdf": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+  "pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+  "pages": 104,
+  "visual_sheets": 63,
+  "all_pages_reviewed": true,
+  "blocking_issues": [],
+  "author_approved": false,
+  "review_inputs": [
+    {
+      "file": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "sha256": "1fe7f48012e275afe82634827d5024f3a4ffc76a336ed175d0c389c60c13d210",
+      "reviewed_pdf_sha256": "ed15b894e96f3a6fafd3869d83b1347e6c8706ea489a3d94ce027f4ad8d0dfa3"
+    },
+    {
+      "file": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "sha256": "38b4acb2e1a7a46158b32c65db076ff19c0d620b79f23f6adc0198dcaaa2fbcb",
+      "reviewed_pdf_sha256": "ed15b894e96f3a6fafd3869d83b1347e6c8706ea489a3d94ce027f4ad8d0dfa3"
+    },
+    {
+      "file": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "sha256": "f977d4c27e8eb95632f36948f6bb89688834c75428176a9c8b0f6e47c980697c",
+      "reviewed_pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec"
+    }
+  ],
+  "per_page_review": {
+    "1": {
+      "png_sha256": "fcf7c00d6340edf8eae5f8cb4d82250caa3dd222e3983b68639a670afe1e1d4a",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "2": {
+      "png_sha256": "7fdc6170ba2e51d10546d0b48a438d13709a1a1f7b61f847c38661aeddb1cbb6",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "3": {
+      "png_sha256": "781b3ea898a8bbc183cc2d8b94c9715dfa5582dc22ced8726b3ef6b474b8a039",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "4": {
+      "png_sha256": "f2a67a9711cb6227b3b537384bd176d4a0ae80f56e3ad197171aa38f85cdf427",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "5": {
+      "png_sha256": "6bf518cf72c739b155f5808951fdb67162bcf980e9234e1a9d01352725e25f27",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "6": {
+      "png_sha256": "b869bdd34aff5eb135cb06146874937205bd2c05ff5707fd94f790247bebc3f4",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "7": {
+      "png_sha256": "87c486a43c22ea57a6eca25748d6c4bcbbc676c40a7d68c96f4a34c125ca7ead",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "8": {
+      "png_sha256": "e0cc564c88f50ed5e2accf12a20d993cd7e30a4b55468790c3a44a82a5f72f03",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "9": {
+      "png_sha256": "55c530807879bf26ef38c2f68668fa4d52fa2d0517d39054594db9963f42485c",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "10": {
+      "png_sha256": "f3d83512c98a1e46d7ef5204911551ca4fa0d144adad14efc3e5ea8998dfe835",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "11": {
+      "png_sha256": "2a30685529919a5524a25243f793565abb05e5f907e2af04a625aa5caabca21e",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "12": {
+      "png_sha256": "9c7d36d8d796beef790debb4a962c559b8f1839d570e23701095bee58fdb4941",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "13": {
+      "png_sha256": "b404521a5b2870321a53bb6e3d0f46e991047e8ecece84c9dad5be51b5f9c62b",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "14": {
+      "png_sha256": "4c72b42e764b8e32ff952c75d680faf474ed62a387dd405e5cd208817fd5eb7f",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "15": {
+      "png_sha256": "783d98b5e71c17fef97992c7eab43f98cccdfafc0317359e96114a0052692c01",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "16": {
+      "png_sha256": "f46970cc1e9c82ffc2849f307c8cee53a03dce7ea8c9d3264a817a476fe13f1b",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "17": {
+      "png_sha256": "1a1c0e5dcc180d708cb9d267e49aa530deed2c9e5a09f7cbfde359c2b51904e8",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "18": {
+      "png_sha256": "c99f6c36a40fd44fa23bee34ce7399c2e9e6c971774c6cd1d20f140824c491cf",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "19": {
+      "png_sha256": "2503b7dd3efb259f1dae71a8898cd58cce58532fe680e91838641a6b427ea4ca",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "20": {
+      "png_sha256": "647a2a62cf7b92c500cb828b6acf5443328c462f3cf2c4c9761cb1d424b3eb36",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "21": {
+      "png_sha256": "1f809a2c78bf2141aba60f9e1840bcc78d130e2ef444b3af692fa03e797d8015",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "22": {
+      "png_sha256": "17a52a6868f647f815cd309267c4c89c224c66a78802d2206af99929abee4bc7",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "23": {
+      "png_sha256": "77e395dc87f81b2a80e2fbb98382a09eca1220a9f3382924564e7dd2799ea7a7",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "24": {
+      "png_sha256": "80d26df3729ac013adaca869e42ef20e1ec65bf4ffe27d98c2a667418a255678",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "25": {
+      "png_sha256": "97594bd4c866d696cd200701cf430ec6e2da0bdbacc7e03589d9024f7dd4935f",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "26": {
+      "png_sha256": "d7b7fcd84c438161717a87ce14d5e84405a39ad3a09fd4750fc416b8a1f7e840",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "27": {
+      "png_sha256": "9208fb6e5abba0337d75d98f2be36358b701c92018dabed2b93d771d91210890",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "28": {
+      "png_sha256": "b1562d9564dcf458f1a909bccb03f6750f34a1cc5311ef23da6232eb769d18b9",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "29": {
+      "png_sha256": "865f6b4efc66673e98ee0727a4847f51aa396e65ae02c35639b806f3ce10ce73",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "30": {
+      "png_sha256": "3a0d146ea2542a603d9290845f50398d4081d741b985473ade60a8d5c8fba5a8",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "31": {
+      "png_sha256": "aacfe7d337216e7f8edea6359696fdb4a4f0efe6fd89d423a1efc161cb957734",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "32": {
+      "png_sha256": "62cfc85197da094852f64f61d4721706d4bbd8dda9b21d5354d2ed4f8d8beee1",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "33": {
+      "png_sha256": "1ebf24b39b2dff323941260cd0e3a3b5a72d34fc486200e9cc558f9883268d07",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "34": {
+      "png_sha256": "f1aeb76299c7a3e658d1f1bd9f0ce974fee73cbe4808386c123842f843532cde",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "35": {
+      "png_sha256": "b95512de5ce6390de8d4f119debb93c2497e646ce7bbba6796ea5e546427a5aa",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_A_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "36": {
+      "png_sha256": "c69d79dd71a4a8c79822748ee4f19a9f5cefb9b1625897a46af64f8f41512da5",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "37": {
+      "png_sha256": "7badd50ef4c337f267294d747f384ed4ea29dd5e9fbc4809dee76754bebd3f91",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "38": {
+      "png_sha256": "98f394b5fd0b83cc2ad7bb5576ce8f52c2f5c735bf638d9a655f310293066713",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "39": {
+      "png_sha256": "1f59560b56e7f98018aea4a3ef02d98b41d90ec6fea4aea47298d13187bc971d",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "40": {
+      "png_sha256": "12013e17cc6c4cecb230bab587f83bb4522e901ce139e2480fd757c6b772ebe5",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "41": {
+      "png_sha256": "ffb406de4efc452c7227702e6e9c6143a7e7dc26a84ccfc427347a9b6e8dcc72",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "42": {
+      "png_sha256": "58e3064afee46d520838c6ce2c3fb8daf936bc2a65f9c50b6ca0425524a425f7",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "43": {
+      "png_sha256": "5d02fc772c11b55daa78667abd9c39e1c6e411c47a25bd8e244d1a12830fecab",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "44": {
+      "png_sha256": "d0c35bc7955777eaa7de1c1b49e43e85e540379c4d5db3ca6a04e9aeb117fce8",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "45": {
+      "png_sha256": "41bb5b303eb6b9476e0fb818a522a270fcda413a89acd84e63326cfda60448a7",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "46": {
+      "png_sha256": "d8af4501566d634a88741a7bb57bb5d177e6ce91503ce44bfd17f683155ab676",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "47": {
+      "png_sha256": "8dee1e4c5e7d50289e785c6779c901947c1a3af88c5609fa8299d00b063d778b",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "48": {
+      "png_sha256": "04b5078f147f21ea35887698c6bad7dc8a1c321d2087ec213cfcec0a0851324b",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "49": {
+      "png_sha256": "d4e0555e44db722fcd53a1db4a977362e45f5ee0f295cdd476eacc17dad11e82",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "50": {
+      "png_sha256": "b546b172d2ffb70d01d85dff8353f40e1e29dc55c43f46842d91bb6bcc1904b3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "51": {
+      "png_sha256": "cc54ef4216c6bb7f990d407866b35cc4798a260b770cf9f3918c0c55302ea303",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "52": {
+      "png_sha256": "70f2af89da645c15567f65bd7d8a916ce615d22731f172006481fe4de6891c34",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "53": {
+      "png_sha256": "17379b97714e453a8e185e0414d730d2ff962e5f0868ea75afb5a4d4cbc987a3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "54": {
+      "png_sha256": "56b070a250c509f71d77ef168d2a65d29c0a8864cb593d58bf1ed4d871e327a4",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "55": {
+      "png_sha256": "ce035cc8ed441fffdd8a593333afe994287fa5143001aa48078aa5b0e6b2cd75",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "56": {
+      "png_sha256": "e2d39e04153402e080ecfbfa971fc52a06697543d806affe3768bd607fbbde7d",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "57": {
+      "png_sha256": "0c1057c238f17dab8d48c9848f174b2b92f9ec60d2747a0c25b6f2648cd9ecb3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "58": {
+      "png_sha256": "c4141e36b3fc50243176f758fc773920fab4cf7cc07391f5752bf505fecd9ad1",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "59": {
+      "png_sha256": "7ba90c512a49287a069e5d4df2596a47a40f783f80562a941d1b7c5d7aaf7e32",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "60": {
+      "png_sha256": "a89198d10e1c3f9d17db9f980ebcbd9998c08e8bd963f79cd824a2fc9befc36d",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "61": {
+      "png_sha256": "7d3bb9dd3e34f49723e90b1d8f72a92d22bc3b665e34dac9508430d5f36b5bec",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "62": {
+      "png_sha256": "513e8fde7d7b602bf6e2d28fffa40cf881272fe362e53276b506610970ca5cd4",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "63": {
+      "png_sha256": "653e2a3dcaee9b6250523689b52df1b2b27ced55cc6c41551358979bba300cd0",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "64": {
+      "png_sha256": "14be519c249e40d2aadfe714901ad9407b47fdb1a4ebc03a27f7e0ebab9e7023",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "65": {
+      "png_sha256": "f4a1356bcd016cd4018964fc1648f22201746f53ebe85869e2e07665792dbd5c",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "66": {
+      "png_sha256": "cc3336e353e1e9f462bbdd9a7fe576aff9773ef84aeaec6c6a2e8ff6ab58001f",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "67": {
+      "png_sha256": "0a540e8489a1e6c5cf65108c45eca5a45c55884253ee1547ec7a5b332bd802e4",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "68": {
+      "png_sha256": "11bbb4c88ec6af78a43e9ef1d7040367d3838254c3e35a950e668bbad70f9ade",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "69": {
+      "png_sha256": "c0421d6a8003a6e89dd6e1c367529477bb27a06bad68366a1f3c4185e4bda4c9",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "70": {
+      "png_sha256": "c71e236f0bbb26270b57edf778ff2a0b9d729290e815d7debf8e4b12f42cefe3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_B_FINAL.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "71": {
+      "png_sha256": "b24a8673768c0ba4acd2756862766801a44ff8f571576a5f95e3cf469a4fe3a0",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "72": {
+      "png_sha256": "2782637492e13b71e4cb710ef79233e4758d09d99cd8879491ec7e600ef8cb23",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "73": {
+      "png_sha256": "8a4cc6f245273cbe4694761b58e143a9eba473d734e2b66a17253387ed43f663",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "74": {
+      "png_sha256": "f2ce6aead2bda0b71c70338a4942391152660ba7a145b74d41ca70c626fb1472",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "75": {
+      "png_sha256": "ec76652f642e169152d5a4e65a157c08b99c6fcf860576d35a169e790fdef204",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "76": {
+      "png_sha256": "e041f65baf17cde7e1e17058ac0ef15e4377d3aecf7bef4aa36f210180041073",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "77": {
+      "png_sha256": "23f85fbec1e399f7fa6f019619488d514f504a8c1ee1afef33cb435987b92a25",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "78": {
+      "png_sha256": "1d7101999a42ec2060b76025b3edd6a8ef4fa2615698a2b6483ee4411292bf4d",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "79": {
+      "png_sha256": "fd872e85d88d1617f623586c207b28bf45fce95c50de2f7b966692d3ed686d8a",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "80": {
+      "png_sha256": "63b8cbad13b6effa0934c69d42d0e14cdad458ecead573fba75678145e01b6f3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "81": {
+      "png_sha256": "7ddf602048e52cbddbe6e9ecbee88b2f51c632911756ecee1e9c741d95d66d22",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "82": {
+      "png_sha256": "210fd046582ad753eb4a277509efa2dbe9204df59e285b7078b57e764f310044",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "83": {
+      "png_sha256": "24d2c041ff747155fe4ff388ddc9e2e2d4b27f77ccdc85119b55e94a9046302d",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "84": {
+      "png_sha256": "8d7c764373dfc21bd0c3138e23e6aa6d73e26afdc3de2e100106a019a479b798",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "85": {
+      "png_sha256": "a75897d4a953fa30b811797204bf2aff8e04d4278e3186df92d9f1779c0453dc",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "86": {
+      "png_sha256": "73e1f68142b8c579b39941035db53ca116430e5b3942f6d7ca19338a8c79d681",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "87": {
+      "png_sha256": "b71c8e7d62e408252a35ce4a7e149ae70d6f3215237c5d18ec99bcab61c9a93c",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "88": {
+      "png_sha256": "0a6f8fc747898f584b1c07dda065e19cbe2fcd27354ee4b0989da60031698507",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "89": {
+      "png_sha256": "30816adf864213b39312ffcb994a3ea1f98c265681a7a7cf311d6de1ad024f2f",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "90": {
+      "png_sha256": "ff1a37cf10e0d56dcfc283bdfe52793e99c11437a993201bf19f1bcecd460dd3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "91": {
+      "png_sha256": "484d3b691380e40d3e9babcda045233a25dd842c099d28ff2607fb33cb0cef88",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "92": {
+      "png_sha256": "65ee9e0ca6055708776a191d44cc06c613fce4c8c4c7879124cc097581cc4ea3",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "93": {
+      "png_sha256": "e171d183c9f3e0bad9bf43923c21e1de2ac7883fdd4f4a3a253062d42e30576f",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "94": {
+      "png_sha256": "9f695e8349786784d7d82818304493a1837e0554428e3472a7d9ec328a206c79",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "95": {
+      "png_sha256": "20d2c406ff9635fec5c3501410788d23a60457eb5a754c40496106cdf454a49e",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "96": {
+      "png_sha256": "b9c8c0595ec4119919a28095d2a4bbe51d6f9a4001162cc5f6f38d34ad66762b",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "97": {
+      "png_sha256": "da4a4ea91569811f26457f103c611e190fe6ebb058b0eb693df3ffa9dcedb297",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "98": {
+      "png_sha256": "b2244fb4ee8516a212d2912c4f3c022e29bb6eccb954a765d88abfe6ecd7d679",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "99": {
+      "png_sha256": "6e375dcb3fa974fc02d0fb0cd49ce27cd78f51d373213657dc985b9366bd2b6a",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "100": {
+      "png_sha256": "ef8b4b7d9be6ad929e801a935ec4ca2c8af9a07ba2452c7c1ca663b2fc0cfc93",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "101": {
+      "png_sha256": "79fe856cb87aa2c1e6447b13bb387081a1ece87232734d9e960145f72c736427",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "102": {
+      "png_sha256": "41d45966b8d00eeccb6af8f9b2131dc1f08d966da96cc9ee53b286031bff158e",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "103": {
+      "png_sha256": "0b967bde66c48b24ccefd0fdc9eaa5bd86c87ae1dc25848c8354c75990ec3aff",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    },
+    "104": {
+      "png_sha256": "0f12dfa63fa3a9178d792c44de0ad530f28ca66b6f0747f980d604ce610612ab",
+      "review_report": "qa/style_tests/INK_B08_PDF_REVIEW_C_RELEASE.json",
+      "basis": "visual review with unchanged-render verification where applicable"
+    }
+  },
+  "final_text_patch": "qa/style_tests/INK_B08_MEDICS_ID_FIX.json",
+  "root_additional_inspection": {
+    "pages": [
+      1,
+      25,
+      59,
+      66,
+      67,
+      88,
+      98
+    ],
+    "artwork_report": "qa/style_tests/INK_B08_ROOT_REVIEW.json"
+  },
+  "checks": [
+    "All104 pages have an observed layout review of the exact current PNG or a pixel-identical prior PNG.",
+    "Only page88 changed after final range reviews; it was rerendered and visually rechecked.",
+    "No active blocking issues remain. All current image originals and53 accepted individual masters remain unchanged.",
+    "Internal link destinations, textual reference fixes and complete63-sheet coverage verified."
+  ]
+}

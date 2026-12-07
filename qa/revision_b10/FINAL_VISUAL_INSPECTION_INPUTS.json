@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-07",
+  "ready_count": 38,
+  "expected_final_count": 38,
+  "pending_ids": [],
+  "entries": [
+    {
+      "id": "E07-B",
+      "image": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+      "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+      "qa": "qa/revision_b10/E07-B_revision.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "G04",
+      "image": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "qa": "qa/revision_b10/G04_revision.json",
+      "version": "xfiles_ink_v03_young_bar_no_tails",
+      "author_approved": false
+    },
+    {
+      "id": "L02",
+      "image": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+      "qa": "qa/revision_b10/L02_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L03",
+      "image": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+      "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492",
+      "qa": "qa/revision_b10/L03_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L04",
+      "image": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+      "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8",
+      "qa": "qa/revision_b10/L04_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L05",
+      "image": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+      "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+      "qa": "qa/revision_b10/L05_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L06",
+      "image": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+      "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421",
+      "qa": "qa/revision_b10/L06_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L07",
+      "image": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+      "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+      "qa": "qa/revision_b10/L07_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L08",
+      "image": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+      "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77",
+      "qa": "qa/revision_b10/L08_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L09",
+      "image": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+      "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4",
+      "qa": "qa/revision_b10/L09_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L10",
+      "image": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+      "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+      "qa": "qa/revision_b10/L10_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L11",
+      "image": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+      "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+      "qa": "qa/revision_b10/L11_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L14",
+      "image": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+      "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+      "qa": "qa/revision_b10/L14_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L15",
+      "image": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+      "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+      "qa": "qa/revision_b10/L15_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L16",
+      "image": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+      "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+      "qa": "qa/revision_b10/L16_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L18",
+      "image": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+      "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14",
+      "qa": "qa/revision_b10/L18_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L19",
+      "image": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+      "qa": "qa/revision_b10/L19_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L20",
+      "image": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+      "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+      "qa": "qa/revision_b10/L20_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L21",
+      "image": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+      "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4",
+      "qa": "qa/revision_b10/L21_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA01",
+      "image": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+      "qa": "qa/revision_b10/LA01_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA02",
+      "image": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+      "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645",
+      "qa": "qa/revision_b10/LA02_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA03",
+      "image": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+      "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3",
+      "qa": "qa/revision_b10/LA03_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA04",
+      "image": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+      "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+      "qa": "qa/revision_b10/LA04_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked_spring",
+      "author_approved": false
+    },
+    {
+      "id": "LA05",
+      "image": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+      "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+      "qa": "qa/revision_b10/LA05_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA06",
+      "image": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+      "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+      "qa": "qa/revision_b10/LA06_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA07",
+      "image": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+      "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+      "qa": "qa/revision_b10/LA07_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA08",
+      "image": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+      "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+      "qa": "qa/revision_b10/LA08_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA09",
+      "image": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+      "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8",
+      "qa": "qa/revision_b10/LA09_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA10",
+      "image": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+      "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+      "qa": "qa/revision_b10/LA10_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "LA11",
+      "image": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+      "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+      "qa": "qa/revision_b10/LA11_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P01",
+      "image": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+      "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712",
+      "qa": "qa/revision_b10/P01_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P03",
+      "image": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+      "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+      "qa": "qa/revision_b10/P03_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P04",
+      "image": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+      "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+      "qa": "qa/revision_b10/P04_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P05",
+      "image": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+      "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+      "qa": "qa/revision_b10/P05_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P06",
+      "image": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+      "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c",
+      "qa": "qa/revision_b10/P06_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P07",
+      "image": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+      "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+      "qa": "qa/revision_b10/P07_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "P09",
+      "image": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+      "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+      "qa": "qa/revision_b10/P09_style_qa.json",
+      "version": "xfiles_ink_v04_style_locked",
+      "author_approved": false
+    },
+    {
+      "id": "L12",
+      "image": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+      "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+      "qa": "qa/revision_b10/L12_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false
+    }
+  ],
+  "contacts": [
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "ids": [
+        "E07-B",
+        "G04",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "L11"
+      ]
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "ids": [
+        "L14",
+        "L15",
+        "L16",
+        "L18",
+        "L19",
+        "L20"
+      ]
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "ids": [
+        "L21",
+        "LA01",
+        "LA02",
+        "LA03",
+        "LA04",
+        "LA05"
+      ]
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "ids": [
+        "LA06",
+        "LA07",
+        "LA08",
+        "LA09",
+        "LA10",
+        "LA11"
+      ]
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "ids": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ]
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_07.jpg",
+      "ids": [
+        "P09",
+        "L12"
+      ]
+    }
+  ],
+  "derivative_QA_only": true
+}

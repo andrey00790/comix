@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P08",
+  "id": "P08",
+  "source_board_id": "P08",
+  "registry_id": "P08",
+  "name": "Предметы бара и счёт",
+  "category": "objects",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+  "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-7f0a08a2-1351-4eb5-aef0-d3fc49823b7f.png",
+  "prompt_file": "prompts/style_tests/P08_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/P08_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "1eb95a2bb9d60ec8786ba4c6e0e78ccdb21b4cf0124b420b04825ca8772b83a1",
+  "prompt_hashes": {
+    "prompts/style_tests/P08_xfiles_ink_v01.txt": "1eb95a2bb9d60ec8786ba4c6e0e78ccdb21b4cf0124b420b04825ca8772b83a1"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/objects/P08.png",
+  "source_region": "whole board",
+  "source_board_sha256": "b9cc20bd45e5de40993e18de53a4ee4caf3a97e7d4eb78dd5126c72c83714b63",
+  "source_prompt_file": "prompts/assets/objects/P08.md",
+  "source_prompt_sha256": "3a0da8cceca8bf596dbc0aa7be0b0c7926323a17e2ee5ae1132369d69aec2843",
+  "legacy_prompt_locator": "prompts/assets/objects/P08.md",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/objects/P08.png",
+      "sha256": "b9cc20bd45e5de40993e18de53a4ee4caf3a97e7d4eb78dd5126c72c83714b63",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    3,
+    6,
+    7,
+    189,
+    190
+  ],
+  "source_pdf_pages_read": [
+    3,
+    6,
+    7,
+    189,
+    190
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Ягодный напиток официантки и тёмная настойка бармена — разные подачи.",
+    "После первого питья бокал пуст.",
+    "Счёт в чаше в форме черепа; есть позиции, сумма, дата и время.",
+    "В эпилоге счёт закрыт; конкретные вымышленные даты/суммы не создавать."
+  ],
+  "design_proposals": [
+    "Чаша как матовая керамика цвета кости; точная форма/размер в книге не заданы.",
+    "Формат типографского чека будет отдельным наборным слоем."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Верх слева: ягодный напиток официантки в низком цилиндрическом бокале.",
+    "Верх справа: тот же бокал полностью пуст.",
+    "Низ слева: матовая чаша в форме черепа с пустым чеком.",
+    "Низ справа: отдельная нетронутая тёмная настойка бармена на стойке."
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Наполненный и пустой бокалы имеют совпадающую цилиндрическую форму без ножки, края и дно в согласованной перспективе.",
+      "Жидкости находятся внутри стенок бокалов, основания касаются столешниц.",
+      "Чаша имеет открытую полость и опору; нижний край чека находится внутри, бумага не зависла отдельно.",
+      "Чек без букв, сумм и дат; подача бармена отделена ракурсом стойки от первого напитка.",
+      "Свечи стоят в блюде/креплениях, бутылки на полках; сохранён бар без картин и без новых персонажей."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, читаемых логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-7f0a08a2-1351-4eb5-aef0-d3fc49823b7f.png",
+      "prompt_file": "prompts/style_tests/P08_xfiles_ink_v01.txt",
+      "prompt_sha256": "1eb95a2bb9d60ec8786ba4c6e0e78ccdb21b4cf0124b420b04825ca8772b83a1",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Материал чаши, пропорции посуды и цвет настойки — предложения дизайна; точная форма посуды в книге не задана.",
+    "Содержание кассового чека нужно набрать отдельно после сценарного согласования; графическая заготовка не выдумывает сумму, дату и время."
+  ],
+  "resolved_registry_id": "prop_p08",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

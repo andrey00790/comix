@@ -1,0 +1,57 @@
+{
+  "status": "review_proof",
+  "print_ready": false,
+  "colour": "RGB",
+  "trim_mm": [
+    170.0,
+    255.0
+  ],
+  "coordinate_size": [
+    1024.0,
+    1536.0
+  ],
+  "source_layout": "storyboards/pilot_layout_xfiles_v01.json",
+  "pages": [
+    {
+      "id": "p001",
+      "source_image": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "source_sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "effective_dpi": 153.0,
+      "svg": "pages/editable/xfiles_style_test/page_001.svg",
+      "preview": "exports/xfiles_style_test/page_001_preview.png",
+      "label_count": 4
+    },
+    {
+      "id": "p002",
+      "source_image": "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "source_sha256": "ed87bd5c7e0688f0c55d28597d8bf6fed68dd9e4fce73b7227743d34e98336d1",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "effective_dpi": 153.0,
+      "svg": "pages/editable/xfiles_style_test/page_002.svg",
+      "preview": "exports/xfiles_style_test/page_002_preview.png",
+      "label_count": 4
+    },
+    {
+      "id": "p003",
+      "source_image": "pages/raw/xfiles/page_003_xfiles_v01.png",
+      "source_sha256": "cd67b6e8d30e5cd001ec373af32f85eec87d84987de9fe9194f1c60d2a99f1b7",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "effective_dpi": 153.0,
+      "svg": "pages/editable/xfiles_style_test/page_003.svg",
+      "preview": "exports/xfiles_style_test/page_003_preview.png",
+      "label_count": 6
+    }
+  ],
+  "pdf": "exports/xfiles_style_test/comic_pilot.pdf",
+  "warnings": []
+}

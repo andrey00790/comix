@@ -1,0 +1,162 @@
+{
+  "review_id": "E05-C",
+  "registry_id": "char_nastya",
+  "character": "Настя",
+  "batch": "INK-B06",
+  "use_case": "style-transfer and expansion of an unapproved corrected candidate identity",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b8d597f7-85be-43b0-9206-a0d8aac0d7fa.png",
+  "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "role": "UNAPPROVED corrected candidate board; selected character only",
+      "sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "author_approved": false,
+      "source_region": {
+        "description": "RIGHT THIRD ONLY: living light-haired seven-year-old girl inside the photo. The worn photo border is NOT copied; left woman and middle shapeshifter excluded.",
+        "normalized_bbox_approx": [
+          0.6666666666666666,
+          0,
+          1,
+          1
+        ],
+        "board_pixels": [
+          1774,
+          887
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E05-C_xfiles_ink_v01.txt",
+  "prompt_sha256": "7cf531e2f5c6d37dcdd0cfc3f0b95460c35cccb8c2a0fd2f4d6d72beaca40c8d",
+  "prompt_saved_before_generation": true,
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a GROUPED CANDIDATE DESIGN SOURCE. Select ONLY its RIGHT THIRD: the smiling light-haired seven-year-old girl inside the photo only. This selected design has NOT been author-approved. Preserve its distinctive proposed identity and costume, while expanding it into a new standalone multi-view character sheet. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected character from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural age-appropriate anatomy for a SEVEN-YEAR-OLD CHILD and warm restrained child facial acting; never adult anatomy. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create the new five-view standalone layout specified below, with clear breathing space between each view. All full figures, hands and feet remain uncut. Output exactly 1536 by 1024 pixels, landscape 3:2. Plain light desaturated neutral-grey background, fully opaque. Do not preserve the three-column grouping of the source board.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\n\nCreate ONE separate model sheet for NASTYA, char_nastya, showing only the living appearance of the GIRL in the RIGHT THIRD of Image 1. The source board is an unapproved design proposal, not an author-approved master; use the corrected bright-haired girl as the exact face/hair proposal. Extract HER visual identity from the photo, do not copy the photo frame, worn print border, scratches or antique treatment. Exclude the woman at left and the central shapeshifter entirely. This is a character-reference study for a family photograph or recollection, NOT a new story event, resurrection or present-day appearance.\n\nPRIMARY BOOK CANON: physical PDF58 shows a girl about SEVEN with LIGHT HAIR and a gap-toothed smile. PDF84 and134 identify the photograph through the dedication to her grandfather. PDF161 states she was Vitaly's granddaughter, SEVEN years old, with BRAIDS and a beautiful smile; she used to draw the sun green. PDF162 establishes the loss and proposed ritual, which must NOT be shown in this identity sheet. Depict a healthy ordinary living seven-year-old child, no death, danger, wound, ghost, halo, magical light, scary prop, ritual or grave. Do not copy the old outdated dark-blond wording from the older individual prompt. Keep the corrected source's naturally LIGHT BLONDE to pale golden hair, TWO BRAIDS, fine loose strands and gentle side part. Preserve the distinctive round youthful cheeks, small natural nose, clear bright eyes and warm natural GAP-TOOTHED SMILE of the source; a small missing milk-tooth gap, age-appropriate uneven teeth, never adult perfect teeth or horror dentition. No adolescent/adult face, makeup, adult body proportions, adult pose or stylized fashion model treatment.\n\nCOSTUME AND PROPOSED COMPLETIONS: keep the source's modest light cream knitted button-front cardigan, with the knit described economically by drawn construction and a few purposeful marks. Simple pale top beneath it. Exact outfit, eye color, face and any unseen lower clothing are design proposals, not book facts. Complete the unseen lower body with a plain muted blue-grey knee-length skirt, light grey tights and simple flat dark children's shoes; modest everyday practical clothing, no school badges, no period costume. Age-appropriate seven-year-old proportions, ordinary short child stature and small hands. Hands relaxed down at the sides in the full figure, no object, no gesture. Do not introduce the green-sun drawing as a new prop or scene.\n\nFIVE SEPARATE VIEWS of the SAME NASTYA: a large 3/4 portrait upper left with the familiar warm gap-toothed smile; a strict side-profile head upper middle, both braids anatomically consistent; two smaller heads below, one quietly curious and one gently delighted, still the same natural child and with the same milk-tooth gap when smiling; one complete standing figure at right, from hair to both flat shoes, hands relaxed and physically supported stance. Preserve her bright, human, affectionate character through economical comic acting, without making her a caricature or a miniature adult. The grey background and composed ink style belong to the production reference, not to an ominous narrative about this child. No second person or photo frame. No captions or handwriting; any future photo dedication will be typeset separately.\n",
+  "source_pdf_ranges": [
+    [
+      58,
+      58
+    ],
+    [
+      84,
+      84
+    ],
+    [
+      134,
+      134
+    ],
+    [
+      161,
+      162
+    ]
+  ],
+  "source_pdf_pages_read": [
+    58,
+    84,
+    134,
+    161,
+    162
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        58
+      ],
+      "fact": "На фотографии девочка лет семи: светлые волосы, щербатая улыбка."
+    },
+    {
+      "pages": [
+        84,
+        134
+      ],
+      "fact": "Та же девочка на фотографии; детская надпись «Деду. Люблю. Настя», стекло потёрто прикосновениями. Карточка не изображает её новое появление."
+    },
+    {
+      "pages": [
+        161
+      ],
+      "fact": "Виталий говорит о погибшей внучке: семь лет, косички, красивая улыбка; рисовала солнце зелёным."
+    },
+    {
+      "pages": [
+        162
+      ],
+      "fact": "Речь идёт о потере и попытке вернуть внучку ритуалом. Изображён только живой облик для фото/воспоминаний; ни гибели, ни ритуала, ни воскрешения не добавлено."
+    }
+  ],
+  "audit_context": [
+    "qa/character_audit/part1.json: char_nastya; PDF58 исправляет прежнее тёмно-русое предложение",
+    "qa/character_audit/part2.json: nastya; обычная семейная фотография, чрезмерно антикварное старение не нужно",
+    "qa/character_audit/part3.json: nastya; фото/воспоминание, не отдельное действие в настоящем"
+  ],
+  "design_proposals": [
+    "Конкретное детское лицо, оттенок светлых волос, две косички и кремовый вязаный кардиган перенесены из исправленного НЕутверждённого правого кандидата E05_nastya_canon_v02.",
+    "Прежний текст char_nastya.md с тёмно-русыми волосами НЕ использован как цветовой канон: приоритет отдан PDF58 и исправленному светловолосому источнику.",
+    "Точный рисунок веснушек, оттенок глаз и геометрия сменяющихся молочных зубов — графическое предложение, а не заданная книгой стоматологическая схема; визуальный признак щербатой улыбки сохранён.",
+    "Новые профиль, две сдержанные мимики и полная фигура — справочные ракурсы живой внешности, а не новые эпизоды романа.",
+    "Ранее невидимая простая сине-серая юбка до колен, светло-серые колготки и тёмные плоские детские туфли — новые предложения дизайна; одежда не является книжным фактом."
+  ],
+  "actual_views": [
+    "large_three_quarter_smiling_child_bust",
+    "right_facing_strict_profile_bust",
+    "small_quietly_curious_bust",
+    "small_gently_delighted_gap_toothed_bust",
+    "full_standing_child_figure_hands_down"
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Viewed the grouped source and approved medium reference before generation. Inspected full generated result and final copied PNG with view_image. Checked dimensions, mode and SHA256; PNG is an unmodified copy.",
+    "result": "pass_for_author_review",
+    "blocking_issues": [],
+    "checks": {
+      "single_correct_character_only": true,
+      "five_views": true,
+      "drawn_ink_flat_muted_colour": true,
+      "child_about_seven_not_adult_or_teen": true,
+      "corrected_light_hair_two_braids_gap_toothed_smile": true,
+      "same_identity_across_views": true,
+      "small_hands_connected_and_relaxed": true,
+      "feet_fully_visible_and_grounded": true,
+      "living_photo_memory_design_without_new_story_event": true,
+      "no_death_scene_ghost_magic_other_person_photo_frame_or_text": true
+    },
+    "notes": [
+      "Круглые щёки, небольшой нос, детский подбородок и пропорции тела остаются детскими; взрослое лицо/мускулатура Артёма не перенесены.",
+      "Светлые косички сохраняются во всех видах; в профиль дальняя коса естественно скрыта головой. Улыбка показывает естественный промежуток сменяющихся молочных зубов.",
+      "В ростовом виде две небольшие кисти расслаблены и связаны с запястьями, обе плоские туфли стоят на общей опорной плоскости. Не добавлены рамка, подпись, рисунок солнца, угроза, гибель или новое появление в настоящем."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдавай дальше",
+    "author_message_id": null,
+    "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+    "review_id": "E05-C",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E05-C ink_v01 из PDF INK-B06: внешность, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+    "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+    "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Утверждён финальный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохраняются."
+}

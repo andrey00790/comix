@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "current_production_project": "comic_project.json",
+  "note": "Исторические архивы сохраняют прежние версии. Их статусы не подменяют текущее утверждение B10. Все116текущих мастеров входят в новый производственный комплект.",
+  "artifacts": [
+    {
+      "role": "exact_author_reviewed_changes_pdf",
+      "path": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+      "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+      "version": 1,
+      "sha256": "78931638374d0fb27f058a07a68ab36fffd8ddb032e379033a7d8fc129623eaf",
+      "pages": 50,
+      "current_approval": "review/approval_2026_12_07_B10.json"
+    },
+    {
+      "role": "exact_author_reviewed_full_pdf",
+      "path": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+      "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+      "version": 1,
+      "sha256": "9a9b0a8a1fe935e244c77d5fe13623d58fca038b534b22d9c039fde74cec4fd1",
+      "pages": 118
+    },
+    {
+      "role": "historical_checkpoint_before_B10_author_approval",
+      "name": "Nezakryty_Schet_Review_State.zip",
+      "library_file_id": "libfile_fde3_f-ab48f2b7e09081919dbf9b99128ce0a1_317ef82ee35c8191872b043b5cf52448",
+      "version": 9,
+      "sha256": "ce6c030ae01c25c07a0696e7cd48db805f480407385041523b5dbc6413fadd9f",
+      "contains_obsolete_images": true
+    },
+    {
+      "role": "original_source_archive",
+      "name": "Nezakryty_Schet_Working_Project_2026-12-06.zip",
+      "library_file_id": "libfile_fde3_f-1ccc7b50e6f88191b597e323c4506447_317ef82ee35c8191872b043b5cf52448",
+      "version": 0,
+      "sha256": "540b03fe453cacfca581a2fe885b88a0869ca740d5a09dc2e6d284910b0847f4",
+      "restoration_report": "qa/codex_handoff/BASE_RESTORATION.json"
+    },
+    {
+      "role": "approved_style_pilot_archive",
+      "name": "Nezakryty_Schet_XFiles_Style_Test.zip",
+      "library_file_id": "libfile_fde3_f-f1274374331c8191a0daed7af95269ff_317ef82ee35c8191872b043b5cf52448",
+      "version": 0,
+      "sha256": "d49f1c5d1dcdf8aab5642bd202a06b61a3c16ac9ed85d82306b17ddbda1c15e1",
+      "restoration_report": "qa/codex_handoff/STYLE_RESTORATION.json"
+    }
+  ]
+}

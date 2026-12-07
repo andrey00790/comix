@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-06",
+  "status": "catalogue_for_author_review",
+  "entries": 52,
+  "images_present": 52,
+  "pending_ids": [],
+  "outputs": [
+    {
+      "file": "review/catalogue/Review_Catalog.pdf",
+      "pages": 57,
+      "bytes": 33035040
+    },
+    {
+      "file": "review/catalogue/Core_Characters.pdf",
+      "pages": 13,
+      "bytes": 5631546
+    },
+    {
+      "file": "review/catalogue/Extra_Characters.pdf",
+      "pages": 9,
+      "bytes": 4038838
+    },
+    {
+      "file": "review/catalogue/E01_Characters.pdf",
+      "pages": 1,
+      "bytes": 589105
+    },
+    {
+      "file": "review/catalogue/E02_Characters.pdf",
+      "pages": 1,
+      "bytes": 381484
+    },
+    {
+      "file": "review/catalogue/E03_Characters.pdf",
+      "pages": 1,
+      "bytes": 583852
+    },
+    {
+      "file": "review/catalogue/Characters.pdf",
+      "pages": 22,
+      "bytes": 9620393
+    },
+    {
+      "file": "review/catalogue/Locations.pdf",
+      "pages": 25,
+      "bytes": 18163217
+    },
+    {
+      "file": "review/catalogue/Objects.pdf",
+      "pages": 10,
+      "bytes": 5352677
+    }
+  ],
+  "overview_previews": [
+    "review/catalogue/overview_01.png",
+    "review/catalogue/overview_02.png",
+    "review/catalogue/overview_03.png",
+    "review/catalogue/overview_04.png",
+    "review/catalogue/overview_05.png"
+  ],
+  "page_map": {
+    "C01": 6,
+    "C02": 7,
+    "C03": 8,
+    "C04": 9,
+    "C05": 10,
+    "C06": 11,
+    "C07": 12,
+    "C08": 13,
+    "C09": 14,
+    "C10": 15,
+    "C11": 16,
+    "C12": 17,
+    "E01": 18,
+    "E02": 19,
+    "E03": 20,
+    "E03-W": 21,
+    "E04": 22,
+    "E05": 23,
+    "E06": 24,
+    "E07": 25,
+    "L01": 26,
+    "L01_plan": 27,
+    "L01b": 28,
+    "L02": 29,
+    "L03": 30,
+    "L04": 31,
+    "L05": 32,
+    "L06": 33,
+    "L07": 34,
+    "L08": 35,
+    "L09": 36,
+    "L10": 37,
+    "L11": 38,
+    "L12": 39,
+    "L13": 40,
+    "L14": 41,
+    "L15": 42,
+    "L16": 43,
+    "L17": 44,
+    "L18": 45,
+    "L19": 46,
+    "L20": 47,
+    "L21": 48,
+    "P01": 49,
+    "P02": 50,
+    "P03": 51,
+    "P04": 52,
+    "P05": 53,
+    "P06": 54,
+    "P07": 55,
+    "P08": 56,
+    "K01": 57
+  },
+  "source_images_unchanged": true,
+  "text_ids_and_overview_links_verified": true,
+  "rendering": "RGB catalogue; in-memory JPEG quality 92; DejaVu Cyrillic; selectable PDF text"
+}

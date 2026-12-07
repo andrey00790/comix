@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-06",
+  "status": "synchronized",
+  "canonical_manifest": "review/complete_manifest.json",
+  "primary_review_pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+  "pdf_exists_at_sync": true,
+  "changed_files": [
+    "review/catalogue_manifest.json",
+    "bible/asset_registry.json",
+    "AGENTS.md",
+    "README.md",
+    "progress.json",
+    "review/checkpoint.json",
+    "review/REVIEW_INDEX.md",
+    "review/REVIEW_SUMMARY.md"
+  ],
+  "historical_manifest": {
+    "path": "review/history/catalogue_manifest_pre_full_review.json",
+    "created_now": true,
+    "entries": 52,
+    "sha256": "5c4683b94fb294f5b55e84f740a4ed7b8f12fa0ad27aedd36f12c981f85e8142"
+  },
+  "current_visual_cards": 79,
+  "current_approved_review_ids": 16,
+  "registry_current_candidate_updates": [
+    {
+      "registry_id": "char_elena",
+      "review_id": "E05",
+      "old_file": "review/assets/extra_characters/E05.png",
+      "current_file": "review/assets/extra_characters/E05_nastya_canon_v02.png"
+    },
+    {
+      "registry_id": "char_shapeshifter_brother",
+      "review_id": "E05",
+      "old_file": "review/assets/extra_characters/E05.png",
+      "current_file": "review/assets/extra_characters/E05_nastya_canon_v02.png"
+    },
+    {
+      "registry_id": "char_nastya",
+      "review_id": "E05",
+      "old_file": "review/assets/extra_characters/E05.png",
+      "current_file": "review/assets/extra_characters/E05_nastya_canon_v02.png"
+    },
+    {
+      "registry_id": "loc_criminal_basement",
+      "review_id": "L07",
+      "old_file": "review/assets/locations/L07_vyacheslav_case.png",
+      "current_file": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+    },
+    {
+      "registry_id": "loc_north_village",
+      "review_id": "L09",
+      "old_file": "review/assets/locations/L09_north_village.png",
+      "current_file": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+    },
+    {
+      "registry_id": "loc_parkovaya_house",
+      "review_id": "L12",
+      "old_file": "review/assets/locations/L12_parkovaya_house.png",
+      "current_file": "review/assets/locations/L12_parkovaya_house_state_v02.png"
+    },
+    {
+      "registry_id": "loc_tower",
+      "review_id": "L19",
+      "old_file": "review/assets/locations/L19_water_tower.png",
+      "current_file": "review/assets/locations/L19_water_tower_physics_v02.png"
+    },
+    {
+      "registry_id": "prop_p01",
+      "review_id": "P01",
+      "old_file": "review/assets/objects/P01.png",
+      "current_file": "review/assets/objects/P01_symbol_consistency_v02.png"
+    },
+    {
+      "registry_id": "prop_p05",
+      "review_id": "P05",
+      "old_file": "review/assets/objects/P05.png",
+      "current_file": "review/assets/objects/P05_blades_v03.png"
+    }
+  ],
+  "registry_service_queue_updated": true,
+  "registry_assets_before": 67,
+  "registry_assets_after": 67,
+  "approval_verification": {
+    "approved_records_before": 21,
+    "approved_records_after": 21,
+    "approved_record_raw_bytes_identical": true,
+    "approved_record_values_identical": true,
+    "approved_master_files_and_hashes_unchanged": true,
+    "approved_ids": [
+      "char_artem",
+      "char_max",
+      "char_anton",
+      "char_vitaly",
+      "char_semyon",
+      "char_vyacheslav",
+      "char_lada",
+      "char_leshy",
+      "char_house_spirit",
+      "char_waitress",
+      "char_bartender",
+      "char_shapeshifter_sister",
+      "char_alexey",
+      "char_olga_fever",
+      "char_sergey",
+      "char_igor",
+      "char_alyona",
+      "char_igor_daughter",
+      "char_gromov",
+      "char_water_spirit",
+      "loc_bar"
+    ],
+    "approval_records_fingerprint_sha256": "c6e61b5be41c02bb17f67e6df96741b79fc8c8d22748fa8db0c81e4a3944bba0",
+    "new_approvals": 0
+  },
+  "coverage": {
+    "cast_rows": 133,
+    "location_rows": 126,
+    "remaining_scene_sketches_not_rendered": 16
+  },
+  "all79_image_paths_and_sha256_verified": true,
+  "protected_complete_manifests_and_build_scripts_unchanged": true,
+  "START_HERE_and_CODEX_HANDOFF_CURRENT_untouched": true,
+  "image_regeneration_performed": false,
+  "cloud_transfer": "cancelled_by_author; unchanged",
+  "final_root_followup": {
+    "date": "2026-12-06",
+    "updates": [
+      {
+        "registry_id": "loc_tower",
+        "review_id": "L19",
+        "from": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "to": "review/assets/locations/L19_water_tower_physics_v03.png"
+      }
+    ],
+    "approved_records_unchanged": 21,
+    "active_manifest_sha256": "9aca034f0f5c68b4ca2861b5cf264fbc9edccebb566fe54b19d1029dc9de9f3d",
+    "note": "Финальный L19 v03 с железной дверью; E07/LA07 ссылки на источник и исторические замечания актуализированы; прежние утверждения сохранены."
+  }
+}

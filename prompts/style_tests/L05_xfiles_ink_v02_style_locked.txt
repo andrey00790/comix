@@ -1,0 +1,20 @@
+Use case: style-transfer.
+Asset type: reference environment sheet for the Russian supernatural detective comic «Незакрытый счёт».
+Input roles: Image 1 is the ONLY EDIT TARGET and the sole source of this location, composition, objects and lighting. Image 2 (approved L01 bar interior) and Image 3 (approved bar pilot page 001) are DRAWING-STYLE references only. Use their actual ink drawing method, not their content. Do not transfer people, bar furniture, horns, lanterns or general orange illumination from them.
+
+PRIMARY REQUEST
+Re-illustrate image 1 in the same confident ink-comic language as the style references. Change ONLY the drawing treatment. Preserve all source panel count, positions, proportions, viewpoints, architectural topology, significant objects, time of day and narrative states. This is the same accepted design drawn more graphically, not a new location.
+Use strong purposeful silhouette contours with variable weight, broad connected black or dark shadow masses, a few clearly separated hard-edged colour planes and economical directional hatching. Substantially simplify excess grass strands, brick/wood/stucco microtexture, fabric grain, tiny chips and photographic reflections. Build volume from drawing and designed shadow shapes rather than a soft painted or 3D surface with outlines laid on top. Retain enough structural lines to read doors, stairs, handrails, supports and objects correctly. Distant forms must be calmer than foreground forms.
+Keep the original muted LOCAL colours and each panel's own real light direction and day/night/weather state. The warm bar reference does not impose an orange filter on a daytime street, forest, bathroom or institution. Simplify reflections and light shafts into graphic shapes rather than blurry bloom or noisy glossy speckles.
+
+SPECIFIC INVARIANTS
+Exactly FOUR panels in the same 2-by-2 arrangement. Preserve the FIVE above-ground storeys of the Soviet research-institute-like building; rows of lit windows in the night exterior. Preserve fifth-floor corridor chairs and coffee machine; Vitaly office with desk, computer, folders, mug and picture frame turned FACE DOWN; basement archive with low ceiling, cabinets, counter and old wooden desk. Keep clear walkways. Interior floors are dry worn linoleum or concrete: use restrained graphic light shapes, not wet puddles or mirror-like photographic gloss. Do not import bar furnishings or extra library decorations. Preserve night exterior and each interior practical-light arrangement.
+
+PANEL IDENTITIES FROM THE CURRENT SOURCE SHEET
+- Верх слева: ночной фасад Отдела, пять надземных этажей.
+- Верх справа: коридор пятого этажа и кофемашина.
+- Низ слева: кабинет Виталия с рамкой лицом вниз.
+- Низ справа: подвальный архив.
+
+FINISH
+Keep spaces physically coherent: object support, functional stairs and doors, attached railings, realistic furniture scale, open routes where the source has them. Keep significant counts and before/after differences. Do not add people, monsters, furniture, vehicles, symbols, inscriptions, speech balloons, labels, logos or watermarks. Existing authorised paintings outside the mystical bar stay in their source locations; do not apply the bar's painting-removal instruction to every room. No decorative devil tails and no new pentagram shapes. Preserve blank or unreadable existing lettering rather than inventing text. Opaque background.

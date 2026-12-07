@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "previous_pdf_sha256": "ed15b894e96f3a6fafd3869d83b1347e6c8706ea489a3d94ce027f4ad8d0dfa3",
+  "pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+  "page": 88,
+  "from": "E06-C-C",
+  "to": "E06-C",
+  "content_stream_xref": 571,
+  "changed_page_content_streams": [
+    88
+  ],
+  "all_resource_dictionaries_unchanged": true,
+  "all_other_page_contents_unchanged": true,
+  "artwork_streams_unchanged": true,
+  "source_fix": "scripts/build_b08_review_content.py: idempotent current E06-C reference",
+  "rerendered_page_png_sha256": "0a6f8fc747898f584b1c07dda065e19cbe2fcd27354ee4b0989da60031698507",
+  "author_approved": false
+}

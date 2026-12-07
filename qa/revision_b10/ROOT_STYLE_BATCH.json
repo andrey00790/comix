@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "P01",
+      "file": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+      "qa": "qa/revision_b10/P01_style_qa.json",
+      "prompt": "prompts/revision_b10/P01_v02_style_locked.txt",
+      "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712",
+      "version": "xfiles_ink_v02_style_locked"
+    },
+    {
+      "id": "P03",
+      "file": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+      "qa": "qa/revision_b10/P03_style_qa.json",
+      "prompt": "prompts/revision_b10/P03_v02_style_locked.txt",
+      "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+      "version": "xfiles_ink_v02_style_locked"
+    },
+    {
+      "id": "P04",
+      "file": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+      "qa": "qa/revision_b10/P04_style_qa.json",
+      "prompt": "prompts/revision_b10/P04_v02_style_locked.txt",
+      "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+      "version": "xfiles_ink_v02_style_locked"
+    },
+    {
+      "id": "P05",
+      "file": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+      "qa": "qa/revision_b10/P05_style_qa.json",
+      "prompt": "prompts/revision_b10/P05_v02_style_locked.txt",
+      "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+      "version": "xfiles_ink_v02_style_locked"
+    },
+    {
+      "id": "P06",
+      "file": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+      "qa": "qa/revision_b10/P06_style_qa.json",
+      "prompt": "prompts/revision_b10/P06_v02_style_locked.txt",
+      "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c",
+      "version": "xfiles_ink_v02_style_locked"
+    },
+    {
+      "id": "P07",
+      "file": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+      "qa": "qa/revision_b10/P07_style_qa.json",
+      "prompt": "prompts/revision_b10/P07_v03_style_locked.txt",
+      "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+      "version": "xfiles_ink_v03_style_locked"
+    },
+    {
+      "id": "P09",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+      "qa": "qa/revision_b10/P09_style_qa.json",
+      "prompt": "prompts/revision_b10/P09_v04_style_locked.txt",
+      "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+      "version": "xfiles_ink_v04_style_locked"
+    }
+  ],
+  "author_approvals_changed": false
+}

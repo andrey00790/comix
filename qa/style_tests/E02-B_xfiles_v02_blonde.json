@@ -1,0 +1,51 @@
+{
+  "review_id": "E02-B",
+  "registry_id": "char_alyona",
+  "character": "Алёна",
+  "version": "xfiles_ink_v02_blonde",
+  "image": "review/assets/style_tests/E02-B_xfiles_ink_v02_blonde.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9613191f-d69c-47c4-ba7b-466fed0ccc08.png",
+  "sha256": "65b867cca6bf94aeec12b8c7d0dae23d525341ffd90d5d07fb4dc4cd4325080f",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "generation_tool": "built-in image_gen",
+  "generation_calls_this_revision": 1,
+  "prompt_file": "prompts/style_tests/E02-B_xfiles_ink_v02_blonde.txt",
+  "prompt_sha256": "ce595cbe2d5449e205c2a57f8156153efa64075c89da62e0d9241c212ef0fa4c",
+  "source_image": {
+    "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+    "version": "xfiles_ink_v01",
+    "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+    "author_approved": false,
+    "status": "hair_revision_requested_retained_history"
+  },
+  "author_requested_change": "алену блондинкой сделай а остальное - согласовано",
+  "source_canon": [
+    "В досье возраст оценён около25 лет.",
+    "Красивое осунувшееся лицо, круги под глазами, избегает взгляда гостей.",
+    "На руках мука после домашней выпечки."
+  ],
+  "source_pdf_pages_checked": [
+    58,
+    73
+  ],
+  "visual_adaptation_override": "Natural light blonde instead of auburn; original novel unchanged.",
+  "author_approved": false,
+  "status": "not_selected_author_restored_original",
+  "visual_checks": [
+    "Все пять изображений теперь читаются как светлый натуральный блонд; сохранены низкий небрежный пучок и пряди.",
+    "Сохранены узнаваемое лицо взрослой женщины, усталость, мимика, одежда и расположение пяти видов.",
+    "Проверены руки и кружка, опора фигуры и обувь; явных новых анатомических или предметных ошибок не обнаружено.",
+    "Сохранены тушевой контур, крупные чёрные тени, приглушённый цвет и серый фон."
+  ],
+  "limitations": [
+    "Это генеративная локальная правка, визуальная проверка не доказывает пиксельную идентичность всех остальных областей.",
+    "Новая версия ожидает отдельного утверждения автора."
+  ],
+  "superseded_by": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+  "author_rejection_or_reversion": "не верни алену как было\nсогласуй и приступай дальше"
+}

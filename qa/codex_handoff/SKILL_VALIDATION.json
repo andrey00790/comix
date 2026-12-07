@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-07",
+  "skills_total": 7,
+  "skills": [
+    {
+      "name": "comic-studio",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-studio/SKILL.md",
+          "sha256": "4206bb8fc13b42ba31da4022089772bc3ffe6f852658f7a3f24422c9735ffd1e"
+        },
+        {
+          "path": ".agents/skills/comic-studio/assets/icon.svg",
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": ".agents/skills/comic-studio/agents/openai.yaml",
+          "sha256": "101a032247201e40d3c9f93142d8113ef1b35b98ba3d061d092b444bd1555f31"
+        },
+        {
+          "path": ".agents/skills/comic-studio/references/project-contract.md",
+          "sha256": "d1d6d3830738258a80ac8ee6d81fe3570ec1dfbd96a3f91db7b20bb2b48221ce"
+        }
+      ]
+    },
+    {
+      "name": "comic-adapt-book",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-adapt-book/SKILL.md",
+          "sha256": "025e12bb8e5e7e3b8c2059f3edbf2c25229214b8085d35034881939af7b87e37"
+        },
+        {
+          "path": ".agents/skills/comic-adapt-book/assets/icon.svg",
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": ".agents/skills/comic-adapt-book/agents/openai.yaml",
+          "sha256": "2d0f6d3ef3af1cced8ceca5794d725a68508bb13ecfe72dae1d92ba8d82ae5f3"
+        },
+        {
+          "path": ".agents/skills/comic-adapt-book/references/source-map.md",
+          "sha256": "d7b08960c721df0411e628a2df728af68ecb771d4461ee03028d264da6d1f0f4"
+        }
+      ]
+    },
+    {
+      "name": "comic-storyboard",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-storyboard/SKILL.md",
+          "sha256": "f02ee8186378023567088dd760f6ed1e4bee78bc932147ba368e8dddca0a9745"
+        },
+        {
+          "path": ".agents/skills/comic-storyboard/assets/icon.svg",
+          "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+        },
+        {
+          "path": ".agents/skills/comic-storyboard/agents/openai.yaml",
+          "sha256": "0b62b6c5d2f107840424748c89acd7c85991657dc00c017d376a87febcaa2e26"
+        },
+        {
+          "path": ".agents/skills/comic-storyboard/references/continuity.md",
+          "sha256": "33a1812aec3f129b225b772164a97d89fa66ea49568ee99be1ffbcc42c7babde"
+        }
+      ]
+    },
+    {
+      "name": "comic-draw-consistent",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-draw-consistent/SKILL.md",
+          "sha256": "6d183a21b3fb23932d2660c081fe2f35ddbc38c6033226f13b33229929600103"
+        },
+        {
+          "path": ".agents/skills/comic-draw-consistent/assets/icon.svg",
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": ".agents/skills/comic-draw-consistent/agents/openai.yaml",
+          "sha256": "399ee741f1b4adcbd9eea276ccff9899dc83eea8557031577557fe197f5b106d"
+        },
+        {
+          "path": ".agents/skills/comic-draw-consistent/references/art-contract.md",
+          "sha256": "70dfaf7f9d553c00f93e22346956803b7900edcd9f3a089a33b384fb5f3566bb"
+        }
+      ]
+    },
+    {
+      "name": "comic-check-art",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-check-art/SKILL.md",
+          "sha256": "88b4c6e62434589cb366224f1e36e452e667a8ee32dd3a57cb303365058b7995"
+        },
+        {
+          "path": ".agents/skills/comic-check-art/assets/icon.svg",
+          "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+        },
+        {
+          "path": ".agents/skills/comic-check-art/agents/openai.yaml",
+          "sha256": "09cd36a9083a96862f2deb60524241933d2dcc911b724a389c64750358338dd4"
+        },
+        {
+          "path": ".agents/skills/comic-check-art/references/qa-report.md",
+          "sha256": "6c493902da3649c9b288c4c2c5183ee6480bbae7da67bfa6cbd77efcb02da6b5"
+        }
+      ]
+    },
+    {
+      "name": "comic-lettering",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-lettering/SKILL.md",
+          "sha256": "d0a774d174b1134a6c6383702a474187816c668ea9c5226f628ac33aebd8a675"
+        },
+        {
+          "path": ".agents/skills/comic-lettering/assets/icon.svg",
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": ".agents/skills/comic-lettering/agents/openai.yaml",
+          "sha256": "a6c11de459f4f13db921d3e38deeeb2b9863361f8c52c4282aae9caf432e4d00"
+        },
+        {
+          "path": ".agents/skills/comic-lettering/references/build-proof.md",
+          "sha256": "b2687d89ad0187ccb1f34711d8d2f42fcc5a2375e847acab29b50b3fcad4c910"
+        }
+      ]
+    },
+    {
+      "name": "comic-prepare-release",
+      "personal_installation_verified": true,
+      "project_copy_matches_installed": true,
+      "validated_in_managed_checkout": true,
+      "files": [
+        {
+          "path": ".agents/skills/comic-prepare-release/SKILL.md",
+          "sha256": "f5f0dab1cd358d7b25325d3023fb4ccfcc7794d1f10eb8fbabef9fd1a39c0462"
+        },
+        {
+          "path": ".agents/skills/comic-prepare-release/assets/icon.svg",
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": ".agents/skills/comic-prepare-release/agents/openai.yaml",
+          "sha256": "e8ca9fd3bcb68f69811f44aa3618b0390d2a59882fcb7019915c6d0de4cca2db"
+        },
+        {
+          "path": ".agents/skills/comic-prepare-release/references/release-gates.md",
+          "sha256": "7f25043a0267a1bf53ca2a1090af9516ad20dd3b3dc0548e746504038dd88735"
+        }
+      ]
+    }
+  ],
+  "forward_test": "SKILL_VALIDATION.md",
+  "scope": "Structure of all7; independent real continuation/release task; no new whole chapter generation performed."
+}

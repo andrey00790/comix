@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "id": "L07",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+  "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2174ec3e-6660-4e08-81ab-80c90d784bea.png",
+  "prompt_file": "prompts/style_tests/L07_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "a54cee57a0887369cd79964515bb62f94185fd9e245f3b32a4acdacb5de4c811",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+    "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    8,
+    38,
+    39,
+    40,
+    42,
+    43,
+    46,
+    48,
+    50,
+    51
+  ],
+  "actual_views": [
+    "Верх слева: квартира жертвы без тела.",
+    "Верх по центру: суши-бар днём.",
+    "Верх справа: ночной проход у суши-бара.",
+    "Низ слева: офис застройщика.",
+    "Низ по центру: неизвестный бетонный подвал.",
+    "Низ справа: особняк, перекопанный двор и сломанная площадка."
+  ],
+  "book_evidence": [
+    "PDF 38-39: Чистая однокомнатная квартира жертвы на третьем этаже: нет борьбы, телевизор и пищевые коробки, на столе пластиковый контейнер с суши.",
+    "PDF 40, 42-43: Суши-бар во дворах одинаковых многоэтажек; ночная засада у кирпичной стены, асфальт. Рядом в районе дореволюционный особняк с кованым забором.",
+    "PDF 46: Офис застройщика на первом этаже нового стеклянного дома; витрина, картонная семья, камеры над козырьком. После удара герои приходят в себя в неизвестном сыром бетонном подвале с одной потолочной лампой и металлическими стульями.",
+    "PDF 50-51: У особняка перекопанный двор с заменой труб, ржавый забор; рядом горка без ступенек и качели с одной цепью, нависающие многоэтажки.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Шесть раздельных панелей отделяют подлокации: квартира, суши-бар, ночной двор, офис, подвал, особняк.",
+    "Суши-бар — отдельное небольшое современное помещение у двора; не помещать его внутрь особняка.",
+    "Для презентации локаций тела жертв и персонажи опущены; следы среды сохранены.",
+    "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "specific_invariants": "Exactly SIX panels in the same 3-columns-by-2-rows arrangement. Preserve victim apartment with no body and the sushi container; daytime sushi bar; separate nighttime brick alley; developer office with existing cardboard family cutout and cameras; unknown damp concrete basement with one overhead lamp and metal chairs; manor with rusty fence, dug-up pipe-work yard, broken slide without stairs and damaged swing with one chain. Existing cardboard advertising figures remain flat cutouts, not new living people. Do not relocate the sushi bar into the manor. Preserve spring young greenery and all daytime/night-time differences.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Six-panel 3×2 sequence retained; apartment/sushi day/alley night/developer office/basement/manor remain distinct.",
+      "Advertising family stays a cutout; no actual people added; damaged slide/swing and pipe-work yard preserved.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false
+}

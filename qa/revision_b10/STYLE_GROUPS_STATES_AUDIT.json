@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-07",
+  "reviewer": "/root/b10_bar_crowd",
+  "scope": "Style-only review of the assigned 18 current noncast sheets; not a new whole-book content or anatomy audit.",
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74"
+    },
+    {
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e"
+    }
+  ],
+  "criteria": [
+    "Controlled dark contour with intentional weight changes",
+    "Broad graphic shadows and restrained local colour",
+    "No photographic/3D/painterly finish replacing the selected line language",
+    "Hatching and material details support form instead of filling the image with noise",
+    "Lighting, age, transparency, fur and panel count do not alone establish style drift"
+  ],
+  "contact_sheets": [
+    "qa/revision_b10/style_contacts/noncast_01.jpg",
+    "qa/revision_b10/style_contacts/noncast_02.jpg"
+  ],
+  "contact_override": "Contact sheet G04 depicts v02. The actual audited and recommended current G04 is v03_young_bar_no_tails, viewed independently at full size.",
+  "items": [
+    {
+      "id": "E07-B",
+      "name": "Женщина и ребёнок в эпилоге",
+      "image": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+      "style_status": "style_drift",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "Свет усилен по поручению автора, но золотистый bloom и почти исчезнувший тёмный контур сделали фигуры похожими на мягкую световую иллюстрацию. Контраст линии и тени заметно слабее C01/C11 и пилота.",
+      "minimal_recommended_change": "Сохранить яркий дверной свет, анонимность лиц, две позы и тёплую атмосферу; вернуть выборочный тёмно-коричневый/чёрный контур на теневых сторонах фигур, более чёткие плоскости ткани и ограничить мягкий ореол вокруг светового проёма.",
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "E13-D",
+      "name": "Рыжий дворовый кот",
+      "image": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "style_status": "consistent_material_variation",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "Шерсть передана намеренными острыми прядями, крупными чёрными пятнами и плоским рыжим цветом. Это графическая фактура животного, не фотографическая меховая детализация.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "E08",
+      "name": "Трое бандитов застройщика",
+      "image": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "style_status": "consistent",
+      "confidence": "high",
+      "review_method": "contact_sheet",
+      "observations": "Фасеточные тени на лицах, чёткий контур и крупные чёрные складки одежды соответствуют C01; более суровые выражения и возраст не являются стилевым сдвигом.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "G01",
+      "name": "Свидетели и выжившие",
+      "image": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "style_status": "consistent",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Лица и одежда построены чёрной линией и локальными цветами. Более частая штриховка обусловлена старшими типажами и небольшим масштабом групп; живописной заливки не видно.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "G02",
+      "name": "Группы Отдела, люди Семёна и медицинские типажи",
+      "image": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "style_status": "consistent",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Форма, медицинские и гражданские типажи сохраняют графичные складки и плоские тени. Различие плотности кадров не является сменой рисовки.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "G03",
+      "name": "Полиция, свидетели алиби и гражданские Малинска",
+      "image": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "style_status": "consistent",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Контуры лиц, волосы и теневые плоскости едины с эталонами. Групповая компоновка и разный возраст не создают отдельный стиль.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "G04",
+      "name": "Бар, кафе Отдела, сельская и городская массовка",
+      "image": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "style_status": "consistent",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "Проверена новая v03, а не старая на контактном листе. Молодые посетители читаются через чистый контур, плоские тени и приглушённый цвет; три бытовые группы также сохраняют тушевой язык.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "B01-A",
+      "name": "Русалка из прежнего дела Антона",
+      "image": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "style_status": "consistent_material_variation",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Чёрные волосы, жёсткие контуры лица и рук, графичная вода и отдельные капли соответствуют общей тушевой манере; мокрая кожа не становится фотоматериалом.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "B01-B",
+      "name": "Волчья тварь с человеческими глазами",
+      "image": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "style_status": "consistent_material_variation",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "При крупном просмотре шерсть состоит из осмысленных чёрных масс и графических прядей. Силуэт и анатомические объёмы читаются; 3D или фотоэффекта нет.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "B01-C",
+      "name": "Упыри: худой и широкий типы",
+      "image": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "style_status": "consistent_material_variation",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Упырям заданы плоские серо-коричневые формы, чёрные складки и читаемый внешний контур. Костная фактура и ветхая одежда тематические, а не живописные.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "B01-D",
+      "name": "Навьи: прозрачные фигуры без лиц",
+      "image": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "style_status": "consistent_material_effect",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "Полупрозрачное белёсое тело закономерно светлее людей; внешний чёрный контур и графичные внутренние плоскости сохраняются. Низкая плотность цвета здесь связана с природой навьев.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "B02",
+      "name": "Неопределённый тёмный силуэт и корнеподобная рука",
+      "image": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "style_status": "consistent_material_effect",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Силуэт и корнеподобная рука построены широкими чёрными формами и небольшим числом серых вырезов. Абстракция следует неназванной сущности; это не размазанная живопись.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "B03",
+      "name": "Неназванная тварь на длинных локтях",
+      "image": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "style_status": "consistent_material_variation",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "Крупный просмотр подтвердил жёсткие контуры, локальные серо-коричневые заливки и штриховку по мышцам. Светлые участки — отдельные нарисованные блики влажной кожи, не 3D-шейдинг.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "V01",
+      "name": "Брат-перевёртыш — проявление и тело после смерти",
+      "image": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "style_status": "consistent_material_variation",
+      "confidence": "high",
+      "review_method": "contact_sheet_and_native_full_size",
+      "observations": "Бледное тело имеет ясный внешний контур, фасеточные полутени и крупные чёрные складки. Фактура кожи тоньше, но форма остаётся графической; особая анатомия не критерий стилевого брака.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "V02",
+      "name": "Сестра-перевёртыш — маски и поведение тени",
+      "image": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "style_status": "consistent",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Маски сохраняют эталонную графику лиц и одежды; тень изображена простой формой. Разные маски и силуэты объясняются содержанием карточки.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "V04",
+      "name": "Возрастные варианты памяти Алексея и Ольги",
+      "image": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "style_status": "consistent",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Детские и взрослые лица построены той же линией и локальными тенями. Более мягкие детские формы и иная одежда памяти — содержательные различия.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "V05",
+      "name": "Субъективные состояния Макса и Игоря",
+      "image": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+      "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+      "style_status": "consistent_material_effect",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Обычные портреты совпадают с тушевым эталоном. Бледный портрет служит явно показанному субъективному состоянию; ослабление цвета не распространяется на обычные фигуры.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "V06",
+      "name": "Вячеслав: пальцы-клинки и уход в тень",
+      "image": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "style_status": "consistent",
+      "confidence": "medium_high",
+      "review_method": "contact_sheet",
+      "observations": "Куртка, портрет и кисть имеют уверенную чёрную линию и обобщённые теневые плоскости. Ножевидные пальцы и тень — согласованные признаки, не смена стиля.",
+      "minimal_recommended_change": null,
+      "new_author_approval_recorded": false
+    }
+  ],
+  "counts": {
+    "reviewed": 18,
+    "style_drift": 1,
+    "consistent_or_supported_material_effect": 17,
+    "uncertain": 0
+  },
+  "outlier_ids": [
+    "E07-B"
+  ],
+  "recommended_minimal_edits": [
+    {
+      "id": "E07-B",
+      "priority": "high",
+      "change": "Сохранить яркий дверной свет, анонимность лиц, две позы и тёплую атмосферу; вернуть выборочный тёмно-коричневый/чёрный контур на теневых сторонах фигур, более чёткие плоскости ткани и ограничить мягкий ореол вокруг светового проёма."
+    }
+  ],
+  "not_recommended": [
+    "Do not repaint all fur, ghost translucency, pale skin or older faces merely to force identical darkness.",
+    "Do not change approved faces, costumes, anatomy design or scene content as part of style harmonization."
+  ],
+  "images_modified_by_this_audit": false,
+  "manifests_or_approvals_changed": false,
+  "author_review_required_for_any_future_new_version": true
+}

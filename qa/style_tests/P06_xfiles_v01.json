@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P06",
+  "id": "P06",
+  "source_board_id": "P06",
+  "registry_id": "P06",
+  "name": "Транспорт",
+  "category": "objects",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+  "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+  "pixels": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d1084503-e8b9-4908-8a38-97a9261e8a7c.png",
+  "prompt_file": "prompts/style_tests/P06_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/P06_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "7e63dc2c39eafc783ae1a20fa013cbbeff14c56050ac317b13c7aec33b279b51",
+  "prompt_hashes": {
+    "prompts/style_tests/P06_xfiles_ink_v01.txt": "7e63dc2c39eafc783ae1a20fa013cbbeff14c56050ac317b13c7aec33b279b51"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/objects/P06.png",
+  "source_region": "whole board",
+  "source_board_sha256": "e47687902088ae684f85b9278b2ef210dad51806fed369444c6bbd063317a255",
+  "source_prompt_file": "prompts/assets/objects/P06.md",
+  "source_prompt_sha256": "7a6fadc14e746f8565e600626893e343cde4fec4025a56c447265a88fdc4d443",
+  "legacy_prompt_locator": "prompts/assets/objects/P06.md",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/objects/P06.png",
+      "sha256": "e47687902088ae684f85b9278b2ef210dad51806fed369444c6bbd063317a255",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    9,
+    10,
+    15,
+    34,
+    38,
+    88,
+    130,
+    135,
+    147
+  ],
+  "source_pdf_pages_read": [
+    9,
+    10,
+    15,
+    34,
+    38,
+    88,
+    130,
+    135,
+    147
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Старая ржавая девятка Серёги, хлам в багажнике перетянут верёвками.",
+    "Тёмная BMW с тонированными окнами у дома Семёна.",
+    "Служебная машина с закрытым отсеком в багажнике; точная модель не указана.",
+    "Нива Лады без заднего бампера.",
+    "Велосипед Вячеслава и большая курьерская сумка, задний красный огонёк.",
+    "Такси в Затонске; точная модель не задана."
+  ],
+  "design_proposals": [
+    "Цвет девятки, модели BMW/служебной машины/такси и велосипедная рама предлагаются для стабильности рисунков."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Верх слева: ржавая девятка Серёги с грузом и верёвками.",
+    "Верх справа: тёмная немолодая BMW.",
+    "Середина слева: служебный седан Антона с открытым багажником и закрытым низким кейсом.",
+    "Середина справа: Нива Лады с отсутствующим задним бампером.",
+    "Низ слева: велосипед, красный задний фонарь и отдельная большая курьерская сумка.",
+    "Низ справа: светлый бюджетный седан-такси."
+  ],
+  "actual_panel_count": 6,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Шесть транспортных концептов различимы, автомобили целиком и имеют согласованные колёса на грунте.",
+      "Багаж девятки связан верёвками и лежит на багажнике/кузове; дополнительный верхний груз сохранён как предложение исходного рисунка.",
+      "Крышка багажника служебного седана поддержана двумя дугами, низкий закрытый кейс помещается внутри обычного проёма.",
+      "У Нивы нет заднего бампера, задняя часть кузова и подвеска не скрыты дымом.",
+      "У велосипеда две оси, рама, вилка, задние перья, цепь, педали, седло и руль связаны; подножка опирается на землю, сумка стоит отдельно."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Читаемых букв, номерных знаков, реплик и водяных знаков нет. На кузовах присутствуют маленькие эмблемоподобные контуры без читаемого бренда; такси обозначено только шашечкой.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+      "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d1084503-e8b9-4908-8a38-97a9261e8a7c.png",
+      "prompt_file": "prompts/style_tests/P06_xfiles_ink_v01.txt",
+      "prompt_sha256": "7e63dc2c39eafc783ae1a20fa013cbbeff14c56050ac317b13c7aec33b279b51",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Генератор сохранил вертикальную компоновку исходного листа: фактический PNG1199×1312RGB. Изображение не растягивалось и не обрезалось; в PDF размещать с сохранением пропорций.",
+    "Рама велосипеда, цвет девятки, модели/годы не названных машин, состав и верхнее размещение багажа — предложения дизайна, не уточнённые факты книги.",
+    "Лист показывает внешний вид, не размерную схему машин или будущую посадку персонажей."
+  ],
+  "resolved_registry_id": "prop_p06",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

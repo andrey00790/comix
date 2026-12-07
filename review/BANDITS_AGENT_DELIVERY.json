@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "agent": "bandits_gap",
+  "date": "2026-12-06",
+  "status": "assigned_work_completed",
+  "generation_journals": [
+    "review/new_supporting_cast_generation.json",
+    "review/new_groups_generation_b.json",
+    "review/new_locations_generation_c.json"
+  ],
+  "generated_ids": [
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "G03",
+    "G04",
+    "LA09",
+    "LA10",
+    "LA11"
+  ],
+  "new_author_approvals": 0,
+  "generated_art_is_not_approval": true,
+  "current_master_paths_are_authoritative_in": "review/complete_manifest.json",
+  "history_note": "Поздние общие физические исправления (например LA10_physics_v02) могут заменять первоначальный лист из моего журнала; текущая версия берётся из complete_manifest, история генерации сохраняется.",
+  "character_physics_summary": {
+    "checked_current_sheets": 26,
+    "none": 25,
+    "minor": 1,
+    "major": 0,
+    "minor_id": "C09",
+    "generated_corrections_needed": 0
+  },
+  "technical_summary": {
+    "pilot_pages": 3,
+    "pilot_label_matches": 14,
+    "all_used_fonts_embedded": true,
+    "pilot_and_cover_size_mm": [
+      170,
+      255
+    ],
+    "effective_ppi_approx": 153,
+    "cover_pdf_physical_size_corrected": true,
+    "art_resampled": false,
+    "publication_ready": false
+  },
+  "delivery_files": [
+    {
+      "path": "review/new_supporting_cast_generation.json",
+      "bytes": 27405,
+      "sha256": "a59da3c9839948f96a6968566a835efcaab6c8b1e22fef8a6c444eadf8f3dc9b"
+    },
+    {
+      "path": "review/new_groups_generation_b.json",
+      "bytes": 17109,
+      "sha256": "8a7b5068a4656f508c20e8a9cc489a073115c5f840ccb1f1409a41ff642f8bb8"
+    },
+    {
+      "path": "review/new_locations_generation_c.json",
+      "bytes": 58302,
+      "sha256": "d3782b53778ec338f39efe1bc2cc4adce380c73fbc4c3953c524bd04309ff48b"
+    },
+    {
+      "path": "review/PHYSICS_CHARACTERS_AUDIT.json",
+      "bytes": 31408,
+      "sha256": "0155d3057e63081cdec3b9bc82ae8a27ea8530cc08c7712d081dffdad2b50524"
+    },
+    {
+      "path": "review/PHYSICS_CHARACTERS_AUDIT.md",
+      "bytes": 17214,
+      "sha256": "9bfbd27a80a646e860d555c00d20bbaade6e162eb23966ee6dfd37378d3068bd"
+    },
+    {
+      "path": "publisher/export_profiles.json",
+      "bytes": 8177,
+      "sha256": "61adca7347806d980c8389fdad9c3636ce9c415a68a55cfc867f59b76263c4bc"
+    },
+    {
+      "path": "qa/PUBLISHING_PREFLIGHT.json",
+      "bytes": 32475,
+      "sha256": "a4b41fcae449d40cfceb03dc7a99f4a06905d5e4b1191e0760607e4ad4a36a17"
+    },
+    {
+      "path": "qa/PUBLISHING_PREFLIGHT.md",
+      "bytes": 10828,
+      "sha256": "90c3c96f4455ee4613e0924db1fd016055314b2b7d23fc32ad2767a8950a5947"
+    },
+    {
+      "path": "review/K01_TECHNICAL_CORRECTION.json",
+      "bytes": 2518,
+      "sha256": "39cecb437b6d457f17fd93c0294b4f3cc8ca1e10b213f51da067469aa8211d1e"
+    },
+    {
+      "path": "scripts/publishing_preflight.py",
+      "bytes": 27552,
+      "sha256": "4536a334349cbf7a85d30199067269aa1305a4e519f494193b97c876ce3a3534"
+    },
+    {
+      "path": "scripts/build_design_diagrams.py",
+      "bytes": 18314,
+      "sha256": "c60c098fff554414b735fdc21e81cad6bac0ff1d0937d1633872967ef1d750d2"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 7759,
+      "sha256": "68bc2ac3383b9d207e886a89f9cada69293b66adff6a4a7f9a4e3dfd61fbd636"
+    },
+    {
+      "path": "docs/CODEX_HANDOFF_CURRENT.md",
+      "bytes": 17596,
+      "sha256": "93f2667fe5f9f88d4ddc221fac920be9f295d0c366cb791d10d5b5179b26e47d"
+    }
+  ]
+}

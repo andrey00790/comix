@@ -1,0 +1,153 @@
+{
+  "review_id": "E05-A",
+  "registry_id": "char_elena",
+  "character": "Елена Воронцова",
+  "batch": "INK-B06",
+  "use_case": "style-transfer and expansion of an unapproved corrected candidate identity",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-baec3c63-4054-4f12-80ae-a92aa47d1031.png",
+  "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "role": "UNAPPROVED corrected candidate board; selected character only",
+      "sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "author_approved": false,
+      "source_region": {
+        "description": "LEFT THIRD ONLY: tired blonde woman in pale collared blouse with thin wrist bracelet. Middle shapeshifter and right girl excluded.",
+        "normalized_bbox_approx": [
+          0,
+          0,
+          0.3333333333333333,
+          1
+        ],
+        "board_pixels": [
+          1774,
+          887
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E05-A_xfiles_ink_v01.txt",
+  "prompt_sha256": "e5228dec57f820feda58ca451131c5ceff5340b632e3f0369b363a6f5765ec5a",
+  "prompt_saved_before_generation": true,
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a GROUPED CANDIDATE DESIGN SOURCE. Select ONLY its LEFT THIRD: the tired blonde adult woman only. This selected design has NOT been author-approved. Preserve its distinctive proposed identity and costume, while expanding it into a new standalone multi-view character sheet. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected character from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create the new five-view standalone layout specified below, with clear breathing space between each view. All full figures, hands and feet remain uncut. Output exactly 1536 by 1024 pixels, landscape 3:2. Plain light desaturated neutral-grey background, fully opaque. Do not preserve the three-column grouping of the source board.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\n\nCreate ONE separate model sheet for ELENA VORONTSOVA, char_elena, showing only the woman in the LEFT THIRD of Image 1. The source board is an unapproved design proposal, not an author-approved master; preserve that specific proposed face, loose gathered blonde hair, age, pale grey blouse and thin bracelet. Exclude both the central shapeshifter and the girl at right entirely.\n\nPRIMARY BOOK CANON, physical PDF pages 122–126 and 133: Elena is a tall, light-haired woman about FORTY. Her hair is gathered carelessly, with loose wisps. Dark circles under her eyes, dry lips, exhausted and shaken but human facial acting. Her hands tremble and she clasps them; there is a bracelet on a wrist. She is INNOCENT: the killer on surveillance video wears her copied face. This card depicts Elena herself, not the impostor. Preserve the distinctive visible face from the left source panel: substantial natural nose, soft full lower lip, strong brows, slightly uneven loose blonde wisps with darker roots, ordinary adult proportions. She must not look elderly, glamorous, athletic like a soldier, supernatural, sadistic or threatening. No knife, weapons, cuffs, blood, duplicated face effect, black eyes, magical glow, new scars or bruises beyond the ordinary under-eye exhaustion.\n\nCOSTUME AND PROPOSED COMPLETIONS: preserve the plain, light cool-grey collared blouse with rolled sleeves from the source and ONE thin understated metallic bracelet on the same anatomical wrist as the source (her right wrist; source bracelet appears at viewer-left). No other jewellery. The book does not specify the blouse, exact face, eye color or lower-body clothes; these remain visual design proposals. Complete the unseen lower body simply: straight dark charcoal everyday trousers and plain dark low flat shoes. Tall, ordinary slender adult physique; no exaggerated thinness or musculature. The full figure stands with weight supported naturally through both feet, hands loosely clasped below the waist. The large portrait may show her source-like gently clasped hands below the chin; no gripping invisible props.\n\nFIVE SEPARATE VIEWS of the SAME ELENA: a large 3/4 bust at upper left with tired, troubled eye contact and softly clasped hands; one strict side-profile head near upper middle; two smaller close heads below, one looking down in restrained grief and one gathered/quietly resolute, without changing age or face; one complete standing figure at right, visible from head to shoes, arms and hands naturally attached and readable. Avoid crowded overlaps. A neutral identity study, no interrogation scene, no table/chair/room/background narrative. Hand anatomy must be coherent: plausible thumb placement, five fingers per hand with sensible occlusion, correct wrist connection, no fusing through the other palm. Keep the bracelet a simple closed band around a real wrist. Face and clothing must remain the left source candidate, not any other woman from the project.\n",
+  "source_pdf_ranges": [
+    [
+      122,
+      126
+    ],
+    [
+      133,
+      133
+    ]
+  ],
+  "source_pdf_pages_read": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    133
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        122
+      ],
+      "fact": "На записи высокая светловолосая женщина: её внешность скопирована перевёртышем, это не злодейское состояние настоящей Елены."
+    },
+    {
+      "pages": [
+        123
+      ],
+      "fact": "Елена Воронцова около сорока; светлые кое-как собранные волосы, синяки под глазами, дрожащие руки, браслет. Болезненно и тяжело идёт; сжимает ладони."
+    },
+    {
+      "pages": [
+        124
+      ],
+      "fact": "Сухие губы, неровное дыхание и потрясение; Артём отмечает, что она не лжёт."
+    },
+    {
+      "pages": [
+        126,
+        133
+      ],
+      "fact": "Алиби подтверждено соседкой и историей звонков сына; Елену должны отпустить. Не добавлять нож, движения перевёртыша или сверхъестественные признаки."
+    }
+  ],
+  "audit_context": [
+    "qa/character_audit/part2.json: elena",
+    "qa/character_audit/part3.json: elena; личина не удваивает персонажа"
+  ],
+  "design_proposals": [
+    "Конкретное лицо, светло-серая блузка, тёмные корни светлых волос, оттенок глаз и тонкая конструкция браслета сохранены из НЕутверждённой левой ячейки E05.",
+    "Сторона браслета — правое запястье, как читается в исходной композиции; роман уточняет лишь наличие браслета на запястье, без стороны.",
+    "Профиль, две сдержанные мимики и полная стоящая фигура — новые ракурсы кандидата, не новая сцена допроса.",
+    "Ранее невидимые прямые угольные брюки с простым поясом и тёмные плоские туфли — новые предложения костюма; в романе такие детали не заданы."
+  ],
+  "actual_views": [
+    "large_three_quarter_bust_with_gently_clasped_hands",
+    "right_facing_strict_profile_bust",
+    "small_downcast_grief_bust",
+    "small_quietly_resolute_bust",
+    "full_standing_figure_hands_clasped_below_waist"
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Viewed the grouped source and approved medium reference before generation. Inspected full generated result and final copied PNG with view_image. Checked dimensions, mode and SHA256; PNG is an unmodified copy.",
+    "result": "pass_for_author_review",
+    "blocking_issues": [],
+    "checks": {
+      "single_correct_character_only": true,
+      "five_views": true,
+      "drawn_ink_flat_muted_colour": true,
+      "about_forty_tired_light_haired_innocent_human": true,
+      "source_face_gathered_hair_blouse_bracelet_preserved": true,
+      "same_identity_across_views": true,
+      "clasped_hands_anatomically_plausible": true,
+      "bracelet_attached_to_right_wrist": true,
+      "feet_fully_visible_and_grounded": true,
+      "no_new_weapon_magic_other_person_or_text": true
+    },
+    "notes": [
+      "Пять видов показывают одну взрослую женщину с той же тяжестью век, носом, губами и небрежной светлой причёской; профиль не меняет возраст.",
+      "Перекрытия пальцев в портретном и ростовом сцеплении визуально правдоподобны, запястья связаны с предплечьями; браслет замкнут вокруг запястья, не висит отдельно.",
+      "Полная фигура опирается на обе стопы, туфли не обрезаны. Нож, злодейская улыбка, личина перевёртыша и сцена преступления отсутствуют."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдавай дальше",
+    "author_message_id": null,
+    "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+    "review_id": "E05-A",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E05-A ink_v01 из PDF INK-B06: внешность, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+    "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+    "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Утверждён финальный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохраняются."
+}

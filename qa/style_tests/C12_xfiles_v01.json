@@ -1,0 +1,50 @@
+{
+  "review_id": "C12",
+  "character": "Бармен",
+  "use_case": "style-transfer",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/C12_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-5c8d00a4-97a8-4a28-93fc-bca576ecfc9f.png",
+  "sha256": "f3daee870426910697e766666c22e3344f4579feab05c786a39a999dafb80928",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/characters/C12_bartender.png",
+      "role": "edit_target_author_approved_identity",
+      "sha256": "75839c233b668c9019c93a204907bc62a65c635e24a85bd9e35d1ec8527cf9f6"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C12_xfiles_ink_v01.txt",
+  "prompt_sha256": "28e3ad72f9c12aaf59a7af0e4a7c2db1ed7c2a88d0fb34ddfa6753ee0b87f71f",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC LOCK — C12, THE BARTENDER:\nImage 1 is the exact accepted C12_bartender sheet. Preserve THIS particular middle-aged Russian man: slightly receding wavy dark hair with grey temples, dark brows, composed watchful eyes, narrow mature face, short salt-and-pepper beard and moustache, and his same slim-to-average physique. Keep his quiet controlled expression and the subtle expression variations; no sinister grin or demonic traits.\nPreserve the muted grey collared shirt with sleeves rolled to the elbows, dark brown buttoned waistcoat, dark waist apron tied at the front, dark trousers and ordinary dark shoes. Keep the four portrait/expression views on the left and the full-height figure on the right, with full hands and feet visible, exactly as the target.\nPreserve the single clear, empty drinking glass and the pale cloth in his hands. Make glass anatomy clear: one coherent elliptical rim, consistent taper and thickness, connected walls and base, natural perspective. Fingers physically grip/support the glass and cloth; no fingers through the glass and no floating objects. Preserve which hand holds each object and the source pose. Cloth hangs downward under gravity from the grip. The source book describes him calmly wiping a glass (PDF 7 and 189); name, supernatural identity and origin are intentionally not specified.\nChange only the pictorial medium to the approved drawn ink-comic look. Keep the beard, hair, clothes, age and identity from Image 1, never Artyom's clean-shaven face or black jacket. Do not add a bar background, tattoos, symbols, injuries, weapons or extra props. Neutral desaturated grey background, same 3:2 landscape framing, NO TEXT.\n",
+  "author_approved": false,
+  "review_status": "generated_and_visually_checked_for_batch_review",
+  "source_pdf_pages": [
+    7,
+    168,
+    189,
+    190
+  ],
+  "canon_scope": "The novel states calm demeanor and wiping a glass; precise face, hair and clothes are the already accepted adaptation design. His name and nature remain undisclosed.",
+  "visual_checks": [
+    "Все пять видов сохранены, лицо с сединой у висков и короткой бородой узнаваемо; не перенесено лицо Артёма.",
+    "Сохранены серая рубашка с закатанными рукавами, коричневый жилет, тёмный передник с завязками, брюки и туфли.",
+    "Один пустой прозрачный стакан: читаемый эллипс края, согласованные стенки/дно, физический хват кистью. Ткань находится в другой руке и свисает вниз.",
+    "Ноги с опорой, руки и стопы не обрезаны. Новых символов, татуировок, оружия и сюжетных деталей нет.",
+    "Сдержанная тушь с крупными тенями и плоским локальным цветом соответствует утверждённому формату."
+  ],
+  "limitations": [
+    "Новая конкретная карточка C12 ещё не утверждена."
+  ]
+}

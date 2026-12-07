@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "review_id": "K01",
+  "id": "K01",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [],
+  "name": "Лицевая обложка — иллюстрация без текста",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+  "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+  "pixels": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-84de6886-e096-4653-8edb-767a1c252c8a.png",
+  "prompt_file": "prompts/style_tests/K01_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/K01_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "4d639cb61cdd34a60c8a6265b089ba903431d840239c8668c8c7f3d991aa8143",
+  "prompt_hashes": {
+    "prompts/style_tests/K01_xfiles_ink_v01.txt": "4d639cb61cdd34a60c8a6265b089ba903431d840239c8668c8c7f3d991aa8143",
+    "prompts/assets/covers/K01.md": "78004eda639ac7f1535a6338ceedbdffd7e0eb01ba77d5904519b6a1e6bcea19"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/covers/K01.md"
+  ],
+  "source_board_id": "K01",
+  "source_board": "review/assets/covers/K01_cover_lettered.png",
+  "source_region": "whole cover concept, architecture controlled by exact bar reference",
+  "source_board_sha256": "6c0819cbd05b97222d63fc000b78d5d304c2becc9e18b7d57ff033e2ed9ee84f",
+  "reference_inputs": [
+    {
+      "file": "review/assets/covers/K01_cover_art.png",
+      "sha256": "f9b5a45bcfc0c7a2ecb7ecab916a77fb181cd8b4ec53176896f9a0a809d41bd3",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "old composition idea only, no old face or paint medium",
+      "region": "whole cover concept, architecture controlled by exact bar reference"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "EXACT accepted Artyom identity, build, haircut, clothes and ink style",
+      "region": null
+    },
+    {
+      "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+      "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+      "author_approved": true,
+      "approved_master_id": "C12",
+      "role": "EXACT accepted bartender v02 identity and costume",
+      "region": null
+    },
+    {
+      "file": "references/bar_v03_no_paintings.png",
+      "sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "accepted bar architecture: no paintings, preserve spatial anchors",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    1,
+    3,
+    4,
+    6
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        1
+      ],
+      "fact": "Название книги «Незакрытый счёт» и автор Андрей Яров; в этом файле надписи намеренно отсутствуют для отдельного набора."
+    },
+    {
+      "pages": [
+        3,
+        4,
+        6
+      ],
+      "fact": "Ключевые мотивы начала — Артём, бар и бармен, мистическая атмосфера и счёт."
+    },
+    {
+      "accepted_master": "C01",
+      "fact": "Внешность Артёма берётся из принятого мастера C01: короткая стрижка, без бороды, сильное телосложение, чёрная футболка и кожаная куртка."
+    },
+    {
+      "accepted_master": "C12_v02_mystic",
+      "fact": "Бармен использует принятый второй мистический образ, без нового сверхъестественного свечения."
+    },
+    {
+      "accepted_reference": "bar_v03_no_paintings",
+      "fact": "Архитектурные якоря согласованного бара: деревянные рёбра, балкон и лестница слева, стойка справа, без картин."
+    }
+  ],
+  "design_proposals": [
+    "Передняя иллюстрация объединяет крупного Артёма, бармена в глубине и столик со стаканом и чистым бланком счёта; это обложечный монтаж, а не новый сюжетный эпизод.",
+    "Верхняя спокойная тёмная зона отведена под будущий типографский заголовок; этот файл не задаёт шрифт, корешок, оборот, штрихкод или печатные вылеты."
+  ],
+  "actual_views": [
+    {
+      "position": "full_portrait_canvas",
+      "description": "Вертикальная лицевая иллюстрация: крупный принятый Артём на переднем плане, принятый бармен у стойки справа; лестница и балкон слева, фонари на цепях, внизу столик со стаканом и чистым счётом. Верхняя тёмная зона без букв."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Лицо, стрижка, отсутствие бороды, телосложение и кожаная куртка Артёма визуально сверены с точным принятым C01.",
+      "Бармен визуально сверен с C12_v02_mystic: седые виски, короткая борода, серая рубашка, коричневый жилет и тёмный фартук.",
+      "Лестница соединяется с балконом слева, стойка и бутылочные полки остаются справа; сцена не зеркальная.",
+      "Фонари подвешены на цепях, столы и стулья имеют опору, стаканы удерживаются руками или стоят на столе; разорванных кистей и лишних видимых пальцев не обнаружено.",
+      "Картин и пустых рам, внешних окон, новой двери, пентаграмм, оружия, дополнительных лиц и брендов нет.",
+      "Проверено полное отсутствие заголовка, имени автора, логотипа и псевдотекста; бумага на переднем плане пустая.",
+      "Это один законченный рисунок обложки, а не замена принятого персонажного или архитектурного мастера."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/K01_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-84de6886-e096-4653-8edb-767a1c252c8a.png",
+      "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+      "prompt_sha256": "4d639cb61cdd34a60c8a6265b089ba903431d840239c8668c8c7f3d991aa8143",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Кандидат лицевой иллюстрации для согласования; финальный типографский макет и набор текста выполняются отдельно.",
+    "Разрешение 1024×1536 относится к исходному иллюстративному кандидату, не является обещанием достаточного печатного DPI для любого формата.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "cover_concept_01",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

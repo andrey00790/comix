@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-06",
+  "source": "explicit author message in this chat",
+  "status": "core_cast_12_of_12_and_eight_additional_characters_approved_E03_pending",
+  "decisions": [
+    {
+      "id": "ARTEM_LIKENESS",
+      "description": "Use author photo source/author_face.png for the face, short haircut and full short beard. Previous invented gaunt face rejected."
+    },
+    {
+      "id": "ARTEM_BUILD",
+      "description": "Make Artyom more brutal and muscular: broad shoulders, strong neck and arms, natural athletic proportions. This author-approved comic interpretation overrides lean body wording in novel for visual portrayal only; original PDF is unchanged."
+    },
+    {
+      "id": "KEEP_STYLE",
+      "description": "Author said the rest is OK: keep leather biker jacket, palette and general painterly style. This does not approve any unseen comic pages."
+    },
+    {
+      "id": "BAR_BASE",
+      "description": "Author prefers uploaded source/author_bar_reference.png as bar base: curved timber vaults, hanging warm lanterns, mezzanine, antique wood and stone. Adapt minimally to the no-exterior-windows/no-exit state of chapter1. Previous generated room is not the environment master."
+    },
+    {
+      "id": "STYLE_CONFIRMED",
+      "description": "European graphic novel with mystical horror, muted colors; latest user explicitly selected this style. Keep author face and muscular build from preceding message."
+    },
+    {
+      "id": "ARTEM_REFINEMENT_02",
+      "supersedes": [
+        "ARTEM_BUILD"
+      ],
+      "description": "Latest author correction: previous sheet too heavy and not cinematic enough; remove beard. Current target: recognizable author likeness, short buzz cut, completely clean-shaven, fit athletic build with trim waist and defined shoulders, not bulky or gaunt. More cinematic lighting within European painted graphic novel. New rendered sheet still awaits review.",
+      "partially_supersedes": {
+        "ARTEM_LIKENESS": "facial hair only; user-photo likeness remains active"
+      }
+    },
+    {
+      "id": "ARTEM_V04_ACCEPTED_VETERAN",
+      "description": "Author says current Artyom v04 appearance is good. Keep likeness, clean-shaven face and lean athletic body. Make subtle veteran cues via upright balanced posture, economy of gesture and attentive composed gaze; civilian biker jacket stays. No invented rank, branch, uniform, weapons or scars. v04 likeness direction accepted; revised v05 candidate pending review."
+    },
+    {
+      "id": "BAR_NO_PAINTINGS",
+      "description": "Explicit author override: remove ALL paintings and their frames from accepted bar atmosphere. Keep timber vaults, flame lanterns, mezzanine, counter, deer head, furniture and stone floor. Replace art with continuous walls/panelling. First scene still has no exterior doors/windows. Novel unchanged; visual adaptation differs deliberately."
+    },
+    {
+      "id": "APPROVAL_WORKFLOW_ACCEPTED",
+      "description": "Author likes the concrete production/approval plan with 12 main characters, 21 location groups, episodic designs and props.",
+      "author_quote": "супер мне нравится"
+    },
+    {
+      "id": "GENERATE_ALL_REVIEW_MATERIALS",
+      "description": "Author authorizes preparation of source-based prompts and generation of all visual reference candidates for comment/approval. This authorizes generation before individual review; unseen results are not pre-approved.",
+      "author_quote": "сгенерируй все и отдай на согласование, я буду комментариями править или утверждать"
+    },
+    {
+      "id": "CINEMATIC_COMICS_REFERENCES",
+      "description": "Hellblazer/John Constantine, The Sandman and Mara and Morok are visual mood/cinematic references. Keep approved painterly realism, subdued colours, faces and architecture; use references for motivated light, staging, expressive faces and dark urban/Slavic fantasy atmosphere. Do not copy their characters or settings.",
+      "author_quote": "именно кинематографические черты бери за пример возьми комиксы топовые от dc hellraiser с джон константином что маг как вариант или песочный человек мара и морок и т д"
+    },
+    {
+      "id": "ARTEM_BAR_WAITRESS_APPROVED",
+      "description": "Current Artyom v05 appearance and bar v03 are explicitly accepted. Waitress face/hair/body/clothing as seen in the pilot are accepted. Preserve these designs; create new views only without redesign. This does not approve each pilot page, unseen new characters, floor plan or print output.",
+      "author_quote": "ну и локацию бара и как выглядит артем и официанка - топ сохрани это мне нравится"
+    },
+    {
+      "id": "FINISH_HERE_CODEX_AFTER_APPROVALS",
+      "date": "2026-12-05",
+      "author_quote": "в общем доделай все здась как мы планировали; после всех утверждений подготовь все необходимое для кодекса; забей на облака",
+      "decision": "Завершить визуальные материалы и согласования в текущем чате. Остановить Cloud/GitHub-перенос. Финальный пакет для Codex подготовить после утверждений.",
+      "supersedes": [
+        "active_cloud_transfer_plan"
+      ]
+    },
+    {
+      "id": "CORE_CAST_APPROVED_EXCEPT_ANTON",
+      "date": "2026-12-05",
+      "author_quote": "мы сейчас работаем только с основными персонажами c01-c12 и там я согласовал всех кроме антона, оснальное пока не согласовывал для инфо, чтобы ты лишнее не согласовал",
+      "scope": [
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "decision": "Приняты только перечисленные основные персонажи. C03 Антон требует переделки. E-доски, остальные локации, предметы и обложка не утверждены; прежнее принятие бара сохранено.",
+      "excluded": [
+        "C03",
+        "all E boards",
+        "all new location candidates",
+        "all props",
+        "K01"
+      ],
+      "anton_direction": "Боевой, сильный, смелый и волевой человек системы; жёсткий, твёрдый в убеждениях.",
+      "audit_scope": "Проверить полноту персонажей по всей книге; не принимать и не менять остальные образы автоматически."
+    },
+    {
+      "id": "ANTON_V03_AND_WATER_SPIRIT_APPROVED",
+      "date": "2026-12-05",
+      "author_quote": "утверждаю Антона и водяного",
+      "scope": [
+        "C03",
+        "E03-W"
+      ],
+      "decision": "Приняты новый боевой Антон v03 и отдельный лист Водяного E03-W. Основной состав C01–C12 утверждён полностью; Водяной принят как дополнительный персонаж. Другие материалы E03 и остальные E/L/P/K не утверждаются этим сообщением; прежний L01 сохраняется.",
+      "supersedes_pending_status_for": [
+        "C03",
+        "E03-W"
+      ],
+      "approved_masters": {
+        "C03": {
+          "file": "review/assets/characters/C03_anton_v03_combat.png",
+          "version": "v03_combat",
+          "sha256": "ea842b65050b2ee58c0bd5814452910d3e40a0ed6673cb2191b468163f753a71"
+        },
+        "E03-W": {
+          "file": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png",
+          "version": "standalone_v01",
+          "sha256": "d42c4b23f20d8f54104d69b88b4ef064daf66aca104a23b27efaa48236786004"
+        }
+      }
+    },
+    {
+      "id": "E01_CAST_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "да слушай мне нравится\nутверждаю",
+      "scope": [
+        "E01"
+      ],
+      "asset_ids": [
+        "char_alexey",
+        "char_olga_fever",
+        "char_sergey"
+      ],
+      "decision": "Утверждены только три показанных образа E01: Алексей Карпов, Ольга / лихорадка (женский облик и отражение) и Серёга. Амулет Серёги будет согласован отдельно как реквизит. Остальные материалы не приняты автоматически.",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E01.png",
+        "version": "E01_v01",
+        "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405"
+      },
+      "next_review": "E02",
+      "continuation_quote": "давай"
+    },
+    {
+      "id": "E02_V02_CAST_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "да все ок всех утверждаю",
+      "scope": [
+        "E02"
+      ],
+      "asset_ids": [
+        "char_igor",
+        "char_alyona",
+        "char_igor_daughter",
+        "char_gromov"
+      ],
+      "decision": "Утверждены только четыре образа последнего показанного E02 v02: Игорь, Алёна, их дочь и Громов. Решение не распространяется на остальные дополнительные листы. Прикреплённый прежний E01 уже был принят; повторного расширения согласования нет.",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46"
+      },
+      "next_review": "E03",
+      "next_review_scope": [
+        "char_north_shopkeeper",
+        "char_north_son",
+        "char_district_officer"
+      ],
+      "limitations": [
+        "Приняты только четыре показанных образа актуального E02 v02; другие E/L/P/K и страницы не утверждены этим сообщением.",
+        "Образ Водяного остаётся принятым только по отдельному E03-W; старое изображение в общем E03 и остальные персонажи E03 этим решением не утверждаются."
+      ],
+      "additional_confirmation": {
+        "author_quote": "согласовал же",
+        "attached_file": "E02_Characters.pdf",
+        "meaning": "Дополнительное прямое подтверждение уже принятого E02; объём согласования не расширен."
+      }
+    }
+  ],
+  "current_visual_rules": {
+    "artem": "Лицо по фото автора; короткая стрижка; полностью без бороды, усов и щетины; подтянутое атлетичное тело, без тяжёлого торса. Гражданская косуха. Прошлое военного — через осанку, экономные жесты и внимательный взгляд.",
+    "bar": "Принята архитектура выбранного бара: деревянные своды, антресоль, фонари, стойка, оленья голова, мебель и каменный пол. Удалены все картины и рамы. В начале нет наружных дверей и окон.",
+    "style": "Европейский графический роман, мистический хоррор, приглушённые цвета, кинематографичный свет."
+  },
+  "approval_scope": {
+    "artem_v04_base": "accepted_by_author; likeness and build stay",
+    "artem_v05_veteran": "author_approved_appearance",
+    "bar_architecture_and_atmosphere": "accepted_by_author",
+    "bar_v03_no_paintings": "author_approved_architecture_atmosphere",
+    "pilot_pages": "generated and lettered, not author approved",
+    "future_characters_and_locations": "not approved by prior general comments",
+    "waitress_pilot_appearance": "author_approved_pilot_appearance_and_dedicated_C11_sheet",
+    "all_other_generated_candidates": "awaiting_author_review_except_recorded_C01_C12_E01_E02_characters_E03_W_L01",
+    "core_characters_C01_C12": "all_12_displayed_masters_author_approved",
+    "anton_C03": "author_approved_v03_combat",
+    "water_spirit_E03_W": "author_approved_standalone_v01",
+    "E01_characters": "author_approved_alexey_olga_fever_sergey_on_displayed_board; amulet_not_approved",
+    "E02_characters": "author_approved_igor_alyona_daughter_gromov_on_displayed_v02"
+  }
+}

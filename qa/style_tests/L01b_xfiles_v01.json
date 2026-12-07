@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L01b",
+  "id": "L01b",
+  "registry_id": "L01b",
+  "stable_audit_id": "L01b",
+  "name": "Бар — дополнительные ракурсы и состояния",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+  "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L01b_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L01b_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "cf5e655d95299a5bfe94f33a696d7f35fbf4f38b3ed16924f4b03404a506d5e8",
+  "prompt_hashes": {
+    "prompts/style_tests/L01b_xfiles_ink_v01.txt": "cf5e655d95299a5bfe94f33a696d7f35fbf4f38b3ed16924f4b03404a506d5e8"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a852a66c-585e-4600-8c0f-8f6972522540.png",
+  "source_board": "review/assets/locations/L01b.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "6cac8db1b282cb604bd19b6c05b9ee2e70300f2a9c6a93fe8b18b7c48e77018c",
+  "source_design_prompt": "prompts/assets/locations/L01b.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L01b.png",
+      "role": "four source panels and proposed bathroom",
+      "author_approved": false,
+      "sha256": "6cac8db1b282cb604bd19b6c05b9ee2e70300f2a9c6a93fe8b18b7c48e77018c"
+    },
+    {
+      "file": "review/assets/locations/L01_bar.png",
+      "role": "accepted bar architecture",
+      "author_approved": true,
+      "sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink medium only",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    189,
+    190
+  ],
+  "source_pdf_pages_read": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    189,
+    190
+  ],
+  "book_evidence": [
+    "В первой сцене нет окон наружу и наружной двери.",
+    "Внутренний туалет существует; у зеркала тумбочка.",
+    "Наружная дверь появляется под головой оленя левее стойки.",
+    "В эпилоге тот же бар тихий и пустой.",
+    "PDF 190: в эпилоге дверь снова есть и приоткрыта; это состояние исправлено относительно старой закрытой двери на исходной доске."
+  ],
+  "design_proposals": [
+    "Расположение внутреннего прохода и отделка туалета предложены; это кандидат для проверки связности, не восстановленный точный план из текста.",
+    "В эпилогической ячейке дверь приоткрыта, узкая световая полоска — постановочное изображение описанного света."
+  ],
+  "actual_views": [
+    "Верх слева: ранняя стена под оленем без двери.",
+    "Верх справа: тот же ракурс с появившейся закрытой дверью.",
+    "Низ слева: внутренний туалет с зеркалом и тумбочкой.",
+    "Низ справа: вид от края стойки в пустой бар эпилога; дверь чуть приоткрыта."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Четыре ячейки; верхняя пара сохраняет стены, стойку, оленя и лестницу при изменении только наружной двери.",
+      "В раннем виде нет наружной двери и окна; картин и рам для картин нет во всех видах.",
+      "Зеркало находится только в туалетной ячейке, не содержит человека; тумба, умывальник и трубы соединены.",
+      "Эпилогическая дверь чуть приоткрыта, тёплая полоска света падает на пол; это одна дверь под оленем, не новый портал.",
+      "Нижний правый ракурс назван видом от края стойки, не полным обратным архитектурным планом."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+      "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a852a66c-585e-4600-8c0f-8f6972522540.png",
+      "prompt_file": "prompts/style_tests/L01b_xfiles_ink_v01.txt",
+      "prompt_sha256": "cf5e655d95299a5bfe94f33a696d7f35fbf4f38b3ed16924f4b03404a506d5e8",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры."
+  ],
+  "source_design_prompt_sha256": "bdd878283e7dae9a9039d8621e235a6cdec447ad468758f84849cc189eaa533d",
+  "resolved_registry_id": "loc_bar_states",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

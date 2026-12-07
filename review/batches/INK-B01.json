@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "review_mode": "adaptive_batches",
+  "format_status": "author_approved",
+  "batch_id": "INK-B01",
+  "review_ids": [
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "names": [
+    "Антон",
+    "Виталий Сергеевич",
+    "Семён",
+    "Вячеслав",
+    "Лада / Яга"
+  ],
+  "status": "author_approved",
+  "shown_review_ids": [
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "approved_new_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "scope": "Показанные новые карточки C03–C07 ink_v01 явно утверждены автором сообщением «утверждаю все, дальше». Тёплый оттенок кожи C06 принят в показанной версии.",
+  "on_confirm": "Record only explicitly approved shown files/hashes. Prepare the next batch from the remaining queue, preserving partial approvals.",
+  "on_changes": "Revise only named rejected/pending cards; do not revoke approved cards.",
+  "batch_size": 5,
+  "batching_policy": {
+    "mode": "adaptive_batches",
+    "default_cards": 5,
+    "characters": 5,
+    "locations": 3,
+    "props": 5,
+    "consecutive_comic_pages": 3,
+    "cover_concepts": 1,
+    "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+    "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+    "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+    "chosen_by": "assistant_workflow_choice_author_requested",
+    "current_batch_unchanged": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ]
+  },
+  "entries": [
+    {
+      "review_id": "C03",
+      "registry_id": "char_anton",
+      "name": "Антон",
+      "file": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3",
+      "preview": "exports/batches/INK_B01/C03.png",
+      "prompt": "prompts/style_tests/C03_xfiles_ink_v01.txt",
+      "qa": "qa/style_tests/C03_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C03_anton_v03_combat.png",
+      "base_sha256": "ea842b65050b2ee58c0bd5814452910d3e40a0ed6673cb2191b468163f753a71",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "утверждаю все, дальше",
+        "decision_id": "INK_B01_C03_C07_APPROVED",
+        "batch_id": "INK-B01",
+        "accepted_scope": [
+          "C03: exact displayed ink_v01 character sheet in the five-card batch"
+        ],
+        "limitations": [
+          "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+        "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+      }
+    },
+    {
+      "review_id": "C04",
+      "registry_id": "char_vitaly",
+      "name": "Виталий Сергеевич",
+      "file": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8",
+      "preview": "exports/batches/INK_B01/C04.png",
+      "prompt": "prompts/style_tests/C04_xfiles_ink_v01.txt",
+      "qa": "qa/style_tests/C04_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C04_vitaly.png",
+      "base_sha256": "afe2c5cb754c7088e1a2fca2ad33dc9f7432f087e2c5eda403b032fefa553c0a",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "утверждаю все, дальше",
+        "decision_id": "INK_B01_C03_C07_APPROVED",
+        "batch_id": "INK-B01",
+        "accepted_scope": [
+          "C04: exact displayed ink_v01 character sheet in the five-card batch"
+        ],
+        "limitations": [
+          "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+        "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+      }
+    },
+    {
+      "review_id": "C05",
+      "registry_id": "char_semyon",
+      "name": "Семён",
+      "file": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728",
+      "preview": "exports/batches/INK_B01/C05.png",
+      "prompt": "prompts/style_tests/C05_xfiles_ink_v01.txt",
+      "qa": "qa/style_tests/C05_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C05_semyon.png",
+      "base_sha256": "bfb10a24e59fa8ffcd888d47e0d2cfced070d77aee033f695307a55c040a8997",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "утверждаю все, дальше",
+        "decision_id": "INK_B01_C03_C07_APPROVED",
+        "batch_id": "INK-B01",
+        "accepted_scope": [
+          "C05: exact displayed ink_v01 character sheet in the five-card batch"
+        ],
+        "limitations": [
+          "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+        "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+      }
+    },
+    {
+      "review_id": "C06",
+      "registry_id": "char_vyacheslav",
+      "name": "Вячеслав",
+      "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+      "preview": "exports/batches/INK_B01/C06.png",
+      "prompt": "prompts/style_tests/C06_xfiles_ink_v01.txt",
+      "qa": "qa/style_tests/C06_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C06_vyacheslav.png",
+      "base_sha256": "6525a8f503e662337371e71ab1abcd24ab6f9eb5401a342de486344fd99321da",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "утверждаю все, дальше",
+        "decision_id": "INK_B01_C03_C07_APPROVED",
+        "batch_id": "INK-B01",
+        "accepted_scope": [
+          "C06: exact displayed ink_v01 character sheet in the five-card batch"
+        ],
+        "limitations": [
+          "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+        "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+      }
+    },
+    {
+      "review_id": "C07",
+      "registry_id": "char_lada",
+      "name": "Лада / Яга",
+      "file": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413",
+      "preview": "exports/batches/INK_B01/C07.png",
+      "prompt": "prompts/style_tests/C07_xfiles_ink_v01.txt",
+      "qa": "qa/style_tests/C07_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C07_lada.png",
+      "base_sha256": "02bd12f84ad1a71318da8e60938f95e7c704c410020d97dcb7edff71d6003136",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "утверждаю все, дальше",
+        "decision_id": "INK_B01_C03_C07_APPROVED",
+        "batch_id": "INK-B01",
+        "accepted_scope": [
+          "C07: exact displayed ink_v01 character sheet in the five-card batch"
+        ],
+        "limitations": [
+          "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+        "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+      }
+    }
+  ],
+  "author_approved": true,
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+  "pdf_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3",
+  "next_core_batch": [
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "approval_quote": "утверждаю все, дальше",
+  "approval_decision_id": "INK_B01_C03_C07_APPROVED"
+}

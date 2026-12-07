@@ -1,0 +1,100 @@
+{
+  "entries": [
+    {
+      "id": "E02",
+      "name": "Семья Игоря и Громов",
+      "category": "characters",
+      "image": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "status": "author_approved",
+      "source_pdf_pages": [
+        58,
+        70,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        79
+      ],
+      "canon": [
+        "Игорь: Лет сорока, высокий и крепкий, короткая стрижка, обветренное лицо, ранняя седина на висках, покрасневшие глаза. Бывший оперативник; муж Алёны и отец четырёхлетней дочери. / Алёна: Красивое осунувшееся лицо, тёмные круги под глазами, избегает взгляда гостей. Руки в муке после выпечки; жена Игоря. / Дочь Игоря и Алёны: Девочке около четырёх лет; прижимает к груди плюшевого зайца, тихо смеётся рядом с матерью. Имя не дано. / Громов: Застройщик, большой новый дом у реки. Его находят у стены на полу гостиной; подробно внешность не описана.",
+        "В досье на PDF 58 женщина описана как молодая, лет двадцати пяти; это оценка в досье."
+      ],
+      "design_proposals": [
+        "Игорь: Тёмный вязаный джемпер, рабочие брюки, карие глаза и тяжёлая квадратная челюсть — предложение дизайна. / Алёна: Возраст по досье — около двадцати пяти; рыжевато-каштановые волосы в низком узле, простая кофточка и домашний фартук — предложение дизайна. / Дочь Игоря и Алёны: Каштановое каре, охристое домашнее платье поверх светлой футболки — предложение дизайна. / Громов: Условный портрет при жизни для согласования: мужчина около пятидесяти пяти, гладко зачёсанные волосы, тяжёлые черты, дорогой светлый джемпер. Возраст, лицо и костюм не из текста."
+      ],
+      "qa_notes": [
+        "В v02 уточнён возраст Алёны: молодая взрослая около 25 лет при сохранении усталости, осунувшегося лица и домашней одежды.",
+        "Все 4 образа актуального E02 v02 явно утверждены автором 2026-12-06.",
+        "Громов показан условным портретом для выбора внешности; это не новая сцена романа."
+      ],
+      "panel_map": [
+        {
+          "position": "сверху слева",
+          "registry_id": "char_igor",
+          "name": "Игорь"
+        },
+        {
+          "position": "сверху справа",
+          "registry_id": "char_alyona",
+          "name": "Алёна"
+        },
+        {
+          "position": "снизу слева",
+          "registry_id": "char_igor_daughter",
+          "name": "Дочь Игоря и Алёны"
+        },
+        {
+          "position": "снизу справа",
+          "registry_id": "char_gromov",
+          "name": "Громов"
+        }
+      ],
+      "prompt_file": "prompts/assets/extra_characters/E02_alyona_age25_v02.md",
+      "generation_log": "review/revision_2026_12_06_generation.json",
+      "author_overrides": [],
+      "unknowns": [],
+      "image_sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "author_approved": true,
+      "display_status": "Приняты образы персонажей",
+      "overview_status": "Принято",
+      "revision_of": "review/assets/extra_characters/E02.png",
+      "output_path": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fe781c53-4b8c-435a-b8ad-bb08918fa07a.png",
+      "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "prompt_ru": "Use case: precise-object-edit. Asset type: E02 character review sheet for the Russian dark urban fantasy graphic novel «Незакрытый счёт». Input image 1 is the existing E02 sheet and the EDIT TARGET. Make one tightly localized correction ONLY to the woman's age in the TOP RIGHT quadrant. She is Alyona: in the novel's dossier she is described as a young woman about TWENTY-FIVE, not thirty-five. Preserve her recognizable face identity, auburn-brown hair in the same loose low updo, lowered anxious gaze, tired dark circles under the eyes, natural slender build, dark green knit top, pale apron, flour-dusted fingers, the exact cup and pose. Make her facial age read clearly as a natural adult around 25, still exhausted and drawn; gently soften age lines and mature facial heaviness, without glamour makeup, beauty retouch or childlike proportions. Keep the same muted earthy palette, cinematic light and matte painterly European graphic-novel texture, no plastic skin.\nSTRICT INVARIANTS: preserve the entire 2x2 sheet layout, all framing, backgrounds, division lines, color grading and lighting. Preserve Igor in the TOP LEFT completely: face, grey temples, build, clothes, pose. Preserve the four-year-old daughter BOTTOM LEFT and her toy rabbit, face, dress, socks and pose completely. Preserve Gromov BOTTOM RIGHT completely: face, grey hair, grey sweater, posture. No other character redesign, no new objects or characters, no text, labels, captions, logos or watermark. The change is only Alyona's apparent age in the top-right cell. Return the complete four-cell sheet, not a crop. Opaque background.",
+      "references": [
+        "review/assets/extra_characters/E02.png"
+      ],
+      "tool": "built_in_image_gen",
+      "api_key_used": false,
+      "notes": [
+        "Просмотрено: карта 4 персонажей сохранена; у Алёны уточнён возраст, она остаётся усталой взрослой женщиной."
+      ],
+      "date": "2026-12-06",
+      "review_status": "author_approved",
+      "approval_decision_id": "E02_V02_CAST_APPROVED",
+      "approval_date": "2026-12-06",
+      "author_message_quote": "да все ок всех утверждаю",
+      "accepted_registry_ids": [
+        "char_igor",
+        "char_alyona",
+        "char_igor_daughter",
+        "char_gromov"
+      ],
+      "accepted_scope": "All four displayed character appearances in E02 v02 only.",
+      "approval_limitations": [
+        "Приняты только четыре показанных образа актуального E02 v02; другие E/L/P/K и страницы не утверждены этим сообщением.",
+        "Образ Водяного остаётся принятым только по отдельному E03-W; старое изображение в общем E03 и остальные персонажи E03 этим решением не утверждаются."
+      ],
+      "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-fe781c53-4b8c-435a-b8ad-bb08918fa07a.png"
+    }
+  ],
+  "image_tool_calls": 1,
+  "author_approved": true,
+  "approved_board_ids": [
+    "E02"
+  ]
+}

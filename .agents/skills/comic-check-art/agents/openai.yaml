@@ -1,0 +1,13 @@
+interface:
+  display_name: Редактор рисунка
+  short_description: Проверяет стиль, анатомию, физику и контекст
+  default_prompt: Используй $comic-check-art для проверки готового листа комикса.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

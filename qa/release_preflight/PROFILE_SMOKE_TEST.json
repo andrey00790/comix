@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "verified_on": "2026-12-07",
+  "status": "passed",
+  "scope": "Scoped preflight behavior; not release approval or publisher acceptance.",
+  "script": "scripts/release_preflight.py",
+  "script_sha256": "3f909206259c3356815ee79856bb599a56f3e635af38ec4c1f142f4b58f8520a",
+  "profiles_sha256": "ca947f675d85f8bcc1f15703cddf1fa64f868a13a4226411387de4de5b439c9d",
+  "pilot": {
+    "path": "exports/xfiles_style_test/comic_pilot.pdf",
+    "sha256_before": "02235f9c789dc36acd8c4ddff23a32c931a8080c9da02428c913d77231f6a8e7",
+    "sha256_after": "02235f9c789dc36acd8c4ddff23a32c931a8080c9da02428c913d77231f6a8e7",
+    "pages": 3,
+    "bytes": 12941900,
+    "minimum_effective_ppi": 152.9978
+  },
+  "profile_results": [
+    {
+      "profile": "litres_pdf",
+      "status": "fail",
+      "exit_code": 1,
+      "technical_status": "fail",
+      "failure_ids": [
+        "litres_pdf_min_pages"
+      ],
+      "report": "qa/release_preflight/litres_pdf_pilot.json"
+    },
+    {
+      "profile": "ridero_digital_pdf",
+      "status": "needs_clarification",
+      "exit_code": 2,
+      "technical_status": "needs_clarification",
+      "failure_ids": [],
+      "report": "qa/release_preflight/ridero_digital_pdf_pilot.json"
+    },
+    {
+      "profile": "ridero_custom_color_print",
+      "status": "fail",
+      "exit_code": 1,
+      "technical_status": "fail",
+      "failure_ids": [
+        "ridero_print_even_pages",
+        "ridero_print_raster_ppi"
+      ],
+      "report": "qa/release_preflight/ridero_custom_color_print_pilot.json"
+    },
+    {
+      "profile": "yandex_partner_comic",
+      "status": "needs_clarification",
+      "exit_code": 2,
+      "technical_status": "pass",
+      "failure_ids": [],
+      "report": "qa/release_preflight/yandex_partner_comic_pilot.json"
+    },
+    {
+      "profile": "bubble_pitch",
+      "status": "needs_clarification",
+      "exit_code": 2,
+      "technical_status": "pass",
+      "failure_ids": [],
+      "report": "qa/release_preflight/bubble_pitch_pilot.json"
+    }
+  ],
+  "additional_checks": [
+    "All rules contain official URLs and access dates.",
+    "No automatic interior-ppi minimum outside Ridero custom colour print.",
+    "MB/MiB boundary returns needs_clarification.",
+    "Below recommended cover dimensions does not become mandatory failure.",
+    "Four-page threshold passes isolated numeric check; no new comic pages fabricated.",
+    "Used embedded DejaVu identified; unused Helvetica does not fail embedding inventory.",
+    "Existing unrelated JSON cannot be overwritten.",
+    "Inputs unchanged; no uploads, costs, visual approval mutation or legal acceptance claims."
+  ],
+  "canonical_path_note": "Re-ran all five profile checks on the canonical packaged pilot; bytes and all statuses unchanged."
+}

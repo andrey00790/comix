@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "status": "author_approved",
+  "review_mode": "one_unit_per_iteration",
+  "format_status": "author_approved",
+  "review_id": "C01",
+  "registry_id": "char_artem",
+  "name": "Артём",
+  "kind": "character",
+  "image": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+  "image_sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+  "version": "xfiles_ink_v01",
+  "scope": "Только новая комиксная карточка Артёма; прежняя внешность остаётся принятой основой. Несколько ракурсов на листе — один персонаж.",
+  "excluded": [
+    "C02_and_all_other_characters",
+    "locations",
+    "props",
+    "unshown_or_future_pages"
+  ],
+  "on_confirm": "Record author approval for this exact image hash, then generate/show C02 alone.",
+  "on_changes": "Revise C01, show only revised C01, do not advance.",
+  "next_after_confirmation": "C02",
+  "full_catalogue_restyled": false,
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "артема согласовал\nдальше",
+    "accepted_scope": [
+      "C01: new ink-comic rendering of Artyom on the displayed sheet"
+    ],
+    "limitations": [
+      "Only C01. Other characters, locations and objects are not approved by this message."
+    ]
+  }
+}

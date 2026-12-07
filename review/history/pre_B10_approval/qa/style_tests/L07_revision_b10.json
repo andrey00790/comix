@@ -1,0 +1,123 @@
+{
+  "book_evidence": [
+    "PDF 38-39: Чистая однокомнатная квартира жертвы на третьем этаже: нет борьбы, телевизор и пищевые коробки, на столе пластиковый контейнер с суши.",
+    "PDF 40, 42-43: Суши-бар во дворах одинаковых многоэтажек; ночная засада у кирпичной стены, асфальт. Рядом в районе дореволюционный особняк с кованым забором.",
+    "PDF 46: Офис застройщика на первом этаже нового стеклянного дома; витрина, картонная семья, камеры над козырьком. После удара герои приходят в себя в неизвестном сыром бетонном подвале с одной потолочной лампой и металлическими стульями.",
+    "PDF 50-51: У особняка перекопанный двор с заменой труб, ржавый забор; рядом горка без ступенек и качели с одной цепью, нависающие многоэтажки.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Шесть раздельных панелей отделяют подлокации: квартира, суши-бар, ночной двор, офис, подвал, особняк.",
+    "Суши-бар — отдельное небольшое современное помещение у двора; не помещать его внутрь особняка.",
+    "Для презентации локаций тела жертв и персонажи опущены; следы среды сохранены.",
+    "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "actual_views": [
+    "Верх слева: квартира жертвы без тела.",
+    "Верх по центру: суши-бар днём.",
+    "Верх справа: ночной проход у суши-бара.",
+    "Низ слева: офис застройщика.",
+    "Низ по центру: неизвестный бетонный подвал.",
+    "Низ справа: особняк, перекопанный двор и сломанная площадка."
+  ],
+  "source_pdf_pages": [
+    8,
+    38,
+    39,
+    40,
+    42,
+    43,
+    46,
+    48,
+    50,
+    51
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L07",
+  "review_id": "L07",
+  "registry_id": "loc_criminal_basement",
+  "name": "Места дела Вячеслава",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+  "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+  "image_sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+  "source_image_sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+    "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L07_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L07_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L07_xfiles_ink_v02_style_locked.txt": "a54cee57a0887369cd79964515bb62f94185fd9e245f3b32a4acdacb5de4c811"
+  },
+  "prompt_sha256": "a54cee57a0887369cd79964515bb62f94185fd9e245f3b32a4acdacb5de4c811",
+  "historical_source_qa": "qa/style_tests/L07_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L07_style_qa.json",
+    "sha256": "d997f44292d758d3bcbcc01f488fd184022f9eba58d99eb0647c74443adeb8e0"
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Six-panel 3×2 sequence retained; apartment/sushi day/alley night/developer office/basement/manor remain distinct.",
+      "Advertising family stays a cutout; no actual people added; damaged slide/swing and pipe-work yard preserved.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Рисунок приведён к тушевой манере согласованного барного пилота: единый контур, крупные тени, обобщённая фактура и цвет. Содержание и планировка сохранены.",
+  "author_override": "Единая рисовка всех материалов по согласованному барному пилоту, C01 и C11; наполнение каждой сцены по контексту книги.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

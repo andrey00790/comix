@@ -1,0 +1,32 @@
+{
+  "review_id": "E03",
+  "date": "2026-12-06",
+  "status": "awaiting_author_review",
+  "image": "review/assets/extra_characters/E03.png",
+  "characters_to_review": [
+    {
+      "registry_id": "char_north_shopkeeper",
+      "name": "Хозяйка северного магазина",
+      "position": "сверху слева"
+    },
+    {
+      "registry_id": "char_north_son",
+      "name": "Сын хозяйки магазина",
+      "position": "сверху справа"
+    },
+    {
+      "registry_id": "char_district_officer",
+      "name": "Участковый Затона",
+      "position": "снизу справа"
+    }
+  ],
+  "excluded_from_new_approval": [
+    {
+      "registry_id": "char_water_spirit",
+      "position": "снизу слева",
+      "reason": "Ранний вариант в общем E03. Текущий утверждённый мастер — отдельный E03-W; его сохраняем без повторного согласования.",
+      "approved_reference": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png"
+    }
+  ],
+  "approval_scope_note": "Ответ «всех утверждаю» на текущий E03 относится к трём перечисленным кандидатам. Остальные листы и ранний вариант Водяного не получают новых утверждений."
+}

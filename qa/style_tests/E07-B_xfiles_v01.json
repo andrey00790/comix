@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E07-B",
+  "id": "E07-B",
+  "registry_id": "char_epilogue_silhouettes",
+  "audit_id": null,
+  "name": "Женщина и ребёнок в эпилоге",
+  "batch_id": "INK-B08",
+  "batch_id_provisional": true,
+  "date": "2026-12-06",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "image": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+  "file": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+  "sha256": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fee18068-f55e-4e52-a7a7-11c0f9c74b30.png",
+  "prompt_file": "prompts/style_tests/E07-B_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E07-B_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "1c471f32af0114081a539c599e2ecd1c9d28ff87aa1d6c522813ecb156bc0890",
+  "prompt_hashes": {
+    "prompts/style_tests/E07-B_xfiles_ink_v01.txt": "1c471f32af0114081a539c599e2ecd1c9d28ff87aa1d6c522813ecb156bc0890",
+    "prompts/assets/extra_characters/char_epilogue_silhouettes.md": "d696907a1ea660e82ea8d97ec18091463dcc591620b1b13edb921ed7aaa16cf4",
+    "prompts/assets/extra_characters/E07.md": "e4e1808e1efa4e3dfc6e28306a8314074bc9ca80e31e4391ef5395690231d08f",
+    "prompts/style_tests/C01_xfiles_ink_v01.txt": "8c7a52972e46862e771cbb22de6cc344d93b13315dea8113545e6d8e020c1e0b"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/extra_characters/char_epilogue_silhouettes.md",
+    "prompts/assets/extra_characters/E07.md"
+  ],
+  "source_style_prompt_file": "prompts/style_tests/C01_xfiles_ink_v01.txt",
+  "source_board": "review/assets/extra_characters/E07.png",
+  "source_board_id": "E07",
+  "source_region": "right half / справа",
+  "source_board_sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E07.png",
+      "sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+      "source_board": "E07",
+      "region": "right half / справа",
+      "author_approved": false,
+      "role": "limited design region only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    190,
+    191
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_audit_refs": [
+    "3:epilogue_family"
+  ],
+  "book_evidence": [
+    "PDF 190: за дверью слышны женский смех и детский голос; имена не приходят. В конце дороги дом с медовым светом в окнах и открытой дверью.",
+    "PDF 191: женский силуэт на пороге поднимает голову, маленькая тень рядом начинает бежать навстречу. Свет не позволяет разглядеть лиц. Имена, личности и пол ребёнка не раскрыты."
+  ],
+  "design_proposals": [
+    "Два постановочных этюда одной пары: почти фронтальный и с небольшим поворотом. Это не четыре разных человека и не новые события.",
+    "Точные пропорции, рост, собранные волосы женщины, длина волос ребёнка, свободные тёмные брюки и рубашки, обувь — предложения дизайна. Одежда ребёнка не устанавливает его пол.",
+    "Вертикальный светлый проём служит только схемой контрового света. Архитектуру дома или двери лист не утверждает."
+  ],
+  "actual_views": [
+    "Одна полная пара почти фронтально; ребёнок начинает шаг навстречу",
+    "Та же пара под небольшим углом; женщина остаётся на пороге, ребёнок впереди"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "В каждом из двух этюдов ровно одна взрослая женщина и один ребёнок; другие люди, вампир и существа отсутствуют.",
+      "Оба лица во всех этюдах полностью скрыты темнотой при тёплом контровом свете. Глаз, носа, рта, улыбки и узнаваемого лица не видно.",
+      "Ребёнку не назначены имя, пол, биография или узнаваемая личность; гендерных аксессуаров нет.",
+      "Полные фигуры и обувь видны. Женщина стоит с опорой на обе ноги; движение ребёнка показано естественным шагом, опорная стопа связана с плоскостью пола.",
+      "Руки связаны с плечами и предплечьями; видимые пальцы не образуют дополнительных кистей. Перекрытия конечностей прочитываются.",
+      "Дверь представлена световой полосой без архитектурного паспорта. Нет ангельской символики или утверждения буквального воскрешения."
+    ],
+    "style": "Чёткая тушь, крупные чёрные тени и приглушённые плоские локальные цвета. Фотографическая фактура исходного образа заменена выбранной рисовкой.",
+    "text": "Подписей, логотипов, баблов и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "selected": true,
+      "author_approved": false,
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+      "sha256": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fee18068-f55e-4e52-a7a7-11c0f9c74b30.png",
+      "prompt_file": "prompts/style_tests/E07-B_xfiles_ink_v01.txt",
+      "prompt_sha256": "1c471f32af0114081a539c599e2ecd1c9d28ff87aa1d6c522813ecb156bc0890"
+    }
+  ],
+  "limitations": [
+    "Лист является кандидатом и ещё не утверждён автором.",
+    "Он не раскрывает личность женщины и ребёнка и не устанавливает связь с другими семейными образами воспоминаний.",
+    "Точные костюмы, пропорции и постановка предложены художником. Будущая архитектура эпилогового дома и монтаж финала согласуются отдельно.",
+    "Показаны только два близких к фронтальным ракурса; неизвестные лица намеренно не проектируются."
+  ],
+  "resolved_registry_id": "char_epilogue_silhouettes",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,127 @@
+{
+  "book_evidence": [
+    "Тёплый уголёк с красной искрой в небольшой дорожной жестяной банке из-под чая.",
+    "Красная путеводная нить с тремя узлами.",
+    "Две склянки Лады с мутной серебристой жидкостью.",
+    "Чёрный амулет Серёги — знак солнца.",
+    "В ритуале Лады травы, чёрный воск, сухая глина, костяной нож и три деревянных колышка."
+  ],
+  "design_proposals": [
+    "Точная форма банки/склянок и рисунок солнечного амулета в книге не определены; предлагается простой круг с прямыми радиальными лучами."
+  ],
+  "actual_views": [
+    {
+      "position": "top_left",
+      "description": "Непрозрачная жестяная чайная банка с крышкой рядом и одним тёплым угольком с красным центром внутри."
+    },
+    {
+      "position": "top_right",
+      "description": "Одна красная нить с тремя отдельными узлами и двумя видимыми свободными концами."
+    },
+    {
+      "position": "middle_left",
+      "description": "Две стеклянные склянки с пробками и мутной серебристой жидкостью."
+    },
+    {
+      "position": "middle_right",
+      "description": "Чёрный солнечный амулет с круглым центром и прямыми лучами, шнур проходит через ушко."
+    },
+    {
+      "position": "bottom_left",
+      "description": "Мешок Семёна: склянки, сухие травы и мел."
+    },
+    {
+      "position": "bottom_right",
+      "description": "Травы Лады, чёрный воск, комок сухой глины и ровно три деревянных колышка."
+    }
+  ],
+  "limitations": [
+    "Точный рисунок солнечного знака, форма жестянки и склянок — предложения по дизайну.",
+    "Костяной нож Лады и ритуальный нож Семёна намеренно вынесены на отдельный P05; комплект этой карточки не заменяет P05.",
+    "Дополнительные маленькие склянки в мешке Семёна — реквизит его мешка; они не обозначают дополнительные склянки Лады."
+  ],
+  "source_pdf_pages": [
+    15,
+    16,
+    26,
+    112,
+    147,
+    148,
+    183
+  ],
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "id": "P04",
+  "review_id": "P04",
+  "registry_id": "prop_p04",
+  "name": "Домовой и ритуальные предметы",
+  "category": "prop",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+  "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+  "image_sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+  "pixels": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+  "source_image_sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+  "historical_source_qa": "qa/style_tests/P04_xfiles_v01.json",
+  "source_version_was_author_approved": true,
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "generation_output": "/workspace/scratch/89b0d549f118/generated_images/exec-0955de1d-c472-4a1e-b997-c82edef7dee9.png",
+  "prompt_file": "prompts/revision_b10/P04_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/P04_v02_style_locked.txt"
+  ],
+  "prompt_sha256": "32706ac6e6573584dc71f3c71ec86ddfea3b98f3ea94f7befead45f6d6246726",
+  "prompt_hashes": {
+    "prompts/revision_b10/P04_v02_style_locked.txt": "32706ac6e6573584dc71f3c71ec86ddfea3b98f3ea94f7befead45f6d6246726"
+  },
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "role": "edit_target"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "accepted_style_reference_only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "role": "accepted_style_reference_only"
+    }
+  ],
+  "revision_note": "Рисовка приведена к утверждённому барному пилоту: крупнее тени и цветовые плоскости, увереннее контур, меньше мелкой фактуры; принятые формы и предметы сохранены.",
+  "author_override": "Единая рисовка всего комикса по барным страницам, C01 и C11; содержание и принятую конструкцию сохранять.",
+  "visual_qa": {
+    "reviewed_by": "root",
+    "viewed_final_image": true,
+    "blocking_issues": [],
+    "notes": [
+      "Шесть ячеек сохранены: одна банка с угольком и крышкой, одна нить с тремя узлами и двумя свободными концами, две склянки, круглый солнечный амулет без пентаграммы, мешок с запасами, травы/воск/глина и ровно три колышка. Контуры и блики стали графическими, предметы имеют опору."
+    ]
+  },
+  "style_qa": {
+    "anchors": [
+      "pilot001",
+      "C01"
+    ],
+    "criterion": "bible/STYLE_LOCK.md",
+    "result": "matches_unified_ink_direction_after_edit"
+  },
+  "approval_note": "New exact version awaits author review; prior design approval is not revoked."
+}

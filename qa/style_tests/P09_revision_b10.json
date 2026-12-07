@@ -1,0 +1,129 @@
+{
+  "book_evidence": [
+    "Две чёрные служебные машины без номеров у дома Лады (153).",
+    "Грязная серая «Шкода» без номеров и карта под козырьком (159).",
+    "Пикап Семёна и фургон Отдела; во фургоне двое впереди и пятеро сзади (178).",
+    "У служебной машины Антона багажник со скрытым отсеком, кодовой панелью и сдвигающейся внутренней стенкой (64,88,129)."
+  ],
+  "design_proposals": [
+    "Точные модели, окраска пикапа/фургона и оформление салона/контейнеров книгой не определены.",
+    "План рассадки показан как предложение, но сохраняет7мест.",
+    "Единый выбор адаптации для P09 и LA08: серая Шкода — хэтчбек, две чёрные служебные машины — седаны. Текст романа типы кузова не уточняет.",
+    "Пустая окраина с грунтом и дальними домами служит условным фоном предметного листа. Она не устанавливает место парковки в сюжете."
+  ],
+  "actual_views": [
+    "Верх слева: грязный серый пятидверный хэтчбек Шкода.",
+    "Верх справа: две чёрные служебные машины с кузовом седан.",
+    "Середина слева: пикап Семёна.",
+    "Середина справа: пассажирский фургон Отдела.",
+    "Низ слева: обычный багажник седана с низким скрытым отсеком, двумя поддержанными кейсами, мешочками, закреплёнными короткими травами и флаконами.",
+    "Низ справа: семь мест в салоне фургона — два передних, два средних, три ближайших к заднему проёму."
+  ],
+  "source_pdf_pages": [
+    64,
+    88,
+    129,
+    153,
+    159,
+    178,
+    179
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "P09",
+  "review_id": "P09",
+  "registry_id": "prop_p09",
+  "name": "Поздний транспорт и повторяющиеся салоны",
+  "category": "prop",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v04_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+  "image": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+  "output_path": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+  "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+  "image_sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+  "pixels": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+  "source_image_sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+  "source_version_was_author_approved": false,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+    "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+    "version": "xfiles_ink_v03_sedan_trunk",
+    "author_approved": false
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/P09_v04_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/P09_v04_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/P09_v04_style_locked.txt": "9ddecba160664ba1a67a082a19ac0367812bb670a2e9f0d048497ca54f68f5dc"
+  },
+  "prompt_sha256": "9ddecba160664ba1a67a082a19ac0367812bb670a2e9f0d048497ca54f68f5dc",
+  "historical_source_qa": "qa/style_tests/P09_revision_2026_12_07.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/P09_style_qa.json",
+    "sha256": "85334ac9250353a2d4b631309ad9dcae869e92f6e668f2cafe33b51b3a49ce81"
+  },
+  "limitations": [
+    "Новая точная версия ожидает авторского просмотра; принятие исходного дизайна сохраняется.",
+    "Фактический PNG1199×1312RGB, генератор сохранил вертикальный формат исходника. В PDF размещать с исходным соотношением сторон, без растяжения.",
+    "Число мест сохранено, но ближайшая трёхместная скамья показана лицевой стороной к заднему проёму. Ориентация рядов — предложение, текст определяет лишь двоих впереди и пятерых сзади; при сценах с посадкой согласовать рабочий план проходов и ремней.",
+    "Открытый багажник — художественное изображение хранения, не техническая схема скрытого отсека. Реальное содержимое закрытых кейсов не раскрывается.",
+    "Запертая Шкода и карта под внутренним козырьком остаются нерешённой сценарной деталью. Салон и способ доступа здесь не показаны."
+  ],
+  "visual_qa": {
+    "reviewed_by": "root",
+    "viewed_final_image": true,
+    "blocking_issues": [],
+    "notes": [
+      "Сохранены шесть ячеек, пятьдверная Шкода, две служебные машины, пикап, фургон и ровно семь мест 2+2+3. У багажника неподвижное заднее стекло, отдельная металлическая крышка на двух петлях, два опёртых кейса и закреплённые короткие травы. Геометрия после стилевой правки не потеряна."
+    ]
+  },
+  "style_qa": {
+    "anchors": [
+      "pilot001",
+      "C01"
+    ],
+    "criterion": "bible/STYLE_LOCK.md",
+    "result": "matches_unified_ink_direction_after_edit"
+  },
+  "revision_note": "Рисовка приведена к утверждённому барному пилоту: крупнее тени и цветовые плоскости, увереннее контур, меньше мелкой фактуры; принятые формы и предметы сохранены.",
+  "author_override": "Единая рисовка всего комикса по барным страницам, C01 и C11; содержание и принятую конструкцию сохранять.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "role": "edit_target"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "accepted_style_reference_only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "role": "accepted_style_reference_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

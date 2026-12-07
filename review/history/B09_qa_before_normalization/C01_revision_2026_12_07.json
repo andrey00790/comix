@@ -1,0 +1,53 @@
+{
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    51,
+    52,
+    53,
+    188,
+    189,
+    190,
+    191
+  ],
+  "book_evidence": [
+    "Амнезия и профессиональные рефлексы. Внешность v05 принята автором. Число меток на левом запястье зависит от события."
+  ],
+  "design_proposals": [
+    "Лицо, комплекция и одежда ранее утверждены; меняется только графика меток на запястье."
+  ],
+  "review_id": "C01",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "image": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+  "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+  "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+  "source_image": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+  "source_image_sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+  "author_approved": false,
+  "prompt_files": [
+    "prompts/style_tests/C01_xfiles_ink_v02_stars.txt"
+  ],
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+  "revision_note": "Пять пентаграмм на левом запястье заменены пятью лучистыми звёздами. Лицо, тело, одежда и остальные виды сохранены.",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Reviewed by the responsible visual auditor and root; exact reports in qa/revision_2026_12_07/."
+  },
+  "actual_views": [
+    "Крупный портрет, профиль и выражение лица",
+    "Полный рост спереди и сзади",
+    "Анатомически левое запястье: ровно пять лучистых меток"
+  ],
+  "limitations": []
+}

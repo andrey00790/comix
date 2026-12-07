@@ -1,0 +1,908 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-06",
+  "scope": "Три существующие страницы пилота и текущая лицевая обложка K01; не весь роман и не полный каталог.",
+  "requirements_source": "research/PUBLISHING_REQUIREMENTS_2026_12_06.json",
+  "export_profiles": "publisher/export_profiles.json",
+  "verdict": "usable_review_proofs_not_publication_ready",
+  "editorial_approvals_changed": false,
+  "art_resized_or_resampled": false,
+  "measurement_method": "PyMuPDF: реальные MediaBox, XObject-пиксели, матрицы размещения, встроенные шрифты и извлечённый текст; Pillow: размеры/цвет/ICC PNG; XML: редактируемые тексты SVG. DPI-метаданные не используются как эффективное разрешение.",
+  "software": {
+    "PyMuPDF": "1.26.6"
+  },
+  "files": {
+    "pilot_pdf": {
+      "path": "exports/comic_pilot.pdf",
+      "sha256": "72d42b633c820328200d59c3e0353d66ab5d3b2337898ddffd4ef8a5e43fd310",
+      "bytes": 12097988,
+      "decimal_MB": 12.098,
+      "pages": [
+        {
+          "number": 1,
+          "size_mm": [
+            170.00001,
+            254.99998
+          ],
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false,
+            "ArtBox": false
+          },
+          "rotation": 0,
+          "images": [
+            {
+              "xref": 3,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colourspace": "DeviceRGB",
+              "pixel_digest_md5": "488ed4c18a143f6e5d3a7d45a38976d3"
+            }
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "resource": "F1",
+              "type": "Type1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "resource": "F2+0",
+              "type": "TrueType",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 39448
+            }
+          ],
+          "used_fonts": [
+            "DejaVuSans"
+          ],
+          "all_used_font_resources_embedded": true,
+          "font_sizes_pt": [
+            11.29428
+          ],
+          "text": "Глубокий вдох.\nМедленный выдох.\nПожалуй, хватит\nна сегодня?\nВыпей. Полегчает.\nДа не отравлено, пей.\n",
+          "text_margin_mm_left_top_right_bottom": [
+            7.63671,
+            7.86267,
+            28.76998,
+            114.38464
+          ],
+          "text_within_page": true,
+          "replacement_character_present": false,
+          "render_for_visual_review": "qa/publishing_preflight/pilot_001.png"
+        },
+        {
+          "number": 2,
+          "size_mm": [
+            170.00001,
+            254.99998
+          ],
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false,
+            "ArtBox": false
+          },
+          "rotation": 0,
+          "images": [
+            {
+              "xref": 5,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colourspace": "DeviceRGB",
+              "pixel_digest_md5": "f23895e7b6c3229cd065fd35acbfdc5e"
+            }
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "resource": "F1",
+              "type": "Type1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "resource": "F2+0",
+              "type": "TrueType",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 39448
+            }
+          ],
+          "used_fonts": [
+            "DejaVuSans"
+          ],
+          "all_used_font_resources_embedded": true,
+          "font_sizes_pt": [
+            11.29428
+          ],
+          "text": "Боли больше не было.\nДо стойки — шесть шагов.\nНи двери наружу,\nни окон, ни щели.\nЧто за человек так думает?\n",
+          "text_margin_mm_left_top_right_bottom": [
+            7.63671,
+            9.13103,
+            19.28986,
+            107.47176
+          ],
+          "text_within_page": true,
+          "replacement_character_present": false,
+          "render_for_visual_review": "qa/publishing_preflight/pilot_002.png"
+        },
+        {
+          "number": 3,
+          "size_mm": [
+            170.00001,
+            254.99998
+          ],
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false,
+            "ArtBox": false
+          },
+          "rotation": 0,
+          "images": [
+            {
+              "xref": 7,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colourspace": "DeviceRGB",
+              "pixel_digest_md5": "7694c9d29d00cee28f0f7bcce8b90b33"
+            }
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "resource": "F1",
+              "type": "Type1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "resource": "F2+0",
+              "type": "TrueType",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 39448
+            }
+          ],
+          "used_fonts": [
+            "DejaVuSans"
+          ],
+          "all_used_font_resources_embedded": true,
+          "font_sizes_pt": [
+            10.82368,
+            11.29428
+          ],
+          "text": "Ну как, отпустило?\nСпасибо. Думал,\nна тот свет\nотправлюсь.\nТогда вы выбрали\nне тот бар.\nМожно\nрассчитаться?\nКонечно. Надеюсь,\nвы хорошо\nпровели время.\nНе помнил ничего:\nни имени, ни лиц,\nни прошлого.\n",
+          "text_margin_mm_left_top_right_bottom": [
+            7.33325,
+            10.9107,
+            7.43595,
+            104.87527
+          ],
+          "text_within_page": true,
+          "replacement_character_present": false,
+          "render_for_visual_review": "qa/publishing_preflight/pilot_003.png"
+        }
+      ],
+      "page_count": 3,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "Незакрытый счёт — три страницы пилота — review proof",
+        "author": "Андрей Яров",
+        "subject": "RGB comic review proof. Editable lettering. Not print-ready PDF/X.",
+        "keywords": "",
+        "creator": "anonymous",
+        "producer": "ReportLab PDF Library - (opensource)",
+        "creationDate": "D:20261204215129+00'00'",
+        "modDate": "D:20261204215129+00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "output_intents_present": false,
+      "pdfx_claim_present": false
+    },
+    "cover_pdf": {
+      "path": "review/assets/covers/K01_cover_lettered.pdf",
+      "sha256": "0f652841af9d28f48bc195664c05b720a119333991f458fa692ff2cfbd951d0f",
+      "bytes": 3414664,
+      "decimal_MB": 3.4147,
+      "pages": [
+        {
+          "number": 1,
+          "size_mm": [
+            170.00001,
+            254.99998
+          ],
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false,
+            "ArtBox": false
+          },
+          "rotation": 0,
+          "images": [
+            {
+              "xref": 3,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colourspace": "DeviceRGB",
+              "pixel_digest_md5": "8259c30754c3203435000a2959e83498"
+            }
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "resource": "F1",
+              "type": "Type1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 8,
+              "base_name": "AAAAAA+DejaVuSans-Bold",
+              "resource": "F2+0",
+              "type": "TrueType",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 36624
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "resource": "F3+0",
+              "type": "TrueType",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 36532
+            }
+          ],
+          "used_fonts": [
+            "DejaVuSans",
+            "DejaVuSans-Bold"
+          ],
+          "all_used_font_resources_embedded": true,
+          "font_sizes_pt": [
+            10.35309,
+            12.70607,
+            39.52998,
+            48.00069
+          ],
+          "text": "АНДРЕЙ ЯРОВ\nНЕЗАКРЫТЫЙ\nСЧЁТ\nГРАФИЧЕСКИЙ РОМАН\n",
+          "text_margin_mm_left_top_right_bottom": [
+            28.20075,
+            8.71379,
+            28.2148,
+            196.51497
+          ],
+          "text_within_page": true,
+          "replacement_character_present": false,
+          "render_for_visual_review": "qa/publishing_preflight/cover_001.png"
+        }
+      ],
+      "page_count": 1,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "Незакрытый счёт — лицевая обложка K01 — рабочая проба",
+        "author": "Андрей Яров",
+        "subject": "RGB front-cover review proof, 170 x 255 mm. Not print-ready PDF/X.",
+        "keywords": "",
+        "creator": "anonymous",
+        "producer": "ReportLab PDF Library - (opensource)",
+        "creationDate": "D:20261206162112+00'00'",
+        "modDate": "D:20261206162112+00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "output_intents_present": false,
+      "pdfx_claim_present": false
+    },
+    "raster_files": [
+      {
+        "path": "pages/raw/page_001.png",
+        "sha256": "7eff6bf91ec2b6f74cc36ae630ae5629b6124ea995a3864a315f9e780d4346db",
+        "bytes": 2398350,
+        "pixels": [
+          1024,
+          1536
+        ],
+        "mode": "RGB",
+        "dpi_metadata": null,
+        "embedded_icc_profile": false
+      },
+      {
+        "path": "pages/raw/page_002.png",
+        "sha256": "bbded29f611382fcca365fe0d42d81b0d70eda6e7e601e679af3f115dedb2bfc",
+        "bytes": 2415606,
+        "pixels": [
+          1024,
+          1536
+        ],
+        "mode": "RGB",
+        "dpi_metadata": null,
+        "embedded_icc_profile": false
+      },
+      {
+        "path": "pages/raw/page_003.png",
+        "sha256": "611918c9112ceb48cd38b536572d8a49a51604ba456bfef52b949eeac175ce13",
+        "bytes": 2266068,
+        "pixels": [
+          1024,
+          1536
+        ],
+        "mode": "RGB",
+        "dpi_metadata": null,
+        "embedded_icc_profile": false
+      },
+      {
+        "path": "review/assets/covers/K01_cover_art.png",
+        "sha256": "f9b5a45bcfc0c7a2ecb7ecab916a77fb181cd8b4ec53176896f9a0a809d41bd3",
+        "bytes": 2198389,
+        "pixels": [
+          1024,
+          1536
+        ],
+        "mode": "RGB",
+        "dpi_metadata": null,
+        "embedded_icc_profile": false
+      },
+      {
+        "path": "review/assets/covers/K01_cover_lettered.png",
+        "sha256": "6c0819cbd05b97222d63fc000b78d5d304c2becc9e18b7d57ff033e2ed9ee84f",
+        "bytes": 2687556,
+        "pixels": [
+          1024,
+          1536
+        ],
+        "mode": "RGB",
+        "dpi_metadata": [
+          96.012,
+          96.012
+        ],
+        "embedded_icc_profile": false
+      }
+    ],
+    "editable_svgs": [
+      {
+        "path": "pages/editable/page_001.svg",
+        "sha256": "15fb1567959f6b6f1190bdcbca98f31f92577689c45b6195b88554967352158e",
+        "bytes": 5159557,
+        "root_attributes": {
+          "width": "1024",
+          "height": "1536",
+          "viewBox": "0 0 1024 1536"
+        },
+        "editable_text_objects": 4,
+        "embedded_font_count": 2,
+        "font_families": [
+          "ComicDejaVu, DejaVu Sans, sans-serif"
+        ],
+        "groups": [
+          {
+            "id": "artwork",
+            "data-role": "read-only-artwork"
+          },
+          {
+            "id": "lettering",
+            "data-role": "editable-lettering"
+          },
+          {
+            "id": "P001-01-C1",
+            "data-kind": "caption",
+            "data-speaker": "narrator"
+          },
+          {
+            "id": "P001-02-S1",
+            "data-kind": "speech",
+            "data-speaker": "waitress"
+          },
+          {
+            "id": "P001-03-S1",
+            "data-kind": "speech",
+            "data-speaker": "waitress"
+          },
+          {
+            "id": "P001-04-S1",
+            "data-kind": "speech",
+            "data-speaker": "waitress"
+          }
+        ],
+        "texts": [
+          "Глубокий вдох. Медленный выдох.",
+          "Пожалуй, хватит на сегодня?",
+          "Выпей. Полегчает.",
+          "Да не отравлено, пей."
+        ]
+      },
+      {
+        "path": "pages/editable/page_002.svg",
+        "sha256": "81f0a090d93526fc8bc5f70d1f9494040c14f6908305179f91c7157ac447aa47",
+        "bytes": 5182361,
+        "root_attributes": {
+          "width": "1024",
+          "height": "1536",
+          "viewBox": "0 0 1024 1536"
+        },
+        "editable_text_objects": 4,
+        "embedded_font_count": 2,
+        "font_families": [
+          "ComicDejaVu, DejaVu Sans, sans-serif"
+        ],
+        "groups": [
+          {
+            "id": "artwork",
+            "data-role": "read-only-artwork"
+          },
+          {
+            "id": "lettering",
+            "data-role": "editable-lettering"
+          },
+          {
+            "id": "P002-01-C1",
+            "data-kind": "caption",
+            "data-speaker": "narrator"
+          },
+          {
+            "id": "P002-02-C1",
+            "data-kind": "caption",
+            "data-speaker": "narrator"
+          },
+          {
+            "id": "P002-03-C1",
+            "data-kind": "caption",
+            "data-speaker": "narrator"
+          },
+          {
+            "id": "P002-04-C1",
+            "data-kind": "caption",
+            "data-speaker": "narrator"
+          }
+        ],
+        "texts": [
+          "Боли больше не было.",
+          "До стойки — шесть шагов.",
+          "Ни двери наружу, ни окон, ни щели.",
+          "Что за человек так думает?"
+        ]
+      },
+      {
+        "path": "pages/editable/page_003.svg",
+        "sha256": "c7bcc81d39a9b876ebc93a8b3184aa1a1b8d3bfc321dbf9f8666dc34f88de233",
+        "bytes": 4984857,
+        "root_attributes": {
+          "width": "1024",
+          "height": "1536",
+          "viewBox": "0 0 1024 1536"
+        },
+        "editable_text_objects": 6,
+        "embedded_font_count": 2,
+        "font_families": [
+          "ComicDejaVu, DejaVu Sans, sans-serif"
+        ],
+        "groups": [
+          {
+            "id": "artwork",
+            "data-role": "read-only-artwork"
+          },
+          {
+            "id": "lettering",
+            "data-role": "editable-lettering"
+          },
+          {
+            "id": "P003-01-S1",
+            "data-kind": "speech",
+            "data-speaker": "waitress"
+          },
+          {
+            "id": "P003-02-S1",
+            "data-kind": "speech",
+            "data-speaker": "artem"
+          },
+          {
+            "id": "P003-02-S2",
+            "data-kind": "speech",
+            "data-speaker": "waitress"
+          },
+          {
+            "id": "P003-03-S1",
+            "data-kind": "speech",
+            "data-speaker": "artem"
+          },
+          {
+            "id": "P003-03-S2",
+            "data-kind": "speech",
+            "data-speaker": "waitress"
+          },
+          {
+            "id": "P003-04-C1",
+            "data-kind": "caption",
+            "data-speaker": "narrator"
+          }
+        ],
+        "texts": [
+          "Ну как, отпустило?",
+          "Спасибо. Думал, на тот свет отправлюсь.",
+          "Тогда вы выбрали не тот бар.",
+          "Можно рассчитаться?",
+          "Конечно. Надеюсь, вы хорошо провели время.",
+          "Не помнил ничего: ни имени, ни лиц, ни прошлого."
+        ]
+      },
+      {
+        "path": "review/assets/covers/K01_cover_lettered.svg",
+        "sha256": "106a844593894c20e5ec4deb27bbe21eead70b03c30fe257c60ccf0c86274ef4",
+        "bytes": 2932123,
+        "root_attributes": {
+          "width": "1024",
+          "height": "1536",
+          "viewBox": "0 0 1024 1536"
+        },
+        "editable_text_objects": 4,
+        "embedded_font_count": 0,
+        "font_families": [
+          "DejaVu Sans"
+        ],
+        "groups": [],
+        "texts": [
+          "АНДРЕЙ ЯРОВ",
+          "НЕЗАКРЫТЫЙ",
+          "СЧЁТ",
+          "ГРАФИЧЕСКИЙ РОМАН"
+        ]
+      }
+    ]
+  },
+  "lettering": {
+    "compared_labels": 14,
+    "comparisons": [
+      {
+        "page": "p001",
+        "label": "P001-01-C1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p001",
+        "label": "P001-02-S1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p001",
+        "label": "P001-03-S1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p001",
+        "label": "P001-04-S1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p002",
+        "label": "P002-01-C1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p002",
+        "label": "P002-02-C1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p002",
+        "label": "P002-03-C1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p002",
+        "label": "P002-04-C1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p003",
+        "label": "P003-01-S1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p003",
+        "label": "P003-02-S1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p003",
+        "label": "P003-02-S2",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p003",
+        "label": "P003-03-S1",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p003",
+        "label": "P003-03-S2",
+        "matches_pdf_text": true
+      },
+      {
+        "page": "p003",
+        "label": "P003-04-C1",
+        "matches_pdf_text": true
+      }
+    ],
+    "all_source_labels_match_pdf": true,
+    "all_used_fonts_embedded": true,
+    "unused_unembedded_helvetica": true,
+    "unused_font_note": "Helvetica присутствует в ресурсах ReportLab, но ни один извлечённый текстовый span её не использует. Это не потеря кириллицы. Для выбранного строгого PDF-профиля удалить лишний ресурс при финальном экспорте.",
+    "font_license": "assets/fonts/LICENSE-DejaVu.txt",
+    "pilot_minimum_text_margin_from_page_mm": 7.33325,
+    "cover_svg_portability_note": "K01 SVG содержит редактируемый текст DejaVu Sans, но не встроенный шрифт. Шрифты приложены в assets/fonts; PDF встраивает используемые шрифты. Перед открытием SVG в другом редакторе установить приложенные шрифты или подготовить переносимый экспорт."
+  },
+  "visual_lettering_review": [
+    {
+      "pdf": "exports/comic_pilot.pdf",
+      "pdf_sha256": "72d42b633c820328200d59c3e0353d66ab5d3b2337898ddffd4ef8a5e43fd310",
+      "page": 1,
+      "render": "qa/publishing_preflight/pilot_001.png",
+      "render_sha256": "554be97b152a20923c301165a047b6390becaeae51663a27dc7a464d7e235b08",
+      "checked": true,
+      "checked_on": "2026-12-06",
+      "scope": "Кириллица, переносы, видимость и границы букв, иерархия названия. Не авторское утверждение и не отдельная проверка физики арта.",
+      "finding": "Буквы читаются, Ё и знаки пунктуации целы, обрезания текста не обнаружено. При просмотре на телефоне/печатном пробнике нужна отдельная проверка масштаба.",
+      "current_pdf_hash_matches_visual_review": true
+    },
+    {
+      "pdf": "exports/comic_pilot.pdf",
+      "pdf_sha256": "72d42b633c820328200d59c3e0353d66ab5d3b2337898ddffd4ef8a5e43fd310",
+      "page": 2,
+      "render": "qa/publishing_preflight/pilot_002.png",
+      "render_sha256": "1455ab70f523920bd740677a5de23b6ab233417c1e8627fe805f2d04ec7ac994",
+      "checked": true,
+      "checked_on": "2026-12-06",
+      "scope": "Кириллица, переносы, видимость и границы букв, иерархия названия. Не авторское утверждение и не отдельная проверка физики арта.",
+      "finding": "Буквы читаются, Ё и знаки пунктуации целы, обрезания текста не обнаружено. При просмотре на телефоне/печатном пробнике нужна отдельная проверка масштаба.",
+      "current_pdf_hash_matches_visual_review": true
+    },
+    {
+      "pdf": "exports/comic_pilot.pdf",
+      "pdf_sha256": "72d42b633c820328200d59c3e0353d66ab5d3b2337898ddffd4ef8a5e43fd310",
+      "page": 3,
+      "render": "qa/publishing_preflight/pilot_003.png",
+      "render_sha256": "c563813f9f43c9d1094dabae1b9953c267dcf917d32299fd8c995e3b2f108cdb",
+      "checked": true,
+      "checked_on": "2026-12-06",
+      "scope": "Кириллица, переносы, видимость и границы букв, иерархия названия. Не авторское утверждение и не отдельная проверка физики арта.",
+      "finding": "Буквы читаются, Ё и знаки пунктуации целы, обрезания текста не обнаружено. При просмотре на телефоне/печатном пробнике нужна отдельная проверка масштаба.",
+      "current_pdf_hash_matches_visual_review": true
+    },
+    {
+      "pdf": "review/assets/covers/K01_cover_lettered.pdf",
+      "pdf_sha256": "0f652841af9d28f48bc195664c05b720a119333991f458fa692ff2cfbd951d0f",
+      "page": 1,
+      "render": "qa/publishing_preflight/cover_001.png",
+      "render_sha256": "428eb4904e64f7592fa667fedbbcf1c730e848bea3b3c128a1809dd16fdfbe78",
+      "checked": true,
+      "checked_on": "2026-12-06",
+      "scope": "Кириллица, переносы, видимость и границы букв, иерархия названия. Не авторское утверждение и не отдельная проверка физики арта.",
+      "finding": "Буквы читаются, Ё и знаки пунктуации целы, обрезания текста не обнаружено. При просмотре на телефоне/печатном пробнике нужна отдельная проверка масштаба.",
+      "current_pdf_hash_matches_visual_review": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "REVIEW_SIZE",
+      "result": "pass",
+      "profile": "review_rgb",
+      "observed": "Пилот и исправленный K01: 170×255 мм, постранично."
+    },
+    {
+      "id": "REVIEW_TEXT",
+      "result": "pass",
+      "profile": "review_rgb",
+      "observed": "14 реплик совпадают с макетом; используемые кириллические шрифты встроены."
+    },
+    {
+      "id": "LITRES_PAGES",
+      "result": "blocked",
+      "profile": "litres_comic_pdf",
+      "observed": 3,
+      "required_minimum": 4,
+      "source": "И03",
+      "action": "Закончить содержательный выпуск; не добавлять пустую полосу. Отдельная лицевая обложка сама по себе не становится четвёртой страницей текущего PDF."
+    },
+    {
+      "id": "LITRES_WEIGHT",
+      "result": "pass",
+      "profile": "litres_comic_pdf",
+      "observed_bytes": 12097988,
+      "maximum_bytes": 70000000,
+      "source": "И03"
+    },
+    {
+      "id": "LITRES_COVER_FORMAT_WEIGHT_RATIO",
+      "result": "pass",
+      "profile": "litres_comic_pdf",
+      "observed": {
+        "format": "PNG",
+        "mode": "RGB",
+        "bytes": 2687556,
+        "ratio": 0.6666666666666666
+      },
+      "source": "И04"
+    },
+    {
+      "id": "LITRES_COVER_PIXELS",
+      "result": "recommendation_unmet",
+      "profile": "litres_comic_pdf",
+      "observed": [
+        1024,
+        1536
+      ],
+      "recommended_minimum": [
+        2400,
+        3405
+      ],
+      "source": "И04",
+      "hard_rejection_claimed": false,
+      "action": "Подготовить реальный более детальный мастер после утверждения. Для сохранения 2:3 при ширине 2400 потребуется 2400×3600; это арифметическое предложение команды, не дополнительное требование сервиса."
+    },
+    {
+      "id": "PRINT_PPI",
+      "result": "blocked_for_300ppi_target",
+      "profiles": [
+        "printer_specific_final",
+        "ridero_own_pdf_pod_grayscale"
+      ],
+      "observed_minimum_effective_ppi": 152.9978,
+      "target": 300,
+      "minimum_pixels_170x255_without_bleed": [
+        2008,
+        3012
+      ],
+      "action": "Детализированный мастер/перерисовка для выбранного конечного размера. Увеличение файла и DPI без новых деталей не закрывает вопрос."
+    },
+    {
+      "id": "RIDERO_POD_TRIM",
+      "result": "blocked",
+      "profile": "ridero_own_pdf_pod_grayscale",
+      "observed_mm": [
+        170,
+        255
+      ],
+      "required_choices_mm": [
+        [
+          145,
+          205
+        ],
+        [
+          205,
+          290
+        ]
+      ],
+      "source": "И12",
+      "action": "Выбрать конкретную услугу и переверстать под её формат; сохранить рабочую RGB-пробу отдельно."
+    },
+    {
+      "id": "RIDERO_POD_BLEED",
+      "result": "blocked_for_edge_printing",
+      "profile": "ridero_own_pdf_pod_grayscale",
+      "observed_mm": 0,
+      "required_each_edge_mm": 5,
+      "source": "И12",
+      "action": "Дорисовать поля и корректно задать TrimBox/BleedBox после выбора формата; нельзя просто растянуть страницу."
+    },
+    {
+      "id": "RIDERO_POD_SAFE_TEXT",
+      "result": "blocked",
+      "profile": "ridero_own_pdf_pod_grayscale",
+      "observed_minimum_mm": 7.33325,
+      "required_mm": 14,
+      "source": "И12",
+      "action": "Перерасположить текст под выбранный печатный макет. Текущие поля пригодность для цифровой рабочей пробы не отменяют."
+    },
+    {
+      "id": "RIDERO_POD_COLOUR",
+      "result": "blocked",
+      "profile": "ridero_own_pdf_pod_grayscale",
+      "observed": "DeviceRGB",
+      "required": "grayscale",
+      "source": "И12",
+      "action": "Не переводить утверждённую палитру автоматически; для цветного тиража запросить другой профиль услуги."
+    },
+    {
+      "id": "FINAL_PRINT_SPEC",
+      "result": "pending_specification",
+      "profile": "printer_specific_final",
+      "observed": "Нет заданного печатного ICC, OutputIntent, PDF/X, бумаги, переплёта, корешка и полного разворота обложки.",
+      "action": "Получить техническое задание выбранного получателя. Не приписывать всем издателям требование CMYK/PDF-X."
+    },
+    {
+      "id": "PITCH_LENGTH",
+      "result": "team_proposal_pending",
+      "profile": "editorial_pitch",
+      "observed_sequential_pages": 3,
+      "team_proposed_range": [
+        8,
+        12
+      ],
+      "official_bubble_requirement": false
+    },
+    {
+      "id": "YANDEX_FORMAT",
+      "result": "pending_receiving_partner",
+      "profile": "yandex_commercial_supplier",
+      "observed": "Формат коммерческой поставки не подтверждён; проверка соответствия невозможна до получения ТЗ."
+    },
+    {
+      "id": "AUTHOR_FINAL_APPROVALS",
+      "result": "pending",
+      "observed": "Пилот и обложка остаются кандидатами; технический префлайт их не утверждает."
+    }
+  ],
+  "correction_journal": "review/K01_TECHNICAL_CORRECTION.json",
+  "limits": [
+    "Результаты относятся к указанным SHA256. При замене исходного арта или макета пересобрать и перепроверить.",
+    "Физический печатный пробник и проверка на реальном телефоне не выполнялись; просмотрены рендеры текущих PDF.",
+    "Каталог эталонов не оценивается как готовый выпуск и не прибавляется к числу страниц пилота.",
+    "Визуальная физика персонажей/реквизита пилота проверяется отдельно от этого технического отчёта."
+  ]
+}

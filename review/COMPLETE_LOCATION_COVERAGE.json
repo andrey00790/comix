@@ -1,0 +1,3300 @@
+{
+  "source": "source/book.pdf",
+  "rows": [
+    {
+      "id": "bar_main",
+      "name": "Мистический бар: основной зал",
+      "source_pdf_pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L01"
+      ],
+      "coverage": "covered",
+      "approval_status": "author_approved",
+      "required_action": "Сохранить принятый мастер; новые состояния согласовать отдельно.",
+      "canon_and_limits": "Архитектура и атмосфера уже приняты. Картины и рамы удалены по прямому решению автора, несмотря на исходный текст.",
+      "review_assets": [
+        "L01"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L01": "review/assets/locations/L01_bar.png"
+      },
+      "current_note": "Основной вид L01 принят и сохранён. Другие состояния бара согласуются отдельно."
+    },
+    {
+      "id": "bar_exit",
+      "name": "Бар: стойка и появляющаяся дверь",
+      "source_pdf_pages": [
+        7,
+        8,
+        190
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L01b",
+        "L01_plan"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать дверь под оленем и её состояния; в эпилоге она приоткрыта.",
+      "canon_and_limits": "Слева от стойки, под оленьей головой; сначала двери нет. План без масштаба, маршрут от стола около шести шагов в первой сцене.",
+      "review_assets": [
+        "L01b",
+        "L01_plan"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L01b": "review/assets/locations/L01b.png",
+        "L01_plan": "review/assets/locations/L01_plan.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "bar_toilet",
+      "name": "Внутренний туалет бара",
+      "source_pdf_pages": [
+        5,
+        6
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L01b",
+        "L01_plan"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать предложенные зеркало, тумбочку и проход.",
+      "canon_and_limits": "Точная планировка не названа; зеркало допустимо, запрет автора касается картин и рам картин.",
+      "review_assets": [
+        "L01b",
+        "L01_plan"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L01b": "review/assets/locations/L01b.png",
+        "L01_plan": "review/assets/locations/L01_plan.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "bar_fever",
+      "name": "Бар в горячечном видении",
+      "source_pdf_pages": [
+        167,
+        168
+      ],
+      "source_mode": "vision",
+      "existing_assets": [
+        "L01"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Сценическое состояние: факелы гаснут; использовать тот же принятый зал.",
+      "canon_and_limits": "Не новый бар; сцена субъективная. Не менять архитектуру или возвращать картины.",
+      "review_assets": [
+        "L01"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L01": "review/assets/locations/L01_bar.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "bar_epilogue",
+      "name": "Пустой тёплый бар эпилога",
+      "source_pdf_pages": [
+        189,
+        190
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L01",
+        "L01b"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать тишину, пустые столы, одну догорающую свечу и приоткрытую дверь.",
+      "canon_and_limits": "Основной мастер сохранён. Нижний правый L01b — ракурс от края стойки, не доказанный полный обратный вид.",
+      "review_assets": [
+        "L01",
+        "L01b"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L01": "review/assets/locations/L01_bar.png",
+        "L01b": "review/assets/locations/L01b.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "exit_alley",
+      "name": "Узкий переулок после выхода",
+      "source_pdf_pages": [
+        8
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L02"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать существующий кандидат.",
+      "canon_and_limits": "Мокрая брусчатка, кирпичные стены, ржавая пожарная лестница; после выхода вместо двери глухая стена.",
+      "review_assets": [
+        "L02"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L02": "review/assets/locations/L02_zatonsk.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zatonsk_streets",
+      "name": "Затонск: Кольцевая, перекрёстки и дворы",
+      "source_pdf_pages": [
+        8,
+        9,
+        57,
+        58,
+        81,
+        82,
+        117,
+        134,
+        135,
+        137,
+        138,
+        139
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L02",
+        "L06",
+        "L19"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Выбрать один силуэт башни; согласовать повтор перекрёстка и обычную городскую среду.",
+      "canon_and_limits": "На Кольцевой сталинки в пять этажей. Сломанный троллейбус8–9 отличается от трамвая у гостиничного кафе37.",
+      "review_assets": [
+        "L02",
+        "L06",
+        "L19"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L02": "review/assets/locations/L02_zatonsk.png",
+        "L06": "review/assets/locations/L06_zaton_hotel.png",
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "max_building",
+      "name": "Дом Макса и лестничный подъезд",
+      "source_pdf_pages": [
+        11,
+        138,
+        160,
+        164,
+        169
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L03"
+      ],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA07 / верх слева.",
+      "canon_and_limits": "Старая пятиэтажка у парка; в позднем эпизоде вход с мокрой плиткой, третья лестничная площадка, деревянная дверь. Точный фасад не задан.",
+      "review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "max_room",
+      "name": "Прихожая и комната Макса",
+      "source_pdf_pages": [
+        11,
+        12,
+        13,
+        136,
+        137,
+        138
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L03"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L03; в первой сцене ящик приоткрыт лишь на два пальца.",
+      "canon_and_limits": "Кофе, бутерброд, сдвинутые предметы, круг под ковром, кресло/диван, письменный стол; план предложен.",
+      "review_assets": [
+        "L03"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "max_balcony",
+      "name": "Балкон Макса",
+      "source_pdf_pages": [
+        13
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L03"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA07 / верх справа.",
+      "canon_and_limits": "Ночная сигарета около трёх часов; точная архитектура не названа.",
+      "review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "max_bathroom",
+      "name": "Ванная Макса",
+      "source_pdf_pages": [
+        14
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L03"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA07 / низ слева.",
+      "canon_and_limits": "Реальная сцена после сна у раковины и зеркала, не гостиничный душ.",
+      "review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "max_kitchen",
+      "name": "Кухня Макса и тайник",
+      "source_pdf_pages": [
+        100,
+        112,
+        113,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L03"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA07 / низ справа для обратного ракурса и согласования пола.",
+      "canon_and_limits": "Тайник под половицей у окна.163 называет плитку,164 снова щель половиц; предложена деревянная полоса у окна и плитка на проходе, не факт книги.",
+      "review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "past_house",
+      "name": "Дом наблюдения и машина в прошлом",
+      "source_pdf_pages": [
+        9,
+        10,
+        13,
+        51,
+        52,
+        136
+      ],
+      "source_mode": "memory",
+      "existing_assets": [
+        "L21"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Исправить ошибочное разъединение дома и коридора в метаданных L21.",
+      "canon_and_limits": "13 прямо: тот же дом, теперь внутри.51 повторяет тот же коридор;136 вновь указывает тот же дом. Адрес и личности семьи не установлены.",
+      "review_assets": [
+        "L21"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L21": "review/assets/locations/L21_past_dreams.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "past_corridor",
+      "name": "Узкий коридор и дверь с тёплым светом",
+      "source_pdf_pages": [
+        13,
+        14,
+        51,
+        52,
+        136
+      ],
+      "source_mode": "memory",
+      "existing_assets": [
+        "L21"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Связать с домом наблюдения; не придумывать идентичность людей за дверью.",
+      "canon_and_limits": "Тот же дом, не второе независимое здание. Точная планировка — предложение.",
+      "review_assets": [
+        "L21"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L21": "review/assets/locations/L21_past_dreams.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "warm_fragment",
+      "name": "Тёплая память без ясных очертаний",
+      "source_pdf_pages": [
+        13,
+        61,
+        93,
+        96,
+        136,
+        190
+      ],
+      "source_mode": "memory",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA06 / низ слева; не проектировать полную квартиру.",
+      "canon_and_limits": "Окно, ложка, чашка, шаги/голос; лица и имена отсутствуют.",
+      "review_assets": [
+        "LA06"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "neighborhood_cafe",
+      "name": "Обычное кафе и встреча с Сергеем",
+      "source_pdf_pages": [
+        14,
+        15
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA01 / верх слева.",
+      "canon_and_limits": "Кофе и выпечка, стойка, столики, официантка; не бар L01 и не кафе отеля.",
+      "review_assets": [
+        "LA01"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "sergey_trip",
+      "name": "Дорога к Лихоборам и машина Сергея",
+      "source_pdf_pages": [
+        15,
+        16
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "P06"
+      ],
+      "coverage": "transport_package",
+      "approval_status": "not_author_approved",
+      "required_action": "Использовать ВАЗ2109; интерьер и маршрут — сценические ракурсы, не новый адрес.",
+      "canon_and_limits": "Поля, лес, конец дороги и переход пешком. Не путать ВАЗ с машиной Антона.",
+      "review_assets": [
+        "P06"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "P06": "review/assets/objects/P06.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "offering_stump",
+      "name": "Тропа и пень с требами перед Лихоборами",
+      "source_pdf_pages": [
+        16
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA02 / низ справа.",
+      "canon_and_limits": "Ткань, хлеб, соль, бумага, монеты. Это не красноленточный узел Лешего.",
+      "review_assets": [
+        "LA02"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "likhobory_village",
+      "name": "Лихоборы: главная улица, дома, колодец",
+      "source_pdf_pages": [
+        16,
+        17,
+        18,
+        19,
+        34
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L04.",
+      "canon_and_limits": "Сельский быт, магазин, дом Семёна у колодца; точная карта деревни неизвестна.",
+      "review_assets": [
+        "L04"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "likhobory_shop",
+      "name": "Сельский магазин Лихоборов",
+      "source_pdf_pages": [
+        17,
+        19
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA02 / низ слева.",
+      "canon_and_limits": "Покупки консервов, фонаря и ножа. Не северный бывший магазин.",
+      "review_assets": [
+        "L04",
+        "LA02"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png",
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "semyon_yard",
+      "name": "Двор Семёна",
+      "source_pdf_pages": [
+        17,
+        18,
+        19,
+        25,
+        35,
+        36
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать внешнюю среду; костёр25 — сценическая постановка.",
+      "canon_and_limits": "Поленница, колода, топор, колодец; отдельный летний домик на участке.",
+      "review_assets": [
+        "L04"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "semyon_summer",
+      "name": "Летний гостевой домик Семёна",
+      "source_pdf_pages": [
+        19,
+        22,
+        23,
+        24,
+        25,
+        32,
+        33
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA02 / верх слева.",
+      "canon_and_limits": "Ночлег, душ, холодильник, чай; низкий потолок и восстановление32–33 логично связаны с ним, но имя комнаты там не повторено.",
+      "review_assets": [
+        "LA02"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "semyon_main",
+      "name": "Основной дом Семёна: чай с Виталием",
+      "source_pdf_pages": [
+        34,
+        35,
+        36
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA02 / верх справа.",
+      "canon_and_limits": "Сельский чайный стол и гости; не тот же интерьер, что спальня Алексея.",
+      "review_assets": [
+        "LA02"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "alexey_house",
+      "name": "Последний дом Алексея у леса",
+      "source_pdf_pages": [
+        16,
+        17,
+        20,
+        21,
+        26,
+        27
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать интерьер L04.",
+      "canon_and_limits": "Кровать, зеркало, стол, холодная печь; жар не равен физическому пожару.",
+      "review_assets": [
+        "L04"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "alexey_ward_first",
+      "name": "Двор Алексея: первая защитная ночь",
+      "source_pdf_pages": [
+        20,
+        21,
+        22
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Отдельный вариант до появления круга Артёма: соль и мешочки по периметру.",
+      "canon_and_limits": "Свежая соль под всем забором, травяные узлы. Нельзя переносить поздний меловой круг в раннюю сцену.",
+      "review_assets": [
+        "L04"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "alexey_ritual",
+      "name": "Двор Алексея: ритуальная ночь",
+      "source_pdf_pages": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L04 и положения калитки/круга; после боя мел темнеет.",
+      "canon_and_limits": "Круг у входа внутри ограды, жар исчезает; дом не сгорает.",
+      "review_assets": [
+        "L04"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "alexey_memories",
+      "name": "Среды памяти Алексея",
+      "source_pdf_pages": [
+        29,
+        30,
+        31
+      ],
+      "source_mode": "memory",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA03 / все четыре кадра.",
+      "canon_and_limits": "Детская лихорадка, комната утраты, берег юности, солнечная ложная кухня с Ольгой. Не четыре адреса реального действия.",
+      "review_assets": [
+        "LA03"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA03": "review/assets/locations_additional/LA03.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "likhobory_river",
+      "name": "Солнечный берег Лихоборов",
+      "source_pdf_pages": [
+        34
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L04"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L04.",
+      "canon_and_limits": "Дневное восстановление через несколько дней, не затон Водяного.",
+      "review_assets": [
+        "L04"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_outside",
+      "name": "Корпус Отдела и стоянка",
+      "source_pdf_pages": [
+        36,
+        55,
+        59,
+        60,
+        83
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L05"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L05, не утверждать пять этажей как полный документальный план.",
+      "canon_and_limits": "Советский НИИ, проходная, ночная работа. Пятый этаж достоверен; общее число этажей художественно выбрано.",
+      "review_assets": [
+        "L05"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_onboarding",
+      "name": "Оформление, фото, отпечатки, медосмотр",
+      "source_pdf_pages": [
+        36
+      ],
+      "source_mode": "montage",
+      "existing_assets": [
+        "L05"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Монтаж обычных служебных кабинетов без отдельного полного паспорта.",
+      "canon_and_limits": "Краткое оформление в Отдел; нельзя придумывать исследовательскую лабораторию.",
+      "review_assets": [
+        "L05"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "department_corridor",
+      "name": "Пятый этаж Отдела и служебный коридор",
+      "source_pdf_pages": [
+        36,
+        37,
+        55,
+        58,
+        83,
+        84
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L05"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L05; служебный поворот для высшего вампира — расширение коридора.",
+      "canon_and_limits": "Стулья, кофемашина, обычная ведомственная среда.",
+      "review_assets": [
+        "L05"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "vitaly_office",
+      "name": "Кабинет Виталия",
+      "source_pdf_pages": [
+        37,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        83,
+        84,
+        85
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L05"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L05; кадры фото вверх/вниз фиксировать по сценам.",
+      "canon_and_limits": "Стол, монитор, папки, кофе, рамка Насти; её отсутствие на одном кадре не новая локация.",
+      "review_assets": [
+        "L05"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_cafe",
+      "name": "Кафе в цоколе Отдела",
+      "source_pdf_pages": [
+        58
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA01 / верх справа.",
+      "canon_and_limits": "Кафе прямо названо; не смешивать с подвалом-архивом.",
+      "review_assets": [
+        "LA01"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_archive",
+      "name": "Общий архив в подвале",
+      "source_pdf_pages": [
+        83,
+        85,
+        86,
+        100
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L05"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать уже существующий вид; добавить сценические крупные планы третьего ряда и старой таблички.",
+      "canon_and_limits": "Низкий потолок, жёлтый свет, стойка заведующего, металлические шкафы, деревянный стол. Источник гула не показан.",
+      "review_assets": [
+        "L05"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_safe",
+      "name": "Приём книги, опись и сейф",
+      "source_pdf_pages": [
+        81,
+        172
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA09 / верх слева.",
+      "canon_and_limits": "Артефакт запирают в сейф; этаж и соседство с архивом не названы.",
+      "review_assets": [
+        "LA09"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA09": "review/assets/locations_additional/LA09.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_first_floor",
+      "name": "Первый этаж Отдела во время прорыва",
+      "source_pdf_pages": [
+        172
+      ],
+      "source_mode": "reported_flashback",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA09 / верх справа и низ слева; решить, показывать ли рассказ флешбэком.",
+      "canon_and_limits": "Твари выходят из вентиляции, оборона первого этажа, уход Виталия с книгами. Это рассказ Антона, не лично увиденная Артёмом сцена.",
+      "review_assets": [
+        "LA09"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA09": "review/assets/locations_additional/LA09.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "department_accounts",
+      "name": "Бухгалтерия и закрытые служебные зоны",
+      "source_pdf_pages": [
+        59
+      ],
+      "source_mode": "mention",
+      "existing_assets": [],
+      "coverage": "mentioned_only",
+      "approval_status": "not_author_approved",
+      "required_action": "Отдельный лист не требуется без решения расширить сцену.",
+      "canon_and_limits": "Указание получить деньги; нет самостоятельной описанной сцены интерьера.",
+      "review_assets": [],
+      "current_readiness": "mentioned_only_no_image_required_without_adaptation",
+      "current_images": {},
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "hotel_zatonsk",
+      "name": "Номер Артёма и ванная",
+      "source_pdf_pages": [
+        37,
+        81,
+        82,
+        105,
+        106,
+        112
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L06"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L06; позже герой переезжает к Максу.",
+      "canon_and_limits": "Номер, душ, подоконник, чистка оружия после затона. Не квартира Макса.",
+      "review_assets": [
+        "L06"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L06": "review/assets/locations/L06_zaton_hotel.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "hotel_cafe",
+      "name": "Гостиничное кафе и трамвай",
+      "source_pdf_pages": [
+        37
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L06"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L06.",
+      "canon_and_limits": "Завтрак у окна; за окном именно трамвай на рельсах.",
+      "review_assets": [
+        "L06"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L06": "review/assets/locations/L06_zaton_hotel.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "hotel_view",
+      "name": "Двор из окна отеля",
+      "source_pdf_pages": [
+        81,
+        82
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L06",
+        "L02"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать вид и единый силуэт башни.",
+      "canon_and_limits": "Лавка, качели, горка, дождь; одно место с разных точек, не обязательная точная городская карта.",
+      "review_assets": [
+        "L06",
+        "L02"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L06": "review/assets/locations/L06_zaton_hotel.png",
+        "L02": "review/assets/locations/L02_zatonsk.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "victim_landing",
+      "name": "Подъезд и третий этаж первого потерпевшего",
+      "source_pdf_pages": [
+        38
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Обычный короткий входной ракурс перед квартирой L07.",
+      "canon_and_limits": "Неисправный лифт, запах краски; не отдельный большой дизайн.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "victim_flat",
+      "name": "Однокомнатная квартира жертвы",
+      "source_pdf_pages": [
+        38,
+        39
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L07; тело и следы добавлять сценически.",
+      "canon_and_limits": "Телевизор, коробки еды, чистота. Другие два убийства40 только сообщаются.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "sushi_outside",
+      "name": "Суши-бар снаружи",
+      "source_pdf_pages": [
+        40,
+        41,
+        42
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать фасад L07.",
+      "canon_and_limits": "Дворы высоток; суши-бар не в старом особняке.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "sushi_inside",
+      "name": "Рабочая стойка суши-бара",
+      "source_pdf_pages": [
+        41
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA01 / низ слева.",
+      "canon_and_limits": "Повара, доски, ножи, рис, рыба, соевый соус; уже есть внешний вид, внутри не показан.",
+      "review_assets": [
+        "L07",
+        "LA01"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "bitten_doorways",
+      "name": "Двери четырёх живых покусанных клиентов",
+      "source_pdf_pages": [
+        41,
+        42
+      ],
+      "source_mode": "montage",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Монтаж нескольких бытовых порогов, без четырёх отдельных архитектурных паспортов.",
+      "canon_and_limits": "Четыре адреса не названы и подробно не описаны. Не смешивать с квартирой убитого.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "sushi_ambush",
+      "name": "Ночной двор встречи с Вячеславом",
+      "source_pdf_pages": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать общий вид и сценическую ось стена—двор—велосипед.",
+      "canon_and_limits": "Кирпичная стена, асфальт, окна; не сверхъестественное иное пространство.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "developer_front",
+      "name": "Вход в офис застройщика",
+      "source_pdf_pages": [
+        46
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L07; интерьер не требуется.",
+      "canon_and_limits": "Стеклянный первый этаж, камеры, картонная семья; герои не входят в офис.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "captivity_basement",
+      "name": "Неизвестный подвал плена",
+      "source_pdf_pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Добавить сценический металлический стол и схемы свет/темнота; не новое здание.",
+      "canon_and_limits": "Сырой бетон, лампа, два металлических стула, цепи, инструменты. Связь с офисом застройщика НЕ установлена.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "old_mansion",
+      "name": "Старый особняк и разрушенный двор",
+      "source_pdf_pages": [
+        40,
+        50,
+        51
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L07"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Перед сценой убрать ступени горки и оставить качели на одной цепи.",
+      "canon_and_limits": "Старый особняк, ржавый забор, траншеи/трубы; существующий кандидат не полностью соблюдает сломанную площадку.",
+      "review_assets": [
+        "L07"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "anton_car",
+      "name": "Машина Антона: разговоры и арсенал",
+      "source_pdf_pages": [
+        37,
+        50,
+        53,
+        60,
+        63,
+        64,
+        86,
+        88,
+        117,
+        125,
+        126,
+        129,
+        130,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "P06"
+      ],
+      "coverage": "transport_package",
+      "approval_status": "not_author_approved",
+      "required_action": "Нужны единый салон, вид капота/багажника и состояния скрытого арсенала.",
+      "canon_and_limits": "Марка не названа; это не BMW Виталия. Транспорт не раздувает счёт локаций.",
+      "review_assets": [
+        "P06",
+        "P09"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "P06": "review/assets/objects/P06.png",
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "anton_rusalka_memory",
+      "name": "Старое дело Антона: лесной омут и дерево",
+      "source_pdf_pages": [
+        53,
+        54
+      ],
+      "source_mode": "reported_flashback",
+      "existing_assets": [],
+      "coverage": "conditional_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Если рассказ показывать: отдельный ночной омут, низкий туман, коряга и дерево; без мельницы.",
+      "canon_and_limits": "Это прежняя деревня и русалка; не Затон, не нынешний Водяной и не реальная текущая поездка.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "concrete_dream",
+      "name": "Сон: бетонный зал под чёрным небом",
+      "source_pdf_pages": [
+        61,
+        62
+      ],
+      "source_mode": "dream",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA06 / верх слева.",
+      "canon_and_limits": "Каменный ледяной пол, стол, книга, слабый огонь на столе (62); потолка нет.",
+      "review_assets": [
+        "LA06"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "road_gas_station",
+      "name": "Заправка перед городком Игоря",
+      "source_pdf_pages": [
+        63
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Нейтральный короткий дорожный кадр; отдельный паспорт не нужен.",
+      "canon_and_limits": "Низкое утреннее солнце, кофе/хот-доги, Антон у капота; не мистический бар.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "igor_town",
+      "name": "Безымянный городок дела Игоря",
+      "source_pdf_pages": [
+        63,
+        64
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08; не присваивать городу имя.",
+      "canon_and_limits": "Магазины, автовокзал, рыночная площадь, трёхэтажки в центре и деревенские дома по краям.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "igor_police_front",
+      "name": "Двухэтажное полицейское отделение",
+      "source_pdf_pages": [
+        63,
+        64
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08.",
+      "canon_and_limits": "Потрескавшаяся штукатурка и выцветший флаг.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "igor_police_duty",
+      "name": "Дежурный зал участка городка",
+      "source_pdf_pages": [
+        64,
+        65,
+        68
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08.",
+      "canon_and_limits": "Линолеум, люминесцентный свет, справочное окно, лавки, два выхода; камера не работает.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "igor_police_chief",
+      "name": "Кабинет начальника участка",
+      "source_pdf_pages": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA04 / верх слева.",
+      "canon_and_limits": "Просторная комната в конце здания, шкафы, диванчик, холодильник, стол у окна.",
+      "review_assets": [
+        "LA04"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "mayor_cottage",
+      "name": "Коттедж мэра снаружи",
+      "source_pdf_pages": [
+        68
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA04 / верх справа.",
+      "canon_and_limits": "Современный коттедж под замок, высокий забор, лента и патрульная машина; L08 показывает лишь фрагмент снаружи окна.",
+      "review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "mayor_office",
+      "name": "Кабинет мэра",
+      "source_pdf_pages": [
+        68,
+        69
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08 и сценические бумаги/пепел.",
+      "canon_and_limits": "Картины разрешены здесь: запрет автора касается бара. Точное убранство — предложение.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "igor_house_yard",
+      "name": "Дом и двор Игоря и Алёны",
+      "source_pdf_pages": [
+        70,
+        71,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08 и последовательность двор сухой/дождь/дым/последствия.",
+      "canon_and_limits": "Старый деревянный дом у леса, ограда, ящики, ржавый велосипед, тележка; после боя скорая и толпа у ворот.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "igor_common_room",
+      "name": "Общая комната и кухня",
+      "source_pdf_pages": [
+        71,
+        72,
+        73,
+        74,
+        76
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08.",
+      "canon_and_limits": "Чисто, чай и вода, кухня сообщается с жилой комнатой; план предложен.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "alyona_bedroom",
+      "name": "Спальня Алёны с книгой",
+      "source_pdf_pages": [
+        76,
+        77
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA04 / низ справа.",
+      "canon_and_limits": "Только край комнаты в L08; нужен рабочий ракурс стола с книгой и выхода.",
+      "review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "daughter_closed_room",
+      "name": "Дальняя запертая комната дочери",
+      "source_pdf_pages": [
+        73,
+        77,
+        78,
+        80
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Сохранить закрытую дверь; интерьер детской не проектировать.",
+      "canon_and_limits": "Дочь не выходит во двор во время боя. Коридор73 и закрытая комната77–80 достаточны.",
+      "review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "gromov_front",
+      "name": "Дом Громова у реки",
+      "source_pdf_pages": [
+        73,
+        74
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L08.",
+      "canon_and_limits": "Современный двухэтажный дом, панорамные окна, два дорогих внедорожника; вид реки не обязателен.",
+      "review_assets": [
+        "L08"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "gromov_living",
+      "name": "Гостиная Громова: обнаружение и бой",
+      "source_pdf_pages": [
+        74,
+        75,
+        76
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L08"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA04 / низ слева; затем состояния разрушенного стола и пепла.",
+      "canon_and_limits": "Паркет, стена, стол, коридор; вид из-за окна L08 недостаточен для боя.",
+      "review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "north_road",
+      "name": "Восьмичасовая дорога на север",
+      "source_pdf_pages": [
+        85,
+        86,
+        87
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L09",
+        "P06"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Сценическая дорога к L09; старый пень у дороги совместим с L10.",
+      "canon_and_limits": "Асфальт с песком и хвоей, еловые стены; снега нет.",
+      "review_assets": [
+        "L09",
+        "P06"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+        "P06": "review/assets/objects/P06.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "north_village_shop",
+      "name": "Северная деревня и бывший магазин",
+      "source_pdf_pages": [
+        87,
+        88,
+        95
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L09"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L09.",
+      "canon_and_limits": "Столы, советский холодильник, прилавок, электрический свет, обычное деревянное здание.",
+      "review_assets": [
+        "L09"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "north_kitchen",
+      "name": "Кухня хозяйки северного магазина",
+      "source_pdf_pages": [
+        95,
+        96
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L09"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L09; не утверждать без текста общий план кухни и магазина.",
+      "canon_and_limits": "Тусклая лампа и чашки, разговор о требах и человеке из города.",
+      "review_assets": [
+        "L09"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "north_storeroom",
+      "name": "Подсобка с раскладушкой",
+      "source_pdf_pages": [
+        96,
+        98
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L09"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L09; книгу заменить берестяным эталоном либо закрытым свёртком.",
+      "canon_and_limits": "Ночлег, звук крана за стеной, стол с берестяной книгой. Коричневый фолиант на кандидате не её финальный дизайн.",
+      "review_assets": [
+        "L09"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "leshy_paths",
+      "name": "Лес Лешего: пути, пни и исчезающие тропы",
+      "source_pdf_pages": [
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L10"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L10; каменная метка, вещи пропавших и поляны — сценические вставки.",
+      "canon_and_limits": "Молодые берёзы переходят в ели; отдельные пни с лентой; пути возникают/исчезают.",
+      "review_assets": [
+        "L10"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L10": "review/assets/locations/L10_leshy_forest.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "leshy_ravine",
+      "name": "Старый овраг, поляна вещей и спасённых",
+      "source_pdf_pages": [
+        89,
+        90,
+        91
+      ],
+      "source_mode": "montage",
+      "existing_assets": [
+        "L10"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Не новый лес; 2–3 монтажных ракурса в существующей среде L10.",
+      "canon_and_limits": "Овраг указан проводницей; куртка/ботинок, мох/поваленное дерево, поляна четырёх людей.",
+      "review_assets": [
+        "L10"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L10": "review/assets/locations/L10_leshy_forest.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "leshy_central",
+      "name": "Центральный пень и сеть пут",
+      "source_pdf_pages": [
+        91,
+        92,
+        93,
+        94
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L10"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L10 и до/после разрезания.",
+      "canon_and_limits": "Огромный пень, узловатые корни, красные ленты к деревьям; книга под мхом, не каменный алтарь.",
+      "review_assets": [
+        "L10"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L10": "review/assets/locations/L10_leshy_forest.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "stone_circle_dream",
+      "name": "Сон: пустошь и каменный круг",
+      "source_pdf_pages": [
+        96,
+        97,
+        98
+      ],
+      "source_mode": "dream",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA06 / верх справа.",
+      "canon_and_limits": "Выжженная земля, три книги, одна раскрыта, масляный дым из трещины. Не Навь и не башня.",
+      "review_assets": [
+        "LA06"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zaton_pool",
+      "name": "Затон у бывшей мельницы",
+      "source_pdf_pages": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L11"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L11.",
+      "canon_and_limits": "На другом берегу, за гаражами и ржавым понтоном; мельницы нет, остались сваи.",
+      "review_assets": [
+        "L11"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L11": "review/assets/locations/L11_mill_pool.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zaton_inquiries",
+      "name": "Дворы, чужие кухни и кладбище Затона",
+      "source_pdf_pages": [
+        101,
+        102
+      ],
+      "source_mode": "montage",
+      "existing_assets": [],
+      "coverage": "conditional_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Монтаж: одна типовая кухня, двор и ряд надгробий без текста; не отдельные паспорта каждого адреса.",
+      "canon_and_limits": "Два дня расспросов и сверки дат. Точные адреса/архитектура не указаны.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "zaton_old_deaths",
+      "name": "Места прежних утоплений из рассказов",
+      "source_pdf_pages": [
+        101,
+        102,
+        103
+      ],
+      "source_mode": "reported_flashback",
+      "existing_assets": [],
+      "coverage": "conditional_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Решить: только диалоги или короткие отдельные вспышки канала/пляжа/реки/моста.",
+      "canon_and_limits": "Четыре истории, не четыре новых текущих расследуемых места. Не объединять всех пострадавших в один день/одну точку.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "zaton_dry_boundary",
+      "name": "Сруб, сухой камень и позиция троса",
+      "source_pdf_pages": [
+        100,
+        102,
+        103,
+        104
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L11"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать последовательность вода→сруб→сухая сторона и рабочую схему крепления троса.",
+      "canon_and_limits": "Архитектура видна, но точная схема страховки не определена картинкой. Материал изображён как верёвка, в тексте трос.",
+      "review_assets": [
+        "L11"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L11": "review/assets/locations/L11_mill_pool.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zaton_morning",
+      "name": "Тот же затон утром",
+      "source_pdf_pages": [
+        105
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L11"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L11.",
+      "canon_and_limits": "Вода снова с рябью и мошкарой; не новая локация.",
+      "review_assets": [
+        "L11"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L11": "review/assets/locations/L11_mill_pool.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zaton_officer_desk",
+      "name": "Стол спящего участкового Затона",
+      "source_pdf_pages": [
+        105
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "conditional_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Если нужен кадр: нейтральный рабочий стол, без придуманного отдельного фасада участка.",
+      "canon_and_limits": "Текст не устанавливает комнату/адрес стола. Не смешивать с начальником полиции в другом городке.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "parkovaya_block",
+      "name": "Девятиэтажка на Парковой и двор",
+      "source_pdf_pages": [
+        106,
+        107,
+        108,
+        111,
+        112
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L12"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L12; сохранить девять этажей и дом ещё стоящим.",
+      "canon_and_limits": "Расселение, фанера, контейнер с вещами, выцветший баннер, газель при переезде. Сам снос не показан.",
+      "review_assets": [
+        "L12"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house_state_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "parkovaya_stairs",
+      "name": "Подъезд/камера и площадка4–5",
+      "source_pdf_pages": [
+        106,
+        107,
+        109,
+        110,
+        111
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L12"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L12, ночной режим камеры — отдельная подача.",
+      "canon_and_limits": "Камера, лампа, двери/косяки, ступенька между четвёртым и пятым; не мистический портал.",
+      "review_assets": [
+        "L12"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house_state_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "kostya_room",
+      "name": "Комната Кости",
+      "source_pdf_pages": [
+        107,
+        109,
+        110
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L12"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L12.",
+      "canon_and_limits": "Матрас, чайник, ноутбук; не обставленная полноценная квартира.",
+      "review_assets": [
+        "L12"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house_state_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zoya_kitchen",
+      "name": "Кухня Зои до отъезда",
+      "source_pdf_pages": [
+        108
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L12"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Исправить хлеб и молоко на угловую полку за занавеской.",
+      "canon_and_limits": "Пятый этаж, выцветший жёлтый абажур; нет русской печи.",
+      "review_assets": [
+        "L12"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house_state_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "zoya_empty",
+      "name": "Пустая кухня Зои и уголёк",
+      "source_pdf_pages": [
+        111,
+        112
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L12"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Нужен вариант существующего интерьера после выноса вещей: старая плита и горшок с золой.",
+      "canon_and_limits": "Зоя унесла абажур; на чугунной плите горшок с живым угольком. Не сохранять полностью обжитое состояние L12.",
+      "review_assets": [
+        "L12"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house_state_v02.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "zaton_hospital",
+      "name": "Больница Затонска",
+      "source_pdf_pages": [
+        81,
+        82,
+        99,
+        106,
+        114,
+        115,
+        116,
+        169
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA01 / низ справа; палата по телефону — необязательная монтажная вставка.",
+      "canon_and_limits": "Очная сцена у стойки выписки, автомат кофе, крыльцо/камера/стоянка. Больница после ранения Артёма169 не названа: не объявлять доказанно тем же корпусом.",
+      "review_assets": [
+        "LA01"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "anton_home",
+      "name": "Подъезд дома Антона",
+      "source_pdf_pages": [
+        135
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Короткий нейтральный внешний ракурс у машины; новый интерьер не нужен.",
+      "canon_and_limits": "Артём высаживает Антона; адрес и квартира не названы.",
+      "review_assets": [],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {},
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "malinsk_city",
+      "name": "Малинск: улицы и район банка",
+      "source_pdf_pages": [
+        117,
+        118,
+        125,
+        126,
+        133,
+        134
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13",
+        "L14"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать контраст города и монтаж улиц.",
+      "canon_and_limits": "Белый выедающий цвет свет, сухой асфальт. Отдельный город, не дождливый Затонск.",
+      "review_assets": [
+        "L13",
+        "L14"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png",
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_bank",
+      "name": "Банк Малинска",
+      "source_pdf_pages": [
+        117,
+        118,
+        119,
+        120
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L13, размещение камер и семи отметок при раскадровке.",
+      "canon_and_limits": "Высокие камеры почти без слепых зон, охранник у входа, другие жертвы глубже; семь пострадавших, не произвольное число.",
+      "review_assets": [
+        "L13"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_police_entry",
+      "name": "Малинск: вход, стойка и коридор участка",
+      "source_pdf_pages": [
+        118,
+        119,
+        121,
+        124,
+        125
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA05 / верх слева.",
+      "canon_and_limits": "Для эпизода двух похожих полицейских нужны вход и коридор, не один стол допроса.",
+      "review_assets": [
+        "L13",
+        "LA05"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png",
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_video_office",
+      "name": "Малинск: тёмный кабинет просмотра",
+      "source_pdf_pages": [
+        119,
+        120,
+        122,
+        123
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13"
+      ],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA05 / верх справа.",
+      "canon_and_limits": "Тот же тёмный кабинет и ноутбук для двух записей; отдельный от комнаты допросов.",
+      "review_assets": [
+        "L13",
+        "LA05"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png",
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_interrogation",
+      "name": "Малинск: допросная",
+      "source_pdf_pages": [
+        120,
+        121,
+        123,
+        124
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L13; не считать ноутбук доказательством тождества кабинету просмотра.",
+      "canon_and_limits": "Диму и Елену приводят в комнату допросов.",
+      "review_assets": [
+        "L13"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "bath_alibi",
+      "name": "Баня/ресепшен проверки алиби Димы",
+      "source_pdf_pages": [
+        120,
+        122
+      ],
+      "source_mode": "montage",
+      "existing_assets": [],
+      "coverage": "conditional_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA05 / низ слева; монтажный интерьер, точная отделка предложена.",
+      "canon_and_limits": "Дима был в бане; расследование получает запись ресепшена. Полноценная банная сцена не обязательна.",
+      "review_assets": [
+        "LA05"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_hotel",
+      "name": "Гостиница на окраине Малинска",
+      "source_pdf_pages": [
+        122
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L13 как предложение, либо оставить ночлег переходом в сценарии.",
+      "canon_and_limits": "Недорогая гостиница; две кровати и мебель выбраны дизайнером, текст их не уточняет.",
+      "review_assets": [
+        "L13"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_shop",
+      "name": "Магазин в новом квартале",
+      "source_pdf_pages": [
+        122,
+        126
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L13"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L13; съёмка с камеры, без выдуманного отдельного посещения.",
+      "canon_and_limits": "Место второй видеозаписи, магазин открыт в новом доме.",
+      "review_assets": [
+        "L13"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "elena_home",
+      "name": "Квартира Елены, дача и место работы сына",
+      "source_pdf_pages": [
+        123,
+        124,
+        126
+      ],
+      "source_mode": "mention",
+      "existing_assets": [],
+      "coverage": "mentioned_only",
+      "approval_status": "not_author_approved",
+      "required_action": "Не проектировать без решения вводить флешбэк алиби.",
+      "canon_and_limits": "Визит соседки и видеозвонок подтверждают алиби; дача/Тюмень упомянуты.",
+      "review_assets": [],
+      "current_readiness": "mentioned_only_no_image_required_without_adaptation",
+      "current_images": {},
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "construction_site",
+      "name": "Стройка «Сосновый берег»",
+      "source_pdf_pages": [
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L14"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L14, взаимное положение второго крана/входа.",
+      "canon_and_limits": "Котлованы, сетка, плиты, вырубленный лес и снесённый частный сектор; никаких животных.",
+      "review_assets": [
+        "L14"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "construction_stump",
+      "name": "Пень уничтоженного тотема",
+      "source_pdf_pages": [
+        127,
+        128
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L14"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L14; не заменять пнём Лешего.",
+      "canon_and_limits": "Тотем распилен, знак стёрт; не новый целый идол.",
+      "review_assets": [
+        "L14"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "construction_basement",
+      "name": "Подвал недостроя за вторым краном",
+      "source_pdf_pages": [
+        129,
+        131,
+        132,
+        133
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L14"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L14 и ось боя вокруг столба/луж.",
+      "canon_and_limits": "Сырой бетон, корни под плитами, столбы, лужи; не подвал пленения L07.",
+      "review_assets": [
+        "L14"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "malinsk_hospital",
+      "name": "Больница Малинска",
+      "source_pdf_pages": [
+        133,
+        134
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA05 / низ справа.",
+      "canon_and_limits": "Коридор ожидания, Антону зашивают бок; не больница Затонска.",
+      "review_assets": [
+        "LA05"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "void_dream",
+      "name": "Сон: дом исчезает в темноте",
+      "source_pdf_pages": [
+        136,
+        137
+      ],
+      "source_mode": "dream",
+      "existing_assets": [
+        "L21"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Переход дом→пустая тьма; отдельный архитектурный лист не требуется.",
+      "canon_and_limits": "Чёрное пространство без доказанной географии, затем силуэт и пробуждение.",
+      "review_assets": [
+        "L21"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L21": "review/assets/locations/L21_past_dreams.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "lada_route",
+      "name": "Железнодорожный мост и Витебская линия",
+      "source_pdf_pages": [
+        141,
+        142,
+        143
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L02",
+        "L15"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Дорожный переход под мостом; затем существующий L15.",
+      "canon_and_limits": "Свет на мгновение гаснет под бетонным сводом. Точный мост и его адрес не названы.",
+      "review_assets": [
+        "L02",
+        "L15"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L02": "review/assets/locations/L02_zatonsk.png",
+        "L15": "review/assets/locations/L15_lada_flat.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "lada_flat",
+      "name": "Подъезд и порог квартиры Лады",
+      "source_pdf_pages": [
+        143,
+        144,
+        145,
+        146
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L15"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L15; дальние комнаты не нужны.",
+      "canon_and_limits": "Пятый этаж, коричневая железная дверь без номера, новый глазок, кружка на полке. Ритуал здесь не проводится.",
+      "review_assets": [
+        "L15"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L15": "review/assets/locations/L15_lada_flat.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "lada_ritual",
+      "name": "Дом бабки Лады и ритуальная комната",
+      "source_pdf_pages": [
+        146,
+        147,
+        148,
+        149
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L16"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L16 и точную постановку круга/стола/окна.",
+      "canon_and_limits": "Дом в низине, печь, треножник, три чёрные свечи, дым к лесу. Не позднее убежище.",
+      "review_assets": [
+        "L16"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tree_threshold",
+      "name": "Два дерева — вход в Навь",
+      "source_pdf_pages": [
+        149,
+        150,
+        153
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L16",
+        "L17"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать парные ракурсы по обе стороны границы.",
+      "canon_and_limits": "Рябь между близкими стволами; дом ниже. Не каменная арка и не огненный тоннель.",
+      "review_assets": [
+        "L16",
+        "L17"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "L17": "review/assets/locations/L17_nav.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "nav",
+      "name": "Навь: лес, склон, песок, туман",
+      "source_pdf_pages": [
+        150,
+        151,
+        152,
+        153
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L17"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L17; серебристый край тумана не превращать в молнию.",
+      "canon_and_limits": "Фиолетовый свет без солнца, лица не читаются, земля ведёт себя как песок/вода; это не пустошь сна96.",
+      "review_assets": [
+        "L17"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L17": "review/assets/locations/L17_nav.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "lada_ambush",
+      "name": "Засада у крыльца дома Лады",
+      "source_pdf_pages": [
+        153,
+        154,
+        155,
+        156
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L16"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA08 / верх слева.",
+      "canon_and_limits": "Две чёрные служебные машины, подход от деревьев к дому, дым склянки.",
+      "review_assets": [
+        "L16",
+        "P09",
+        "LA08"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "lada_window_escape",
+      "name": "Побег через два окна",
+      "source_pdf_pages": [
+        156
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L16"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA08 / верх справа; согласовать путь через дом.",
+      "canon_and_limits": "Первую раму выбивает, через другое открытое окно выходит. Дом не сгорает.",
+      "review_assets": [
+        "L16",
+        "LA08"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "forest_chase",
+      "name": "Погоня у дома Лады",
+      "source_pdf_pages": [
+        156,
+        157,
+        158,
+        159
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L16"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA08 / низ слева.",
+      "canon_and_limits": "Поваленный ствол, кусты, склон/овраг, фонари, обход кольцом; это локальный лес, не красные путы Лешего.",
+      "review_assets": [
+        "L16",
+        "LA08"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "logging_pocket",
+      "name": "Лесовозный карман с серой Шкодой",
+      "source_pdf_pages": [
+        159,
+        160
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA08 / низ справа; сценарный вопрос о доступе к ключ-карте решать отдельно.",
+      "canon_and_limits": "Километр к югу, разворот с бетонной плитой, ржавый знак, машина без номеров.",
+      "review_assets": [
+        "P09",
+        "LA08"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_vision",
+      "name": "Видение почерневшей башни и красной луны",
+      "source_pdf_pages": [
+        164,
+        165,
+        166,
+        170
+      ],
+      "source_mode": "vision",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L19 как видение; не подменять им физическую ночь штурма.",
+      "canon_and_limits": "Безоконные гладкие чёрные стены, алый верхний пояс, красная луна и меняющееся поле.",
+      "review_assets": [
+        "L19"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "fever_montage",
+      "name": "Горячечные переходы: порог, коридор, лестница Отдела",
+      "source_pdf_pages": [
+        167,
+        168
+      ],
+      "source_mode": "vision",
+      "existing_assets": [
+        "L08",
+        "L05",
+        "L01"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "Использовать знакомые среды как субъективный монтаж.",
+      "canon_and_limits": "Голос Игоря, лестница Отдела с книгами, затем бар. Не новая физическая комната с тремя книгами в Отделе.",
+      "review_assets": [
+        "L08",
+        "L05",
+        "L01"
+      ],
+      "current_readiness": "scene_sketch_not_created",
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "L05": "review/assets/locations/L05_department.png",
+        "L01": "review/assets/locations/L01_bar.png"
+      },
+      "current_note": "Отдельный сценический кадр ещё не создан; выше показаны только опорные среды. Решение о способе показа — D05/D06 и раскадровка."
+    },
+    {
+      "id": "empty_world",
+      "name": "Видение уничтожения мира",
+      "source_pdf_pages": [
+        168
+      ],
+      "source_mode": "vision",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA06 / низ справа.",
+      "canon_and_limits": "Пустые улицы, ржавые машины, мёртвая вода, города исчезают до серых полей; это видение, не утверждённое будущее.",
+      "review_assets": [
+        "LA06"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "refuge_hut",
+      "name": "Лесная изба-убежище: выздоровление",
+      "source_pdf_pages": [
+        168,
+        169,
+        170
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L18"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L18; не объявлять домом бабки Лады.",
+      "canon_and_limits": "Бревенчатый потолок, закопчённая лампа, печь, лавка, раненый герой; точный адрес неизвестен.",
+      "review_assets": [
+        "L18"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "refuge_river",
+      "name": "Река, лавка и костёр у убежища",
+      "source_pdf_pages": [
+        170,
+        171,
+        172,
+        173
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L18"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L18.",
+      "canon_and_limits": "Тихое течение, влажный холод, маленький огонь из щепы; река не затон Водяного.",
+      "review_assets": [
+        "L18"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "refuge_council",
+      "name": "Совет в избе и сени со снаряжением",
+      "source_pdf_pages": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L18"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L18; проверить вместимость сцены и позиции всех участников.",
+      "canon_and_limits": "Стол с картой трёх зон, окно, печь/труба, раненый и медсестра, ящики в сенях. Карта не точная топография.",
+      "review_assets": [
+        "L18"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "old_crossing",
+      "name": "Старая переправа на пути к убежищу",
+      "source_pdf_pages": [
+        170,
+        172
+      ],
+      "source_mode": "mention",
+      "existing_assets": [],
+      "coverage": "conditional_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA09 / низ справа как осторожное предложение; можно оставить упоминанием.",
+      "canon_and_limits": "Леший оставил путь от переправы, пятеро дошли до неё; вид сооружения не описан.",
+      "review_assets": [
+        "LA09"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA09": "review/assets/locations_additional/LA09.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "convoy",
+      "name": "Пикап, фургон и шестичасовой путь",
+      "source_pdf_pages": [
+        178,
+        179
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "P06",
+        "P09",
+        "L18"
+      ],
+      "coverage": "transport_package",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать новые пикап, фургон и салон на P09; старый P06 их не содержит.",
+      "canon_and_limits": "Изба→лесная колея→асфальт→трасса→грунтовка. Вячеслав идёт отдельно.",
+      "review_assets": [
+        "P09",
+        "L18"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png",
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_field",
+      "name": "Поле перед башней",
+      "source_pdf_pages": [
+        175,
+        177,
+        179,
+        180,
+        181
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA10 / верх слева.",
+      "canon_and_limits": "Башня в четверти километра, бетонные блоки, старые траншеи, левая группа и центральная группа; без красной луны.",
+      "review_assets": [
+        "L19",
+        "LA10"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png",
+        "LA10": "review/assets/locations_additional/LA10_physics_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_left_flank",
+      "name": "Левый фланг, траншея и проход Семёна",
+      "source_pdf_pages": [
+        180,
+        181,
+        182
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA10 / верх справа.",
+      "canon_and_limits": "Вода в траншее, бетонная кромка, сдвоенный взрыв и просевший участок; не взрыв всей башни.",
+      "review_assets": [
+        "L19",
+        "LA10"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png",
+        "LA10": "review/assets/locations_additional/LA10_physics_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_door",
+      "name": "Ступени и железная дверь башни",
+      "source_pdf_pages": [
+        182,
+        183
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA10 / нижняя пара; материал исправить на железо.",
+      "canon_and_limits": "Зелёные знаки печати, дверь открывается внутрь. В существующей L19 выглядит деревянной.",
+      "review_assets": [
+        "L19",
+        "LA10"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png",
+        "LA10": "review/assets/locations_additional/LA10_physics_v02.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_spiral",
+      "name": "Винтовая лестница",
+      "source_pdf_pages": [
+        183,
+        184
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA11 / верх слева.",
+      "canon_and_limits": "Из лестницы сразу верхний зал без второй двери и порога.",
+      "review_assets": [
+        "L19",
+        "LA11"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png",
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_gallery",
+      "name": "Внешний люк и вентиляционная галерея",
+      "source_pdf_pages": [
+        178,
+        185
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [],
+      "coverage": "needs_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "LA11 / верх справа.",
+      "canon_and_limits": "Выше ритуального зала, внешний технический люк, тёмный карниз для входа Вячеслава.",
+      "review_assets": [
+        "LA11"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_hall",
+      "name": "Верхний ритуальный зал",
+      "source_pdf_pages": [
+        184,
+        185,
+        186,
+        187
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA11 / низ слева; каменный потолок, единый круг/перила/стены.",
+      "canon_and_limits": "Три книги в треугольнике, место для Виталия и боя.187 явно каменный потолок; деревянные балки в L19 не финальный мастер.",
+      "review_assets": [
+        "L19",
+        "LA11"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png",
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "tower_aftermath",
+      "name": "Зал после разрыва круга",
+      "source_pdf_pages": [
+        187,
+        188
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L19"
+      ],
+      "coverage": "needs_scene_sketch",
+      "approval_status": "not_author_approved",
+      "required_action": "LA11 / низ справа; сохранить геометрию.",
+      "canon_and_limits": "Круг треснул в трёх местах, чёрная книга у стены, белая горит, третья расколота; башня не рушится.",
+      "review_assets": [
+        "L19",
+        "LA11"
+      ],
+      "current_readiness": "new_environment_candidate_exists",
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v03.png",
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "epilogue_path",
+      "name": "Пыльная дорога эпилога",
+      "source_pdf_pages": [
+        190,
+        191
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L20"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L20.",
+      "canon_and_limits": "Тёплая высокая трава, хлебный дым, движение к дому. Не объявлять буквальным физическим воскресением.",
+      "review_assets": [
+        "L20"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L20": "review/assets/locations/L20_epilogue_home.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    },
+    {
+      "id": "epilogue_house",
+      "name": "Дом и неразличимые силуэты",
+      "source_pdf_pages": [
+        190,
+        191
+      ],
+      "source_mode": "on_page",
+      "existing_assets": [
+        "L20"
+      ],
+      "coverage": "grouped_sheet",
+      "approval_status": "not_author_approved",
+      "required_action": "Согласовать L20; лица остаются в свете.",
+      "canon_and_limits": "Открытая дверь, медовый свет, женщина и ребёнок; имен и подтверждённой биографии нет.",
+      "review_assets": [
+        "L20"
+      ],
+      "current_readiness": "base_or_grouped_candidate_exists",
+      "current_images": {
+        "L20": "review/assets/locations/L20_epilogue_home.png"
+      },
+      "current_note": "Лист-основа или групповой кандидат существует; отдельная постановка каждого состояния не подразумевается."
+    }
+  ],
+  "count": 126,
+  "counting_note": "Это места, зоны, пути, воспоминания и состояния, не число отдельных зданий.",
+  "remaining_scene_sketches": [
+    {
+      "id": "bar_fever",
+      "name": "Бар в горячечном видении",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Сценическое состояние: факелы гаснут; использовать тот же принятый зал."
+    },
+    {
+      "id": "alexey_ward_first",
+      "name": "Двор Алексея: первая защитная ночь",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Отдельный вариант до появления круга Артёма: соль и мешочки по периметру."
+    },
+    {
+      "id": "department_onboarding",
+      "name": "Оформление, фото, отпечатки, медосмотр",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Монтаж обычных служебных кабинетов без отдельного полного паспорта."
+    },
+    {
+      "id": "victim_landing",
+      "name": "Подъезд и третий этаж первого потерпевшего",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Обычный короткий входной ракурс перед квартирой L07."
+    },
+    {
+      "id": "bitten_doorways",
+      "name": "Двери четырёх живых покусанных клиентов",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Монтаж нескольких бытовых порогов, без четырёх отдельных архитектурных паспортов."
+    },
+    {
+      "id": "anton_rusalka_memory",
+      "name": "Старое дело Антона: лесной омут и дерево",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Если рассказ показывать: отдельный ночной омут, низкий туман, коряга и дерево; без мельницы."
+    },
+    {
+      "id": "road_gas_station",
+      "name": "Заправка перед городком Игоря",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Нейтральный короткий дорожный кадр; отдельный паспорт не нужен."
+    },
+    {
+      "id": "leshy_ravine",
+      "name": "Старый овраг, поляна вещей и спасённых",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Не новый лес; 2–3 монтажных ракурса в существующей среде L10."
+    },
+    {
+      "id": "zaton_inquiries",
+      "name": "Дворы, чужие кухни и кладбище Затона",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Монтаж: одна типовая кухня, двор и ряд надгробий без текста; не отдельные паспорта каждого адреса."
+    },
+    {
+      "id": "zaton_old_deaths",
+      "name": "Места прежних утоплений из рассказов",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Решить: только диалоги или короткие отдельные вспышки канала/пляжа/реки/моста."
+    },
+    {
+      "id": "zaton_officer_desk",
+      "name": "Стол спящего участкового Затона",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Если нужен кадр: нейтральный рабочий стол, без придуманного отдельного фасада участка."
+    },
+    {
+      "id": "zoya_empty",
+      "name": "Пустая кухня Зои и уголёк",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Нужен вариант существующего интерьера после выноса вещей: старая плита и горшок с золой."
+    },
+    {
+      "id": "anton_home",
+      "name": "Подъезд дома Антона",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Короткий нейтральный внешний ракурс у машины; новый интерьер не нужен."
+    },
+    {
+      "id": "void_dream",
+      "name": "Сон: дом исчезает в темноте",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Переход дом→пустая тьма; отдельный архитектурный лист не требуется."
+    },
+    {
+      "id": "lada_route",
+      "name": "Железнодорожный мост и Витебская линия",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Дорожный переход под мостом; затем существующий L15."
+    },
+    {
+      "id": "fever_montage",
+      "name": "Горячечные переходы: порог, коридор, лестница Отдела",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Использовать знакомые среды как субъективный монтаж."
+    }
+  ],
+  "all_scene_states_rendered": false
+}

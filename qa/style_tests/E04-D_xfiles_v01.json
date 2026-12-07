@@ -1,0 +1,164 @@
+{
+  "id": "E04-D_XFILES_V01",
+  "review_id": "E04-D",
+  "registry_id": "char_marina",
+  "name": "Марина",
+  "batch_id": "INK-B05",
+  "status": "author_approved",
+  "author_approved": true,
+  "original_identity_approved": false,
+  "source_identity_status": "existing_design_candidate_not_approved",
+  "mode": "built_in_image_gen",
+  "api_used": false,
+  "cli_used": false,
+  "code_art_retouch_used": false,
+  "output_path": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+  "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-6c8be54f-0b42-4ca9-9b8b-ac5135b1d84f.png",
+  "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b",
+  "size_pixels": [
+    1536,
+    1024
+  ],
+  "pixels": [
+    1536,
+    1024
+  ],
+  "image_mode": "RGB",
+  "opaque_background": true,
+  "aspect_ratio": "3:2",
+  "prompt_file": "prompts/style_tests/E04-D_xfiles_ink_v01.txt",
+  "prompt_sha256": "a05a7fdb46e8aba25d05056a2cce4cc3b97d5b38ec629b5c04871810c52faec3",
+  "prompt": "Use case: reference-based character extraction, expansion into a model sheet, and ink style transfer. Asset E04-D: MARINA, an original adult woman from the Russian supernatural detective comic «Незакрытый счёт». Create ONE standalone character design candidate. Output one complete opaque landscape 1536 by 1024 image, aspect ratio 3:2.\n\nREFERENCE ROLES — ESSENTIAL:\nImage 1 is the existing E04 four-person design-candidate board. Use ONLY THE BOTTOM-RIGHT QUADRANT, x=768–1536, y=512–1024 of the 1536×1024 board: the adult woman with shoulder-length softly wavy brown/dark-blond hair, gentle facial features, a natural small smile, a burgundy knit top, a light beige cardigan and small plain hoop earrings. That woman is Marina. Preserve her particular face, apparent adult age, hairstyle, visible clothing, earrings and calm human warmth. This previous design is a candidate, NOT an author-approved identity and NOT a detailed portrait specified in the novel. Do NOT include or borrow features from the young man with a tablet in the top-left cell, the elderly grey-haired woman in the top-right cell, or the bald heavy man in the bottom-left cell. The new sheet contains five views of MARINA ALONE; it must not reproduce the four-person source board.\n\nImage 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Copy its confident hand-drawn line, coherent black shadows, restrained flat colors and clean neutral background. Do NOT copy that man's face, hairstyle, adult male jaw, muscular body, black leather biker jacket, costume, wrist-star tattoos, hand inset, or sheet layout. Marina must remain the distinct woman from the bottom-right of Image 1 in every view.\n\nIDENTITY AND NARRATIVE BOUNDARY:\nMarina is Dima's wife and Anton's former love. This is a neutral reference of her LIVING HUMAN APPEARANCE, suitable for recognition and recollection. It does not invent a scene of resurrection, a meeting, a flashback event or a different fate. Do not depict the bank incident, any attack, corpse, injuries, blood, child, weapon, supernatural double or masquerading creature. Do not include another person in any form. Her detailed physical portrait is not specified in the novel: retain the existing candidate's apparent adult maturity, face, brown eyes, softly shaped nose, lips, cheekbones and understated smile as a design proposal. Keep ordinary natural adult facial lines. Do not age her into the elderly woman elsewhere on the board, and do not turn her into a girl or a glamorous fashion model. No exact numerical age label or invented biographical feature.\n\nCOSTUME AND BODY:\nPreserve the visible candidate's burgundy modest round-neck knit top and open soft light-beige cardigan, with the same neckline coverage, knit edges, shoulder line and sleeve character. Keep the existing small simple hoop earrings; add no other jewelry, wedding-ring claim, necklace, tattoo, symbol, badge or handheld object. Hair remains shoulder length, softly wavy and loose, with the same parting and chestnut/dark-blond tones as the source, not a new blonde hairstyle. Natural average adult female proportions and a relaxed everyday stance; do not exaggerate thinness, curves or musculature. For the unshown lower body, propose a straightforward extension: cardigan ending around the hips, plain charcoal-grey straight trousers and simple dark flat everyday shoes. These trousers, hems and shoes are proposed practical design details, not novel facts or previously approved clothing. Both empty hands should hang naturally and remain visible, with ordinary connected fingers and wrists.\n\nNEW SHEET COMPOSITION:\nExactly one person in five separate views, with clear breathing room and no overlap. A large three-quarter head-and-upper-chest portrait at upper left, faithfully matching her source identity and gentle smile. A smaller clear side profile toward the upper middle. Two smaller head expression studies below these portraits: one calm and attentive with a slight natural smile, one quietly concerned but composed; no grief tableau or theatrical grimace. A complete standing three-quarter figure on the right, head to both shoes fully visible, shoulders relaxed, both arms and empty hands naturally attached, weight plausibly supported by two feet on a small neutral ground shadow. Keep the SAME face, hairstyle, earrings, apparent adult maturity and outfit across all five views. No second full-body figure, no disembodied hand inset, no other person. Do not copy the arrangement of the four-cell board. Leave a small safe margin around the entire sheet, particularly the standing figure's hair, hands and shoes.\n\nAPPROVED GRAPHIC MEDIUM:\nRe-illustrate decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL CONTEMPORARY RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural human anatomy and restrained facial acting. Materials are drawn through construction, folds, seams and silhouette, not photographic microtexture. Keep Marina's local costume colors and a plain light desaturated neutral-grey background; restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue. The result must look fully hand-drawn in ink, not a painterly portrait with a contour filter.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. No anime, caricature, superhero anatomy or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files. No invented narrative scene, bank, memorial photograph, portrait frame, candles, halo, supernatural effects or background setting. Hands have natural connected anatomy; no extra or fused fingers. The full figure is uncut and its two complete shoes have plausible ground contact.\n\nNO TEXT: no captions, labels, titles, letters, ID codes, age numbers, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire standalone Marina sheet on an opaque grey background, never a crop of the reference board.",
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "path": "review/assets/extra_characters/E04.png",
+      "sha256": "5a68f0b1bd2ac6a8df1e2d0faa4326f37efd311390eebd8fb44ea345a1f3631c",
+      "source_pixels": [
+        1536,
+        1024
+      ],
+      "role": "Existing unapproved Marina design, bottom-right woman only",
+      "region": "bottom_right",
+      "region_pixels_xyxy": [
+        768,
+        512,
+        1536,
+        1024
+      ],
+      "region_normalized_xyxy": [
+        0.5,
+        0.5,
+        1,
+        1
+      ],
+      "visual_evidence": "В нижней правой ячейке — взрослая женщина с мягкими чертами, волнистыми каштаново-тёмно-русыми волосами до плеч, спокойной улыбкой, бордовым верхом, светлым кардиганом и маленькими серьгами-кольцами.",
+      "excluded_regions": [
+        "top_left: Костя",
+        "top_right: Баба Зоя",
+        "bottom_left: Дима"
+      ]
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "Inking, restrained flat colors and neutral background only; not male identity, anatomy, hair, clothes, tattoos or layout"
+    }
+  ],
+  "canon_validation": {
+    "primary_source": "source/book.pdf",
+    "primary_pdf_pages_read": [
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "requested_range_checked": [
+      116,
+      119
+    ],
+    "additional_page_reason": "PDF 120 напрямую называет Диму и связывает его с Мариной и историей выпускного.",
+    "registry": "bible/asset_registry.json#char_marina",
+    "cast_audit": "review/CAST_COVERAGE_AUDIT.json#char_marina",
+    "cast_audit_source_pages": [
+      116,
+      117,
+      119,
+      120
+    ],
+    "old_candidate_prompt": "prompts/assets/extra_characters/char_marina.md",
+    "facts": [
+      "Марина — жена Димы и прежняя любовь Антона; связь установлена в разговоре о выпускном и встрече с Димой.",
+      "Марина и ребёнок погибают в банковском эпизоде; эта карточка событие не изображает.",
+      "Подробного самостоятельного портрета Марины в проверенном тексте нет."
+    ],
+    "exact_age_in_book": null,
+    "presentation_scope": "Живой эталон внешности для узнаваемости; не новая сцена встречи, воскрешения или изменение судьбы персонажа."
+  },
+  "design_proposals": [
+    "Весь конкретный внешний облик: лицо, волосы, телосложение и одежда — существующий кандидат E04, ранее не утверждённый автором.",
+    "Сохранены волосы до плеч, мягкие взрослые черты, спокойная улыбка, бордовый трикотажный верх, светлый кардиган и уже видимые маленькие серьги-кольца.",
+    "Новые профиль и два сдержанных выражения уточняют единственный исходный ракурс и требуют согласования.",
+    "Нижняя часть кардигана, тёмно-серые прямые брюки и простые тёмные туфли без высокого каблука — предложение, поскольку исходник показывает только верх фигуры.",
+    "Точный возраст, новый семейный реквизит, ребёнок, оружие, повреждения и сверхъестественное состояние не придумывались."
+  ],
+  "qa": {
+    "visual_review_completed": true,
+    "viewed_generated_result": true,
+    "saved_file_opened_with_view_image": true,
+    "result": "pass_for_author_review",
+    "views": [
+      "large three-quarter portrait upper left",
+      "profile upper middle",
+      "calm slight smile lower left",
+      "quietly concerned expression lower middle",
+      "complete standing figure right"
+    ],
+    "checks": {
+      "single_correct_bottom_right_character_only": true,
+      "other_three_board_characters_absent": true,
+      "face_hair_earrings_consistent_across_five_views": true,
+      "alive_human_identity_without_narrative_scene": true,
+      "ink_contours_spot_blacks_flat_muted_colors": true,
+      "burgundy_top_beige_cardigan_neckline_preserved": true,
+      "existing_small_hoop_earrings_preserved": true,
+      "natural_adult_proportions": true,
+      "empty_connected_hands_no_obvious_extra_fingers": true,
+      "complete_two_shoes_and_supported_feet": true,
+      "no_child_death_scene_injury_weapon_tattoo_or_creature": true,
+      "no_text_borders_or_extra_people": true,
+      "full_figure_uncropped": true
+    },
+    "critical_issues": [],
+    "notes": [
+      "Пять видов согласованы по лицу, волосам, серьгам и одежде; полный рост помещён справа.",
+      "Сохранена мягкая обычная улыбка исходного кандидата; второй небольшой портрет выражает сдержанную обеспокоенность.",
+      "Руки соединены правдоподобно, обе туфли и опора видны.",
+      "Лист проверен как предложение дизайна, не как иллюстрация нового события романа."
+    ]
+  },
+  "scope_limitations": [
+    "Ни прежняя ячейка E04-D, ни новая тушевая карточка ещё не утверждены автором.",
+    "Точная внешность, одежда и новые ракурсы не объявляются буквальными фактами романа.",
+    "Исходный E04, общие JSON/MD и реестры не изменялись."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдальше",
+    "author_message_id": null,
+    "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+    "review_id": "E04-D",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E04-D ink_v01: внешность, одежда, показанные ракурсы и видимые детали."
+    ],
+    "limitations": [
+      "Решение относится только к пяти точным карточкам INK-B05, не к другим персонажам, состояниям, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_05.pdf",
+    "review_document_sha256": "98163d4958c84c6f70238dcb409bdfc3827e89c115efc8edc4f150c46adb5fb6",
+    "attached_library_file_id": "libfile_fde3_f-537ac7b85eec8191b387d477590d0ca1_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется."
+}

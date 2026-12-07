@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "batch_id": "INK-B03",
+  "status": "ready_for_author_review",
+  "author_approved": false,
+  "review_ids": [
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B"
+  ],
+  "new_render_approved_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "core_cast_approved": 12,
+  "bartender_master": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+  "visual_review": "All five final new images inspected by their maker and root. Specific source identities retained; obvious blocking hand/object-support defects not observed.",
+  "scope_notes": [
+    "Each new ID maps to one stable registry record and an exact region of the old E01/E02 group board.",
+    "New profile views, expressions and previously unseen lower clothing are design proposals, not additional source-book facts.",
+    "Sergey’s unapproved amulet is excluded.",
+    "Olga’s already established hag appearance is shown only inside the mirror; a single targeted edit made that fragment match the ink medium.",
+    "Alyona’s mug is physically supported by both hands; skirt/trouser/apron/slipper continuation is explicitly a design proposal."
+  ],
+  "source_edits": "No changes to novel, cover or old approved group-board source images.",
+  "final_codex_package_ready": false,
+  "pdf_pages": 5,
+  "pdf_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384",
+  "pdf_receipt": "exports/batches/INK_B03/build_receipt.json",
+  "existing_approved_master_hashes_verified": 21,
+  "visual_preview_review": "All five PDF previews inspected by the assembler; root also inspected E01-B preview. IDs/names/images match; no clipping or overlap. Embedded RGB pixels match source artwork."
+}

@@ -1,0 +1,87 @@
+{
+  "file": "review/catalogue/Artem_Before_After_XFiles.pdf",
+  "preview": "review/catalogue/Artem_Before_After_XFiles.png",
+  "page_count": 1,
+  "page_size_mm": [
+    420,
+    180
+  ],
+  "source_sha256": {
+    "review/assets/characters/C01_artem.png": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2",
+    "review/assets/style_tests/C01_xfiles_ink_v01.png": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+  },
+  "sources_unchanged": {
+    "review/assets/characters/C01_artem.png": true,
+    "review/assets/style_tests/C01_xfiles_ink_v01.png": true
+  },
+  "placements": [
+    {
+      "label": "Было",
+      "source": "review/assets/characters/C01_artem.png",
+      "source_pixels": [
+        1536,
+        1024
+      ],
+      "pdf_rect_points": [
+        34.01574803149607,
+        34.01574803149607,
+        583.9370078740158,
+        400.62992125984255
+      ],
+      "fit": "entire_image_preserve_aspect_ratio"
+    },
+    {
+      "label": "Новая рисовка",
+      "source": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "source_pixels": [
+        1536,
+        1024
+      ],
+      "pdf_rect_points": [
+        606.6141732283464,
+        34.01574803149607,
+        1156.535433070866,
+        400.62992125984255
+      ],
+      "fit": "entire_image_preserve_aspect_ratio"
+    }
+  ],
+  "original_rasters_embedded_without_pixel_editing": true,
+  "source_files_modified": false,
+  "shared_registry_modified": false,
+  "character_or_location_approvals_added": 0,
+  "visual_format_status": "author_approved",
+  "new_character_card_status": "pending_separate_author_approval",
+  "pdf_images": 2,
+  "text_image_collisions": [],
+  "text_out_of_page": [],
+  "preview_rendered_by": "Poppler pdftoppm150dpi",
+  "visual_review": {
+    "inspected": true,
+    "result": "pass",
+    "notes": [
+      "Новая статусная подпись прочитана в PNG-превью; она целиком помещается в нижнем поле.",
+      "Вся композиция и рисунки вне области подписи попиксельно совпадают с предыдущим рендером.",
+      "Визуальный формат согласован; новая карточка Артёма ожидает отдельного утверждения."
+    ]
+  },
+  "pdf_sha256": "c813390400d4cc08b998f68a975c490eea92628b523f0bbef02dc110d400decd",
+  "preview_sha256": "b0fd522187778a64a78c642ba9d1a619ac37eec592e535286c43da67729b9052",
+  "preview_pixels": [
+    2481,
+    1063
+  ],
+  "preview_difference_bbox_pixels": [
+    810,
+    1017,
+    1670,
+    1038
+  ],
+  "embedded_pixels_match_source_RGB": {
+    "review/assets/characters/C01_artem.png": true,
+    "review/assets/style_tests/C01_xfiles_ink_v01.png": true
+  },
+  "change_scope": "Only footer status and corresponding PDF/QA metadata; unchanged page composition and embedded original images.",
+  "status_caption": "Визуальный формат согласован. Карточка Артёма — на отдельном утверждении.",
+  "visual_format_approval_evidence": "супер согласован формат"
+}

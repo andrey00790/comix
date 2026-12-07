@@ -1,0 +1,58 @@
+[
+  {
+    "id": "LA04",
+    "source": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA04_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA04_style_locked.txt",
+    "target": "review/assets/style_tests/LA04_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA05",
+    "source": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA05_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA05_style_locked.txt",
+    "target": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA06",
+    "source": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA06_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA06_style_locked.txt",
+    "target": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA07",
+    "source": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA07_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA07_style_locked.txt",
+    "target": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA08",
+    "source": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA08_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA08_style_locked.txt",
+    "target": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA09",
+    "source": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA09_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA09_style_locked.txt",
+    "target": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA10",
+    "source": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/LA10_xfiles_v01.json",
+    "prompt": "prompts/revision_b10/LA10_style_locked.txt",
+    "target": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png"
+  },
+  {
+    "id": "LA11",
+    "source": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+    "source_qa": "qa/style_tests/LA11_revision_2026_12_07.json",
+    "prompt": "prompts/revision_b10/LA11_style_locked.txt",
+    "target": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png"
+  }
+]

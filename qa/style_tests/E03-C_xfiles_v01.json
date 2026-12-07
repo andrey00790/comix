@@ -1,0 +1,93 @@
+{
+  "review_id": "E03-C",
+  "registry_id": "char_district_officer",
+  "character": "Участковый Затона",
+  "version": "xfiles_ink_v01",
+  "image": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+  "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b052001e-89e1-49e1-8348-a985a7f2f884.png",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompts/style_tests/E03-C_xfiles_ink_v01.txt",
+  "prompt_sha256": "b3743a40db10b30db44448544fca68edf7aa24740c9c199dc555982e3e281356",
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E03.png",
+      "sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "role": "unapproved_candidate_identity_and_costume_bottom_right_only"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink_comic_medium_only"
+    }
+  ],
+  "author_approved": true,
+  "original_identity_approved": false,
+  "status": "author_approved",
+  "source_pdf_pages_checked": [
+    99,
+    101,
+    103,
+    105
+  ],
+  "source_canon": [
+    "PDF99: давний знакомый Антона, участковый в Затоне; просит помочь расследовать смерти у старой мельницы.",
+    "PDF101: немолодой, помятый, с лицом человека, который давно не спит.",
+    "PDF103: Водяной рассказывает о не спасённой в молодости сестре; это реплика существа, не повод добавлять сцену/портрет сестры.",
+    "PDF105: после развязки спит, уронив голову на стол."
+  ],
+  "prior_candidate_details_retained": [
+    "Усталое широкое лицо, короткие седеющие волосы, мешки под глазами из нижней правой ячейки E03.",
+    "Потёртая тёмно-синяя служебная куртка с нейтральными плечевыми клапанами, серая рубашка, закрытая тёмная папка."
+  ],
+  "new_design_proposals": [
+    "Точные лицо, возраст на вид около60, костюм и папка являются предложением дизайна; книга не задаёт точный возраст, имя или ранг.",
+    "Профиль, две мимики и полный рост; простые тёмные брюки и чёрная обувь развивают обрезанную исходную ячейку."
+  ],
+  "shown_views": [
+    "large_three_quarter_portrait",
+    "side_profile",
+    "two_restrained_expressions",
+    "full_height_figure"
+  ],
+  "visual_checks": [
+    "Все пять видов одного обычного пожилого человека; лица других персонажей E03 не скопированы.",
+    "Сохранены седина, измождённый взгляд и мягкая усталая осанка; героической военной переработки нет.",
+    "Папка поддерживается рукой/предплечьем и прижата к корпусу; пальцы не проходят сквозь предмет.",
+    "Свободная кисть связна, одежда висит от плеч/пояса, обе ступни имеют опору; фигура полностью в кадре.",
+    "Плечевые клапаны нейтральны, читаемых званий/наград/эмблем и оружия нет.",
+    "Выразительный контур, крупные чёрные тени, плоские приглушённые оттенки и серый фон соответствуют принятой рисовке."
+  ],
+  "limitations": [
+    "Принят точный лист INK-B05; другие изображения и будущие сцены не утверждаются автоматически."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдальше",
+    "author_message_id": null,
+    "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+    "review_id": "E03-C",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E03-C ink_v01: внешность, одежда, показанные ракурсы и видимые детали."
+    ],
+    "limitations": [
+      "Решение относится только к пяти точным карточкам INK-B05, не к другим персонажам, состояниям, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_05.pdf",
+    "review_document_sha256": "98163d4958c84c6f70238dcb409bdfc3827e89c115efc8edc4f150c46adb5fb6",
+    "attached_library_file_id": "libfile_fde3_f-537ac7b85eec8191b387d477590d0ca1_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется.",
+  "limitations_at_generation": [
+    "Исходная групповая ячейка и новый отдельный лист ещё не утверждены автором.",
+    "Имя, точный возраст и служебное звание не выдуманы как факты романа."
+  ]
+}

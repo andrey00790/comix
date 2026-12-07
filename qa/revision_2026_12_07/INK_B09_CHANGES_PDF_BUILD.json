@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-07",
+  "batch_id": "INK-B09",
+  "mode": "changes_only",
+  "pdf": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+  "pdf_sha256": "fb2778d647dbc90100b878208d581ed30acdb80339e11553b1dc147df7945373",
+  "bytes": 4146497,
+  "pages": 12,
+  "visual_sheets": 10,
+  "current_approved_in_pdf": 0,
+  "current_revisions_pending_in_pdf": 10,
+  "layout": [
+    {
+      "review_id": "E07-B",
+      "page": 3,
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "E08",
+      "page": 4,
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "C01",
+      "page": 5,
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "C11",
+      "page": 6,
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "G04",
+      "page": 7,
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P02",
+      "page": 8,
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "image_rect_bottom_pt": [
+        142.1476377952756,
+        54.0,
+        557.5944881889765,
+        446.07559055118116
+      ],
+      "source_size": [
+        1800,
+        1440
+      ],
+      "vector_pdf": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.pdf",
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L19",
+      "page": 9,
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA11",
+      "page": 10,
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P09",
+      "page": 11,
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "image_rect_bottom_pt": [
+        117.95372215287111,
+        126.0,
+        352.0925556942578,
+        385.27559055118115
+      ],
+      "source_size": [
+        1199,
+        1312
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "B01-D",
+      "page": 12,
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    }
+  ],
+  "toc": [
+    [
+      1,
+      "Незакрытый счёт",
+      1
+    ],
+    [
+      1,
+      "Изменённые листы и проверка качества",
+      2
+    ],
+    [
+      1,
+      "E07-B · Женщина и ребёнок в эпилоге",
+      3
+    ],
+    [
+      1,
+      "E08 · Трое бандитов застройщика",
+      4
+    ],
+    [
+      1,
+      "C01 · Артём",
+      5
+    ],
+    [
+      1,
+      "C11 · Официантка бара",
+      6
+    ],
+    [
+      1,
+      "G04 · Бар, кафе Отдела, сельская и городская массовка",
+      7
+    ],
+    [
+      1,
+      "P02 · Метки и ритуальные знаки",
+      8
+    ],
+    [
+      1,
+      "L19 · Водонапорная башня: ориентир, видение и штурм",
+      9
+    ],
+    [
+      1,
+      "LA11 · Башня: лестница, галерея, зал и прерванный ритуал",
+      10
+    ],
+    [
+      1,
+      "P09 · Поздний транспорт и повторяющиеся салоны",
+      11
+    ],
+    [
+      1,
+      "B01-D · Навьи: прозрачные фигуры без лиц",
+      12
+    ]
+  ],
+  "internal_links": 20,
+  "image_checks": [
+    {
+      "id": "E07-B",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "E08",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "C01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "C11",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "G04",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P02",
+      "vector_pdf_placed": true
+    },
+    {
+      "id": "L19",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA11",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P09",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B01-D",
+      "original_dimensions_preserved": true
+    }
+  ],
+  "compression": "JPEG quality90; no raster resampling; text, vectors, bookmarks and links retained",
+  "compression_text_toc_links_geometry_unchanged": true,
+  "all_pages_rendered": true,
+  "preview_directory": "exports/batches/INK_B09_CHANGES",
+  "visual_layout_review": "passed",
+  "author_approvals_changed": false,
+  "visual_layout_qa": "qa/revision_2026_12_07/INK_REVISED_PDFS_VISUAL_QA.json",
+  "pre_save_build": {
+    "sha256": "e30f6a422724ac844c33d313fa61c4c0a8f1ce920a82a2eb33ea138fcb5f652a",
+    "bytes": 4121512
+  },
+  "delivery_equivalence_qa": "qa/revision_2026_12_07/PDF_SAVE_MISMATCH.json"
+}

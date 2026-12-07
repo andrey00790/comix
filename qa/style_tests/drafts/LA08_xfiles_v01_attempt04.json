@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA08",
+  "id": "LA08",
+  "source_board_id": "LA08",
+  "registry_id": "LA08",
+  "name": "У дома Лады: засада, побег и лесовозный карман",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+  "sha256": "0889aca49cb688c8d150e70abe3f8c3809d889c3161ca705b025cadc4e8ea173",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 4,
+  "successful_generations": 4,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2f96cc7d-1d2c-466a-a9d9-3591418fb7e7.png",
+  "prompt_file": "prompts/style_tests/LA08_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA08_xfiles_ink_v01.txt",
+    "prompts/style_tests/LA08_xfiles_ink_v01_correction_01.txt",
+    "prompts/style_tests/LA08_xfiles_ink_v01_correction_02.txt",
+    "prompts/style_tests/LA08_xfiles_ink_v01_correction_03.txt"
+  ],
+  "prompt_sha256": "c8f5faa32dc55a559bb6fb9711424f0cf0e1e5ad20aabbbca1da77edb1525988",
+  "prompt_hashes": {
+    "prompts/style_tests/LA08_xfiles_ink_v01.txt": "c8f5faa32dc55a559bb6fb9711424f0cf0e1e5ad20aabbbca1da77edb1525988",
+    "prompts/style_tests/LA08_xfiles_ink_v01_correction_01.txt": "8b5bb35b5e8f947ce5765258985d67a9cf2bb9ff4d1a4119230adc14777f3e67",
+    "prompts/style_tests/LA08_xfiles_ink_v01_correction_02.txt": "5eb60c4f536e6ce4205e5c628be32b48595032f33d214190b33e9cf555d0659a",
+    "prompts/style_tests/LA08_xfiles_ink_v01_correction_03.txt": "98a6c27f3b373762b1e2e4406c2c5b035bc252cde0a37253b79c4a130f0e8e3d"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA08.png",
+  "source_region": "whole board",
+  "source_board_sha256": "1f113be575212bb822914c264aa9db60274301a417b560690032a7c6a9c277b7",
+  "source_prompt_file": "prompts/assets/physics/LA08_physics_v02.txt",
+  "source_prompt_sha256": "714f1a157268e0d552055d7746bee15e8ff631c47eb76ce0196c6f3bc74f07cc",
+  "legacy_prompt_locator": "prompts/assets/physics/LA08_physics_v02.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA08.png",
+      "sha256": "1f113be575212bb822914c264aa9db60274301a417b560690032a7c6a9c277b7",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    },
+    {
+      "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt01.png",
+      "sha256": "aa0c021e5dd94847cd85fc522b1451a2178012927f75ababf121e002df1ab49a",
+      "role": "initial ink candidate, input to body-type correction",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt02.png",
+      "sha256": "054c92ccf5d2b9252d44cd097be3993763f8e29008c08afc585380c4359d975e",
+      "role": "partial body correction, far-car edit input and later three-candle reference",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt03.png",
+      "sha256": "07be77bd480044d47231505267aaed9297b230202c709b221f5b43ecaa4509d4",
+      "role": "correct vehicle bodies but missing third candle, input to candle restoration",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+      "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+      "role": "chosen unified car body designs: two black sedans and gray hatchback",
+      "author_approved": false
+    }
+  ],
+  "source_pdf_pages": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ],
+  "source_pdf_pages_read": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 153,154,155,156:  — У ритуального дома Лады стоят две чёрные служебные машины без номеров, дверцы распахнуты; дым склянки Лады серо-белый.",
+    "PDF 156:  — Артём выбивает старую оконную раму, пересекает дом и выходит через другое открытое окно в мокрую траву.",
+    "PDF 156,157,158,159:  — Погоня проходит по мокрому ночному лесу с корнями, ветвями, кустарником, склоном, упавшим стволом и лучами фонарей.",
+    "PDF 159,160:  — К югу находится старый лесовозный карман с бетонной плитой и ржавым знаком; там оставлена грязная серая Шкода без номеров. Доступ к ключ-карте за закрытой дверью не прояснён."
+  ],
+  "design_proposals": [
+    "Точная взаимная геометрия дома, машин и двух деревьев предложена для постановки.",
+    "Положение двух окон в одной комнате — визуальная версия маршрута; книга устанавливает вход через выбитую раму и выход через другое окно.",
+    "Модельный год автомобиля не установлен. Салон и спорный доступ к ключ-карте намеренно не показаны.",
+    "Дым не превращается в пожар; дом не уничтожается.",
+    "Единый выбор адаптации по P09: две чёрные служебные машины имеют кузов седан, серая Шкода — пятидверный хэтчбек. Книга типы кузова и модельные годы не задаёт."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Верх слева: дом Лады, две чёрные служебные машины-седана с открытыми дверями, серо-белый дым.",
+    "Верх справа: комната, выбитое ближнее и отдельное открытое дальнее окно, печь и круг с тремя свечами.",
+    "Низ слева: влажный лесной маршрут со стволом, корнями и дальними лучами.",
+    "Низ справа: серый закрытый хэтчбек Шкода у бетонной плиты и ржавого безымянного знака."
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Ровно две служебные машины; колёса на грунте, открытые двери не сливаются с кузовами.",
+      "Входное разбитое окно имеет подоконник, стекло лежит на полу; другое окно дальше открыто и имеет стену под подоконником.",
+      "Путь через комнату свободен от стола; три свечи стоят в круге на полу, сосуды и травы лежат на столе, печь опирается на пол.",
+      "В лесу поваленный ствол имеет контакт с землёй; свет не прячет критические опоры.",
+      "Шкода стоит целиком на грунте, дверь закрыта; ключ-карта и невозможный доступ к ней не показаны.",
+      "Финальная проверка кузовов: обе чёрные служебные машины имеют низкий седанный силуэт с отдельной задней багажной частью; открытые двери, позиции и опоры колёс сохранены.",
+      "Серая Шкода теперь пятидверный хэтчбек как в P09, двери закрыты; бетонная плита, знак и лесовозный карман сохранены.",
+      "После последней коррекции внутри мелового круга вновь ровно три отдельные стоящие свечи: ближняя левая, дальняя средняя и ближняя правая; каждая имеет опору на деревянном полу.",
+      "В комнате сохранены два различных окна, дальний подоконник над стеной и полом, свободный путь, печь и поддержанные столом предметы; лесной кадр не превращён в другую локацию."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, номеров машин, реплик и водяных знаков нет. На кузовах присутствуют маленькие эмблемоподобные значки без читаемых букв; при финальной отрисовке можно унифицировать их.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": false,
+      "status": "superseded_for_vehicle_consistency",
+      "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt01.png",
+      "sha256": "aa0c021e5dd94847cd85fc522b1451a2178012927f75ababf121e002df1ab49a",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-979dfb0e-3e67-44da-97ee-d22561a4b298.png",
+      "prompt_file": "prompts/style_tests/LA08_xfiles_ink_v01.txt",
+      "prompt_sha256": "c8f5faa32dc55a559bb6fb9711424f0cf0e1e5ad20aabbbca1da77edb1525988",
+      "author_approved": false,
+      "issues": [
+        "SUV-кузова служебных машин и седан Шкоды расходились с единым предметным мастером P09."
+      ]
+    },
+    {
+      "attempt": 2,
+      "selected": false,
+      "status": "partial_correction_remaining_far_car_issue",
+      "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt02.png",
+      "sha256": "054c92ccf5d2b9252d44cd097be3993763f8e29008c08afc585380c4359d975e",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-20eb23c4-b8bc-47fc-b104-c3319642f64c.png",
+      "prompt_file": "prompts/style_tests/LA08_xfiles_ink_v01_correction_01.txt",
+      "prompt_sha256": "8b5bb35b5e8f947ce5765258985d67a9cf2bb9ff4d1a4119230adc14777f3e67",
+      "edit_input_file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt01.png",
+      "edit_input_sha256": "aa0c021e5dd94847cd85fc522b1451a2178012927f75ababf121e002df1ab49a",
+      "reference_inputs": [
+        {
+          "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+          "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636"
+        }
+      ],
+      "issues": [
+        "Шкода и ближний седан исправлены, дальняя чёрная машина сохранила высокий кузов."
+      ],
+      "author_approved": false
+    },
+    {
+      "attempt": 3,
+      "selected": false,
+      "status": "vehicles_correct_but_candle_count_regressed",
+      "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt03.png",
+      "sha256": "07be77bd480044d47231505267aaed9297b230202c709b221f5b43ecaa4509d4",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-e6b8e96b-3e60-4124-87c8-956cfbc48629.png",
+      "prompt_file": "prompts/style_tests/LA08_xfiles_ink_v01_correction_02.txt",
+      "prompt_sha256": "5eb60c4f536e6ce4205e5c628be32b48595032f33d214190b33e9cf555d0659a",
+      "edit_input_file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt02.png",
+      "edit_input_sha256": "054c92ccf5d2b9252d44cd097be3993763f8e29008c08afc585380c4359d975e",
+      "reference_inputs": [
+        {
+          "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+          "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636"
+        }
+      ],
+      "issues": [
+        "Дальний седан исправлен, но в комнате генерация оставила две свечи вместо трёх."
+      ],
+      "author_approved": false
+    },
+    {
+      "attempt": 4,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+      "sha256": "0889aca49cb688c8d150e70abe3f8c3809d889c3161ca705b025cadc4e8ea173",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2f96cc7d-1d2c-466a-a9d9-3591418fb7e7.png",
+      "prompt_file": "prompts/style_tests/LA08_xfiles_ink_v01_correction_03.txt",
+      "prompt_sha256": "98a6c27f3b373762b1e2e4406c2c5b035bc252cde0a37253b79c4a130f0e8e3d",
+      "edit_input_file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt03.png",
+      "edit_input_sha256": "07be77bd480044d47231505267aaed9297b230202c709b221f5b43ecaa4509d4",
+      "reference_inputs": [
+        {
+          "file": "review/assets/style_tests/drafts/LA08_xfiles_ink_v01_attempt02.png",
+          "sha256": "054c92ccf5d2b9252d44cd097be3993763f8e29008c08afc585380c4359d975e",
+          "role": "correct three-candle placement only"
+        }
+      ],
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Заблокированная Шкода и карта под внутренним козырьком остаются нерешённой сценарной деталью; иллюстрация не выдумывает способ доступа.",
+    "Две соседние древесные опоры порога читаются как деревья леса, не светящийся портал.",
+    "Модельные годы и точный тип служебных автомобилей — предложение дизайна, не установленный факт книги."
+  ],
+  "selected_prompt_file": "prompts/style_tests/LA08_xfiles_ink_v01_correction_03.txt",
+  "correction_notes": [
+    "Три кузова приведены к единому предметному мастеру P09.",
+    "Второй локальной коррекцией устранён остаточный высокий кузов дальней чёрной машины.",
+    "Третья локальная коррекция восстановила исчезнувшую при предыдущем редактировании третью свечу; проверены три отдельные свечи и все исправленные кузова."
+  ],
+  "resolved_registry_id": "loc_la08",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

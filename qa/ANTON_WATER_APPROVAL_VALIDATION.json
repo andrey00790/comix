@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "result": "passed",
+  "explicit_author_quote": "утверждаю Антона и водяного",
+  "core_approved": 12,
+  "core_total": 12,
+  "additional_approved": [
+    "E03-W"
+  ],
+  "previous_location_approval": [
+    "L01"
+  ],
+  "new_approved_ids": [
+    "C03",
+    "E03-W"
+  ],
+  "other_approval_changes": 0,
+  "all_approved_image_hashes_match": true,
+  "new_image_generation_calls": 0
+}

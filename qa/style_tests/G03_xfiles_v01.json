@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "review_id": "G03",
+  "id": "G03",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [
+    "dima_friends_manager",
+    "bank_victims",
+    "shop_victims",
+    "malinsk_police_background",
+    "group_crime_scene_police",
+    "group_smalltown_station_background"
+  ],
+  "name": "Полиция, свидетели алиби и гражданские Малинска",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+  "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+  "pixels": [
+    1774,
+    887
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-8c1680fd-bb8c-49b5-af4a-7e34a5fcb314.png",
+  "prompt_file": "prompts/style_tests/G03_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/G03_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "af1604ba228b402542ea45c9193958d6a2d53189f0f16b8cb75d5c17d13af76d",
+  "prompt_hashes": {
+    "prompts/style_tests/G03_xfiles_ink_v01.txt": "af1604ba228b402542ea45c9193958d6a2d53189f0f16b8cb75d5c17d13af76d",
+    "prompts/assets/groups/G03_v02.md": "7084b9fec33890550cd86d39b971fbcd0f7cfa6e7d017a06641a6d9b53843dda"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/groups/G03_v02.md"
+  ],
+  "source_board_id": "G03",
+  "source_board": "review/assets/groups/G03.png",
+  "source_region": "whole board, four separate cells",
+  "source_board_sha256": "4a6c9b5c73dbb445a554c2dc0ba4c1b99b188aa169cb0f17cb4dba8c1f80e937",
+  "reference_inputs": [
+    {
+      "file": "review/assets/groups/G03.png",
+      "sha256": "4a6c9b5c73dbb445a554c2dc0ba4c1b99b188aa169cb0f17cb4dba8c1f80e937",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board, four separate cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    38,
+    64,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 38: полицейский у подъезда; на площадке криминалисты, оперативник и участковый. PDF 64: двое сотрудников курят у маленького участка. PDF 118: полицейский у ленты банка. Групповая ячейка даёт типажи для этих эпизодов, не утверждает тождество людей.",
+    "PDF 120, 122: алиби Димы — баня с друзьями, показания по крайней мере двух друзей и запись, которую открывает вернувшийся управляющий. Имена, лица и общий размер компании не заданы.",
+    "PDF 118–119: в банке семеро погибших — охранник, Марина, её ребёнок и ещё четверо. Марина уже показана в E04; на G03 добавлены только остальные шесть.",
+    "Пол и возраст ребёнка, внешность охранника и четырёх остальных людей в банке книгой не заданы.",
+    "PDF 122–123: конкретное описание видеозаписи магазина называет мужа Елены, продавщицу и ещё одного человека. Их портретов нет.",
+    "Текстовая особенность PDF 122 сохранена в примечании: пересказ следователя о муже и двух посетителях расходится с видеозаписью, где второй жертвой названа продавщица. Для состава карточки использована конкретная запись; роман не исправлялся."
+  ],
+  "design_proposals": [
+    "Верх слева: четыре различных фоновых типажа — два в форме, криминалист с кейсом, гражданский оперативник; количество и внешность предложены для этюда, не как полный канонический состав.",
+    "Верх справа: два друга 40–45 лет и управляющий около 50, предложенные лица, волосы, одежда и ключи. Дима не включён.",
+    "Низ слева: ребёнок выглядит примерно на 8 лет, с короткими русыми волосами и нейтральной одеждой. Любая считываемая половая принадлежность — только дизайн, не текстовый факт.",
+    "Низ слева: после исправления v02 охранник предложен около 55, худощавый, с седыми усами и пиджаком без погон. Первый безымянный взрослый — около 43, с бритой головой и круглыми очками; остальные — женщины около 55 и 28 и мужчина около 60. Пол четырёх безымянных взрослых, все возраста, лица и одежда не заданы книгой.",
+    "Низ справа: муж Елены около 45, продавщица около 40, третий посетитель предложен мужчиной около 30; конкретные лица и одежда — предложения.",
+    "Все потенциальные жертвы показаны живыми до преступления, без реконструкции насилия."
+  ],
+  "actual_views": [
+    "Верх слева: 4 полицейских/следственных типажа",
+    "Верх справа: 2 друга Димы и управляющий бани",
+    "Низ слева: 6 лиц банковского эпизода без Марины",
+    "Низ справа: муж Елены, продавщица, другой посетитель"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Число лиц 4/3/6/3, всего16; головы не слиты и не скрыты.",
+      "Нижний левый блок содержит одного ребёнка и пять взрослых, Марина не продублирована; все показаны живыми и без вреда.",
+      "Кейс имеет опору в руках криминалиста, ключи висят на одном удерживаемом кольце.",
+      "Видимые лица и одежда различают роли; нет добавленной погони, встречи всех героев или сцены преступления."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/G03_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-8c1680fd-bb8c-49b5-af4a-7e34a5fcb314.png",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "prompt_sha256": "af1604ba228b402542ea45c9193958d6a2d53189f0f16b8cb75d5c17d13af76d",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Точный возраст/пол ребёнка и четырёх безымянных взрослых банка — дизайнерское предложение, не факт источника.",
+    "Магазинный блок следует конкретной записи123; расхождение с пересказом следователя122 остаётся редакционным вопросом.",
+    "Фоновые полицейские не закрепляются одними людьми для всех эпизодов и городов.",
+    "Погрудные этюды не являются полным паспортом телосложения и нижней одежды.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_g03",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

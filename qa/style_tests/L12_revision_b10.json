@@ -1,0 +1,145 @@
+{
+  "book_evidence": [
+    "PDF 106–107: девятиэтажный дом под снос; часть окон забита фанерой, выцветший баннер, контейнер со старой мебелью и вещами; облезлый подъезд, камера, мигающая лампа, повреждённые косяки.",
+    "PDF 108: кухня Зои на пятом этаже, выцветший жёлтый абажур, за занавеской на угловой полке чёрный хлеб и блюдце молока.",
+    "PDF 109: у Кости матрас, чайник и ноутбук с изображением подъездной камеры; почти пустая комната.",
+    "PDF 110: площадка между четвёртым и пятым этажами. PDF 112: у Зои нет печи; зола в горшке на старой чугунной плите.",
+    "Физическая с.111: Зоя снимает жёлтый абажур; с.112: квартира пустая, печи нет, горшочек с золой на старой чугунной плите."
+  ],
+  "design_proposals": [
+    "Серая бетонная отделка фасада, точное расположение лестницы и дверей, размеры кухни и окна — художественное предложение.",
+    "Показываем обжитую кухню Зои до отъезда; её пустое состояние после отъезда остаётся последующим вариантом.",
+    "Добавлена пятая контрольная ячейка: кухня после отъезда Зои.",
+    "Внешность старой плиты сохранена от исправленного sourceboard: эмалированный корпус и тёмные чугунные элементы варочной поверхности."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Девятиэтажный расселяемый дом, заколоченные окна, контейнер с выброшенными вещами."
+    },
+    {
+      "panel": 2,
+      "position": "верхний средний",
+      "view": "Межэтажная площадка, камера, окно, герань."
+    },
+    {
+      "panel": 3,
+      "position": "верхний правый",
+      "view": "Комната Кости: матрас, чайник, ноутбук с пустой лестницей."
+    },
+    {
+      "panel": 4,
+      "position": "нижний левый",
+      "view": "Кухня Зои до переезда: жёлтый абажур, растения, занавески; хлеб и молоко на полке за короткой шторкой."
+    },
+    {
+      "panel": 5,
+      "position": "нижний правый",
+      "view": "Та же кухня после переезда: нет абажура и обстановки; горшочек с золой на оставшейся старой плите."
+    }
+  ],
+  "source_pdf_pages": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L12",
+  "review_id": "L12",
+  "registry_id": "loc_parkovaya_house",
+  "name": "Дом под снос на Парковой",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+  "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+  "image_sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+  "source_image_sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+    "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L12_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L12_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L12_xfiles_ink_v02_style_locked.txt": "e5f173402f5a0f82ed181e4a192599684c695872bce507bdb16f1029b4758f5d"
+  },
+  "prompt_sha256": "e5f173402f5a0f82ed181e4a192599684c695872bce507bdb16f1029b4758f5d",
+  "historical_source_qa": "qa/style_tests/L12_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L12_style_qa.json",
+    "sha256": "4f0c6a94db8b231da0d86651005e37fd6be6cb4e2570f0282c6537ff7b59da81"
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Five panels retained with nine-storey exterior, landing, Kostya room and two successive kitchen states.",
+      "Inhabited kitchen retains yellow shade/plants/curtain; emptied kitchen lacks those and keeps ash pot on old cooking stove.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark.",
+      "Outdoor fresh yellow leaf carpet removed; mostly bare branches and sparse young buds retain cool rainy spring continuity. Indoor plants and geranium retained; inhabited and emptied kitchen states remain separate."
+    ],
+    "blocking_issues_observed": []
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Рисунок приведён к тушевой манере согласованного барного пилота: единый контур, крупные тени, обобщённая фактура и цвет. Содержание и планировка сохранены. Наружная растительность уточнена как весенняя по книге.",
+  "author_override": "Единая рисовка всех материалов по согласованному барному пилоту, C01 и C11; наполнение каждой сцены по контексту книги.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

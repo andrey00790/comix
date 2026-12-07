@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "review_id": "INK-B08-PDF-C-FINAL",
+  "batch_id": "INK-B08",
+  "reviewer": "next_review_scope",
+  "date": "2026-12-07",
+  "pdf": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+  "pdf_sha256": "ed15b894e96f3a6fafd3869d83b1347e6c8706ea489a3d94ce027f4ad8d0dfa3",
+  "status": "reviewed_one_reference_typo_remaining",
+  "author_approved": false,
+  "reviewed_pages": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "per_page_png_sha256": {
+    "71": "b24a8673768c0ba4acd2756862766801a44ff8f571576a5f95e3cf469a4fe3a0",
+    "72": "2782637492e13b71e4cb710ef79233e4758d09d99cd8879491ec7e600ef8cb23",
+    "73": "8a4cc6f245273cbe4694761b58e143a9eba473d734e2b66a17253387ed43f663",
+    "74": "f2ce6aead2bda0b71c70338a4942391152660ba7a145b74d41ca70c626fb1472",
+    "75": "ec76652f642e169152d5a4e65a157c08b99c6fcf860576d35a169e790fdef204",
+    "76": "e041f65baf17cde7e1e17058ac0ef15e4377d3aecf7bef4aa36f210180041073",
+    "77": "23f85fbec1e399f7fa6f019619488d514f504a8c1ee1afef33cb435987b92a25",
+    "78": "1d7101999a42ec2060b76025b3edd6a8ef4fa2615698a2b6483ee4411292bf4d",
+    "79": "fd872e85d88d1617f623586c207b28bf45fce95c50de2f7b966692d3ed686d8a",
+    "80": "63b8cbad13b6effa0934c69d42d0e14cdad458ecead573fba75678145e01b6f3",
+    "81": "7ddf602048e52cbddbe6e9ecbee88b2f51c632911756ecee1e9c741d95d66d22",
+    "82": "210fd046582ad753eb4a277509efa2dbe9204df59e285b7078b57e764f310044",
+    "83": "24d2c041ff747155fe4ff388ddc9e2e2d4b27f77ccdc85119b55e94a9046302d",
+    "84": "8d7c764373dfc21bd0c3138e23e6aa6d73e26afdc3de2e100106a019a479b798",
+    "85": "a75897d4a953fa30b811797204bf2aff8e04d4278e3186df92d9f1779c0453dc",
+    "86": "73e1f68142b8c579b39941035db53ca116430e5b3942f6d7ca19338a8c79d681",
+    "87": "b71c8e7d62e408252a35ce4a7e149ae70d6f3215237c5d18ec99bcab61c9a93c",
+    "88": "ed5761c8467825d85dd8b4c1afa8dceae4b2f65579eba323976c4675be61f081",
+    "89": "30816adf864213b39312ffcb994a3ea1f98c265681a7a7cf311d6de1ad024f2f",
+    "90": "ff1a37cf10e0d56dcfc283bdfe52793e99c11437a993201bf19f1bcecd460dd3",
+    "91": "484d3b691380e40d3e9babcda045233a25dd842c099d28ff2607fb33cb0cef88",
+    "92": "65ee9e0ca6055708776a191d44cc06c613fce4c8c4c7879124cc097581cc4ea3",
+    "93": "e171d183c9f3e0bad9bf43923c21e1de2ac7883fdd4f4a3a253062d42e30576f",
+    "94": "9f695e8349786784d7d82818304493a1837e0554428e3472a7d9ec328a206c79",
+    "95": "20d2c406ff9635fec5c3501410788d23a60457eb5a754c40496106cdf454a49e",
+    "96": "b9c8c0595ec4119919a28095d2a4bbe51d6f9a4001162cc5f6f38d34ad66762b",
+    "97": "da4a4ea91569811f26457f103c611e190fe6ebb058b0eb693df3ffa9dcedb297",
+    "98": "b2244fb4ee8516a212d2912c4f3c022e29bb6eccb954a765d88abfe6ecd7d679",
+    "99": "6e375dcb3fa974fc02d0fb0cd49ce27cd78f51d373213657dc985b9366bd2b6a",
+    "100": "ef8b4b7d9be6ad929e801a935ec4ca2c8af9a07ba2452c7c1ca663b2fc0cfc93",
+    "101": "79fe856cb87aa2c1e6447b13bb387081a1ece87232734d9e960145f72c736427",
+    "102": "41d45966b8d00eeccb6af8f9b2131dc1f08d966da96cc9ee53b286031bff158e",
+    "103": "0b967bde66c48b24ccefd0fdc9eaa5bd86c87ae1dc25848c8354c75990ec3aff",
+    "104": "0f12dfa63fa3a9178d792c44de0ad530f28ca66b6f0747f980d604ce610612ab"
+  },
+  "visually_rechecked_pages": [
+    77,
+    88,
+    90,
+    95,
+    96
+  ],
+  "unchanged_pages_confirmed_by_hash": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    89,
+    91,
+    92,
+    93,
+    94,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "previous_review": {
+    "file": "qa/style_tests/INK_B08_PDF_REVIEW_C.json",
+    "sha256": "a6eb42a5b69382196e4d44b6e5b36ddfbb7d253897f2d2481ec602856fb771e2",
+    "pdf_sha256": "615ba36b2847f5f54765be90c94307519b1ab587eff5ebd7c016e0fd110a8af3",
+    "preserved_unchanged": true
+  },
+  "method": "Повторный визуальный просмотр пяти изменённых исходных PNG на полном размере. Все остальные 29 PNG побайтно сверены с предыдущим полным просмотром диапазона 71–104. Проверки за этим диапазоном и новое исследование не выполнялись.",
+  "checks": [
+    {
+      "check": "Страницы 77/88/90/95/96 визуально перечитаны",
+      "result": "pass"
+    },
+    {
+      "check": "29 остальных страниц совпадают с ранее просмотренными PNG",
+      "result": "pass",
+      "count": 29
+    },
+    {
+      "check": "Обрезки, наложения и читаемость после правок",
+      "result": "pass"
+    },
+    {
+      "check": "LA09 — сопоставленные варианты, без преждевременного утверждения",
+      "result": "pass",
+      "page": 77
+    },
+    {
+      "check": "LA11 — книги P01, ритуальный знак P02",
+      "result": "pass",
+      "page": 77
+    },
+    {
+      "check": "Память — текущая опора E07-B",
+      "result": "pass",
+      "page": 90
+    },
+    {
+      "check": "D10 — человеческая формулировка вместо внутреннего ID",
+      "result": "pass",
+      "page": 95
+    },
+    {
+      "check": "D13 — актуальная ссылка LA07",
+      "result": "pass",
+      "page": 96
+    },
+    {
+      "check": "Точный ID медсестры в групповой таблице",
+      "result": "fail_one_typo",
+      "page": 88
+    }
+  ],
+  "resolved_previous_issues": [
+    "C-T01",
+    "C-T02",
+    "C-T03",
+    "D10 internal metadata",
+    "D13 LI09 reference"
+  ],
+  "blocking_issues": [
+    {
+      "id": "C-F01",
+      "page": 88,
+      "asset": "group_medics",
+      "kind": "duplicated_id_suffix",
+      "text": "Медсестра Отдела E06-C-C",
+      "required_fix": "Убрать повторный суффикс: правильный текущий ID E06-C. После исправления повторно посмотреть страницу 88."
+    }
+  ],
+  "followup": "Одна точечная замена E06-C-C→E06-C. После пересборки повторно проверить изменённую страницу88, остальные подтвердить по текущим PNG-хешам. Авторское утверждение по-прежнему не выставляется."
+}

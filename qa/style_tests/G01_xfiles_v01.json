@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "review_id": "G01",
+  "id": "G01",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [
+    "group_elderly_witnesses",
+    "forest_survivors_three",
+    "water_witnesses",
+    "elena_alibi_witnesses"
+  ],
+  "name": "Свидетели и выжившие",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+  "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+  "pixels": [
+    1774,
+    887
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2b490178-c61d-4f83-94b0-14154f5a9ad7.png",
+  "prompt_file": "prompts/style_tests/G01_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/G01_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "22081778d33415f60e4a46ef1679ea08cdbd3d38855f58b61e8a9ff49ca7d89b",
+  "prompt_hashes": {
+    "prompts/style_tests/G01_xfiles_ink_v01.txt": "22081778d33415f60e4a46ef1679ea08cdbd3d38855f58b61e8a9ff49ca7d89b",
+    "prompts/assets/groups/G01.txt": "ff61a0644d7d8ad5f0b5b1b5c9eb7aefc13ab80347114e1842f90c6d4a55e2aa"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/groups/G01.txt"
+  ],
+  "source_board_id": "G01",
+  "source_board": "review/assets/groups/G01.png",
+  "source_region": "whole board, four separate cells",
+  "source_board_sha256": "ab359d6b0df141dabb771331f09a602df4731116fa920dcfdd73a8a899832ee3",
+  "reference_inputs": [
+    {
+      "file": "review/assets/groups/G01.png",
+      "sha256": "ab359d6b0df141dabb771331f09a602df4731116fa920dcfdd73a8a899832ee3",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board, four separate cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    39,
+    40,
+    87,
+    88,
+    89,
+    90,
+    91,
+    95,
+    101,
+    102,
+    123,
+    124,
+    125,
+    126
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 39,40:  — Две пожилые соседки на скамье рассказывают Артёму о курьере. Они не названы юридическими понятыми.",
+    "PDF 88,91,95:  — В лесу спасены четверо: женщина, двое мужчин, подросток. Три взрослых предлагаются здесь, подросток уже представлен в E03; мать подростка остаётся отдельной ранее показанной ролью.",
+    "PDF 101,102:  — Свидетели по делу водяного: старый фельдшер с пляжа, родной брат старика-рыбака и двое должников ростовщика. Их общая встреча не описана.",
+    "PDF 123,124,126:  — Соседка приносила Елене таблетки, её взрослый сын звонил по видеосвязи из Тюмени, где работал вахтой; оба помогают подтвердить алиби."
+  ],
+  "design_proposals": [
+    "Точные лица, волосы, одежда и возрастные нюансы большинства лиц источником не заданы; нарисованные варианты предлагаются на согласование.",
+    "Двое должников изображены мужчинами как вариант дизайна; текст задаёт двух должников, не отдельные портреты и профессии.",
+    "Взрослый сын Елены изображён молодым работающим человеком без установления конкретной специальности.",
+    "Свидетели водяного и пара подтверждающих алиби сгруппированы на листе технически, а не помещены в вымышленную совместную сцену."
+  ],
+  "actual_views": [
+    "Верх слева: 2 пожилые свидетельницы",
+    "Верх справа: 3 взрослых выживших из леса",
+    "Низ слева: 4 свидетеля водяного",
+    "Низ справа: 2 свидетеля алиби Елены"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Число лиц по ячейкам 2/3/4/2, всего11; каждое лицо читается отдельно.",
+      "Подросток, Елена и другие принятые индивидуальные персонажи повторно не введены.",
+      "Жест первой соседки связан с предплечьем, видимые пальцы читаются; плавающих кистей нет.",
+      "Четыре разных блока на нейтральном фоне не изображают общую выдуманную встречу."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/G01_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2b490178-c61d-4f83-94b0-14154f5a9ad7.png",
+      "status": "selected_review_candidate_native_canvas_accepted",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "prompt_sha256": "22081778d33415f60e4a46ef1679ea08cdbd3d38855f58b61e8a9ff49ca7d89b",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Поясные и погрудные типажи не являются полными моделями одежды или поз; непоказанные конечности не проверялись.",
+    "Свидетели водяного и алиби сгруппированы для каталога, не для общего эпизода; точные лица остаются предложениями.",
+    "Сохранён родной холст1774×887; корневой агент подтвердил допустимость для PDF без обрезки и без повторной генерации.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "unused_prompt_files": [
+    {
+      "file": "prompts/style_tests/G01_xfiles_ink_v01_canvas_correction.txt",
+      "sha256": "f3d02fc59a2adb4d00b0bf39a5121c7166d37aacf56276901e6f7fa97f98ff70",
+      "called": false,
+      "reason": "Native canvas accepted by root; no dimension-only regeneration requested."
+    }
+  ],
+  "resolved_registry_id": "review_g01",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

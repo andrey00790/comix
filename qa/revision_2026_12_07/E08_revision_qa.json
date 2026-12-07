@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E08",
+  "date": "2026-12-07",
+  "source_file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+  "source_sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+  "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+  "output_path": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+  "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "version": "xfiles_ink_v02_hostile",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6aa6f0fa-fb19-4c2e-b94b-89f911a0defe.png",
+  "generated_attempts": [
+    "/workspace/scratch/89b0d549f118/generated_images/exec-6aa6f0fa-fb19-4c2e-b94b-89f911a0defe.png"
+  ],
+  "prompt_files": [
+    "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt": "7f7a0272c8691ba88b8b873a300b7b7f98a7d5d6af6bff5526f385b47e514954"
+  },
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bandits_remaining_revision",
+    "method": "Entire generated image visually inspected after each generation; B01-D right hand additionally inspected in enlarged crop before second correction.",
+    "checks": [
+      "Лица стали заметно злее и презрительнее; сохранена индивидуальность всех троих.",
+      "Три портрета соответствуют трём полным фигурам.",
+      "Пустые руки, все шесть ботинок, швы/вороты/слои одежды сохранены.",
+      "Нет новых травм, шрамов, оружия, этнических маркеров, текста или новых символов."
+    ],
+    "remaining_blocking_issues": []
+  },
+  "original_unchanged": true,
+  "copied_without_raster_processing": true,
+  "scope_note": "New rendering is a review candidate. The existing author approval of unchanged designs does not automatically approve this exact new image."
+}

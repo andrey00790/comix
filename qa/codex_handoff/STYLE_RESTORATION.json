@@ -1,0 +1,55 @@
+{
+  "source_archive": "recovered/codex_style/Nezakryty_Schet_XFiles_Style_Test.zip",
+  "source_library_file_id": "libfile_fde3_f-f1274374331c8191a0daed7af95269ff_317ef82ee35c8191872b043b5cf52448",
+  "source_file_id": "file_00000000377c824693ccc8cc31d84fdc",
+  "source_version": 0,
+  "source_sha256": "d49f1c5d1dcdf8aab5642bd202a06b61a3c16ac9ed85d82306b17ddbda1c15e1",
+  "copied": [
+    {
+      "path": "exports/xfiles_style_test/Nezakryty_Schet_Bar_3_Pages.pdf",
+      "bytes": 12941900,
+      "sha256": "02235f9c789dc36acd8c4ddff23a32c931a8080c9da02428c913d77231f6a8e7"
+    },
+    {
+      "path": "exports/xfiles_style_test/build_manifest.json",
+      "bytes": 1596,
+      "sha256": "6bf850dcb0e7e029bd134d21512defb77728c487b9123ad5b039d67a62774bca"
+    },
+    {
+      "path": "exports/xfiles_style_test/comic_pilot.pdf",
+      "bytes": 12941900,
+      "sha256": "02235f9c789dc36acd8c4ddff23a32c931a8080c9da02428c913d77231f6a8e7"
+    },
+    {
+      "path": "exports/xfiles_style_test/page_001_preview.png",
+      "bytes": 3299783,
+      "sha256": "171812979404c8ae78cd6ecc64da0b43a23b7a9b4db0cd2534453d06978d9148"
+    },
+    {
+      "path": "exports/xfiles_style_test/page_002_preview.png",
+      "bytes": 3214501,
+      "sha256": "783ce62c11742d5f90cfe26be279a6a279a20711aea08a496815e784e975d90a"
+    },
+    {
+      "path": "exports/xfiles_style_test/page_003_preview.png",
+      "bytes": 3235492,
+      "sha256": "5c1f0ffec66d28e5bba5372fe895eb164dc66d15de1e6ba2650fae68a5aa2f77"
+    },
+    {
+      "path": "storyboards/pilot_layout_xfiles_v01.json",
+      "bytes": 12393,
+      "sha256": "0772345da9ae3da3126d36c758c59d7ae3cea837814e8d53045647346c774a26"
+    },
+    {
+      "path": "storyboards/pilot_script_xfiles_v01.json",
+      "bytes": 46736,
+      "sha256": "4740f37021b583696ebb0eeea1f129ab0b759185cec2b4c7e93db7b0bc23b309"
+    }
+  ],
+  "existing_identical": [],
+  "overwrites": 0,
+  "current_layout": "storyboards/pilot_layout_xfiles_v01.json",
+  "layout_namespace": "xfiles_style_test",
+  "layout_pages": 3,
+  "all_current_layout_image_inputs_present": true
+}

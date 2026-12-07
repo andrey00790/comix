@@ -1,0 +1,58 @@
+{
+  "actual_views": [
+    "Портрет, профиль, два выражения и полный рост",
+    "Накладные рожки, хвост отсутствует",
+    "Одна светящаяся звезда в пламени и льду в четырёх видах с видимой меткой"
+  ],
+  "limitations": [],
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "schema_version": "2.0",
+  "review_id": "C11",
+  "id": "C11",
+  "registry_id": "char_waitress",
+  "name": "Официантка бара",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "version": "xfiles_ink_v04_no_tail_celestial",
+  "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+  "image": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+  "output_path": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+  "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "production_method": "built_in_image_gen",
+  "prompt_files": [
+    "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt"
+  ],
+  "prompt_file": "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt",
+  "prompt_sha256": "2d3d1437ff30b482ddc1edac9852d3e173603a9e7e5fac488e2a56d3aa2ad243",
+  "prompt_hashes": {
+    "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt": "2d3d1437ff30b482ddc1edac9852d3e173603a9e7e5fac488e2a56d3aa2ad243"
+  },
+  "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются. У всех официанток удалены декоративные хвосты; остаются накладные рожки на ободке.",
+  "revision_note": "Удалён хвост. Сохранены накладные рожки, лицо и одежда. Одна звезда между огнём и льдом теперь имеет светлый центр и свободные лучи.",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_image": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+  "source_image_sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1",
+  "historical_source_qa": "review/history/B09_qa_before_normalization/C11_revision_2026_12_07.json",
+  "historical_source_qa_role": "Historical generation and old approval only; not current prompts, output paths or approval.",
+  "current_generation_evidence": "qa/revision_2026_12_07/cast_waitress_audit.json",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Final selected image inspected by visual auditor and root; source and current files checked by SHA256."
+  }
+}

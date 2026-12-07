@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "archive": "Nezakryty_Schet_Working_Project_2026-12-06.zip",
+  "kind": "working_checkpoint_not_final_approved_codex_delivery",
+  "complete_review_pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+  "approved_registry_records": 21,
+  "approved_review_ids": 16,
+  "visual_cards": 79,
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "includes": "Source PDF/PSD/photo/references, all current and historical artwork in project, prompts, scenarios, code, fonts, decisions, reports, current full review PDF.",
+  "excluded_reproducible_materials": [
+    "Older partial catalogue PDFs already superseded by complete review",
+    "Temporary render images, text extraction and Python caches"
+  ],
+  "final_handoff_after_author_review": true
+}

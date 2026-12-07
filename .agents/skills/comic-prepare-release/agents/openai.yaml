@@ -1,0 +1,14 @@
+interface:
+  display_name: Подготовка издания
+  short_description: Проверяет файлы и маршрут издания комикса
+  default_prompt: Используй $comic-prepare-release для подготовки комикса к выбранной
+    площадке.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

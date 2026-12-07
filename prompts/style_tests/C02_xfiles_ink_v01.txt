@@ -1,0 +1,20 @@
+Use case: style-transfer.
+Asset type: ONE CHARACTER review sheet for Maxim Lebedev / Max (C02), the original Russian supernatural detective comic «Незакрытый счёт».
+
+INPUT ROLES:
+Image 1 is the EDIT TARGET and AUTHOR-APPROVED IDENTITY/OUTFIT of Max. Preserve this exact man's facial geometry, nose, jaw, wavy brown hair, hairline, apparent age, light one-day stubble, lean healthy body, olive fabric jacket, grey knit sweater, dark straight trousers, dark boots, poses and expressions.
+Image 2 is ONLY the approved INK DRAWING MEDIUM / COLOR TREATMENT reference (Artyom C01). DO NOT copy Artyom's face, buzz cut, clean-shaven rule, muscular build, black leather jacket, wrist tattoos, or layout into Max. The men must remain clearly different.
+
+REDRAWING:
+Re-illustrate the complete Image 1 in the same confidently DRAWN COLORED INK COMIC language as Image 2: grounded supernatural investigative-noir interiors with the broad visual approach of The X-Files licensed comic books. Visible tapering pen/brush black contours, economical expressive facial lines, bold coherent spot-black shadows and two or three large flat local color values. Sparse purposeful hatching, restrained light stubble indicated by a few controlled marks, natural adult anatomy and sober facial acting. Clothing is drawn with structurally clear seams and simplified folds. Clearly separate matte olive woven fabric from grey knit and dark trousers. All hair, skin, clothing and boots look hand-illustrated. Remove photographic skin pores, painterly surface noise, canvas texture, glossy plastic or 3D surfaces, soft digital-paint overmodelling and random speckling. Do not merely overlay a comic filter on the photograph.
+
+IDENTITY AND SCENE INVARIANTS:
+Max is the SAME original Russian man from Image 1 throughout: late thirties in this accepted design, taller-looking and lean without emaciation, elongated face, straight narrow nose, wavy chestnut-brown short hair, brown eyes, very light stubble (not a beard). Adult, observant, naturally composed former fellow serviceman; normal modern civilian clothing, no rank or uniform. Preserve his slightly asymmetric ironic half-smile in the lower-left expression study and tired skeptical disagreement in the lower-middle study. Preserve the upper-left neutral three-quarter portrait, adjacent strict side profile and the full-height relaxed standing figure on the right, with both hands and both boots completely visible.
+This sheet is his ORDINARY BASE APPEARANCE, not his later altered state in Nav: NO grey corpse skin, hollow gaunt cheeks, extra ageing, transparency, dirt, burns, wounds, new scars, weapons, books, magical marks or other invented belongings.
+Retain Russian/Slavic urban-fantasy identity and the project's muted palette. No FBI, US badges, uniforms, logos, The X-Files actor or character likenesses. No superhero body, anime, caricature, film-poster aesthetics or glamour retouch.
+
+LAYOUT:
+Keep Image 1's exact horizontal 3:2 composition and all FIVE views of the ONE man: large 3/4 portrait left, large strict profile center, full standing body right, two smaller expressions along the lower left/center. Same relative scale and adequate separation; no views overlap or crop. Plain light desaturated neutral grey background, opaque. Muted olive, charcoal-grey and natural restrained skin tones, cooler neutral shadow planes; no global sepia/orange wash. No new objects or extra people.
+
+NO TEXT, titles, labels, captions, logos, lettering, balloons, decorative frames or watermarks.
+Change ONLY the rendering medium, keeping the already accepted Max recognizable. Return the entire sheet.

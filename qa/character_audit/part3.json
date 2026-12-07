@@ -1,0 +1,1158 @@
+{
+  "schema_version": 1,
+  "part": 3,
+  "physical_pdf_range": [
+    131,
+    194
+  ],
+  "pages_read_in_full": [
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+  ],
+  "story_pages": [
+    131,
+    191
+  ],
+  "toc_page": 192,
+  "blank_pages": [
+    193,
+    194
+  ],
+  "source_sha256": "8a9d736babe943ad84e7c502d5c52dfce2d01eb564ab081c151a830b63316726",
+  "counting_note": "Записи покрытия, не численность самостоятельных людей. Личины, сны, голоса и упоминания не удваивают актёрский состав.",
+  "entries": [
+    {
+      "key": "artem",
+      "name": "Артём",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "evidence": "Главный действующий герой, изменяющийся счёт на левом запястье, рана бока и финальный выход.",
+      "existing_registry_ids": [
+        "char_artem"
+      ],
+      "visual_material": [
+        "C01"
+      ],
+      "recommended_action": "Использовать принятый образ; состояния меток/ран брать по сцене.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "anton",
+      "name": "Антон",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153,
+        154,
+        155,
+        156,
+        169,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "evidence": "PDF141: правила для него — позвоночник; PDF172 держался за устав; в 171 сутулится и носит мешковатую куртку после ранений.",
+      "existing_registry_ids": [
+        "char_anton"
+      ],
+      "visual_material": [
+        "C03"
+      ],
+      "recommended_action": "Править базовый лист по желанию автора: воля, собранность, сила. Позднюю усталость не делать базовым телосложением.",
+      "importance": "high",
+      "notes": "В 181 левое плечо не держит автомат; в 184 пистолет справа/нож слева; в 185 после повреждения левой руки нож справа. Эти состояния не новый персонаж."
+    },
+    {
+      "key": "brother",
+      "name": "Брат-перевёртыш",
+      "kind": "existing_character_variant",
+      "source_pdf_pages": [
+        131,
+        132
+      ],
+      "evidence": "Копирует Антона, Елену из магазина, Диму, Артёма. После гибели тонкое почти прозрачное тело, длинные руки с лишними суставами.",
+      "existing_registry_ids": [
+        "char_shapeshifter_brother"
+      ],
+      "visual_material": [
+        "E05"
+      ],
+      "recommended_action": "Один персонаж; чужие лица — варианты с привязкой к готовым лицам, не новые записи.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "sister",
+      "name": "Сестра-перевёртыш",
+      "kind": "existing_character_variant",
+      "source_pdf_pages": [
+        131,
+        132,
+        133,
+        157,
+        158,
+        159,
+        174,
+        177,
+        178,
+        179,
+        180,
+        182
+      ],
+      "evidence": "В лесу облик Артёма; в избе тёмноволосая девушка с резкими скулами и своими глазами; перед падением лицо на миг Артёмово.",
+      "existing_registry_ids": [
+        "char_shapeshifter_sister"
+      ],
+      "visual_material": [
+        "C10"
+      ],
+      "recommended_action": "Сохранить идентичность и отдельную таблицу масок/состояний; не называть опорный портрет доказанным истинным лицом.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "vitaly",
+      "name": "Виталий Сергеевич",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        134,
+        142,
+        154,
+        155,
+        156,
+        160,
+        161,
+        162,
+        163,
+        164,
+        167,
+        172,
+        184,
+        186,
+        187
+      ],
+      "evidence": "Засада, признание о внучке, отбор книг, выстрел и чтение обряда.",
+      "existing_registry_ids": [
+        "char_vitaly"
+      ],
+      "visual_material": [
+        "C04"
+      ],
+      "recommended_action": "Существующего основного образа достаточно; позднее состояние — сценическое.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "vyacheslav",
+      "name": "Вячеслав",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        135,
+        167,
+        172,
+        174,
+        175,
+        178,
+        185,
+        186
+      ],
+      "evidence": "Курьер на велосипеде, купон; приходит в избу, входит сверху и борется с высшим вампиром.",
+      "existing_registry_ids": [
+        "char_vyacheslav"
+      ],
+      "visual_material": [
+        "C06"
+      ],
+      "recommended_action": "Один герой; сон и финальный бой не отдельные персонажи.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "max",
+      "name": "Максим Лебедев / Макс",
+      "kind": "existing_character_variant",
+      "source_pdf_pages": [
+        136,
+        137,
+        144,
+        151,
+        152,
+        153,
+        168,
+        189
+      ],
+      "evidence": "В Нави суше, старше, серое лицо, впалые щёки, грязная прожжённая одежда; в бреду свет проходит сквозь лицо.",
+      "existing_registry_ids": [
+        "char_max"
+      ],
+      "visual_material": [
+        "C02"
+      ],
+      "recommended_action": "Основной образ есть; использовать подготовленные варианты для Нави и снов. Не считать разные возраста/полупрозрачность новыми героями.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "lada",
+      "name": "Лада / Яга / проводник",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        153,
+        154,
+        156,
+        168,
+        169,
+        170,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "evidence": "Яга раскрывается как молодая Лада, на вид27; проводит в Навь и открывает башню.",
+      "existing_registry_ids": [
+        "char_lada"
+      ],
+      "visual_material": [
+        "C07"
+      ],
+      "recommended_action": "Один персонаж; «Яга» и «проводник» не отдельные карточки.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "leshy",
+      "name": "Леший",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        132,
+        163,
+        168,
+        169,
+        170,
+        174,
+        176,
+        177,
+        178,
+        180,
+        181,
+        182,
+        183
+      ],
+      "evidence": "В избе у печи, закрывает лесную дорогу, участвует в штурме.",
+      "existing_registry_ids": [
+        "char_leshy"
+      ],
+      "visual_material": [
+        "C08"
+      ],
+      "recommended_action": "Основной образ есть; повреждения финала задавать сценой.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "domovoy",
+      "name": "Домовой / дед",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        164,
+        169
+      ],
+      "evidence": "Уголёк в банке оживает, пальцы скребут пол, открывается замок; Лада объясняет спасение Артёма его помощью.",
+      "existing_registry_ids": [
+        "char_house_spirit"
+      ],
+      "visual_material": [
+        "C09",
+        "P04"
+      ],
+      "recommended_action": "Уже обработан; «дед» — не новый человек.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "semyon",
+      "name": "Семён",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        170,
+        172,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "evidence": "Собрал пятерых своих, ведёт левый фланг, остаётся у прохода.",
+      "existing_registry_ids": [
+        "char_semyon"
+      ],
+      "visual_material": [
+        "C05"
+      ],
+      "recommended_action": "Основной образ есть; добавить отдельно группу его людей.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "koltsov",
+      "name": "Кольцов",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        172,
+        174,
+        176,
+        177,
+        178,
+        180,
+        181,
+        182,
+        183
+      ],
+      "evidence": "Невысокий жилистый полевик, шрам на переносице, дробовик.",
+      "existing_registry_ids": [
+        "char_koltsov"
+      ],
+      "visual_material": [
+        "E06"
+      ],
+      "recommended_action": "Уже обработан; для крупных планов сохранять шрам именно на переносице.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "denis",
+      "name": "Архивист Денис / дежурный из звонка",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        172,
+        174,
+        175,
+        176,
+        177,
+        178,
+        181
+      ],
+      "evidence": "Прямо назван тем же дежурным, с которым говорили из Малинска; тетрадь/лист регистра и рация.",
+      "existing_registry_ids": [
+        "char_denis"
+      ],
+      "visual_material": [
+        "E06"
+      ],
+      "recommended_action": "Не добавлять второго персонажа «дежурный архивист».",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "nurse",
+      "name": "Медсестра Отдела",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        169,
+        172,
+        174,
+        178
+      ],
+      "evidence": "Помогла вывезти Артёма; в избе перевязывает другого раненого, остаётся с ним.",
+      "existing_registry_ids": [
+        "char_nurse"
+      ],
+      "visual_material": [
+        "E06"
+      ],
+      "recommended_action": "Образ есть; партнёр по сцене перевязки пока не внесён.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "higher_vampire",
+      "name": "Высший вампир",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        184,
+        185,
+        186,
+        187
+      ],
+      "evidence": "На голову выше человека, восковая серо-белая кожа, чёрные глаза, чёрная жила от груди к кругу.",
+      "existing_registry_ids": [
+        "char_higher_vampire"
+      ],
+      "visual_material": [
+        "E07"
+      ],
+      "recommended_action": "Есть самостоятельная ячейка; не объединять с Вячеславом или рядовыми упырями.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "bartender",
+      "name": "Бармен",
+      "kind": "existing_character",
+      "source_pdf_pages": [
+        167,
+        168,
+        189,
+        190
+      ],
+      "evidence": "Протирает бокал; в эпилоге спокойствие без холода.",
+      "existing_registry_ids": [
+        "char_bartender"
+      ],
+      "visual_material": [
+        "C12"
+      ],
+      "recommended_action": "Уже обработан; божественное имя или природу не назначать.",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "igor_dream",
+      "name": "Игорь в послераневом бреду",
+      "kind": "existing_character_variant",
+      "source_pdf_pages": [
+        167
+      ],
+      "evidence": "Стоит мокрый в дверном проёме; вместо глаз тёмные ямы с тусклым красным светом.",
+      "existing_registry_ids": [
+        "char_igor"
+      ],
+      "visual_material": [
+        "E02"
+      ],
+      "recommended_action": "Добавить текстовое состояние «бред после ранения» к существующему лицу; отдельного нового героя нет.",
+      "importance": "normal",
+      "notes": "E02 — живой базовый образ; финальное состояние на доске не нарисовано."
+    },
+    {
+      "key": "dima",
+      "name": "Дима",
+      "kind": "existing_character_reference",
+      "source_pdf_pages": [
+        131,
+        133
+      ],
+      "evidence": "Личина перевёртыша и сообщение об освобождении Димы.",
+      "existing_registry_ids": [
+        "char_dima"
+      ],
+      "visual_material": [
+        "E04"
+      ],
+      "recommended_action": "Существующий образ; освобождение дано текстом, новой сцены придумывать не нужно.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "elena",
+      "name": "Елена Воронцова",
+      "kind": "existing_character_reference",
+      "source_pdf_pages": [
+        131,
+        133
+      ],
+      "evidence": "Женщина из магазина как личина; Елену должны отпустить.",
+      "existing_registry_ids": [
+        "char_elena"
+      ],
+      "visual_material": [
+        "E05"
+      ],
+      "recommended_action": "Существующий образ; личина не удваивает персонажа.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "nastya",
+      "name": "Настя",
+      "kind": "existing_character_reference",
+      "source_pdf_pages": [
+        134,
+        161,
+        162
+      ],
+      "evidence": "Фото с надписью деду; внучке семь лет, косички, улыбка, зелёное солнце на рисунках.",
+      "existing_registry_ids": [
+        "char_nastya"
+      ],
+      "visual_material": [
+        "E05"
+      ],
+      "recommended_action": "Достаточно портрета на фотографии; сцену гибели не добавлять.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "alyona",
+      "name": "Алёна",
+      "kind": "existing_character_reference",
+      "source_pdf_pages": [
+        132
+      ],
+      "evidence": "Артём вспоминает Алёну над книгой.",
+      "existing_registry_ids": [
+        "char_alyona"
+      ],
+      "visual_material": [
+        "E02"
+      ],
+      "recommended_action": "Повторно использовать существующий образ при вставке воспоминания.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "water_reference",
+      "name": "Водяной",
+      "kind": "existing_character_reference",
+      "source_pdf_pages": [
+        140
+      ],
+      "evidence": "Артём вспоминает архивное дело на том берегу, которое уже вёл Макс.",
+      "existing_registry_ids": [
+        "char_water_spirit"
+      ],
+      "visual_material": [
+        "E03"
+      ],
+      "recommended_action": "В этой части только упоминание; самостоятельную карточку C13 готовит root по PDF100–105.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "shopkeeper_reference",
+      "name": "Хозяйка северного магазина",
+      "kind": "existing_character_reference",
+      "source_pdf_pages": [
+        140
+      ],
+      "evidence": "Упомянута женщина, которой кто-то из Отдела рассказал, как приручить Лешего.",
+      "existing_registry_ids": [
+        "char_north_shopkeeper"
+      ],
+      "visual_material": [
+        "E03"
+      ],
+      "recommended_action": "Не добавлять ещё одну женщину-ритуалистку.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "epilogue_family",
+      "name": "Женский и детский силуэты эпилога",
+      "kind": "existing_design_group",
+      "source_pdf_pages": [
+        136,
+        150,
+        190,
+        191
+      ],
+      "evidence": "Знакомые голоса без имён; в финале свет не даёт разглядеть лица.",
+      "existing_registry_ids": [
+        "char_epilogue_silhouettes"
+      ],
+      "visual_material": [
+        "E07",
+        "L20"
+      ],
+      "recommended_action": "Уже обработаны как единая группа; не утверждать биографию, имена или буквальное воскрешение.",
+      "importance": "high",
+      "notes": "Знакомые женские/детские голоса Нави не доказывают, что это физически та же семья."
+    },
+    {
+      "key": "wounded_department",
+      "name": "Безымянный раненый сотрудник в избе",
+      "kind": "missing_supporting_character",
+      "source_pdf_pages": [
+        172,
+        174,
+        178
+      ],
+      "evidence": "Из пяти добравшихся до переправы один раненый остаётся с медсестрой; она перевязывает его у окна.",
+      "existing_registry_ids": [
+        "char_nurse"
+      ],
+      "visual_material": [],
+      "recommended_action": "Добавить запись и компактный образ раненого сотрудника в групповом листе выживших; имя, возраст и тип раны не заданы.",
+      "importance": "medium",
+      "notes": "Не подменять им Антона или Артёма: оба уезжают к башне."
+    },
+    {
+      "key": "semyon_five",
+      "name": "Пятеро людей Семёна",
+      "kind": "missing_recurrent_group",
+      "source_pdf_pages": [
+        172,
+        174,
+        178,
+        181,
+        182
+      ],
+      "evidence": "Пятеро крепких немолодых молчаливых мужчин; охотничьи ружья и подручное снаряжение; все пятеро распределены в пикапе.",
+      "existing_registry_ids": [
+        "char_semyon"
+      ],
+      "visual_material": [],
+      "recommended_action": "Нужен один групповой лист/промпт с пятью различимыми силуэтами, без вымышленных имён и биографий.",
+      "importance": "high",
+      "notes": "Раненый на левом фланге181 — состояние одного из этой группы, не обязательно шестой человек."
+    },
+    {
+      "key": "department_hostiles",
+      "name": "Оперативники Виталия и погоня",
+      "kind": "missing_recurrent_group",
+      "source_pdf_pages": [
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "evidence": "У крыльца двое в бронежилетах; автоматы, затем погоня с фонарями и командами.",
+      "existing_registry_ids": [
+        "char_vitaly"
+      ],
+      "visual_material": [],
+      "recommended_action": "Добавить групповой типаж экипировки/силуэтов Отдела для засад и погони. Двум у крыльца закрепить различимость, не делать отдельные именные биографии.",
+      "importance": "high",
+      "notes": "Число людей всей погони не указано; не считать, что их всего двое."
+    },
+    {
+      "key": "wolf_creature",
+      "name": "Волчья тварь из видения башни",
+      "kind": "missing_creature_type",
+      "source_pdf_pages": [
+        164,
+        165
+      ],
+      "evidence": "Вытянутая волчья морда с человеческими глазами; встаёт на задние лапы, становится выше/шире, мелькает человеческий профиль.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Нужен отдельный концепт в листе бестиария; название вида не дано, не закреплять автоматически «оборотень».",
+      "importance": "medium",
+      "notes": "P07 показывает низкую длинную тварь, а не эту описанную волчью фигуру."
+    },
+    {
+      "key": "ghouls",
+      "name": "Рядовые упыри башни",
+      "kind": "missing_creature_type",
+      "source_pdf_pages": [
+        164,
+        165,
+        182
+      ],
+      "evidence": "В видении длинные руки и полая грудь; при штурме широкий упырь с руками как лопаты.",
+      "existing_registry_ids": [
+        "prop_p07"
+      ],
+      "visual_material": [],
+      "recommended_action": "Нужен типовой образ с двумя телесными вариантами; отличать от высшего вампира E07 и Вячеслава C06.",
+      "importance": "high",
+      "notes": "Не требуется отдельная биография каждому упырю; P07 ни в карте ячеек, ни в каноне не задаёт их отдельного образа."
+    },
+    {
+      "key": "navii",
+      "name": "Навьи — неупокоенные души у башни",
+      "kind": "partially_covered_creature_type",
+      "source_pdf_pages": [
+        165,
+        181,
+        182
+      ],
+      "evidence": "Тонкие почти прозрачные фигуры с провалами вместо лиц; встают из чёрной воды, атакуют Лешего.",
+      "existing_registry_ids": [
+        "loc_nav"
+      ],
+      "visual_material": [
+        "L17 distant_silhouettes"
+      ],
+      "recommended_action": "Нужен уточняющий лист/промпт близкого вида и движений. Дальние силуэты L17 уже есть, поэтому это частичное покрытие, не полное отсутствие.",
+      "importance": "high",
+      "notes": "Безликие силуэты Нави150 не обязаны быть идентичны всем видам существ у башни."
+    },
+    {
+      "key": "low_creatures",
+      "name": "Низкая длинная тварь и волна существ на длинных локтях",
+      "kind": "partially_covered_creature_type",
+      "source_pdf_pages": [
+        180,
+        181
+      ],
+      "evidence": "Первая тварь низкая, длинная, конечности складываются не туда; следующая волна — длинные локти, мокрая кожа и тонкие зубы.",
+      "existing_registry_ids": [
+        "prop_p07"
+      ],
+      "visual_material": [
+        "P07 upper_right"
+      ],
+      "recommended_action": "Базовый низкий тип уже есть; дополнить текстом вариант длинных локтей/мокрой кожи. Не считать каждый экземпляр новым персонажем.",
+      "importance": "medium",
+      "notes": ""
+    },
+    {
+      "key": "devils",
+      "name": "Черти",
+      "kind": "covered_creature_type",
+      "source_pdf_pages": [
+        165
+      ],
+      "evidence": "Маленькие жилистые, копытца и узкие плечи; один щёлкает зубами, другой тянет ржавую цепь.",
+      "existing_registry_ids": [
+        "prop_p07"
+      ],
+      "visual_material": [
+        "P07 upper_left"
+      ],
+      "recommended_action": "Использовать имеющийся тип; цепь — сценический реквизит. Чёрт не пропущен.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "dark_silhouette",
+      "name": "Высокий безликий силуэт с давлением в висках",
+      "kind": "partially_covered_manifestation",
+      "source_pdf_pages": [
+        137,
+        168
+      ],
+      "evidence": "Нечеловеческий высокий силуэт без чётких границ; в барном бреду назван тем же; без лица и голоса.",
+      "existing_registry_ids": [
+        "prop_p07"
+      ],
+      "visual_material": [
+        "P07 pressure_boundary_only"
+      ],
+      "recommended_action": "Добавить состояние/концепт безликого силуэта к визуальному языку угрозы. Не утверждать, что это буквальный портрет древнего бога.",
+      "importance": "medium",
+      "notes": "P07 содержит чёрное небо/давление, но отдельная фигура на листе не заявлена."
+    },
+    {
+      "key": "unnamed_god",
+      "name": "Безымянный древний бог",
+      "kind": "covered_abstract_threat",
+      "source_pdf_pages": [
+        162,
+        163,
+        165,
+        176,
+        177
+      ],
+      "evidence": "Виталий называет того, чьё имя вырезали из истории; последствия — расплетание мира и утрата различий.",
+      "existing_registry_ids": [
+        "prop_p07"
+      ],
+      "visual_material": [
+        "P07 lower_left"
+      ],
+      "recommended_action": "Достаточно правил воздействия/абстрактного проявления. Не давать имя, лицо, мифологическую биографию или нового «персонажа DC».",
+      "importance": "high",
+      "notes": ""
+    },
+    {
+      "key": "nav_voices",
+      "name": "Голоса и безликие обитатели Нави",
+      "kind": "partially_covered_group",
+      "source_pdf_pages": [
+        150,
+        151,
+        152,
+        153,
+        166
+      ],
+      "evidence": "Мужские, женские и детские голоса; силуэты без лиц; позже слышатся чужие голоса Виталия, Макса, Антона.",
+      "existing_registry_ids": [
+        "loc_nav"
+      ],
+      "visual_material": [
+        "L17"
+      ],
+      "recommended_action": "Фон/звуковой слой и дальние силуэты уже покрыты; не делать отдельных носителей каждого голоса.",
+      "importance": "normal",
+      "notes": ""
+    },
+    {
+      "key": "vitaly_daughter",
+      "name": "Дочь Виталия, мать Насти",
+      "kind": "mention_only",
+      "source_pdf_pages": [
+        161
+      ],
+      "evidence": "Виталий говорит, что дочь с тех пор с ним не разговаривает.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Добавить в текстовый указатель упоминаний. Портрет не нужен, пока адаптация не решит показать флешбэк.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "lada_grandmother",
+      "name": "Бабка Лады",
+      "kind": "mention_only",
+      "source_pdf_pages": [
+        146
+      ],
+      "evidence": "Лада предлагает ритуал за городом около дома своей бабки.",
+      "existing_registry_ids": [
+        "loc_lada_ritual_house"
+      ],
+      "visual_material": [
+        "L16 location_only"
+      ],
+      "recommended_action": "Учесть как упомянутую родственницу; живой/мёртвый статус и внешность не определены, изображение не требуется.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "vyacheslav_dispatcher",
+      "name": "Рабочий диспетчер Вячеслава",
+      "kind": "mention_only",
+      "source_pdf_pages": [
+        172
+      ],
+      "evidence": "Антон сообщает, что Вячеслав вышел через рабочего диспетчера.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Упоминание в текстовом указателе, без отдельной карточки и без приписывания имени.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "contact_anton",
+      "name": "Неназванный контакт Антона для освобождения Димы",
+      "kind": "mention_only",
+      "source_pdf_pages": [
+        133
+      ],
+      "evidence": "Антон устроил освобождение одним звонком нужному человеку.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Текстовое упоминание; лицо и отдельная сцена не нужны.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "forest_man",
+      "name": "Человек из города, принёсший знаки при вырубке леса",
+      "kind": "ambiguous_identity_mention",
+      "source_pdf_pages": [
+        158
+      ],
+      "evidence": "Сестра говорит, что лицо не удержать в памяти; он здесь, идёт за Артёмом с фонарями.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Зафиксировать неопределённость. Не объявлять новой самостоятельной личностью или Виталием без явного подтверждения, не изобретать лицо.",
+      "importance": "medium",
+      "notes": ""
+    },
+    {
+      "key": "attackers_family",
+      "name": "Неназванные пришедшие в дом Виталия",
+      "kind": "mention_only",
+      "source_pdf_pages": [
+        161
+      ],
+      "evidence": "Виталий говорит: за ним пришли в дом, но нашли не его.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Только текстовая запись события. Кто именно пришёл и сколько их было, не установлено; новые портреты не нужны.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "city_background",
+      "name": "Горожане и бабка с пакетом",
+      "kind": "background_group",
+      "source_pdf_pages": [
+        138,
+        139
+      ],
+      "evidence": "Дворовая бабка с пакетом; люди идут на работу.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Сценическая массовка. Отдельные паспорта каждому прохожему не требуются.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "neighbors",
+      "name": "Соседи, вызвавшие скорую",
+      "kind": "background_or_reported_group",
+      "source_pdf_pages": [
+        144,
+        164,
+        169
+      ],
+      "evidence": "За соседней дверью вода; позже шум и крики на лестнице; Лада говорит, что соседи вызвали скорую.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Фоновый групповой промпт только если эти кадры войдут в адаптацию. Не считать водопользователя144 тем же соседом164.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "medics",
+      "name": "Сотрудники местной больницы и скорой",
+      "kind": "reported_background_group",
+      "source_pdf_pages": [
+        133,
+        169
+      ],
+      "evidence": "Антону зашивали бок; Артёму перелили кровь и зашили рану; скорая у подъезда.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Групповая медицинская массовка при необходимости; не смешивать автоматически с существующей медсестрой Отдела.",
+      "importance": "low",
+      "notes": ""
+    },
+    {
+      "key": "other_department",
+      "name": "Остальные вырвавшиеся из Отдела и неназванные твари в вентиляции",
+      "kind": "reported_groups",
+      "source_pdf_pages": [
+        172
+      ],
+      "evidence": "Из Отдела вырвались двенадцать, до переправы добрались пятеро; существа вылезали из вентиляции.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Зафиксировать числа и событие. В текущем рассказе это пересказ, не требующий двенадцати новых карточек.",
+      "importance": "low",
+      "notes": "Число пятерых у переправы прямо дано; Антон, Кольцов, Денис, отдельный раненый и медсестра фигурируют в соседних сценах, но тождество этой пятёрки перечисленным людям не оговорено однозначно. Не выдумывать дополнительный состав и не объявлять поимённый список доказанным."
+    },
+    {
+      "key": "dog",
+      "name": "Собака за стеной",
+      "kind": "heard_animal",
+      "source_pdf_pages": [
+        164
+      ],
+      "evidence": "За стеной лает собака, когда домовой поднимает шум.",
+      "existing_registry_ids": [],
+      "visual_material": [],
+      "recommended_action": "Звуковой эффект; отдельная визуальная карточка не требуется, пока собака не показана.",
+      "importance": "low",
+      "notes": ""
+    }
+  ],
+  "findings": {
+    "uncovered_named_onstage_characters": [],
+    "missing_individual_supporting": [
+      "wounded_department"
+    ],
+    "missing_recurrent_groups": [
+      "semyon_five",
+      "department_hostiles"
+    ],
+    "missing_or_partial_bestiary": [
+      "wolf_creature",
+      "ghouls",
+      "navii",
+      "low_creatures",
+      "dark_silhouette"
+    ],
+    "mention_only_not_requiring_portraits": [
+      "vitaly_daughter",
+      "lada_grandmother",
+      "vyacheslav_dispatcher",
+      "contact_anton",
+      "forest_man",
+      "attackers_family"
+    ],
+    "main_conclusion": "Все названные действующие персонажи этой части уже представлены. Полнота отдельных лиц не равна полноте массовки, видовых существ и поздних состояний."
+  },
+  "anton_note": {
+    "pages": [
+      141,
+      171,
+      172,
+      173,
+      176,
+      177,
+      181,
+      184,
+      185
+    ],
+    "conclusion": "Просьба о сильном волевом человеке системы согласуется с текстом. Сутулость и мешковатая куртка принадлежат позднему раненому состоянию, а не базовому телосложению."
+  },
+  "identity_cautions": [
+    "Лада, Яга и проводник — один персонаж.",
+    "Архивист Денис и раздражённый дежурный из Малинска прямо объединены текстом172/174.",
+    "Облики Антона, Елены, Димы и Артёма у брата — не новые герои.",
+    "Сестра в облике Артёма и тёмноволосой девушки — одна героиня.",
+    "Игорь без глаз167 — состояние бреда, не новая сущность с отдельным именем.",
+    "Безликий силуэт не отождествлён текстом однозначно с древним богом.",
+    "Человек, организовавший вырубку, не получает нового имени или портрета из намёка158.",
+    "«Бабка с одной ногой и котом» на PDF142 — гипотетический пример в шутке Артёма, а не ещё один действующий персонаж."
+  ]
+}

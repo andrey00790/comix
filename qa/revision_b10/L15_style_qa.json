@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "id": "L15",
+  "review_id": "L15",
+  "registry_id": "L15",
+  "name": "Городская квартира Лады на Витебской линии",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+  "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+  "image_sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+  "source_image_sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+  "historical_source_qa": "qa/style_tests/L15_xfiles_v01.json",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-451d1246-a7c1-4049-a73b-a8b73f669445.png",
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompts/style_tests/L15_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L15_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_sha256": "92ff1a7e155568be5acd717ae6327ad1219cacd571dc6561e03d2b09e828296e",
+  "prompt_hashes": {
+    "prompts/style_tests/L15_xfiles_ink_v02_style_locked.txt": "92ff1a7e155568be5acd717ae6327ad1219cacd571dc6561e03d2b09e828296e"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "role": "exact structural edit target"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style only; content/palette not transferred"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style only; content/palette not transferred"
+    }
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    8,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "book_evidence": [
+    "PDF 141–143: Витебская линия, старый квартал, более низкие дома и узкие дворы; подъезд с серыми стенами и старыми почтовыми ящиками.",
+    "PDF 143: пятый этаж, мигающая лампа; обычная железная дверь без номера, дешёвая коричневая краска, новый глазок; на двери нет костей, трав или сказочных украшений.",
+    "PDF 144: у двери есть полка, куда Лада ставит кружку. Весь разговор происходит у порога.",
+    "PDF 146: ритуал нельзя провести в этой квартире; для него едут за город.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Старый узкий двор с высоким жилым домом и обычными машинами."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Обшарпанная лестница, почтовые ящики, холодный свет."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Площадка пятого этажа и ненумерованная железная дверь в коричневой краске."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Вид из прихожей через ту же дверь; чашка на полке у порога."
+    }
+  ],
+  "design_proposals": [
+    "Вид двора и фасада, форма лестничных перил и узкий фрагмент прихожей за дверью — нейтральные предложения.",
+    "Не проектируем неописанные кухню, спальню или магическую мастерскую как факт романа.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "limitations": [
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Верх здания частично вне кадра; этажность по видимому фрагменту не является фасадным обмером.",
+    "Новая версия ожидает авторского просмотра.",
+    "Стилевое редактирование не является утверждением будущих сюжетных кадров или инженерным обмером."
+  ],
+  "revision_note": "Единая отделка по согласованным L01 и пилоту: крупные чёрные тени, плоские локальные цвета, экономный штрих; композиция и предметы сохранены.",
+  "author_override": "Все материалы должны соответствовать ранее согласованной манере барных страниц, Артёма и официантки.",
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "/root/b10_creature",
+    "blocking_issues": [],
+    "whole_output_reviewed": true,
+    "style_comparison": "Контур стал сильнее, фактура укрупнена, тени объединены. Сравнено с реальными L01 и пилотом 001, прикреплёнными к генерации.",
+    "checks": [
+      "Четыре вида сохранены; двор с тремя видимыми машинами, лестница, закрытая дверь и вид из прихожей.",
+      "У двери нет номера/магических украшений; кружка на полке у порога; ручка и петли связны.",
+      "Стены и мокрый двор переведены в крупные плоскости; весенняя молодая листва сохранена."
+    ],
+    "text": "Не добавлены подписи, логотипы или реплики."
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P01",
+  "id": "P01",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [],
+  "name": "Три книги",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+  "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b7f411ef-c460-43ff-aa74-2d3a98ad6ec6.png",
+  "prompt_file": "prompts/style_tests/P01_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/P01_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "113986db1502cb1b2c2ee084c47a6f65deadc43f4023c6522fa8d622b3aced51",
+  "prompt_hashes": {
+    "prompts/style_tests/P01_xfiles_ink_v01.txt": "113986db1502cb1b2c2ee084c47a6f65deadc43f4023c6522fa8d622b3aced51",
+    "prompts/assets/objects/P01_symbol_consistency_v02.txt": "cbc5cc6a2aeab7e9e1e70f8b3a57cce174bdd5630a80aaea6bffbf03eba48d7c"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/objects/P01_symbol_consistency_v02.txt"
+  ],
+  "source_board_id": "P01",
+  "source_board": "review/assets/objects/P01_symbol_consistency_v02.png",
+  "source_region": "whole board, four separate cells",
+  "source_board_sha256": "49ceb475e460acb737ddd5d7b0dbd3ec582f095304a662ef12e546c449febbf5",
+  "reference_inputs": [
+    {
+      "file": "review/assets/objects/P01_symbol_consistency_v02.png",
+      "sha256": "49ceb475e460acb737ddd5d7b0dbd3ec582f095304a662ef12e546c449febbf5",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board, four separate cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    62,
+    76,
+    79,
+    84,
+    94,
+    151,
+    152,
+    187
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Первая книга толстая, чёрная, потёртая, тяжёлая и холодная.",
+    "Вторая тонкая и гибкая, из живой берёзовой коры, с желтоватыми смолистыми страницами; лёгкая и тёплая.",
+    "Третья почти чёрная, с вишнёвыми жилами на сгибах, в старой ткани и бечёвке в два оборота; тяжёлая и холодная.",
+    "Трёхчастный знак явно назван для первой/второй книги; точная геометрия не дана."
+  ],
+  "design_proposals": [
+    "Пропорции книг, обработка углов и конкретный графический вариант трёхчастного знака предлагаются для комикса."
+  ],
+  "actual_views": [
+    {
+      "position": "top_left",
+      "description": "Первая тяжёлая книга в потёртой почти чёрной коже."
+    },
+    {
+      "position": "top_right",
+      "description": "Вторая тонкая книга с гибкой берестяной обложкой и жёлтыми страницами."
+    },
+    {
+      "position": "bottom_left",
+      "description": "Третья тёмная книга с вишнёвыми прожилками, старой тканью и двумя оборотами бечёвки."
+    },
+    {
+      "position": "bottom_right",
+      "description": "Сравнение тех же трёх книг: первая слева, тонкая берестяная спереди в центре, завёрнутая третья справа."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "На каждой видимой обложке пересчитаны три отдельные контурные треугольника, один выше и два ниже; новых кругов, четвёртого треугольника или букв нет.",
+      "Общий знак повторён на всех трёх книгах и в сравнении; ручная перспектива не объявляется метрической схемой P02.",
+      "На третьей книге ровно два видимых оборота бечёвки и в отдельном виде, и в сравнении; ткань проходит под шнуром.",
+      "Вторая книга заметно тоньше первой и третьей; материалы различаются, страницы входят в переплёт.",
+      "Корешки, блоки страниц и опорные тени согласованы; книги лежат на поверхности и не пересекаются невозможным образом."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/P01_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b7f411ef-c460-43ff-aa74-2d3a98ad6ec6.png",
+      "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+      "prompt_sha256": "113986db1502cb1b2c2ee084c47a6f65deadc43f4023c6522fa8d622b3aced51",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Точный контур, размер знака и его повтор на третьей книге — предложение дизайна, не дословное описание первоисточника.",
+    "Это рисованный лист материалов; для точного плоского знака использовать векторную схему P02 после согласования.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "prop_p01",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

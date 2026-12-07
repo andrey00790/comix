@@ -1,0 +1,106 @@
+{
+  "review_id": "E01-C",
+  "registry_id": "char_sergey",
+  "character": "Серёга, водитель",
+  "batch": "INK-B03",
+  "use_case": "style-transfer with single-character sheet expansion",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-528b218a-17af-405c-99df-a27595418a93.png",
+  "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E01.png",
+      "role": "approved_identity_board_selected_person_only",
+      "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "source_region": {
+        "description": "RIGHT THIRD: moustached driver. Exclude the amulet and offered-hand gesture; do not copy central woman/reflection or left Alexey.",
+        "normalized_bbox_approx": [
+          0.6666666667,
+          0,
+          1,
+          1
+        ],
+        "board_pixels": [
+          1774,
+          887
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E01-C_xfiles_ink_v01.txt",
+  "prompt_sha256": "35c6ccf65a0ff3f179c77de3736f7ebcd58e62c85b2b0fe34adfb5e92577b16a",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a SOURCE IDENTITY BOARD containing several different people in columns. SELECT ONLY the one person identified below from the specified source column. Preserve that approved person's exact face, apparent age, haircut, facial hair, visible clothes and individual physical character. Do not copy any other person, reflection, object or the source board layout. This task expands that one approved person into a NEW SEPARATE five-view character sheet; the new layout and standing pose are explicitly requested. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected person from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create exactly FIVE views of the selected person on ONE separate landscape 3:2 sheet, requested size 1536 by 1024 pixels: large three-quarter head-and-shoulders portrait upper left, a strict side profile in the upper middle, a full standing figure on the right, and two smaller distinct facial-expression studies at lower left and lower middle. Use clear space between views. All views show the SAME person with identical features and costume. The full standing figure and both hands and feet must be uncut. This new layout replaces the grouped source composition. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the selected person's inherited costume and facial character, not the style-reference man's body or clothes. New lower-body details not visible in the selected source region are restrained design proposals, not new facts claimed from the novel.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nSELECTED IDENTITY — E01-C, SERYOGA THE DRIVER (СЕРЁГА):\nUse ONLY THE MOUSTACHED MAN IN THE RIGHT THIRD OF IMAGE 1. Preserve his particular broad weathered middle-aged face, apparent age around fifty, short dark hair grey at the temples, short dark/grey moustache, light rough facial stubble, lively narrow-eyed expression, and dry restrained half-smile. Preserve the ordinary sturdy practical driver's proportions: he is not Artyom, a soldier, an athlete or a caricature. Ignore the tired man in the left panel and the woman/reflection in the middle panel completely.\nRetain his exact faded muted-blue zip-front work jacket, its visible collar, pockets and cuffs, over the grey ribbed knitted sweater. Translate blue jacket wear into a few drawn contour breaks and flat shapes, not photographic distressed texture. Preserve the facial age, moustache, greying hair and relaxed civilian character in every view. New lower body, which is not visible on the source board: plain straight dark charcoal trousers and ordinary worn dark shoes, without uniform details or fashion accessories. These are deliberately modest DESIGN PROPOSALS, not claimed book descriptions.\nIMPORTANT EXPLICIT CHANGE: REMOVE AND DO NOT INCLUDE THE AMULET. Do NOT copy the offered-hand gesture, pendant, sun shape, any cord, chain, medallion or jewellery from the source. This character's amulet has a separate unapproved design and must not appear anywhere on this sheet, even as a tiny detail or inset. Both arms rest naturally DOWN AT HIS SIDES with relaxed empty hands, all fingers connected naturally to the palms; there is no held object. Do not turn the source's forward foreshortened hand into a giant hand. Full standing figure is neutrally balanced, both shoes contacting the floor, no car, no keys, no cigarette and no scene background. The two smaller expressions are his dry friendly half-smile and a guarded serious attentive look, not anger or a new supernatural state. Preserve one consistent Seryoga throughout all five views.\n",
+  "source_pdf_ranges": [
+    [
+      15,
+      16
+    ]
+  ],
+  "source_pdf_pages_checked": [
+    15,
+    16
+  ],
+  "canon_notes": [
+    "PDF15–16: разговорчивый водитель Серёга везёт Артёма на старой ржавой «девятке» и передаёт амулет. Точный возраст и внешность подробно не описаны.",
+    "Амулет — отдельный неутверждённый реквизит. На новой карточке полностью отсутствует; принятие образа Серёги не считается принятием амулета."
+  ],
+  "design_proposals": [
+    "Видимый возраст около пятидесяти, широкое обветренное лицо, усы, седеющие виски, выцветшая синяя куртка и серый вязаный свитер — ранее принятый дизайн из правой ячейки E01.",
+    "Новые профиль/выражения/полная фигура с опущенными пустыми руками — расширение прежнего образа, требуют просмотра этой карточки.",
+    "Простые прямые тёмные брюки и обычные тёмные полуботинки, не видимые на исходном листе, — новые предложения дизайна, не канон книги."
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source board selected region and ink reference with generated result; invoked view_image on copied output. PNG size/mode/hash checked.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "single_correct_character_only": true,
+      "exactly_five_views_new_layout": true,
+      "drawn_ink_flat_muted_colour": true,
+      "recognizable_right_source_identity_age_moustache": true,
+      "faded_blue_jacket_grey_knit_preserved": true,
+      "ordinary_civilian_driver_not_artem_or_soldier": true,
+      "both_arms_lowered_hands_empty": true,
+      "hands_connected_no_extra_digits_observed": true,
+      "full_shoes_grounded": true,
+      "amulet_cord_sun_symbol_completely_absent": true,
+      "no_new_weapons_jewellery_tattoos_props_text": true
+    },
+    "notes": [
+      "Обветренное широкое лицо, усы и седеющие виски узнаваемы; нижние этюды различают сухую полуулыбку и настороженное внимание.",
+      "Обе кисти расслаблены у боков, связаны с предплечьями; ступни в кадре с опорными тенями.",
+      "Нет амулета, шнура, солнечного знака, машины, ключей или других новых предметов. Новая версия пока не утверждена."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "алену блондинкой сделай а остальное - согласовано",
+    "decision_id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+    "review_id": "E01-C",
+    "accepted_scope": [
+      "Точный показанный отдельный тушевой лист E01-C ink_v01; внешность, одежда, ракурсы и показанные детали."
+    ],
+    "limitations": [
+      "Алёна E02-B исключена из этого утверждения: для неё запрошен блонд. Другие карточки, локации, реквизит и страницы не утверждены этим сообщением.",
+      "Отдельный амулет Серёги не показан на карточке и не утверждён."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+    "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+  },
+  "new_design_proposals_status": "Показанные на точном листе детали приняты автором; происхождение как художественного предложения сохраняется."
+}

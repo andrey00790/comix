@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E07-A",
+  "id": "E07-A",
+  "registry_id": "char_higher_vampire",
+  "name": "Высший вампир",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+  "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "prompt_file": "prompts/style_tests/E07-A_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E07-A_xfiles_ink_v01.txt",
+    "prompts/style_tests/E07-A_xfiles_ink_v01_eyes_correction.txt"
+  ],
+  "prompt_sha256": "d433caa69e5992d29e9082ab31ac47e5ea13f4294343f5c6d64d47f0f742a510",
+  "prompt_hashes": {
+    "prompts/style_tests/E07-A_xfiles_ink_v01.txt": "d433caa69e5992d29e9082ab31ac47e5ea13f4294343f5c6d64d47f0f742a510",
+    "prompts/style_tests/E07-A_xfiles_ink_v01_eyes_correction.txt": "793d8cef60377d4ca799434f0a24084ee916c45a18330524aa5639bf29cf7f92"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ac1d7c9a-9e39-4699-8e37-8cc49a7b4634.png",
+  "source_board": "review/assets/extra_characters/E07.png",
+  "source_region": "left half",
+  "source_board_sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E07.png",
+      "region": "left half",
+      "sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+      "author_approved": false,
+      "role": "identity candidate, selected person only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "drawing medium and muted flat colors only; no face/body/tattoo/costume transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    83,
+    184,
+    185,
+    186,
+    187
+  ],
+  "source_pdf_pages_read": [
+    83,
+    184,
+    185,
+    186,
+    187
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF184: на голову выше человека, серо-белая кожа старого воска, чёрные глаза без отражений; от груди к кругу тянется тонкая чёрная жила.",
+    "PDF185–187: это противник финального эпизода; его не отождествлять с Вячеславом.",
+    "PDF83 описывает более раннее появление древнего вампира. Прямого подтверждения тождества с финальным высшим нет; решение D08 остаётся открытым."
+  ],
+  "design_proposals": [
+    "Гладкий череп, конкретное вытянутое лицо, длинное тёмное пальто и фигура развивают неутверждённый E07.",
+    "Тёмные брюки, обувь, нейтральная поза и профиль предложены для эталонной карточки; относительный высокий рост проверяется при постановке рядом с другими героями."
+  ],
+  "actual_views": [
+    "Крупный портрет3/4",
+    "Профиль",
+    "Фронтальный портрет",
+    "Полный рост"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_a",
+    "checks": [
+      "Четыре вида, лицо и длинное тёмное пальто согласованы.",
+      "На первом результате появились блики в глазах; точечной генеративной правкой они удалены во всех видах. Итоговые глаза матово-чёрные, без отражений.",
+      "Две руки с длинными пальцами, нормальные кистевые суставы, обе ступни показаны; лицо и тело не смешаны с братом-перевёртышем."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "superseded_technical_draft",
+      "file": "review/assets/style_tests/drafts/E07-A_xfiles_ink_v01_draft01.png",
+      "sha256": "80898ce81ae2dbffb8929b3ee3cbd25ea34fbf150eed1a8e992eac6da20867b7",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9f980c4a-713e-44b3-9294-bf0d114cb377.png",
+      "prompt_file": "prompts/style_tests/E07-A_xfiles_ink_v01.txt",
+      "issue": "В глазах появились блики, противоречащие прямому описанию PDF184.",
+      "author_approved": false
+    },
+    {
+      "attempt": 2,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ac1d7c9a-9e39-4699-8e37-8cc49a7b4634.png",
+      "prompt_file": "prompts/style_tests/E07-A_xfiles_ink_v01_eyes_correction.txt",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Исходная групповая ячейка и этот новый отдельный лист ещё не утверждены автором. Решение ожидается по точному показанному PNG/PDF.",
+    "Нейтральный эталон внешности не утверждает автоматически будущие сюжетные состояния или сцены.",
+    "Тонкая чёрная жила и ритуальное окружение не показаны на нейтральном листе; их сценический рисунок предстоит отдельно.",
+    "Карточка не принимает решение D08 о тождестве с вампиром Отдела."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E07-A",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E07-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди.",
+      "Тождество с вампиром Отдела D08 и ритуальные действия этим нейтральным листом не определяются."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

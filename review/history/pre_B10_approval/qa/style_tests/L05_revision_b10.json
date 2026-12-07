@@ -1,0 +1,118 @@
+{
+  "book_evidence": [
+    "PDF 36, 55: Здание похоже на старый советский НИИ: бетонная коробка с рядами одинаковых окон, вахта; почти все окна горят глубокой ночью. На пятом этаже коридор, потёртые стулья и кофемашина.",
+    "PDF 55, 58, 84: Кабинет Виталия: стол, папки, монитор, кружка; рамка с фотографией перевёрнута лицом вниз.",
+    "PDF 85-86: Архив в подвале: длинный коридор, низкий потолок, жёлтый свет, стойка заведующего, металлические шкафы и старый деревянный стол.",
+    "PDF 58, 81: Есть кафе в цоколе; изъятую книгу внесли в опись и заперли в сейф. Пространственная связь сейфа и архива не уточнена."
+  ],
+  "design_proposals": [
+    "Сухая позднесоветская административная эстетика: бетон, линолеум, крашеные стены, люминесцентный свет.",
+    "В лист включены четыре опорные зоны; кафе, медосмотр и сейф требуют отдельных деталей при раскадровке.",
+    "Положение стола и шкафа в кабинете — кандидатная сценография.",
+    "Пять надземных этажей, план мебели и расположение проходов сохраняют исходное дизайн-предложение; книга однозначно задаёт пятый этаж, но не полный архитектурный проект."
+  ],
+  "actual_views": [
+    "Верх слева: ночной фасад Отдела, пять надземных этажей.",
+    "Верх справа: коридор пятого этажа и кофемашина.",
+    "Низ слева: кабинет Виталия с рамкой лицом вниз.",
+    "Низ справа: подвальный архив."
+  ],
+  "source_pdf_pages": [
+    36,
+    37,
+    55,
+    58,
+    81,
+    83,
+    84,
+    85,
+    86
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L05",
+  "review_id": "L05",
+  "registry_id": "loc_department",
+  "name": "Отдел",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+  "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+  "image_sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+  "source_image_sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+    "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L05_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L05_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L05_xfiles_ink_v02_style_locked.txt": "48fdd756bad3feb5161f85b942679f08395dbe176c13958e0b3a6fdcd4d82bcf"
+  },
+  "prompt_sha256": "48fdd756bad3feb5161f85b942679f08395dbe176c13958e0b3a6fdcd4d82bcf",
+  "historical_source_qa": "qa/style_tests/L05_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L05_style_qa.json",
+    "sha256": "bd216bc85937c661a7ee93027e0ae807f48e9f1535df4878531cef219f7a6ca9"
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four panels retained; night institutional exterior has five above-ground storeys.",
+      "Corridor chairs/coffee machine, office desk/folders/face-down picture, basement archive furniture and low ceiling retained.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Рисунок приведён к тушевой манере согласованного барного пилота: единый контур, крупные тени, обобщённая фактура и цвет. Содержание и планировка сохранены.",
+  "author_override": "Единая рисовка всех материалов по согласованному барному пилоту, C01 и C11; наполнение каждой сцены по контексту книги.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-07",
+  "id": "L11",
+  "name": "Затон у старой мельницы",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_parent_style_trial_review_pending",
+  "author_approved": false,
+  "reviewer_task": "/root/b10_tail_context_audit",
+  "file": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-57821052-7f33-4701-bd3e-aad88a1b19da.png",
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "prompt_file": "prompts/style_tests/L11_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "a75c591b32a4d11143bc76038fe318d5bccc142aaf12cca8e51aa32ce4ad8bdb",
+  "prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+      "role": "edit target, scene composition and content",
+      "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "role": "approved bar drawing language only",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "role": "approved pilot drawing language only",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e"
+    }
+  ],
+  "request": "Strict style-only trial using actual approved bar and pilot references; simplify over-rendered outdoor surface detail while preserving the original four environment states.",
+  "context_correction": "L11 is the old mill pool with ruined piles, garage row and rusty pontoon, not a redesigned operational boat station.",
+  "visual_changes": [
+    "Clearer variable-weight black outlines on slabs, ruined beams, garage fronts and pontoon railings.",
+    "Broad, deliberate black shadow groups replace many small surface marks and smooth shaded recesses.",
+    "Grass and tree foliage are grouped into a limited number of readable silhouettes.",
+    "Water reflections are simplified graphic shapes; still-water and morning-ripple states remain distinct.",
+    "Stone and timber use local colour planes with fewer cracks/grain marks; no bar content or people transferred."
+  ],
+  "visual_checks": {
+    "four_panels_same_order_and_viewpoints": true,
+    "garage_row_shoreline_wooden_sill_ruined_piles_and_pontoon_preserved": true,
+    "no_restored_intact_mill_or_new_boat_station": true,
+    "upper_left_upper_right_lower_left_remain_evening": true,
+    "lower_right_remains_morning_with_ripples": true,
+    "evening_water_still_without_invented_wave_pattern": true,
+    "exactly_three_fish_on_paper": true,
+    "one_flour_mound_separate_from_fish": true,
+    "grey_cable_coil_and_fastening_on_dry_side_retained": true,
+    "no_added_people_or_creatures": true,
+    "no_text_or_watermarks": true,
+    "opaque_rgb_output": true,
+    "original_target_hash_unchanged": true
+  },
+  "limitations": [
+    "This is a proposed drawing-treatment revision. It has not been approved by the author or selected into the shared current manifest.",
+    "Graphic simplification necessarily recomposes small vegetation shapes, reflection edges and surface marks; the result is not pixel-identical outside a local patch.",
+    "Parent must judge whether the magnitude of the style change is the intended production standard before applying this approach to more locations.",
+    "Existing cable/fastening scene staging remains a visual design reference, not an engineering specification."
+  ],
+  "blocking_issues_observed": [],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "originals_changed": false
+}

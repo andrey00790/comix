@@ -1,0 +1,142 @@
+{
+  "review_id": "E04-B",
+  "registry_id": "char_zoya",
+  "character": "Баба Зоя",
+  "batch": "INK-B05",
+  "use_case": "style-transfer and expansion of an unapproved candidate identity",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-114cff93-8dcd-4c9c-ae96-373f7a7f3860.png",
+  "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E04.png",
+      "role": "UNAPPROVED candidate board; selected TOP-RIGHT Zoya only",
+      "sha256": "5a68f0b1bd2ac6a8df1e2d0faa4326f37efd311390eebd8fb44ea345a1f3631c",
+      "author_approved": false,
+      "source_region": {
+        "description": "TOP RIGHT: small dry elderly human woman with grey bun, ochre knitted cardigan, dark skirt and hands resting on her lap. Ignore all three other cells.",
+        "normalized_bbox_approx": [
+          0.5,
+          0,
+          1,
+          0.5
+        ],
+        "board_pixels": [
+          1536,
+          1024
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E04-B_xfiles_ink_v01.txt",
+  "prompt_sha256": "c093aa1c90685e60ca4cfbd906085eeb6bfc430bc73739cb485ff38455fc74fe",
+  "prompt_saved_before_generation": true,
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a FOUR-PANEL SOURCE CANDIDATE BOARD, not an author-approved identity. SELECT ONLY the one person in the source cell identified below. Preserve that specific proposed face, apparent age, hair, visible outfit and individual character, without copying any of the other people. Expand this one candidate into a NEW separate five-view sheet; the old group layout and seated cropping are not to be preserved. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected person from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create exactly FIVE views of the selected person on ONE landscape 3:2 sheet, requested size 1536 by 1024 pixels: a large three-quarter head-and-shoulders portrait upper left, a strict side profile in the upper middle, a full standing figure on the right, and two smaller distinct facial-expression studies at lower left and lower middle. Use clear space between views. All views show the SAME person, identical face, age, hair and outfit. Full standing figure, hands and feet must remain uncut. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the selected candidate's inherited costume and distinctive facial character, not the style-reference man's body or clothes. Unseen lower-body details added below are modest design proposals, not book facts or pre-approved designs.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER — E04-B, BABA ZOYA (БАБА ЗОЯ), registry char_zoya:\nSelect ONLY THE TOP-RIGHT ELDERLY WOMAN in Image 1. Preserve this particular small frail elderly HUMAN neighbour: her gentle but direct eyes, deeply lived facial lines, small mature face, softly compressed lips, slender neck, sparse grey hair gathered in the same neat high bun, and quiet warm dignity. Do not invent a numeric age. She is recognizably the same proposed Zoya in every view, not a witch, not Baba Yaga, not a fairy-tale crone or a comic mascot. Ignore all three other people on the source board. No supernatural eyes, exaggerated hooked nose, grotesque wrinkles or fantasy anatomy.\nPreserve the faded ochre/mustard knitted button cardigan, its V-neck/button placket and visible sleeve/cuff shape, the modest grey under-blouse at the neck, and the simple dark brown skirt visible in the source. Translate the knit into economical deliberate lines and black-shadow planes, not photographic microscopic cable weave. Continue the skirt simply to mid-calf, with plain dark stockings and modest worn flat dark shoes: the previously unseen lower skirt length and footwear are NEW DESIGN PROPOSALS, not descriptions claimed from the novel. Preserve her small dry/slender frame with a mild natural elderly stoop, not a child's body or dwarf proportions.\nFull body: a quiet supported standing pose, feet planted and fully visible, hands gently and separately resting near the front of her thighs/skirt so each thin ordinary human hand and wrist is readable. Hands are empty, naturally five-fingered, with age shown by economical knuckle lines, not root-like extra joints. No cane, chair or added supports, no props, no magical gesture. The other views are head-and-shoulders studies. Two small expressions: calm neighbourly attention with a very slight warmth in the mouth, and quiet concern; avoid tears or theatrical despair tied to a later event.\nThe novel describes bread and a saucer of milk ON A SHELF BEHIND A CURTAIN as a household agreement with the house spirit. Do not move those objects into her hands, add a ritual or depict magic on this neutral identity sheet. Also do not add the yellow lampshade from the later moving-away scene, the daughter, cat, house spirit, containers, amulets or symbols. This is the normal human Zoya, not her mother or daughter. Keep her gentle specific identity and clothes while translating the medium into clean drawn ink, bold shadows and flat muted ochre/brown/grey colours on opaque light grey. Entire sheet is an UNAPPROVED candidate for author review.\n",
+  "source_pdf_ranges": [
+    [
+      108,
+      112
+    ]
+  ],
+  "source_pdf_pages_read": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "book_evidence": [
+    {
+      "pages": [
+        108
+      ],
+      "fact": "Баба Зоя — маленькая сухая женщина в вязаной кофте, живёт на пятом этаже, поит Артёма чаем. Чёрный хлеб и блюдце молока стоят на полке за занавеской для домового."
+    },
+    {
+      "pages": [
+        108
+      ],
+      "fact": "Объясняет старый соседский уговор: домовой бережёт, жильцы кормят. Это не описание личных колдовских способностей Зои."
+    },
+    {
+      "pages": [
+        110,
+        111,
+        112
+      ],
+      "fact": "Уезжает к дочери; в сцене переезда держит жёлтый абажур, просит Артёма взять домового. На базовом листе переезд, абажур и дочь не изображены."
+    }
+  ],
+  "audit_context": [
+    "qa/character_audit/part2.json: zoya. Её дочь и упомянутая мать не тождественны самой Зое."
+  ],
+  "design_proposals": [
+    "Конкретные черты, седые волосы в пучке, охристая кофта и тёмная юбка перенесены из ранее созданного НЕутверждённого кандидата E04. Точный численный возраст не заявлен.",
+    "Профиль, сдержанные выражения и полная стоящая фигура — новые ракурсы кандидата; прежняя сидячая поза не превращена в новый сюжет.",
+    "Длина нижней части юбки до середины голени, тёмные чулки и простые низкие туфли — новые предложения для ранее не показанных областей."
+  ],
+  "actual_views": [
+    "large_three_quarter_bust",
+    "right_facing_profile_bust",
+    "small_warm_attentive_bust",
+    "small_quiet_concern_bust",
+    "full_standing_figure_empty_hands"
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source cell and style reference with visible generated result; invoked view_image on copied PNG. Checked file size/mode/hash.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "single_correct_character_only": true,
+      "five_views": true,
+      "drawn_ink_flat_muted_colour": true,
+      "elderly_human_not_yaga_or_witch": true,
+      "small_dry_frame_and_grey_bun_preserved": true,
+      "cardigan_blouse_dark_skirt_preserved": true,
+      "same_specific_face_across_views": true,
+      "ordinary_hands_attached_readable_fingers": true,
+      "feet_fully_visible_and_grounded": true,
+      "empty_hands_no_moved_bread_milk_or_lampshade": true,
+      "no_new_magic_amulet_symbols_other_person_or_text": true
+    },
+    "notes": [
+      "Обе человеческие кисти свободно лежат перед бёдрами, пальцы связные; никаких корневых суставов домового не перенесено.",
+      "Стопы в простых туфлях полностью видны и имеют опорные тени. Материалы переданы тушью и локальными цветами.",
+      "Тёплое внимание и тихая тревога различаются без театральных эмоций; сохранилось достоинство обычной пожилой женщины.",
+      "Хлеб, молоко и поздний жёлтый абажур не превращены в реквизит базового листа. Старый и новый образы пока кандидаты."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдальше",
+    "author_message_id": null,
+    "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+    "review_id": "E04-B",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E04-B ink_v01: внешность, одежда, показанные ракурсы и видимые детали."
+    ],
+    "limitations": [
+      "Решение относится только к пяти точным карточкам INK-B05, не к другим персонажам, состояниям, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_05.pdf",
+    "review_document_sha256": "98163d4958c84c6f70238dcb409bdfc3827e89c115efc8edc4f150c46adb5fb6",
+    "attached_library_file_id": "libfile_fde3_f-537ac7b85eec8191b387d477590d0ca1_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется."
+}

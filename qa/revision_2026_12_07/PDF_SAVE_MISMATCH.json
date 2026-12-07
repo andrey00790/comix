@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "status": "resolved_delivery_content_equivalent",
+  "cause": "Unspecified byte-level difference between build output and retained copy; not an artwork or text difference.",
+  "build_sha256": "e30f6a422724ac844c33d313fa61c4c0a8f1ce920a82a2eb33ea138fcb5f652a",
+  "retained_sha256": "fb2778d647dbc90100b878208d581ed30acdb80339e11553b1dc147df7945373",
+  "build_bytes": 4121512,
+  "retained_bytes": 4146497,
+  "checks": {
+    "all_page_text_equal": true,
+    "all_page_render_equal": true,
+    "bookmarks_equal": true,
+    "links_equal": true
+  },
+  "resolution": "Use the retained exact copy as the delivery PDF; keep pre-save build metadata separately. No second upload needed."
+}

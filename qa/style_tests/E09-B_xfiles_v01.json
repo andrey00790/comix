@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E09-B",
+  "id": "E09-B",
+  "registry_id": "char_likhobory_messenger",
+  "name": "Мальчик-посыльный из Лихоборов",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+  "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/E09-B_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E09-B_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "b8d23747b585deb9370b759230d5ffe56d75ff222f97dd9699819abdc2c2f180",
+  "prompt_hashes": {
+    "prompts/style_tests/E09-B_xfiles_ink_v01.txt": "b8d23747b585deb9370b759230d5ffe56d75ff222f97dd9699819abdc2c2f180"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a8759f8d-4b39-4f20-a7f7-2b7fb0a3b8ff.png",
+  "source_board": "review/assets/extra_characters/E09.png",
+  "source_region": "top-right quarter",
+  "source_board_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E09.png",
+      "region": "top-right quarter",
+      "sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "author_approved": false,
+      "role": "identity candidate, selected person only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "drawing medium and muted flat colors only; no face/body/tattoo/costume transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    34
+  ],
+  "source_pdf_pages_read": [
+    34
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Запыхавшийся парень около14 лет упирается руками в колени и зовёт Артёма к старосте: за ним приехали.",
+    "Не является сыном хозяйки северного магазина."
+  ],
+  "design_proposals": [
+    "Короткие каштановые волосы, веснушки, синяя ветровка, футболка, джинсы и кеды развивают верхнюю правую неутверждённую ячейку E09.",
+    "Точные черты, профиль и нейтральные портреты являются предложениями дизайна."
+  ],
+  "actual_views": [
+    "Крупный портрет3/4",
+    "Профиль",
+    "Фронтальный портрет",
+    "Полная фигура после бега с руками на коленях"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_a",
+    "checks": [
+      "Четыре вида, подростковые пропорции и один и тот же веснушчатый мальчик.",
+      "В полной фигуре две кисти опираются на соответствующие колени, пять пальцев различимы, локти и колени связаны анатомически.",
+      "Оба кеда целиком, вес на поверхности; безопасная поза после бега, без ранения или угрозы."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a8759f8d-4b39-4f20-a7f7-2b7fb0a3b8ff.png",
+      "prompt_file": "prompts/style_tests/E09-B_xfiles_ink_v01.txt",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Исходная групповая ячейка и этот новый отдельный лист ещё не утверждены автором. Решение ожидается по точному показанному PNG/PDF.",
+    "Нейтральный эталон внешности не утверждает автоматически будущие сюжетные состояния или сцены."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E09-B",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E09-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

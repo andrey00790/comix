@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA10",
+  "id": "LA10",
+  "source_board_id": "LA10",
+  "registry_id": "LA10",
+  "name": "Башня: поле, левый фланг и железная дверь",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+  "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c836f60b-f479-40c0-b0b9-fada8a76ed34.png",
+  "prompt_file": "prompts/style_tests/LA10_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA10_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "b154f405229102e8ed6ab3be971a1212e4937fc3790f9f093ae1926bfedf7759",
+  "prompt_hashes": {
+    "prompts/style_tests/LA10_xfiles_ink_v01.txt": "b154f405229102e8ed6ab3be971a1212e4937fc3790f9f093ae1926bfedf7759"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA10_physics_v02.png",
+  "source_region": "whole board",
+  "source_board_sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+  "source_prompt_file": "prompts/assets/physics/LA10_physics_v02.txt",
+  "source_prompt_sha256": "7cac251a0e79d92ee69fc72e977c1c2e7847906bf9bf6acdd4a50db71fd4c9d7",
+  "legacy_prompt_locator": "prompts/assets/physics/LA10_physics_v02.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA10_physics_v02.png",
+      "sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    },
+    {
+      "file": "review/assets/locations/L19_water_tower_physics_v03.png",
+      "sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+      "role": "shared tower architecture/geometry continuity only",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/locations_additional/LA11.png",
+      "sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+      "role": "shared tower architecture/geometry continuity only",
+      "author_approved": false
+    }
+  ],
+  "source_pdf_pages": [
+    170,
+    175,
+    177,
+    179,
+    180,
+    181,
+    182,
+    183
+  ],
+  "source_pdf_pages_read": [
+    170,
+    175,
+    177,
+    179,
+    180,
+    181,
+    182,
+    183
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 179: широкое плоское поле, редкие бетонные блоки, старые траншеи; в центре примерно в четверти километра чёрная узкая башня с вертикальными окнами и багровым светом.",
+    "PDF 177, 180–182: отвлекающая группа движется слева, штурмовая — по центру; слева бетонная кромка и вода в траншее, после сдвоенного взрыва траншея проседает и открывается проход.",
+    "PDF 183: знаки на железе двери светятся тускло-зелёным; при взломе узор лопается, створка уходит внутрь.",
+    "PDF 183–184: за дверью винтовая лестница уходит вверх в красноватый сумрак.",
+    "Безоконная чёрная башня с огромной красной луной относится к видению PDF 164–165, а не к физическому полю PDF 179."
+  ],
+  "design_proposals": [
+    "Точная форма кирпичной башни развивается из неутверждённого L19; силуэт, пропорции, число окон и детали кладки остаются дизайном.",
+    "Раскладка блоков, траншеи, центрального прохода и точка наблюдения — постановка, а не измеренный план; стороны движения сохранены.",
+    "Форма железной створки, клёпки, петли и графика печати — предложения. Книга не задаёт пентаграмму или иной точный известный знак.",
+    "Материал ступеней и металлические перила уточняются в дизайне; канон требует винтового подъёма, а не ритуального зала на первом этаже.",
+    "Показ повреждённой траншеи без людей — отдельная средовая карточка, не новая сцена с дополнительными жертвами."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Поле и физическая башня от лесной кромки",
+    "Левый фланг с бетонными блоками и траншеей",
+    "Закрытая железная дверь со слабым зелёным узором",
+    "Та же дверь открыта внутрь, видны плоская площадка и начало винтовой лестницы"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Четыре исходных вида сохранены, людей и красной луны нет.",
+      "В верхней паре одна цилиндрическая промышленная башня с вертикальными окнами; бетонные блоки стоят на земле, траншея читается сквозь негустой дым.",
+      "В нижней паре сохранены камера, кирпичная арка, наружный марш, фонарь и окно.",
+      "Створка на правом внутреннем косяке уходит внутрь и расположена справа в помещении; не выступает на наружную лестницу и не погружается в пол.",
+      "Перед винтовой лестницей остаётся плоское место для прохода; створка и перила не пересекаются.",
+      "Дверной узор — круговой знак из актуального исправленного источника; книжный слабый зелёный оттенок читается."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+      "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c836f60b-f479-40c0-b0b9-fada8a76ed34.png",
+      "prompt_file": "prompts/style_tests/LA10_xfiles_ink_v01.txt",
+      "prompt_sha256": "b154f405229102e8ed6ab3be971a1212e4937fc3790f9f093ae1926bfedf7759",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Точная архитектурная планировка, высота ярусов, размеры лестниц и графика ритуала остаются кандидатами, а не техническим чертежом.",
+    "Ранний городской вид и позднее поле не образуют доказанную единую карту. Допустимо обсуждать городскую сторону и прилегающий пустырь; точный переход книгой не дан.",
+    "Три книги и ритуальный узор здесь условны: при производстве страниц использовать будущие утверждённые мастера соответствующего реквизита.",
+    "Красная луна и гладкая безоконная поверхность относятся только к видению, не к физической сцене штурма."
+  ],
+  "resolved_registry_id": "loc_la10",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

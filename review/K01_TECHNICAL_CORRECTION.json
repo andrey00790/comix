@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "id": "K01_PDF_PHYSICAL_SIZE",
+  "status": "technical_correction_applied_awaiting_author_review",
+  "author_approved": false,
+  "reason": "Координаты макета 1024×1536 ошибочно использовались как PDF points; приведён рабочий физический размер к размеру пилота 170×255 мм.",
+  "before": {
+    "pdf": "qa/publishing_preflight/history/K01_cover_lettered_before_cover_size_fix.pdf",
+    "sha256": "9120c26a446ffc8f3e224778c6286ce8d76123c5375498d4cba183bc21b4f8d4",
+    "size_mm": [
+      361.24444,
+      541.86667
+    ],
+    "effective_ppi": 72
+  },
+  "after": {
+    "pdf": "review/assets/covers/K01_cover_lettered.pdf",
+    "sha256": "0f652841af9d28f48bc195664c05b720a119333991f458fa692ff2cfbd951d0f",
+    "size_mm": [
+      170.00001,
+      254.99998
+    ],
+    "effective_ppi": 152.99764
+  },
+  "script": "scripts/build_design_diagrams.py",
+  "script_sha256": "c60c098fff554414b735fdc21e81cad6bac0ff1d0937d1633872967ef1d750d2",
+  "script_before": "qa/publishing_preflight/history/build_design_diagrams_before_cover_size_fix.py",
+  "rebuild_command": "python3 scripts/build_design_diagrams.py --cover-only --pdf-only",
+  "preserved": {
+    "embedded_original_raster_pixels": true,
+    "raster_dimensions": [
+      1024,
+      1536
+    ],
+    "identical_text": true,
+    "maximum_normalized_text_bbox_difference": 9.243142463227771e-07,
+    "art_png_sha256": "f9b5a45bcfc0c7a2ecb7ecab916a77fb181cd8b4ec53176896f9a0a809d41bd3",
+    "lettered_png_sha256": "6c0819cbd05b97222d63fc000b78d5d304c2becc9e18b7d57ff033e2ed9ee84f",
+    "svg_sha256": "106a844593894c20e5ec4deb27bbe21eead70b03c30fe257c60ccf0c86274ef4",
+    "png_svg_not_written_by_pdf_only_mode": true,
+    "all_used_fonts_embedded": true
+  },
+  "visual_qa": {
+    "render": "qa/publishing_preflight/cover_001.png",
+    "checked": true,
+    "notes": "Те же композиция, лицо, название, автор и подзаголовок; текст векторный и читаемый."
+  },
+  "limitations": [
+    "Размер 170×255 мм — рабочая проба команды, не требование BUBBLE.",
+    "Детализация не увеличена: реальный растр 1024×1536, около153ppi.",
+    "Полный печатный разворот, вылеты, профиль и утверждение обложки по-прежнему не готовы."
+  ]
+}

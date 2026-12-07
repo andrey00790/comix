@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E13-C",
+  "id": "E13-C",
+  "registry_id": "role_alexey_mother_memory",
+  "name": "Мать Алексея в памяти",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "image": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+  "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+  "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-01c3c965-d4c9-4873-b632-26022a3deb5a.png",
+  "prompt_file": "prompts/style_tests/E13-C_xfiles_ink_v01.txt",
+  "prompt_sha256": "8f6096440411d3c078c69854dd7953bde0256ff595b87ff5f545d3d39b1f6c0b",
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E13.png",
+      "sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "source_board": "E13",
+      "region": "bottom left",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    29
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 29: в воспоминании Алексея женщина заботится о заболевшем ребёнке и протирает ему лоб тканью с запахом уксуса; он называет её мамой.",
+    "На мгновение лицо женщины меняется и взгляд становится чужим; самостоятельное новое существо, устойчивое второе лицо и подробная биография не описаны."
+  ],
+  "design_proposals": [
+    "Тёмно-каштановые собранные волосы, коричневый кардиган, домашнее платье с мелким рисунком и общий силуэт продолжают исходную неутверждённую ячейку.",
+    "Точная геометрия лица, возраст, длина платья, тапочки, стул и сидячая модельная поза — предложения дизайна; книга их не определяет. Три отведённых и опущенных взгляда сохраняют камерную подачу воспоминания, но не являются документальным установлением личности."
+  ],
+  "actual_views": [
+    "Камерный портрет с опущенным взглядом",
+    "Отведённый профиль с опущенными глазами",
+    "Полная сидящая фигура с тканью в руках"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_c",
+    "checks": [
+      "Три этюда одной взрослой женщины; нет ребёнка, второй фигуры, новой сущности или превращения.",
+      "Цвет и укладка волос, кардиган и платье согласованы. Линии лица читаемы, взгляд во всех видах отведён вниз.",
+      "Две кисти держат одну ткань на коленях; видимые пальцы разделены, ткань непрерывна и имеет опору.",
+      "Тело поддержано стулом, обе ступни в тапочках стоят на полу. Видимые части стула согласованы с посадкой; скрытые под юбкой элементы не выдаются за проверенные."
+    ],
+    "style": "Чёткая тушь, крупные чёрные тени, плоские приглушённые цвета. Фотографическая фактура исходника заменена выбранной рисовкой.",
+    "text": "Подписей, логотипов и баблов не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-01c3c965-d4c9-4873-b632-26022a3deb5a.png",
+      "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "prompt_file": "prompts/style_tests/E13-C_xfiles_ink_v01.txt"
+    }
+  ],
+  "limitations": [
+    "Исходная ячейка и этот отдельный тушевой лист ещё не утверждены автором.",
+    "Это нейтральный эталон внешности; он не утверждает все будущие состояния и сюжетные сцены.",
+    "Черты нарисованы достаточно отчётливо, хотя взгляд опущен; это предложенное решение воспоминания, а не утверждение неизвестного канонического лица. Не использовать лист как новый действующий персонаж или независимое чудовище."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E13-C",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E13-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды.",
+      "Предложенная внешность матери в воспоминании; мистический сдвиг лица остаётся сценическим состоянием."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

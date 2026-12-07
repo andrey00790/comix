@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L13",
+  "id": "L13",
+  "registry_id": "L13",
+  "stable_audit_id": "L13",
+  "name": "Малинск: банк, магазин, участок и гостиница",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+  "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L13_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L13_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "45da0d9d3d14ab9ab203d7535f779a27ee6ba96521a11ad1d51aec15060057ed",
+  "prompt_hashes": {
+    "prompts/style_tests/L13_xfiles_ink_v01.txt": "45da0d9d3d14ab9ab203d7535f779a27ee6ba96521a11ad1d51aec15060057ed"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a0ae8151-d52b-4950-9eb7-9158537edd11.png",
+  "source_board": "review/assets/locations/L13_malinsk.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "d7064da986305c3060fc49e3da5ebf61352d7c20ec6db48edc85bb82ea394acb",
+  "source_design_prompt": "prompts/assets/locations/L13_malinsk.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L13_malinsk.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "d7064da986305c3060fc49e3da5ebf61352d7c20ec6db48edc85bb82ea394acb"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    133
+  ],
+  "source_pdf_pages_read": [
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    133
+  ],
+  "book_evidence": [
+    "PDF 117–118,125: Малинск отличается от Затонска сухим асфальтом и белым светом, выедающим цвет и глубину теней.",
+    "PDF 118–120: банк после семи убийств; зал, высокие камеры, меловые контуры и жёлтые маркеры. В участке душно, светло и тесно; просмотр записи в тёмном кабинете на ноутбуке, отдельная комната допросов.",
+    "PDF 122: недорогая гостиница на окраине; второе убийство показано на записи из магазина. PDF 126: магазин открылся в новом доме, банк и магазин в одном районе.",
+    "PDF 133: местная больница упомянута отдельно; её коридор не входит в четыре вида этого листа."
+  ],
+  "design_proposals": [
+    "Фасады, отделка банка, тип торговых полок, мебель допросной и номер гостиницы предложены художником: подробной планировки в романе нет.",
+    "Выбраны четыре главные среды; гостиница показана как нейтральный дешёвый номер, хотя интерьер текстом не детализирован.",
+    "Три маркера в видимом фрагменте банковского зала — композиционное предложение; это не схема всех семи погибших."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Светлый банковский зал, пустые места осмотра, три ненумерованных маркера."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Продуктовый магазин с прилавком и обычными безымянными упаковками."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Кабинет полиции, стол, тёмный ноутбук и вид в коридор."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Простой гостиничный номер с двумя кроватями."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Сохранены четыре исходных места Малинска и порядок ячеек; гостиница с двумя кроватями не смешана с «Затоном».",
+      "Сухой светлый город виден за стеклом; нет внесённой дождливой ржавой среды Затонска.",
+      "Стулья, полки, банковские перегородки, светильники и кровати имеют опоры и согласованную перспективу.",
+      "В банковском зале три ненумерованных маркера и лишь фрагменты контуров, без тел или нового числа жертв.",
+      "Людей, сцен насилия, читаемых этикеток и неподтверждённых личностей на экране нет; рисунок тушью, плоские приглушённые цвета."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+      "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a0ae8151-d52b-4950-9eb7-9158537edd11.png",
+      "prompt_file": "prompts/style_tests/L13_xfiles_ink_v01.txt",
+      "prompt_sha256": "45da0d9d3d14ab9ab203d7535f779a27ee6ba96521a11ad1d51aec15060057ed",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Геометрия помещений и размещение следов осмотра предложены художником, а не зафиксированы измерениями из книги.",
+    "Экран ноутбука тёмный: содержание конкретной записи и полицейские доказательства в паспорт среды не включены."
+  ],
+  "source_design_prompt_sha256": "f12e57e09fc355ece754e7e10538f197c3c94b390d9738446010dd00125e634c",
+  "resolved_registry_id": "loc_malinsk",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

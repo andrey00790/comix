@@ -1,0 +1,31 @@
+{
+  "page": "P001",
+  "source_image": "pages/raw/page_001.png",
+  "output_image": "pages/raw/xfiles/page_001_xfiles_v01.png",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-3156bce1-f891-4186-8004-2da1d33d8830.png",
+  "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+  "pixels": [
+    1024,
+    1536
+  ],
+  "prompt_file": "prompts/style_tests/page_001_xfiles_v01.txt",
+  "references": [
+    "pages/raw/page_001.png",
+    "review/assets/style_tests/C01_xfiles_ink_v01.png",
+    "review/assets/characters/C11_waitress.png"
+  ],
+  "tool": "built_in_image_gen",
+  "author_approved": false,
+  "review_status": "art_visually_checked_awaiting_lettering",
+  "qa": [
+    "Сохранены четыре кадра и порядок: боль, обращение официантки, подача напитка, питьё.",
+    "Лица узнаваемы по исходным образам, новая тушевая линия соответствует пробе C01.",
+    "Глаза героя закрыты до облегчения, бокал один; татуировки скрыты рукавами.",
+    "Стол и бокал имеют опору, кисти анатомически связаны, горизонт жидкости при наклоне читается.",
+    "Нет надписей, облаков, картин/рам, наружных окон/дверей; русский мир и принятый бар сохранены."
+  ],
+  "limitations": [
+    "Новая рисовка ещё не утверждена автором.",
+    "Для вывода на печать требуется отдельная подготовка разрешения и профиля."
+  ]
+}

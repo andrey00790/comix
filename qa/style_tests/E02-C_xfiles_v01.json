@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "INK-B04",
+  "date": "2026-12-06",
+  "status": "author_approved",
+  "author_approved": true,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+  "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "prompt_file": "prompts/style_tests/E02-C_xfiles_ink_v01.txt",
+  "prompt_sha256": "093c3baa3cd9ff0e9d939d32b2355f4df3e5d947f63737b4ce1f0cab1899354f",
+  "reference_inputs": [
+    {
+      "path": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "role": "approved identity/costume reference; specified region only",
+      "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "source_pixels": [
+        1536,
+        1024
+      ],
+      "region": {
+        "board_position": "снизу слева",
+        "pixel_bounds_xyxy": [
+          0,
+          512,
+          768,
+          1024
+        ],
+        "description_ru": "Использована только девочка с плюшевым зайцем; трое остальных персонажей исключены.",
+        "bounds_are": "reference selection, not a crop operation"
+      },
+      "base_approval_decision_id": "E02_V02_CAST_APPROVED"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "medium only: ink line, shadow and flat color; no identity transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_integrity": "Оба исходных референса проверены по SHA256 и не изменены.",
+  "scope": "Созданы только отдельный PNG, точный заранее сохранённый промпт и индивидуальный QA. Общие JSON/MD, PDF и исходники не менялись.",
+  "id": "E02-C",
+  "registry_id": "char_igor_daughter",
+  "name": "Дочь Игоря и Алёны",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-5877a47c-761f-4dc6-8e3e-dbfb872335b2.png",
+  "source_region": {
+    "board_position": "снизу слева",
+    "pixel_bounds_xyxy": [
+      0,
+      512,
+      768,
+      1024
+    ],
+    "description_ru": "Использована только девочка с плюшевым зайцем; трое остальных персонажей исключены.",
+    "bounds_are": "reference selection, not a crop operation"
+  },
+  "source_pdf_pages": [
+    73,
+    74,
+    79,
+    80,
+    81,
+    82
+  ],
+  "canon": [
+    {
+      "pdf_page": 73,
+      "type": "narration",
+      "fact": "Маленькая девочка лет четырёх держит у груди плюшевого зайца; смеётся рядом с матерью."
+    },
+    {
+      "pdf_page": 74,
+      "type": "narration",
+      "fact": "Детский голос вызывает у Артёма эмоциональный отголосок; это не подтверждённое воспоминание и не свойство девочки."
+    },
+    {
+      "pdf_pages": [
+        79,
+        80
+      ],
+      "type": "narration",
+      "fact": "Дочь остаётся в доме до конца боя; затем плачет и зовёт мать. В этом листе не показаны сцена боя, травмы или сверхъестественное состояние."
+    },
+    {
+      "pdf_pages": [
+        73,
+        74,
+        79,
+        80
+      ],
+      "type": "scope_constraint",
+      "fact": "Имя не сообщено. Рабочий возраст визуального эталона — четыре года; имя не придумано."
+    }
+  ],
+  "accepted_visual_design": [
+    "Лицо и детские пропорции нижней левой ячейки E02 v02.",
+    "Каштановое короткое каре, охристый сарафан поверх светлой футболки, светлые мягкие носки.",
+    "Светлый плюшевый заяц с длинными ушами, обхват обеими руками; полная фигура уже поддержана исходником."
+  ],
+  "new_design_proposals": [
+    "Профиль и два портретных ракурса развивают принятый образ; новые мимические нюансы предложены для согласования.",
+    "Тушевая трактовка цвета, линий, складок и фактуры игрушки — новый художественный кандидат."
+  ],
+  "new_lower_body_details": [],
+  "lower_body_scope": "Полная фигура, подол сарафана, голени и носки уже есть в утверждённой ячейке. Новая обувь, рост в сантиметрах и дополнительные детали не вводились.",
+  "view_map": [
+    {
+      "position": "слева сверху",
+      "content": "крупный портрет в три четверти"
+    },
+    {
+      "position": "слева снизу",
+      "content": "меньший фронтальный портрет"
+    },
+    {
+      "position": "в центре",
+      "content": "полная фигура с плюшевым зайцем"
+    },
+    {
+      "position": "справа",
+      "content": "профиль головы и плеч"
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "identity_age": "Узнаваемая девочка из исходника, дошкольные пропорции и мягкое детское лицо; без взрослого телосложения и макияжа.",
+    "hands_and_prop": "Две руки обнимают и поддерживают зайца; очевидных лишних рук, сращений или парения игрушки не обнаружено.",
+    "full_figure": "Полная центральная фигура помещается целиком; обе ступни в носках видны и опираются на поверхность.",
+    "costume": "Сарафан, футболка и носки сохранены. Новых украшений и обуви нет.",
+    "story_scope": "Родители и мужчины из других ячеек отсутствуют. Нет ран, угроз, магических эффектов или придуманного имени.",
+    "style": "Тушевые контуры, локальный цвет и чёрные тени согласуются с C01; без фотографической живописи.",
+    "text": "Подписей, логотипов и облаков речи визуально нет.",
+    "limitations": [
+      "Новые ракурсы и текущий тушевой файл ещё не утверждены автором."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано",
+    "author_message_id": null,
+    "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+    "review_id": "E02-C",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E02-C ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+    ],
+    "limitations": [
+      "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+    "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+    "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется."
+}

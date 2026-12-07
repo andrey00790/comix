@@ -1,0 +1,739 @@
+{
+  "schema_version": "1.0",
+  "project": "Незакрытый счёт — Comic Kit",
+  "version": "0.7.0",
+  "date": "2026-12-07",
+  "status": "visual_reference_stage_approved",
+  "author": "Андрей Яров",
+  "scope": {
+    "novel_pdf": "source/book.pdf",
+    "novel_physical_pages": 194,
+    "pilot_source_pdf_pages": [
+      3,
+      4,
+      5
+    ],
+    "comic_pages_generated": 3,
+    "panels_generated": 12,
+    "lettering_blocks": 14,
+    "full_novel_adaptation_completed": false
+  },
+  "research": {
+    "primary_reports_merged": 2,
+    "supplementary_reports_read": 3,
+    "synthesis": "research/RESEARCH_SYNTHESIS.md",
+    "habr_coverage": "research/HABR_PROMPT_COVERAGE.md",
+    "ab_test_performed": false
+  },
+  "current_references": {
+    "artem_candidate": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+    "waitress_candidate": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+    "bar_approved": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+    "anton_approved": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+    "water_spirit_approved": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+    "bartender_approved": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+    "all_current_versions": "review/INK_RESTYLE_MANIFEST.json"
+  },
+  "accepted_by_author": {
+    "artem_base_likeness_and_build": true,
+    "bar_base_architecture_and_atmosphere": true,
+    "style_direction": true,
+    "artem_v05_appearance": true,
+    "bar_v03_architecture_and_atmosphere": true,
+    "waitress_pilot_appearance": true,
+    "approval_plan": true,
+    "core_cast_C01_C12": true,
+    "anton_v03_combat": true,
+    "water_spirit_E03_W_v01": true,
+    "E01_alexey_olga_fever_sergey": true,
+    "E02_v02_igor_alyona_daughter_gromov": true
+  },
+  "latest_image_edits": {
+    "G04": {
+      "file": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "version": "xfiles_ink_v03_young_bar_no_tails",
+      "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P02": {
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "version": "xfiles_ink_v02_celestial",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P07": {
+      "file": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "E07-B": {
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "C01": {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "version": "xfiles_ink_v02_stars",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "C11": {
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "version": "xfiles_ink_v04_no_tail_celestial",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "E08": {
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "version": "xfiles_ink_v02_hostile",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "B01-D": {
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "version": "xfiles_ink_v02_hands",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L02": {
+      "file": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L03": {
+      "file": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L04": {
+      "file": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L05": {
+      "file": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L06": {
+      "file": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L07": {
+      "file": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L08": {
+      "file": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L09": {
+      "file": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L10": {
+      "file": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L11": {
+      "file": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L12": {
+      "file": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L14": {
+      "file": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L15": {
+      "file": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L16": {
+      "file": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L18": {
+      "file": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L19": {
+      "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L20": {
+      "file": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "L21": {
+      "file": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA01": {
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA02": {
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA03": {
+      "file": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA04": {
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+      "version": "xfiles_ink_v03_style_locked_spring",
+      "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA05": {
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA06": {
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA07": {
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA08": {
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA09": {
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA10": {
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "LA11": {
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P01": {
+      "file": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P03": {
+      "file": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P04": {
+      "file": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P05": {
+      "file": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P06": {
+      "file": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c",
+      "status": "author_approved",
+      "author_approved": true
+    },
+    "P09": {
+      "file": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+      "version": "xfiles_ink_v04_style_locked",
+      "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+      "status": "author_approved",
+      "author_approved": true
+    }
+  },
+  "approval_files": {
+    "plan": "APPROVAL_PLAN.md",
+    "cast_and_locations": "bible/CAST_AND_LOCATIONS.md",
+    "registry": "bible/asset_registry.json",
+    "decisions": "bible/author_decisions.json"
+  },
+  "outputs": {
+    "pilot_pdf": "exports/comic_pilot.pdf",
+    "editable_pages": [
+      "pages/editable/page_001.svg",
+      "pages/editable/page_002.svg",
+      "pages/editable/page_003.svg"
+    ],
+    "previews": [
+      "exports/page_001_preview.png",
+      "exports/page_002_preview.png",
+      "exports/page_003_preview.png"
+    ],
+    "review_catalogue": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+    "review_index": "review/REVIEW_INDEX.md",
+    "review_manifest": "review/complete_manifest.json",
+    "core_character_review": "review/catalogue/Core_Characters.pdf",
+    "cast_coverage_audit": "review/COMPLETE_CAST_COVERAGE.json",
+    "cast_coverage_audit_data": "review/COMPLETE_CAST_COVERAGE.json",
+    "extra_character_review": "review/catalogue/Extra_Characters.pdf",
+    "approved_E01_review": "review/catalogue/E01_Characters.pdf",
+    "current_E02_review": "review/catalogue/E02_Characters.pdf",
+    "current_E03_review": "review/catalogue/E03_Characters.pdf",
+    "legacy_review_catalogue": "review/catalogue/Review_Catalog.pdf",
+    "compatibility_review_manifest": "review/catalogue_manifest.json",
+    "location_coverage_audit": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "complete_review_build_report": "review/complete_review_build.json",
+    "current_ink_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json",
+    "current_ink_batch_pdf": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "approval_progress": "review/APPROVAL_PROGRESS.md",
+    "current_ink_full_review_pdf": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "current_ink_pilot_editable_pages": [
+      "pages/editable/xfiles_style_test/page_001.svg",
+      "pages/editable/xfiles_style_test/page_002.svg",
+      "pages/editable/xfiles_style_test/page_003.svg"
+    ],
+    "current_ink_pilot_sources": [
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "pages/raw/xfiles/page_003_xfiles_v01.png"
+    ]
+  },
+  "validation": {
+    "technical_lettering": "passed",
+    "visual_review": "reviewed_with_notes",
+    "visual_notes": "qa/PILOT_REVIEW.md",
+    "author_approved_pilot": false,
+    "print_ready": false,
+    "format_mm": [
+      170,
+      255
+    ],
+    "colour": "RGB",
+    "source_dpi": 153.0
+  },
+  "open_visual_notes": [
+    {
+      "id": "QA_HAND",
+      "page": "p001",
+      "panel": 4,
+      "note": "Drinking hand may read as left, while script proposed right; settle before continuing. Left-wrist tattoo remains hidden."
+    },
+    {
+      "id": "QA_AXIS",
+      "pages": [
+        "p001",
+        "p002",
+        "p003"
+      ],
+      "note": "Fix bar floor plan and explicitly stage hero turn for room scan before extending scene."
+    },
+    {
+      "id": "QA_TONE",
+      "page": "p003",
+      "panel": 2,
+      "note": "Small smile and waitress pose read warmer/flirtier than initial dry-joke staging; author to choose intended tone."
+    }
+  ],
+  "generation": {
+    "built_in_tool": true,
+    "api_key_used": false,
+    "external_paid_service_used": false,
+    "calls": 12,
+    "log": "qa/generation_log.json",
+    "calls_scope": "Historical pilot/reference stage only; current visual batches are logged separately in review/*generation.json.",
+    "current_logs": [
+      "review/characters_generation.json",
+      "review/extra_characters_generation.json",
+      "review/locations_02_11_generation.json",
+      "review/locations_12_21_generation.json",
+      "review/root_generation.json",
+      "review/root_assisted_generation.json",
+      "review/design_diagrams.json",
+      "review/revision_2026_12_05_generation.json",
+      "review/revision_2026_12_06_generation.json",
+      "review/C03_anton_generation_history.json",
+      "review/location_physics_corrections_a_generation.json",
+      "review/new_creatures_states_generation.json",
+      "review/new_groups_generation_a.json",
+      "review/new_groups_generation_b.json",
+      "review/new_locations_generation_a.json",
+      "review/new_locations_generation_b.json",
+      "review/new_locations_generation_c.json",
+      "review/new_root_generation.json",
+      "review/new_supporting_cast_generation.json",
+      "review/physics_locations_creatures_generation_b.json",
+      "review/physics_root_generation.json",
+      "qa/revision_b10/LOCATION_STYLE_BATCH_A.json",
+      "qa/revision_b10/LOCATION_STYLE_BATCH_B.json",
+      "qa/revision_b10/LOCATION_STYLE_BATCH_C.json",
+      "qa/revision_b10/ROOT_STYLE_BATCH.json",
+      "qa/revision_b10/INTEGRATION_SELECTION.json"
+    ]
+  },
+  "next_action": "Собрать самодостаточный проект для Codex с утверждёнными точными версиями и журналом решений; затем начать сценарную разбивку главы 1 с привязкой к страницам книги и раскадровку. Открытые редакционные вопросы сохраняют отдельные статусы.",
+  "generation_scope": "All visual reference candidates authorized; complete comic adaptation/print production not completed.",
+  "current_review_scope": "Единая рисовка по барному пилоту, C01 и C11. Принятых текущих листов — 116 из 116; версий на просмотре — 0.",
+  "coverage_audit": {
+    "completed": true,
+    "physical_pdf_pages_checked": 194,
+    "source_pdf_unchanged": true,
+    "report": "review/COMPLETE_CAST_COVERAGE.json",
+    "data": "review/COMPLETE_CAST_COVERAGE.json",
+    "finding": "The previous 35 character design entries were not the whole cast. Complete coverage separates people, groups, creatures, manifestations, disguises and mentions.79 visual cards are available; 16 identified scene inserts are not separately rendered.",
+    "future_material_status": "current_reference_sheets_approved;future_storyboard_scenes_not_rendered",
+    "location_data": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "cast_rows": 133,
+    "location_rows": 126,
+    "remaining_scene_sketches_not_rendered": 16,
+    "all_scene_states_rendered": false
+  },
+  "full_review_document_ready": true,
+  "full_review_document": {
+    "sha256": "9a9b0a8a1fe935e244c77d5fe13623d58fca038b534b22d9c039fde74cec4fd1",
+    "bytes": 37637943,
+    "pages": 118,
+    "visual_sheets": 65,
+    "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_000000001e9081f4b71ecf809f3f3e44",
+    "version": 1,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_b10/INK_CURRENT_UPDATED_PDF_BUILD.json",
+    "style_reference_page": 7,
+    "key_pages": {
+      "C01": 11,
+      "C11": 12,
+      "E07-B": 13,
+      "G04": 19,
+      "P02": 67,
+      "P07": 72
+    },
+    "path": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "batch_id": "CURRENT_REFERENCE_REVIEW",
+    "visual_sheets_author_approved": true,
+    "approval_record": "review/approval_2026_12_07_B10.json",
+    "review_stage_labels_are_historical": true
+  },
+  "visual_restyle": {
+    "direction": "xfiles_comic_ink_with_Russian_world_preserved",
+    "status": "visual_reference_stage_approved",
+    "full_reference_catalogue_restyled": true,
+    "current_master_count": 116,
+    "approved_current_master_count": 116,
+    "pending_current_master_count": 0,
+    "individual_designs_approved": 53,
+    "current_manifest": "review/INK_RESTYLE_MANIFEST.json",
+    "active_batch": "INK-B10",
+    "comic_pages_generated": 3,
+    "full_comic_completed": false,
+    "style_lock": "bible/STYLE_LOCK.md",
+    "individual_current_versions_approved": 53,
+    "individual_current_versions_pending": 0
+  },
+  "approval_progress_reference": "review/APPROVAL_PROGRESS.json",
+  "approval_dashboard": {
+    "reference": "review/APPROVAL_PROGRESS.json",
+    "individual_designs_approved": 53,
+    "individual_current_versions_approved": 53,
+    "individual_current_versions_pending": 0,
+    "current_batch_pending": 0,
+    "reference_sheets_total": 116,
+    "reference_sheets_approved": 116,
+    "location_sheets_pending": 0,
+    "prop_sheets_pending": 0,
+    "group_sheets_pending": 0,
+    "creature_sheets_pending": 0,
+    "epilogue_pairs_pending": 0,
+    "cover_concepts_pending": 0,
+    "animal_designs_pending": 0,
+    "scene_inserts_for_storyboard": 16,
+    "editorial_status_unchanged": true,
+    "overall_comic_completion_percentage": null
+  },
+  "remaining_review": {
+    "batch_id": "INK-B10",
+    "total": 63,
+    "rendered": 63,
+    "approved": 63,
+    "pending_review_ids": [],
+    "status": "author_approved"
+  },
+  "new_ink_other_reference_materials": {
+    "batch_id": "INK-B10",
+    "total": 63,
+    "rendered": 63,
+    "approved": 63,
+    "pending_review_ids": [],
+    "status": "author_approved"
+  },
+  "historical_review_documents": [
+    {
+      "path": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+      "pages": 211,
+      "status": "awaiting_author_comments"
+    },
+    {
+      "path": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+      "pages": 104,
+      "sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+      "status": "awaiting_author_review",
+      "batch_id": "INK-B08"
+    }
+  ],
+  "current_batch": "INK-B10",
+  "progress_summary": {
+    "prior_individual_designs_approved": 53,
+    "b08_original_sheets": 63,
+    "b08_original_versions_approved": 59,
+    "current_reference_sheets_total": 116,
+    "current_reference_sheets_approved": 116,
+    "current_revisions_pending": 0,
+    "artwork_audited": 116,
+    "pilot_pages_audited": 3,
+    "latest_round_updated_sheets": 38,
+    "latest_round_unchanged_pending": 5,
+    "last_explicit_batch_approval_count": 43
+  },
+  "new_ink_individual_masters": {
+    "total": 53,
+    "approved": 53,
+    "designs_approved": 53,
+    "pending_review_ids": [],
+    "rendered": 53
+  },
+  "historical_pre_B09": {
+    "approval_progress": {
+      "counting_method": "Current exact individual ink approvals:12 core plus41 additional,53/53. Historical grouped-board counts remain history; other categories are tracked separately.",
+      "principal_character_designs": {
+        "total": 12,
+        "base_direction_accepted": 12,
+        "with_existing_visual_material": 12,
+        "latest_standalone_master_explicitly_approved": 12,
+        "identity_approved_from_pilot": 0,
+        "revision_requested": 0
+      },
+      "location_design_groups": {
+        "total": 21,
+        "base_direction_accepted": 1,
+        "with_existing_visual_material": 21,
+        "latest_location_master_explicitly_approved": 1
+      },
+      "pilot_pages": {
+        "created_and_lettered": 3,
+        "reviewed_technically": 3,
+        "author_approved": 0
+      },
+      "full_adaptation_script": "not_created; chapter map exists",
+      "publication_package": "not_started; review PDF only",
+      "new_ink_core_masters": {
+        "total": 12,
+        "approved": 12,
+        "pending_review_ids": []
+      },
+      "new_ink_additional_masters": {
+        "rendered": 41,
+        "approved": 41,
+        "pending_review_ids": [],
+        "total": 41
+      }
+    },
+    "review_set": {
+      "core_character_designs": {
+        "total": 12,
+        "visual_material": 12,
+        "final_approved": 12,
+        "identity_approved_from_pilot": 0,
+        "not_created": 0
+      },
+      "additional_character_entries": {
+        "total": 23,
+        "visual_material": 23,
+        "boards_created": 7,
+        "boards_total": 7,
+        "final_approved": 8
+      },
+      "location_groups": {
+        "total": 21,
+        "visual_material": 21,
+        "final_approved": 1,
+        "not_created": 0
+      },
+      "objects": {
+        "total": 8,
+        "visual_material": 8,
+        "final_approved": 0
+      },
+      "bar_spatial_plan": "candidate_created",
+      "meaning": "Generated files are candidates. Only previously recorded approvals remain accepted.",
+      "scope_note": "Legacy registry grouping retained for compatibility; it is not the complete novel census or the current number of review sheets. Current 79-card counts are in complete_review and review/complete_manifest.json."
+    },
+    "complete_review": {
+      "visual_cards": 79,
+      "approved_review_ids": 16,
+      "pending_review_cards": 63,
+      "approved_registry_records": 21,
+      "new_approvals": 0,
+      "categories": {
+        "characters": 26,
+        "locations": 34,
+        "objects": 9,
+        "cover": 1,
+        "variants": 2,
+        "bestiary": 3,
+        "groups": 4
+      },
+      "cast_coverage_rows": 133,
+      "location_coverage_rows": 126,
+      "remaining_scene_sketches_not_rendered": 16,
+      "all_scene_states_rendered": false,
+      "manifest": "review/complete_manifest.json",
+      "pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+      "build_report": "review/complete_review_build.json"
+    },
+    "current_references": {
+      "artem": "references/artem_v05_veteran.png",
+      "bar": "references/bar_v03_no_paintings.png",
+      "waitress_limited_role": "references/bar_v01.png (historical secondary only)",
+      "waitress_identity": [
+        "pages/raw/page_001.png",
+        "pages/raw/page_003.png"
+      ],
+      "anton": "review/assets/characters/C03_anton_v03_combat.png",
+      "water_spirit": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "bartender": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png"
+    }
+  },
+  "final_review_document": {
+    "sha256": "78931638374d0fb27f058a07a68ab36fffd8ddb032e379033a7d8fc129623eaf",
+    "bytes": 27481802,
+    "pages": 50,
+    "visual_sheets": 43,
+    "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_000000009a2881f4acd9b71fcf19170a",
+    "version": 1,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_b10/INK_B10_CHANGES_PDF_BUILD.json",
+    "style_reference_page": 7,
+    "key_pages": {
+      "G04": 8,
+      "P02": 9,
+      "P07": 10,
+      "E07-B": 11,
+      "C01": 12,
+      "C11": 13
+    },
+    "path": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "batch_id": "INK-B10",
+    "visual_sheets_author_approved": true,
+    "approval_record": "review/approval_2026_12_07_B10.json",
+    "review_stage_labels_are_historical": true
+  },
+  "final_codex_package_ready": false,
+  "delivery_record": "review/INK_B10_DELIVERY.json",
+  "current_visual_audit": "qa/revision_b10/FINAL_STYLE_AND_CONTEXT_AUDIT.json",
+  "current_integration_audit": "qa/revision_b10/FINAL_STYLE_AND_CONTEXT_AUDIT.json",
+  "author_approved_scope_note": "116 exact current reference files accepted; 0 current versions pending. 53 base individual design approvals retained. Future comic pages, editorial choices and publication remain separately scoped.",
+  "pending_boards": [],
+  "latest_author_approval_record": "review/approval_2026_12_07_B10.json",
+  "last_approved_batch": "INK-B10",
+  "author_approval_record": "review/approval_2026_12_07_B10.json"
+}

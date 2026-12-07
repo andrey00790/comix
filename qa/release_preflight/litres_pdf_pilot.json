@@ -1,0 +1,750 @@
+{
+  "tool": "release_preflight",
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-07T09:58:08.088660+00:00",
+  "requirements_verified_on": "2026-12-07",
+  "profile_id": "litres_pdf",
+  "profile_name": "Литрес Авторы — готовый цифровой PDF-комикс",
+  "route_type": "self_publish_pdf_with_moderation",
+  "status": "fail",
+  "technical_status": "fail",
+  "status_meaning": "Измерено несоответствие подтверждённому обязательному техническому ограничению либо невозможно выполнить базовую проверку файла.",
+  "publisher_acceptance": "not_assessed",
+  "legal_check": "not_assessed",
+  "ready_for_publication": false,
+  "author_approvals_changed": false,
+  "network_used": false,
+  "uploads_performed": false,
+  "costs_incurred": false,
+  "input_files_unchanged": true,
+  "profiles_file": {
+    "path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/publishing/profiles.json",
+    "sha256": "ca947f675d85f8bcc1f15703cddf1fa64f868a13a4226411387de4de5b439c9d"
+  },
+  "observed": {
+    "pdf": {
+      "path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/exports/xfiles_style_test/comic_pilot.pdf",
+      "bytes": 12941900,
+      "decimal_MB": 12.9419,
+      "sha256": "02235f9c789dc36acd8c4ddff23a32c931a8080c9da02428c913d77231f6a8e7",
+      "format": "PDF",
+      "pages": [
+        {
+          "number": 1,
+          "rotation": 0,
+          "page_dimensions_mm": [
+            170.00001,
+            254.99998
+          ],
+          "visible_dimensions_mm": [
+            170.00001,
+            254.99998
+          ],
+          "boxes_points": {
+            "MediaBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "CropBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "TrimBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "BleedBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ]
+          },
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false
+          },
+          "trim_dimensions_mm": null,
+          "media_to_trim_margins_mm": null,
+          "text_margin_from_explicit_trim_mm": null,
+          "extracted_text_characters": 94,
+          "font_sizes_pt": [
+            11.29428
+          ],
+          "used_font_names": [
+            "DejaVuSans"
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "type": "Type1",
+              "resource_name": "F1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "type": "TrueType",
+              "resource_name": "F2+0",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 39448
+            }
+          ],
+          "images": [
+            {
+              "xref": 3,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "bbox_points": [
+                0.0,
+                0.00067138671875,
+                481.8892822265625,
+                722.8345947265625
+              ],
+              "transform": [
+                481.8892822265625,
+                0.0,
+                -0.0,
+                722.8339233398438,
+                0.0,
+                0.00067138671875
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colorspace": "DeviceRGB",
+              "components": 3
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "rotation": 0,
+          "page_dimensions_mm": [
+            170.00001,
+            254.99998
+          ],
+          "visible_dimensions_mm": [
+            170.00001,
+            254.99998
+          ],
+          "boxes_points": {
+            "MediaBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "CropBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "TrimBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "BleedBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ]
+          },
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false
+          },
+          "trim_dimensions_mm": null,
+          "media_to_trim_margins_mm": null,
+          "text_margin_from_explicit_trim_mm": null,
+          "extracted_text_characters": 103,
+          "font_sizes_pt": [
+            11.29428
+          ],
+          "used_font_names": [
+            "DejaVuSans"
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "type": "Type1",
+              "resource_name": "F1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "type": "TrueType",
+              "resource_name": "F2+0",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 39448
+            }
+          ],
+          "images": [
+            {
+              "xref": 5,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "bbox_points": [
+                0.0,
+                0.00067138671875,
+                481.8892822265625,
+                722.8345947265625
+              ],
+              "transform": [
+                481.8892822265625,
+                0.0,
+                -0.0,
+                722.8339233398438,
+                0.0,
+                0.00067138671875
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colorspace": "DeviceRGB",
+              "components": 3
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "rotation": 0,
+          "page_dimensions_mm": [
+            170.00001,
+            254.99998
+          ],
+          "visible_dimensions_mm": [
+            170.00001,
+            254.99998
+          ],
+          "boxes_points": {
+            "MediaBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "CropBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "TrimBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ],
+            "BleedBox": [
+              0.0,
+              0.0,
+              481.8898010253906,
+              722.8345947265625
+            ]
+          },
+          "explicit_boxes": {
+            "MediaBox": true,
+            "CropBox": false,
+            "TrimBox": false,
+            "BleedBox": false
+          },
+          "trim_dimensions_mm": null,
+          "media_to_trim_margins_mm": null,
+          "text_margin_from_explicit_trim_mm": null,
+          "extracted_text_characters": 186,
+          "font_sizes_pt": [
+            10.82368,
+            11.29428
+          ],
+          "used_font_names": [
+            "DejaVuSans"
+          ],
+          "font_resources": [
+            {
+              "xref": 2,
+              "base_name": "Helvetica",
+              "type": "Type1",
+              "resource_name": "F1",
+              "used_by_extracted_text": false,
+              "embedded": false,
+              "embedded_bytes": 0
+            },
+            {
+              "xref": 12,
+              "base_name": "AAAAAA+DejaVuSans",
+              "type": "TrueType",
+              "resource_name": "F2+0",
+              "used_by_extracted_text": true,
+              "embedded": true,
+              "embedded_bytes": 39448
+            }
+          ],
+          "images": [
+            {
+              "xref": 7,
+              "pixels": [
+                1024,
+                1536
+              ],
+              "bbox_points": [
+                0.0,
+                0.00067138671875,
+                481.8892822265625,
+                722.8345947265625
+              ],
+              "transform": [
+                481.8892822265625,
+                0.0,
+                -0.0,
+                722.8339233398438,
+                0.0,
+                0.00067138671875
+              ],
+              "placed_size_mm": [
+                169.99983,
+                254.99975
+              ],
+              "effective_ppi_xy": [
+                152.9978,
+                152.9978
+              ],
+              "colorspace": "DeviceRGB",
+              "components": 3
+            }
+          ]
+        }
+      ],
+      "raster_count": 3,
+      "page_count": 3,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "Незакрытый счёт — первые три страницы, тушевая рисовка — review proof",
+        "author": "Андрей Яров",
+        "subject": "RGB comic review proof. Editable lettering. Not print-ready PDF/X.",
+        "keywords": "",
+        "creator": "anonymous",
+        "producer": "ReportLab PDF Library - (opensource)",
+        "creationDate": "D:20261206172232+00'00'",
+        "modDate": "D:20261206172232+00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "permissions": -4,
+      "uniform_page_dimensions": true,
+      "uniform_explicit_trim_dimensions": null,
+      "all_pages_portrait": true,
+      "minimum_effective_ppi": 152.9978,
+      "unmeasurable_raster_instances": 0,
+      "minimum_text_margin_from_explicit_trim_mm": null,
+      "pages_with_unresolved_trim_geometry": [
+        1,
+        2,
+        3
+      ],
+      "color": {
+        "observed_raster_spaces": [
+          "DeviceRGB"
+        ],
+        "unsupported_rasters": [],
+        "unknown_rasters": [],
+        "embedded_icc_objects": [],
+        "output_intent_objects": [],
+        "complete_vector_color_certified": false
+      },
+      "fonts": {
+        "all_identifiable_used_fonts_embedded": true,
+        "used_font_occurrences_checked": 3,
+        "unmatched_used_font_names": [],
+        "no_extractable_text": false,
+        "licences_checked": false,
+        "outlines_or_raster_lettering_not_certified": true
+      }
+    },
+    "cover": {
+      "present": false
+    }
+  },
+  "checks": [
+    {
+      "id": "pdf_readable",
+      "status": "pass",
+      "level": "inspection_prerequisite",
+      "reason": "Файл прочитан без изменений.",
+      "is_publisher_acceptance_check": false
+    },
+    {
+      "id": "litres_pdf_min_pages",
+      "status": "fail",
+      "level": "mandatory",
+      "metric": "pdf.page_count",
+      "observed": 3,
+      "operator": "min",
+      "expected": 4,
+      "evidence": [
+        {
+          "id": "L01",
+          "title": "Литрес Авторы: возможности PDF",
+          "url": "https://blog.selfpub.ru/vozmozhnosti-formata-pdf",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "",
+      "reason": "Несоответствие обязательному условию."
+    },
+    {
+      "id": "litres_pdf_max_size",
+      "status": "pass",
+      "level": "mandatory",
+      "metric": "pdf.bytes",
+      "observed": 12941900,
+      "operator": "max_mb",
+      "expected": 70,
+      "evidence": [
+        {
+          "id": "L01",
+          "title": "Литрес Авторы: возможности PDF",
+          "url": "https://blog.selfpub.ru/vozmozhnosti-formata-pdf",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "В источнике Мб; пограничный интервал между MB и MiB требует уточнения.",
+      "reason": "Измеренное условие выполнено в указанном объёме проверки."
+    },
+    {
+      "id": "litres_cover_present",
+      "status": "needs_clarification",
+      "level": "mandatory",
+      "metric": "cover.present",
+      "observed": false,
+      "operator": "eq",
+      "expected": true,
+      "evidence": [
+        {
+          "id": "L01",
+          "title": "Литрес Авторы: возможности PDF",
+          "url": "https://blog.selfpub.ru/vozmozhnosti-formata-pdf",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "",
+      "reason": "Отдельная обложка не передана для проверки."
+    },
+    {
+      "id": "litres_cover_format",
+      "status": "needs_clarification",
+      "level": "mandatory",
+      "metric": "cover.format",
+      "observed": null,
+      "operator": "in",
+      "expected": [
+        "PNG",
+        "JPEG"
+      ],
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L10",
+          "title": "Литрес: пошаговый блог с расходящимися параметрами обложки",
+          "url": "https://www.blog.selfpub.ru/instrukciya-kak-stat-avtorom-litres",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "",
+      "reason": "Нет достаточных измерений; значение не подставлено по умолчанию."
+    },
+    {
+      "id": "litres_cover_max_size",
+      "status": "needs_clarification",
+      "level": "mandatory",
+      "metric": "cover.bytes",
+      "observed": null,
+      "operator": "max_mb",
+      "expected": 5,
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "Другой блог L10 указывает 20 МБ. Применён более строгий профиль FAQ; проверить форму при подаче.",
+      "reason": "Нет достаточных измерений; значение не подставлено по умолчанию."
+    },
+    {
+      "id": "litres_cover_rgb",
+      "status": "needs_clarification",
+      "level": "recommended",
+      "metric": "cover.image_mode",
+      "observed": null,
+      "operator": "eq",
+      "expected": "RGB",
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "Часть рекомендованных параметров профильной FAQ.",
+      "reason": "Нет достаточных измерений; значение не подставлено по умолчанию."
+    },
+    {
+      "id": "litres_cover_dimensions",
+      "status": "needs_clarification",
+      "level": "recommended",
+      "metric": "cover.dimensions_px",
+      "observed": null,
+      "operator": "min_dimensions",
+      "expected": [
+        2400,
+        3405
+      ],
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "",
+      "reason": "Нет достаточных измерений; значение не подставлено по умолчанию."
+    },
+    {
+      "id": "litres_cover_ratio",
+      "status": "needs_clarification",
+      "level": "recommended",
+      "metric": "cover.width_height_ratio",
+      "observed": null,
+      "operator": "range",
+      "expected": [
+        0.5,
+        0.75
+      ],
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "scope_note": "",
+      "reason": "Нет достаточных измерений; значение не подставлено по умолчанию."
+    },
+    {
+      "id": "inputs_unchanged",
+      "status": "pass",
+      "level": "inspection_prerequisite",
+      "reason": "SHA256 до и после проверки совпадают.",
+      "is_publisher_acceptance_check": false
+    }
+  ],
+  "check_counts": {
+    "pass": 3,
+    "fail": 1,
+    "needs_clarification": 6
+  },
+  "manual_gates": [
+    {
+      "id": "metadata_and_age",
+      "status": "open",
+      "kind": "human_release_review",
+      "question": "Проверить окончательные название, авторов/участников, описание, возраст и предупреждения по готовому комиксу.",
+      "evidence": [],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "rights_and_provenance",
+      "status": "open",
+      "kind": "human_rights_review",
+      "question": "Проверить историю авторского текста, изображения и референсы, условия инструментов, лицензии шрифтов и основания использования; это не автоматическое юридическое заключение.",
+      "evidence": [],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "finished_comic_and_visual_qa",
+      "status": "open",
+      "kind": "human_editorial_review",
+      "question": "Подтвердить готовность последовательного выпуска, корректуру, анатомию/связность сцен и читаемость. Каталог эталонов не является комиксом.",
+      "evidence": [],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "specific_release_authorization",
+      "status": "open",
+      "kind": "author_release_decision",
+      "question": "Зафиксировать решение автора по конкретной версии, каналу и условиям; скрипт ничего не загружает, не покупает и договоры не принимает.",
+      "evidence": [],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "litres_ai_interior",
+      "status": "open",
+      "kind": "recipient_confirmation",
+      "question": "Уточнить допустимость внутренних ИИ-рисунков: разрешение оформления нейросетевой обложки не заменяет общие правила §2 и §5. Сохранить существенную авторскую редактуру текста.",
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L06",
+          "title": "Литрес: правила размещения произведений",
+          "url": "https://selfpub.ru/publication_rules/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "litres_pdf_character_minimum",
+      "status": "open",
+      "kind": "recipient_confirmation",
+      "question": "Уточнить применимость общей нормы 4000 знаков к преимущественно графическому PDF; не добавлять искусственный текст.",
+      "evidence": [
+        {
+          "id": "L01",
+          "title": "Литрес Авторы: возможности PDF",
+          "url": "https://blog.selfpub.ru/vozmozhnosti-formata-pdf",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "litres_license_and_channels",
+      "status": "open",
+      "kind": "recipient_confirmation",
+      "question": "Автор выбирает применимый договор, цену и исключительность; проверяет пересечение каналов и подтверждение профиля.",
+      "evidence": [
+        {
+          "id": "L03",
+          "title": "Литрес Авторы: текущая таблица статусов и ставок",
+          "url": "https://selfpub.ru/status/",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L04",
+          "title": "Литрес Авторы: типы лицензии",
+          "url": "https://selfpub.ru/faq/license/",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L05",
+          "title": "Литрес: лицензионный договор-оферта для резидентов РФ",
+          "url": "https://selfpub.ru/offer/",
+          "accessed_on": "2026-12-07"
+        },
+        {
+          "id": "L07",
+          "title": "Литрес Авторы: первые шаги и подтверждение профиля",
+          "url": "https://selfpub.ru/faq/first-step/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "assessment_status": "needs_clarification"
+    },
+    {
+      "id": "litres_cover_semantics",
+      "status": "open",
+      "kind": "recipient_confirmation",
+      "question": "Вручную сверить название, фамилию автора, лицевую обложку, возраст и источник изображения.",
+      "evidence": [
+        {
+          "id": "L02",
+          "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+          "url": "https://selfpub.ru/faq/ebook/",
+          "accessed_on": "2026-12-07"
+        }
+      ],
+      "assessment_status": "needs_clarification"
+    }
+  ],
+  "unknown_requirements": [
+    "interior_effective_ppi",
+    "interior_color_space",
+    "trim_mm",
+    "bleed_mm",
+    "pdf_x",
+    "epub_fxl_via_author_cabinet",
+    "panel_navigation"
+  ],
+  "conditional_requirements": [],
+  "release_packet": {
+    "metadata_path": "publishing/metadata.json",
+    "provenance_path": "publishing/provenance.json",
+    "automatic_validation_performed": false,
+    "rights_status": "open",
+    "schema_and_open_template": "publishing/profiles.json#release_metadata_schema"
+  },
+  "limits": [
+    "Измерения относятся только к указанным SHA256.",
+    "Проверка не подтверждает принятие площадкой, права, договоры или авторское согласование выпуска.",
+    "Растровое ppi измерено по матрице размещения; DPI в свойствах изображения не добавляет детализации.",
+    "Векторные цветовые пространства и лицензии шрифтов требуют отдельной проверки.",
+    "Поля измеряются только по извлекаемому тексту и явно заданному обрезу; растровые/контурные буквы не сертифицированы.",
+    "Обложка, смысл реплик, анатомия, порядок чтения, печатная проба и читаемость на телефоне требуют визуального контроля.",
+    "Неизвестные нормы не заменены универсальными 300 ppi, CMYK или размером пилота."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "project_id": "nezakryty-schet",
+  "title": "Незакрытый счёт",
+  "author": "Андрей Яров",
+  "language": "ru",
+  "updated_at": "2026-12-07",
+  "version": "1.0.0",
+  "scope": "Полная адаптация авторской книги в постраничный цветной комикс; текущий пакет — исходники и рабочий процесс, а не готовое полное издание.",
+  "phase": "production_ready",
+  "handoff_ready": true,
+  "full_comic_completed": false,
+  "print_ready": false,
+  "source": {
+    "book": "source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_pages": 194,
+    "manifest": "source/manifest.json"
+  },
+  "canonical": {
+    "instructions": "AGENTS.md",
+    "references": "review/INK_RESTYLE_MANIFEST.json",
+    "assets": "bible/asset_registry.json",
+    "author_decisions": "bible/author_decisions.json",
+    "last_visual_approval": "review/approval_2026_12_07_B10.json",
+    "style": "bible/STYLE_LOCK.md",
+    "context": "bible/SCENE_CONTEXT_RULES.md",
+    "editorial": "review/EDITORIAL_DECISIONS.json",
+    "open_story_decisions": "review/OPEN_STORY_DECISIONS.md"
+  },
+  "reference_status": {
+    "total_sheets": 116,
+    "approved": 116,
+    "pending": 0,
+    "individual_masters": 53,
+    "unit": "reference_sheet",
+    "not_comic_completion_percent": true
+  },
+  "production": {
+    "chapters": "production/chapters.json",
+    "chapter_count": 11,
+    "epilogue_count": 1,
+    "workflow_cli": "scripts/comic_workflow.py",
+    "first_task": "CODEX_FIRST_TASK.md",
+    "next_action": "Подготовить сценарий всей главы 1 (физические PDF 3–8) и миниатюрную раскадровку в одном PDF для автора, сохранив пилот и принятые мастера."
+  },
+  "pilot": {
+    "pages": 3,
+    "coverage": "Начало главы 1, PDF 3–5; часть главы, до письма.",
+    "role": "Утверждённое направление и формат; историческая сюжетная проба, не финальный выпуск.",
+    "script": "storyboards/pilot_script_xfiles_v01.json",
+    "historical_layout": "storyboards/pilot_layout_xfiles_v01.json",
+    "safe_build_layout": "storyboards/pilot_layout_build_check.json",
+    "approved_style_images": [
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "pages/raw/xfiles/page_003_xfiles_v01.png"
+    ],
+    "pdf": "exports/xfiles_style_test/comic_pilot.pdf",
+    "build_verification": "qa/codex_handoff/PILOT_BUILD_VERIFICATION.json",
+    "width_mm": 170,
+    "height_mm": 255,
+    "colour": "RGB",
+    "effective_dpi_approx": 153,
+    "print_ready": false
+  },
+  "skills": [
+    {
+      "name": "comic-studio",
+      "path": ".agents/skills/comic-studio/SKILL.md"
+    },
+    {
+      "name": "comic-adapt-book",
+      "path": ".agents/skills/comic-adapt-book/SKILL.md"
+    },
+    {
+      "name": "comic-storyboard",
+      "path": ".agents/skills/comic-storyboard/SKILL.md"
+    },
+    {
+      "name": "comic-draw-consistent",
+      "path": ".agents/skills/comic-draw-consistent/SKILL.md"
+    },
+    {
+      "name": "comic-check-art",
+      "path": ".agents/skills/comic-check-art/SKILL.md"
+    },
+    {
+      "name": "comic-lettering",
+      "path": ".agents/skills/comic-lettering/SKILL.md"
+    },
+    {
+      "name": "comic-prepare-release",
+      "path": ".agents/skills/comic-prepare-release/SKILL.md"
+    }
+  ],
+  "templates": {
+    "prompts": "templates/prompts",
+    "production": "templates/production"
+  },
+  "publishing": {
+    "targets": [
+      "litres",
+      "ridero",
+      "yandex_books",
+      "bubble"
+    ],
+    "profiles": "publishing/profiles.json",
+    "metadata": "publishing/metadata.json",
+    "provenance": "publishing/provenance.json",
+    "preflight": "scripts/release_preflight.py",
+    "checked_on": "2026-12-07",
+    "submission_authorized": false,
+    "payments_authorized": false,
+    "acceptance_guaranteed": false
+  },
+  "capabilities": {
+    "required_paid_api": false,
+    "required_new_subscription": false,
+    "image_generation": "Use available built-in image tool; availability must be checked in each environment.",
+    "no_image_tool_fallback": "Prepare prompt and exact reference files for ChatGPT; import returned image, inspect, then build locally.",
+    "local_tools": [
+      "Python",
+      "Pillow",
+      "reportlab",
+      "PyMuPDF"
+    ],
+    "unattended_infinite_execution_promised": false
+  },
+  "delivery": {
+    "manifest": "CODEX_PACKAGE_MANIFEST.json",
+    "guide": "CODEX_START_HERE.md",
+    "current_review_archive_role": "Historical checkpoint before the latest author approval; this Codex project supersedes it for production."
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "INK-B10",
+  "agent": "/root/b10_creature",
+  "date": "2026-12-07",
+  "scope": [
+    "L14",
+    "L15",
+    "L16",
+    "L18",
+    "L19",
+    "L20",
+    "L21",
+    "LA01",
+    "LA02",
+    "LA03"
+  ],
+  "selected_count": 10,
+  "generation_calls": 10,
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e"
+    }
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "method": "Built-in image_gen edits, one target per call. First image exact previous manifest source; L01 and pilot001 attached as style references only. Every source viewed before editing; every entire generated output visually inspected. No raster retouching by code.",
+  "result": "Unified stronger ink contours, broad connected black masses, large flat local colours and simplified textures, preserving panel layout, scene-specific light, objects and narrative state.",
+  "key_constraints_preserved": [
+    "L19 starts from v02_radial_sign; no star-web restoration; three books and original floor circles retained.",
+    "L20 strong epilogue light and anonymous woman/child silhouettes retained.",
+    "L21 remains a memory/dream; no new visible identity or weapon.",
+    "LA03 remains Alexey memory/illusion environments, distinct from Artyom and epilogue.",
+    "LA01 exterior season corrected to spring, supported by source PDF p8; indoor decoration unchanged."
+  ],
+  "integration_note": "Root must select these versions in shared manifests and rebuild review PDF. No shared manifest, approval or PDF was changed by this agent. These are review-reference images, not final print-resolution comic panels.",
+  "blocking_issues": [],
+  "entries": [
+    {
+      "id": "L14",
+      "name": "Стройка «Сосновый берег»",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+      "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L14_style_qa.json",
+      "prompt_file": "prompts/style_tests/L14_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "8ad7624eabe0f6f657d7e0cd1b54d4dd462afc3c1dba411a9c68e0e8c860468a",
+      "source_file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "source_sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Четыре вида сохранены: два крана/стройка, сломанный пень, подвальный спуск, мокрый подвал.",
+        "Корни связаны с вскрытой грунтовой кромкой слева, не подвешены отдельно; колонны и проходы читаются.",
+        "Пятна воды/бетона/коры укрупнены, синяя ночная гамма и белые прожекторы сохранены."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "L15",
+      "name": "Городская квартира Лады на Витебской линии",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+      "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L15_style_qa.json",
+      "prompt_file": "prompts/style_tests/L15_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "92ff1a7e155568be5acd717ae6327ad1219cacd571dc6561e03d2b09e828296e",
+      "source_file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "source_sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Четыре вида сохранены; двор с тремя видимыми машинами, лестница, закрытая дверь и вид из прихожей.",
+        "У двери нет номера/магических украшений; кружка на полке у порога; ручка и петли связны.",
+        "Стены и мокрый двор переведены в крупные плоскости; весенняя молодая листва сохранена."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "L16",
+      "name": "Дом бабки Лады и вход в Навь",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+      "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L16_style_qa.json",
+      "prompt_file": "prompts/style_tests/L16_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "48dd3d79bd03c6d41fc6bce45b26f3b40424883f90fbef6a2593be9a5afe49c6",
+      "source_file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "source_sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Четыре вида до облавы сохранены, окно целое; дом, интерьер, косяк и пара деревьев.",
+        "В круге ровно три чёрные свечи, на столе три колышка; котёл поддержан треногой.",
+        "Рисунок зарубок сохранён без новых пентаграмм, проход остаётся между двумя деревьями.",
+        "Кора, мох и трава обобщены; направленный свет и весеннее состояние сохранены."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "L18",
+      "name": "Лесная изба-убежище и река",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+      "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L18_style_qa.json",
+      "prompt_file": "prompts/style_tests/L18_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "739b019b4a6ff4757030f4272b1458da8c4714d10fc245aba6f68484185c3e4a",
+      "source_file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "source_sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Четыре вида убежища сохранены, изба не подменена домом Лады.",
+        "Лампа/печь/лежанка/окно и стол с картой остаются на местах; у карты три условных круга.",
+        "Скамья, река и маленький огонь сохранены; вода/ткань/лес обобщены крупными пятнами."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "L19",
+      "name": "Водонапорная башня: ориентир, видение и штурм",
+      "version": "xfiles_ink_v03_style_locked",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L19_style_qa.json",
+      "prompt_file": "prompts/style_tests/L19_xfiles_ink_v03_style_locked.txt",
+      "prompt_sha256": "336b617f9ab541d28d201d914ab6057ffd97172ca89e7a57f69a6cc895d5ba40",
+      "source_file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "source_sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Все четыре времени разделены: городской кирпичный вид, безоконное видение с луной, физический штурм с окнами, зал.",
+        "Исправленные знаки и три книги сохранены; звёздные сети/пентаграммы не возвращены.",
+        "Лестница/перила/круги сохранены; башни и мокрые поверхности обобщены под эталонную тушь."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "L20",
+      "name": "Дорога и дом эпилога",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+      "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L20_style_qa.json",
+      "prompt_file": "prompts/style_tests/L20_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "69c5bcfdf49e224e30b0b9185939243cb23e2a94bfe74c4514e6ace7bbcf0fc0",
+      "source_file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "source_sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Все четыре вида показывают один и тот же дом, дорогу и сильный тёплый свет.",
+        "Женщина и ребёнок остаются дальними силуэтами без читаемых лиц; новые личности не раскрыты.",
+        "Трава/дорога/древесина собраны в более крупные формы; эпилог не затемнён."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "L21",
+      "name": "Сны и прошлое: наблюдение и коридор выстрела",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+      "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/L21_style_qa.json",
+      "prompt_file": "prompts/style_tests/L21_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "14a326e301bd27b9b7d2b623586f29d289985d3b4ae400da70cfd536911385eb",
+      "source_file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "source_sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Салон наблюдения, фасад и два состояния коридора сохранены.",
+        "Окна фасада остаются тёмными; лицо за дверью/шторой не раскрыто.",
+        "Закрытая/открытая дверь различаются; конденсат и мокрые блики обобщены, чашки и геометрия салона сохранены."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "LA01",
+      "name": "Затонск: три разных кафе и больница",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/LA01_style_qa.json",
+      "prompt_file": "prompts/style_tests/LA01_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "0381a09a380f7a0b7f4fe4c3d42cf21af382b217624dde327a694a16007d2e99",
+      "source_file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "source_sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Четыре разных учреждения сохранены: утреннее кафе, кафе Отдела, суши-бар, больница.",
+        "Сцены остаются пустыми паспортами среды; новые посетители/официантки не добавлены.",
+        "Витрины, полы и оборудование обобщены крупными тенями, выходы и проходы остаются доступны."
+      ],
+      "context_correction": {
+        "book_pdf_page": 8,
+        "source_fact": "Стояло весеннее утро",
+        "reason": "Present-day Zatonsk sequence; original exterior view showed fresh autumn-yellow leaf fall.",
+        "actual_change": "Exterior trees now have sparse young leaves/buds; fresh yellow leaf carpet removed; indoor red decorative foliage retained.",
+        "scope": "Window and entrance glimpses only; no layout or scene light change."
+      }
+    },
+    {
+      "id": "LA02",
+      "name": "Лихоборы: гостевой домик, дом Семёна и дорога",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+      "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/LA02_style_qa.json",
+      "prompt_file": "prompts/style_tests/LA02_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "e91eae53f1906a40abbcab35f4b26f05548a9415ea6645b41f7a31b7fa316911",
+      "source_file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "source_sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Раздельные гостевой домик, основной дом, магазин и обычный пень сохранены.",
+        "Основной чайный стол имеет три стула; магазин сохраняет фонарь/нож, пень — требы без новых магических знаков.",
+        "Ткань, мох и листва обобщены; число и функции предметов не подменены декором."
+      ],
+      "context_correction": null
+    },
+    {
+      "id": "LA03",
+      "name": "Чужая память: четыре среды Алексея",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+      "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "qa_file": "qa/revision_b10/LA03_style_qa.json",
+      "prompt_file": "prompts/style_tests/LA03_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "017e1a889db53be902bf060f3a14a80079af8b30eb6a3677bb4dca601d32a863",
+      "source_file": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+      "source_sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "whole_output_reviewed": true,
+      "visual_checks": [
+        "Четыре среды памяти Алексея сохранены: лихорадка, утрата, берег, солнечная кухня.",
+        "Пустые сцены без новых лиц/тел; белая простыня остаётся закрытой.",
+        "Сохранены холодное/тёплое состояние и солнечный свет; ткань, вода и кухонные предметы обобщены."
+      ],
+      "context_correction": null
+    }
+  ]
+}

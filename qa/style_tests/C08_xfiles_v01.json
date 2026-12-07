@@ -1,0 +1,83 @@
+{
+  "review_id": "C08",
+  "character": "Леший",
+  "batch": "INK-B02",
+  "use_case": "style-transfer",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-227d0c82-efcc-4e17-91b2-2870b26b540e.png",
+  "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/characters/C08_leshy.png",
+      "role": "edit_target_author_approved_identity",
+      "sha256": "86591b28549a51dbe0e06ce5086792423a27419aabc7d898c9495b95b609ff00"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C08_xfiles_ink_v01.txt",
+  "prompt_sha256": "31a7eaf525dc7ab79d8aab5b7a51bb5db44e58bdb96c0f704deb4588800b2d7b",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC LOCK — C08, LESHY (ЛЕШИЙ):\nImage 1 is the author-approved C08_leshy sheet. Preserve THIS particular nonhuman Slavic forest guardian and his exact established face, full dark beard, long tangled dark hair with small intertwined twigs and moss. His broad shoulders, long heavy arms and large bark-like hands, long vertical stature and grounded stance must remain as in the target. Preserve his small, dim green eyes exactly as established, without neon glow, aura, beams or new magical effects. Preserve the target's dark muted grey-brown bark-like skin and subtle moss on hands, hair and beard: do NOT replace his skin with the light human skin of Image 2. Bark fissures are intentional organic skin structure, not wounds or extra scars. Translate bark and moss into selective clean tapering ink lines and broad dark local-colour shapes, not a dense photographic texture. Preserve the readable old stern human-like face, nose, jaw and brows under this material, with the same expressions. He remains a humanoid guardian, not a walking tree, horned monster, superhero or toy forest gnome.\nKeep the identical existing faded dark-brown rough-cloth long caftan, its frayed sleeves and hem, the thick cloth waist wrap and knot, dark trousers and wrapped worn boots. Preserve garment construction and silhouette using folds, seams, contour breaks and a few purposeful hatches, not microscopic weave. Do not add armour, runes, a staff, crown, enormous horns, ritual ties, ribbons, wounds or later battle damage. The resting hands must remain coherent connected large bark hands with separated readable fingers and the exact existing gesture. Boots have a clear contact shadow on the floor; full body and feet remain in frame.\nPreserve the exact FIVE-view layout of the target: large three-quarter portrait upper left, large right-facing profile upper middle, entire upright figure on right, two smaller busts below showing wary stillness and deeply composed calm with lowered/closed eyes. Preserve the scale of each view, body proportions, all face shapes, and space between studies. No extra scale figure and no changes to his identity. Same landscape 3:2 sheet, opaque light neutral-grey background. Re-illustrate decisively in the same clearly drawn black ink, flat muted colour and bold shadow vocabulary as Image 2; only the medium changes.\n",
+  "source_pdf_pages_checked": [
+    92,
+    93,
+    174
+  ],
+  "canon_notes": [
+    "PDF92: нечеловеческая высота, широкие плечи, длинные руки, ветви/мох в волосах, тусклые зелёные глаза.",
+    "PDF93: ладонь как кора с влажным прохладным мхом; спокойный самостоятельный хранитель, зелёный свет снова мерцает.",
+    "Лицо, борода, коровая фактура вне ладоней и простой костюм — ранее принятая визуальная разработка, не новые утверждения о тексте."
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source references with visible generated result; invoked view_image on copied file. Checked PNG dimensions, RGB mode, nonempty image data and matching SHA.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "drawn_ink_and_flat_colour": true,
+      "photographic_microtexture_removed": true,
+      "five_views_and_layout_preserved": true,
+      "recognizable_target_identity_age_hair_beard": true,
+      "tall_broad_shouldered_long_armed_silhouette_preserved": true,
+      "bark_skin_and_moss_remain_organic_not_humanized": true,
+      "dim_green_eyes_without_added_magic": true,
+      "cloth_caftan_wrap_trousers_boots_preserved": true,
+      "coherent_large_hands_and_ground_contact": true,
+      "no_new_ritual_bindings_battle_injuries_objects_text": true
+    },
+    "notes": [
+      "Большие коровые кисти сохраняют связную форму и отделимые пальцы; ступни в кадре с опорными тенями.",
+      "Кора читается через направленные трещины и цветовые плоскости; мох и веточки остаются локальными органическими деталями.",
+      "В образ не перенесены связанные/раненые поздние состояния. Новая рисовка утверждена автором в частичном принятии INK-B02."
+    ]
+  },
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+    "author_message_id": null,
+    "decision_id": "INK_B02_C08_C11_APPROVED",
+    "batch_id": "INK-B02",
+    "accepted_scope": [
+      "C08: exact displayed final ink_v01 character sheet in INK-B02"
+    ],
+    "limitations": [
+      "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+      "No approval of later states, other E/L/P/K assets or complete comic pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+    "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_copy_matches": true
+  },
+  "approval_sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee"
+}

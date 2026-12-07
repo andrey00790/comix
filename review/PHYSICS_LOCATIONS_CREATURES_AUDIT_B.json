@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "scope": "L11–L21, LA05–LA11, V01–V02, B01–B03, G01–G04",
+  "source_pdf": "source/book.pdf",
+  "source_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_page_numbering": "physical_pdf_pages_1_based",
+  "checked_count": 27,
+  "corrected_in_this_pass": [
+    "L12",
+    "L19",
+    "LA08",
+    "LA10"
+  ],
+  "current_blocking_physics_findings": 0,
+  "method": "Ручной визуальный просмотр каждого актуального изображения: видимая анатомия, опоры и контакт, вес предметов, перспектива, дверные/лестничные маршруты. Канонические сверхъестественные признаки сверены с конкретными эпизодами; они не используются для оправдания случайных ошибок. Итоговые правки просмотрены повторно.",
+  "limits": "Проверяется видимая двумерная постановка, а не скрытая конструкция помещений. У поясных этюдов нельзя подтвердить невидимые ноги, у закрытых ракурсов — не показанные соединения. Сценарные состояния и предложения дизайна помечены отдельно.",
+  "approval_rule": "Техническая проверка не является утверждением автора. Все новые версии остаются pending_review; существующие решения автора не менялись.",
+  "generation_journal": "review/physics_locations_creatures_generation_b.json",
+  "entries": [
+    {
+      "id": "L11",
+      "name": "Мельничный затон",
+      "image": "review/assets/locations/L11_mill_pool.png",
+      "sha256": "ba96c87e5b01c9a801b716044a9b0b50d478370b3e0728442a743f001d48eda4",
+      "image_dimensions": [
+        1254,
+        1254
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Кромка воды, осадка понтона и опоры согласованы. Камень и предметы имеют опору.",
+        "Верёвка огибает сваю и лежит под собственным весом; явных висящих витков нет."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат. Состояния неподвижной и снова движущейся воды не смешивать.",
+      "state_notes": "",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L12",
+      "name": "Дом на Парковой",
+      "image": "review/assets/locations/L12_parkovaya_house_state_v02.png",
+      "sha256": "9232d107c885bba8f79a9bc3f4913a724d3fe97a2f08ae58cd984f0144d7fd79",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Лестничный марш, площадка и двери дают проходимый маршрут; мебель и техника имеют опору.",
+        "После правки хлеб и молоко опираются на угловую полку, занавеска закреплена сверху."
+      ],
+      "findings": [
+        {
+          "kind": "canon_state",
+          "severity": "medium",
+          "status": "corrected",
+          "detail": "Подношение перенесено с обеденного стола на полку в углу за занавеской, как на108.",
+          "source_pdf_pages": [
+            108
+          ]
+        }
+      ],
+      "severity": "none",
+      "action": "В сборку взять state_v02. Подписать кухню: «До отъезда Зои,108».",
+      "state_notes": "Нижний правый кадр — обжитая кухня108: жёлтый абажур горит, хлеб и блюдце молока на полке за занавеской. Это НЕ состояние112. После отъезда квартира пустая, Зоя унесла абажур111; оставленный горшок с золой стоит на старой чугунной плите112, причём в тексте прямо сказано, что печи нет. Последнее состояние на этом листе не показано.",
+      "author_approval_changed": false,
+      "result": "corrected_and_rechecked"
+    },
+    {
+      "id": "L13",
+      "name": "Малинск",
+      "image": "review/assets/locations/L13_malinsk.png",
+      "sha256": "d7064da986305c3060fc49e3da5ebf61352d7c20ec6db48edc85bb82ea394acb",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Масштабы дверей, мебели и окон в четырёх средах согласованы.",
+        "Стулья, кровати и ноутбук имеют опору; явных пересечений мебели с проходом нет."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Четыре среды не являются единой комнатой; новый кабинет просмотра записей вынесен в LA05.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L14",
+      "name": "Сосновый берег",
+      "image": "review/assets/locations/L14_sosnovy_bereg.png",
+      "sha256": "9668e991e34b9776eb859bceefd55b52eca5ca3682d5bdfd66a9367957b8c3bc",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Опоры строительной площадки, краны и бетонное перекрытие конструктивно читаются.",
+        "Ступени ведут в подвал; корни показаны через разрушенные/открытые участки, а не случайным слиянием с целой плитой."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Проверены видимые опоры; скрытое устройство недостроя не задаётся листом.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L15",
+      "name": "Квартира Лады",
+      "image": "review/assets/locations/L15_lada_flat.png",
+      "sha256": "521e3e37b22806bb5ad81ff567404d1b388c72f1a75c56f694d1e09b00d48cb5",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Колёса машин контактируют с дорогой; лестница и входная площадка проходимы.",
+        "Открытая дверь имеет видимую привязку к косяку, кружка и бытовые предметы опираются на мебель."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат; при раскадровке использовать один закреплённый план входа.",
+      "state_notes": "Ракурсы показывают дверь с разных сторон; скрытую сторону навески не считать проверенной по одному изображению.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L16",
+      "name": "Ритуальный дом Лады",
+      "image": "review/assets/locations/L16_lada_ritual_house.png",
+      "sha256": "4516a227c2c4842f9d6a33a3b0dc04cb78ff6e54e3769768ff47a9acf780847c",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Фундамент, крыльцо, печь и дымоход конструктивно читаются; котёл поддержан подвесом.",
+        "Стол, свечи и ритуальные предметы опираются на поверхности; проходы остаются доступны."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Рябь между двумя стволами — заданный текстом переход150, не оправдание случайных ошибок геометрии.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L17",
+      "name": "Навь",
+      "image": "review/assets/locations/L17_nav.png",
+      "sha256": "ba300f466515d3ecbd5a96396305e843e073192d843494703d399f48c70a5f15",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Видимые стволы и склон не имеют случайно обрубленных опор.",
+        "Водоподобное проседание песка и изменяемый лес отделены от обычной геометрии маршрута."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "На150 прямо заданы переставляющиеся деревья, фиолетовое небо без солнца, песок то твёрдый, то уходящий как вода. На152–153 — чёрный туман с серебристой кромкой. Эти конкретные эффекты сохранены.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L18",
+      "name": "Изба-убежище",
+      "image": "review/assets/locations/L18_refuge_hut.png",
+      "sha256": "159cd4b63fdf77b30f741e96c97fe7f6fdd1d5d0f01b8a1d13dab6efc108a712",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Дом, крыльцо и дымоход опираются на конструкцию; дым поднимается от трубы.",
+        "Стол, лавки, печь и кровать имеют опору; маршруты между ними не перекрыты."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Обратные внутренние ракурсы согласуются через смену стороны окна/печи; это отдельная изба, не ритуальный дом Лады.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L19",
+      "name": "Водонапорная башня",
+      "image": "review/assets/locations/L19_water_tower_physics_v03.png",
+      "sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Каменный свод после исправления опирается на стены; нет висящих деревянных ферм.",
+        "Лестничное ограждение, пол и ровно три книги сохранены; пространство вокруг круга доступно.",
+        "После исходного аудита выполнена и визуально проверена v03: железная дверь вместо деревянной, каменный свод сохранён. Видимые опоры, лестница, коробка и створка правдоподобны; дверь закрыта, открывание внутрь подробно показано в LA10."
+      ],
+      "findings": [
+        {
+          "kind": "structure_and_canon",
+          "severity": "medium",
+          "status": "corrected",
+          "detail": "Деревянные фермы в зале заменены на каменный свод, согласованный с187 и LA11.",
+          "source_pdf_pages": [
+            187
+          ]
+        }
+      ],
+      "severity": "none",
+      "action": "В сборку взять physics_v02. Детальный механизм железной входной двери брать из исправленного LA10.",
+      "state_notes": "Верх справа — отдельное пророческое видение с огромной красной луной; физическая башня при штурме не получает эту луну автоматически.",
+      "author_approval_changed": false,
+      "result": "corrected_and_rechecked",
+      "previous_checked_image": "review/assets/locations/L19_water_tower_physics_v02.png",
+      "previous_checked_sha256": "46fb3eec5cb0b2eb46f00f6ad7c9ebed5e9a6902ef6d31a0b142c7df7ea88d2a",
+      "root_followup": "После исходного аудита выполнена и визуально проверена v03: железная дверь вместо деревянной, каменный свод сохранён. Видимые опоры, лестница, коробка и створка правдоподобны; дверь закрыта, открывание внутрь подробно показано в LA10."
+    },
+    {
+      "id": "L20",
+      "name": "Дом эпилога",
+      "image": "review/assets/locations/L20_epilogue_home.png",
+      "sha256": "debffe1e72128b9e884a51d8bc1b6ec721ede581b50d1365a78b21e28c40f10f",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Крыльцо, порог и лестница имеют опору и проходимую геометрию.",
+        "У видимых фигур читаются контакт с землёй и согласованный масштаб взрослых/ребёнка."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Тёплый свет относится к финальному состоянию; малые силуэты не заменяют эталонные портреты персонажей.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "L21",
+      "name": "Прошлое и сны",
+      "image": "review/assets/locations/L21_past_dreams.png",
+      "sha256": "b0fca699eafa7d19d924c41137904889b79427df7277ee345609c3260864b976",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Руль, зеркало и стаканы в держателе имеют крепление/опору.",
+        "Закрытая и открытая дверь согласованы по стороне навески; ваза и мебель не парят."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Размытый человек за дверью — фрагмент памяти, не новый подробно установленный персонаж.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "LA05",
+      "name": "Малинск: дополнительные пространства",
+      "image": "review/assets/locations_additional/LA05.png",
+      "sha256": "d40200a3c543cc18a85333cb179930e2e62ebe2640e4b8f8823c3b0de0c68024",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Во всех четырёх комнатах остаются проходы между мебелью и дверями.",
+        "Экраны, ноутбук, столы и посуда стоят на опорах; нет явных случайных пересечений."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Разные комнаты участка, ресепшен бани и больница не объединяются в одно помещение.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "LA06",
+      "name": "Сны: зал и пустошь",
+      "image": "review/assets/locations_additional/LA06.png",
+      "sha256": "aed393ef7b6d7b4ef0154669d5a6e9f51724dc7cddbb30231ed3416259703370",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "В финальном изображении маленький огонь находится непосредственно на каменном столе, не на полу.",
+        "Ровно три книги лежат внутри каменного круга; крыши у бетонного зала нет."
+      ],
+      "findings": [
+        {
+          "kind": "canon_placement",
+          "severity": "medium",
+          "status": "corrected_before_this_audit",
+          "detail": "Предыдущий черновик с огнём на полу заменён; итог соответствует огню на столе62.",
+          "source_pdf_pages": [
+            62
+          ]
+        }
+      ],
+      "severity": "none",
+      "action": "Сохранить финальный LA06.png; не возвращать LA06_v01_draft.",
+      "state_notes": "Четыре субъективные среды не образуют одну топографию. Чёрное небо над открытым залом — сон61–62; пустой город — видение168, не установленный фактический финал.",
+      "author_approval_changed": false,
+      "result": "checked_with_context_notes"
+    },
+    {
+      "id": "LA07",
+      "name": "Квартира Макса: дополнительные ракурсы",
+      "image": "review/assets/locations_additional/LA07.png",
+      "sha256": "1dc90348b01787b49b57bdfd2b376fec2deebc24b1df35f653449f65790475e6",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Лестничная площадка, балкон и сантехнические приборы имеют реалистичные опоры и проходы.",
+        "Кухонный проход свободен; приподнятая половица относится к временному открытому тайнику."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат; сочетание дерева и плитки оставить открытым решением адаптации.",
+      "state_notes": "Деревянная полоса у окна с тайником плюс плиточный проход — предложение для неоднозначного описания160–164, не установленный книжный план.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "LA08",
+      "name": "Побег от дома Лады",
+      "image": "review/assets/locations_additional/LA08.png",
+      "sha256": "1f113be575212bb822914c264aa9db60274301a417b560690032a7c6a9c277b7",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "После правки видны два разных окна: у дальнего есть поднятый подоконник и стена ниже него.",
+        "Путь от выбитого входного окна свободен; стол не закрывает место приземления. Машины имеют контакт шин с грунтом."
+      ],
+      "findings": [
+        {
+          "kind": "route_and_canon",
+          "severity": "medium",
+          "status": "corrected",
+          "detail": "Дальний выход, выглядевший дверью до пола, сделан окном; освобождён маршрут между окнами.",
+          "source_pdf_pages": [
+            156
+          ]
+        }
+      ],
+      "severity": "none",
+      "action": "В сборку взять LA08.png после физической правки; черновик исключить.",
+      "state_notes": "Две чёрные машины, дым и лесная погоня — отдельные виды. Закрытая серая Шкода показана снаружи; доступ к ключу за закрытой дверью159–160 остаётся вопросом сценарной адаптации, изображение его не выдумывает.",
+      "author_approval_changed": false,
+      "result": "corrected_and_rechecked"
+    },
+    {
+      "id": "LA09",
+      "name": "Отдел: сейф, коридор, пристань",
+      "image": "review/assets/locations_additional/LA09.png",
+      "sha256": "816cc17311c9c77af9e23521406c2ad51e3acfd657cf6e4e4929b1314a17490e",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Тяжёлая дверь сейфа имеет навеску; предметы в кабинете опираются на стол/полки.",
+        "Опрокинутая мебель лежит на полу, пристань держится на опорах; нет очевидных неподдержанных пролётов."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Разрушенный и целый коридор — разные состояния; не считать повреждения отдельной архитектурой.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "LA10",
+      "name": "Башня: поле и дверь",
+      "image": "review/assets/locations_additional/LA10_physics_v02.png",
+      "sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Открытая железная створка теперь уходит внутрь по правой стороне проёма.",
+        "Перед винтовой лестницей видна ровная площадка; створка не пересекает ступени или перила."
+      ],
+      "findings": [
+        {
+          "kind": "door_mechanics",
+          "severity": "medium",
+          "status": "corrected",
+          "detail": "Наружное открывание заменено внутренним, как прямо задано183; закрытый и открытый виды согласованы.",
+          "source_pdf_pages": [
+            183
+          ]
+        }
+      ],
+      "severity": "none",
+      "action": "В сборку взять physics_v02; прежний LA10.png не использовать как текущую механику входа.",
+      "state_notes": "Две верхние панели поля сохранены; геометрия открывания не объясняется магией.",
+      "author_approval_changed": false,
+      "result": "corrected_and_rechecked"
+    },
+    {
+      "id": "LA11",
+      "name": "Башня: галерея и ритуальный зал",
+      "image": "review/assets/locations_additional/LA11.png",
+      "sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Каменный свод и техническая галерея опираются на кладку; наружный люк имеет конструктивный контекст.",
+        "Лестничный марш, ограждения и три книги/их повреждённые состояния читаются без лишних дубликатов."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат. В сцене подъёма дополнительно показать выход с последней площадки, если он окажется за персонажем.",
+      "state_notes": "Часть перехода лестницы в зал закрыта ракурсом; не заявлять детальную проверку скрытого участка. В нижнем правом кадре две части красной книги — одна повреждённая книга, не четвёртая.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "V01",
+      "name": "Брат-перевёртыш: состояния",
+      "image": "review/assets/variants/V01.png",
+      "sha256": "db642a1f43379c5e3709a28db788dcb1cd577f2950cb3466dc461d8f80d4d94a",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "В лежащем теле читаются две руки, две ноги и опора головы/туловища; нет случайных лишних конечностей.",
+        "Дополнительные суставы длинных рук последовательно показаны в общем виде и анатомическом этюде."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Дополнительные суставы прямо заданы132. Изолированная рука снизу — отдельный этюд, не оторванная рука в новой сцене. Это повреждённое/посмертное состояние131–132, не выдуманный здоровый исконный облик.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "V02",
+      "name": "Сестра-перевёртыш: личины и тень",
+      "image": "review/assets/variants/V02.png",
+      "sha256": "51f3c2f051973fde69e8b93eb1e75d157dfe84701b9f8a66d322e85e12ae83f3",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Обе полные фигуры имеют две руки/ноги, естественные суставы и контакт обуви с полом.",
+        "Обычная синхронная тень согласована с позой; намеренно отстающая тень явно выделена соседним этюдом."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Запаздывающая тень установлена127–128, синхронная в конкретный момент132. Верхний ряд показывает контекст C10, точную личину Артёма157–159 и тёмноволосую девушку174/178; это не три новых героя.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "B01",
+      "name": "Бестиарий: русалка, волчья тварь, упырь, навьи",
+      "image": "review/assets/bestiary/B01.png",
+      "sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "У русалки кисть связана с предплечьем; вода перекрывает тело согласованно.",
+        "У видимого упыря конечности связаны с туловищем и опираются на поверхность; нет случайной лишней конечности."
+      ],
+      "findings": [
+        {
+          "kind": "canon_design",
+          "severity": "low",
+          "status": "corrected_before_this_audit",
+          "detail": "Черновой каменный замок на фоне убран; используется нейтральная среда итогового B01."
+        }
+      ],
+      "severity": "none",
+      "action": "Сохранить B01.png, черновик исключить.",
+      "state_notes": "Жабры и когти русалки54, человеческие глаза волчьей твари164–165, парение прозрачных навьих165 — установленные признаки. Нижняя часть некоторых тел обрезана, её опоры не объявляются проверенными. Фиштейл/рога не добавлены.",
+      "author_approval_changed": false,
+      "result": "checked_with_context_notes"
+    },
+    {
+      "id": "B02",
+      "name": "Неопределённый силуэт и корневая рука",
+      "image": "review/assets/bestiary/B02.png",
+      "sha256": "bc5650abbf272760990a0c14e59fb5c443cfedcc9da0bdfc9a8e8f88f1f9a8ce",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Высокий силуэт остаётся цельным и не приобретает случайно читаемых лишних конечностей.",
+        "Чёрные корневые отростки непрерывно переходят из руки; это отдельный увеличенный этюд."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Корневые отростки вместо пальцев заданы97; неясная фигура96–97/137/168 не получает имени, портрета Бога или установленной принадлежности.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "B03",
+      "name": "Твари штурма с длинными локтями",
+      "image": "review/assets/bestiary/B03.png",
+      "sha256": "d1ba4e989370f588d64b07f11eb2d5e6f5b3df01f9e96032f0b5ab9b70890982",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Четыре конечности конструктивно присоединены к плечевому/тазовому поясу, низкая поза имеет точки опоры.",
+        "Увеличенная передняя конечность не обрывается в суставе; капли направлены вниз."
+      ],
+      "findings": [
+        {
+          "kind": "design_proposal",
+          "severity": "info",
+          "status": "explicitly_labeled_proposal",
+          "detail": "Длинный хвост изображён как предложение дизайна; текст181 его не устанавливает. По решению root сохранён с явной подписью, вид не отождествлён."
+        }
+      ],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат; подпись о хвосте как предложении обязательна.",
+      "state_notes": "Длинные локти, мокрая кожа и пасти с мелкими зубами —181. Не придумывать название вида. Хвост не выдавать за книжный факт.",
+      "author_approval_changed": false,
+      "result": "checked_with_context_notes"
+    },
+    {
+      "id": "G01",
+      "name": "Свидетели и выжившие",
+      "image": "review/assets/groups/G01.png",
+      "sha256": "ab359d6b0df141dabb771331f09a602df4731116fa920dcfdd73a8a899832ee3",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Проверено11 отдельных человеческих фигур в группах2+3+4+2; слияния голов/тел не обнаружено.",
+        "Видимые плечи, руки и бытовые жесты анатомически читаются."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Это разные группы для разных эпизодов, не одна встреча. Большинство фигур поясные: невидимые стопы и полная динамика не проверяются.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "G02",
+      "name": "Отдел, люди Семёна и медики",
+      "image": "review/assets/groups/G02.png",
+      "sha256": "32c0dfca782b7e736ebe82db0e43d57a26ebebdcadf2ccb3faec906cf2839dfd",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Проверено12 фигур в группах2+3+5+2; оружие удерживается руками/ремнями, не висит само.",
+        "Кейс медика имеет читаемую хватку; у итоговых медиков разные лица, без слияния рук."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить итоговый G02.png; не использовать старый G02_v01_draft.",
+      "state_notes": "Пять мужчин Семёна не включают самого Семёна. Медики — общие типажи, не одна и та же пара во всех городах. Третья сотрудница Отдела отдельно от двух слушательниц — дизайн-предложение, идентичность источником не доказана.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "G03",
+      "name": "Полиция и гражданские",
+      "image": "review/assets/groups/G03.png",
+      "sha256": "4a6c9b5c73dbb445a554c2dc0ba4c1b99b188aa169cb0f17cb4dba8c1f80e937",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Кейс сотрудника опирается на руки; ключи удерживаются за кольцо и свисают под действием веса.",
+        "Соприкасающиеся фигуры отделены; масштаб ребёнка и взрослых согласован, случайных лишних голов не видно."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Преимущественно групповые поясные этюды; невидимые стопы не проверялись.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    },
+    {
+      "id": "G04",
+      "name": "Бар, кафе и массовка",
+      "image": "review/assets/groups/G04.png",
+      "sha256": "de98b3c4038fc9a2a480fce7460eea85c292548ddd620097d8a6ea27adec75fa",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "checked": true,
+      "review_method": "manual_visual_review_of_current_image",
+      "checks": [
+        "Стаканы, газеты и поднос имеют опору/хватку; коробки грузчиков поддержаны руками и корпусом.",
+        "Видимые ноги грузчиков контактируют с землёй, сидящие рабочие опираются на блок; парящих грузов нет."
+      ],
+      "findings": [],
+      "severity": "none",
+      "action": "Сохранить текущий кандидат.",
+      "state_notes": "Сверхъестественные черты персонала бара не считаются случайной человеческой анатомической ошибкой. Остальная массовка остаётся обычной человеческой; закрытые одеждой/кадрированием части тела не проверены полностью.",
+      "author_approval_changed": false,
+      "result": "checked_no_blocking_issue"
+    }
+  ]
+}

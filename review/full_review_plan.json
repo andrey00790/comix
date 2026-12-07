@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-06",
+  "user_request": "Полная проверка книги, всех персонажей, локаций и прочих решений для продолжения в Codex; один файл для согласования.",
+  "source_book": "source/book.pdf",
+  "source_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pages": 194,
+  "same_as_new_attachment": true,
+  "final_review_pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+  "new_approvals_allowed": false,
+  "approved_snapshot": [
+    {
+      "id": "char_artem",
+      "review_id": "C01",
+      "master": {
+        "file": "review/assets/characters/C01_artem.png",
+        "version": "review_v0.2",
+        "sha256": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2"
+      }
+    },
+    {
+      "id": "char_max",
+      "review_id": "C02",
+      "master": {
+        "file": "review/assets/characters/C02_max.png",
+        "version": "review_v0.2",
+        "sha256": "28c2d2252d782b0919357abacd65412da4592068d239540100aadde2d6ff2c5f"
+      }
+    },
+    {
+      "id": "char_anton",
+      "review_id": "C03",
+      "master": {
+        "file": "review/assets/characters/C03_anton_v03_combat.png",
+        "version": "v03_combat",
+        "sha256": "ea842b65050b2ee58c0bd5814452910d3e40a0ed6673cb2191b468163f753a71"
+      }
+    },
+    {
+      "id": "char_vitaly",
+      "review_id": "C04",
+      "master": {
+        "file": "review/assets/characters/C04_vitaly.png",
+        "version": "review_v0.2",
+        "sha256": "afe2c5cb754c7088e1a2fca2ad33dc9f7432f087e2c5eda403b032fefa553c0a"
+      }
+    },
+    {
+      "id": "char_semyon",
+      "review_id": "C05",
+      "master": {
+        "file": "review/assets/characters/C05_semyon.png",
+        "version": "review_v0.2",
+        "sha256": "bfb10a24e59fa8ffcd888d47e0d2cfced070d77aee033f695307a55c040a8997"
+      }
+    },
+    {
+      "id": "char_vyacheslav",
+      "review_id": "C06",
+      "master": {
+        "file": "review/assets/characters/C06_vyacheslav.png",
+        "version": "review_v0.2",
+        "sha256": "6525a8f503e662337371e71ab1abcd24ab6f9eb5401a342de486344fd99321da"
+      }
+    },
+    {
+      "id": "char_lada",
+      "review_id": "C07",
+      "master": {
+        "file": "review/assets/characters/C07_lada.png",
+        "version": "review_v0.2",
+        "sha256": "02bd12f84ad1a71318da8e60938f95e7c704c410020d97dcb7edff71d6003136"
+      }
+    },
+    {
+      "id": "char_leshy",
+      "review_id": "C08",
+      "master": {
+        "file": "review/assets/characters/C08_leshy.png",
+        "version": "review_v0.2",
+        "sha256": "86591b28549a51dbe0e06ce5086792423a27419aabc7d898c9495b95b609ff00"
+      }
+    },
+    {
+      "id": "char_house_spirit",
+      "review_id": "C09",
+      "master": {
+        "file": "review/assets/characters/C09_house_spirit.png",
+        "version": "review_v0.2",
+        "sha256": "69430a779ced65afa7d0b075578aa3ba49f8f192515a9bd99967348c2c195b4c"
+      }
+    },
+    {
+      "id": "char_waitress",
+      "review_id": "C11",
+      "master": {
+        "file": "review/assets/characters/C11_waitress.png",
+        "version": "review_v0.2",
+        "sha256": "1c7c8e07cad2cc5457fcb4f2ce7832602896ba0d1318f4a2b860315c85e433df"
+      }
+    },
+    {
+      "id": "char_bartender",
+      "review_id": "C12",
+      "master": {
+        "file": "review/assets/characters/C12_bartender.png",
+        "version": "review_v0.2",
+        "sha256": "75839c233b668c9019c93a204907bc62a65c635e24a85bd9e35d1ec8527cf9f6"
+      }
+    },
+    {
+      "id": "char_shapeshifter_sister",
+      "review_id": "C10",
+      "master": {
+        "file": "review/assets/characters/C10_shapeshifter_sister.png",
+        "version": "review_v0.2",
+        "sha256": "89e95f601447ad9f13f77b9c99f089a017bb4c0714dedf84607f57dd36ec578c"
+      }
+    },
+    {
+      "id": "char_alexey",
+      "review_id": "E01",
+      "master": {
+        "file": "review/assets/extra_characters/E01.png",
+        "version": "E01_v01",
+        "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+        "board_position": "слева"
+      }
+    },
+    {
+      "id": "char_olga_fever",
+      "review_id": "E01",
+      "master": {
+        "file": "review/assets/extra_characters/E01.png",
+        "version": "E01_v01",
+        "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+        "board_position": "в центре"
+      }
+    },
+    {
+      "id": "char_sergey",
+      "review_id": "E01",
+      "master": {
+        "file": "review/assets/extra_characters/E01.png",
+        "version": "E01_v01",
+        "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+        "board_position": "справа"
+      }
+    },
+    {
+      "id": "char_igor",
+      "review_id": "E02",
+      "master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "сверху слева"
+      }
+    },
+    {
+      "id": "char_alyona",
+      "review_id": "E02",
+      "master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "сверху справа"
+      }
+    },
+    {
+      "id": "char_igor_daughter",
+      "review_id": "E02",
+      "master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "снизу слева"
+      }
+    },
+    {
+      "id": "char_gromov",
+      "review_id": "E02",
+      "master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "снизу справа"
+      }
+    },
+    {
+      "id": "char_water_spirit",
+      "review_id": "E03-W",
+      "master": {
+        "file": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png",
+        "version": "standalone_v01",
+        "sha256": "d42c4b23f20d8f54104d69b88b4ef064daf66aca104a23b27efaa48236786004"
+      }
+    },
+    {
+      "id": "loc_bar",
+      "review_id": "L01",
+      "master": {
+        "file": "references/bar_v03_no_paintings.png",
+        "version": "v03",
+        "sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50"
+      }
+    }
+  ],
+  "delegation": {
+    "bandits_gap": "E08–E12:banditsand16episodicroles",
+    "shapeshifter_gap": "V01,V02,B01,B02,V03statesandmasks",
+    "approve_e01": "wholebooklocationauditandLAproposals",
+    "root": "E05canoncorrection,E13sceneroles,groupreferenceboards,props,pilot,adaptationdecisions,Codexbrief,unifiedPDF"
+  },
+  "scope_note": "Include every audited role/group/state/mention in the coverage matrix, distinguishing visuals from scene-only or mention-only work. Do not equate sheet counts with unique people."
+}

@@ -1,0 +1,124 @@
+{
+  "book_evidence": [
+    "PDF 101: Затон за гаражами и ржавым понтоном на другом берегу. Вода чёрная и неподвижная, без ряби и мошек; от мельницы остались сваи.",
+    "PDF 100, 102, 104: В высокой траве гнилые брёвна старого мельничного сруба; за его линией сухой камень. На камень кладут рыбу и муку, трос крепят к уцелевшей свае. Граница отделяет воду от пространства, где водяной теряет силу.",
+    "PDF 105: После событий на утренней воде появляются рябь и мошкара; мельница не восстанавливается."
+  ],
+  "design_proposals": [
+    "Четыре вида: общий подход, низкий береговой ракурс, подготовленная граница, тот же затон утром.",
+    "Сухой камень показан как широкие неровные плиты за полосой гнилого сруба; конкретная геометрия предложена.",
+    "Линия сруба и уцелевшая свая сделаны легко узнаваемыми для будущей боевой сцены.",
+    "Серый стальной трос и конкретный крепёж на сухой стороне — выбранный визуальный материал, не уточнение книги о металле.",
+    "Свая крепления перенесена на сухую сторону рабочей площадки, чтобы не изображать страховку, тянущую героя к воде."
+  ],
+  "actual_views": [
+    "Верх слева: затон вечером до событий, вода неподвижна.",
+    "Верх справа: граница воды, гнилого сруба и сухого камня.",
+    "Низ слева: приманка и трос на сухой стороне.",
+    "Низ справа: тот же затон утром с рябью."
+  ],
+  "source_pdf_pages": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L11",
+  "review_id": "L11",
+  "registry_id": "loc_mill_pool",
+  "name": "Затон у старой мельницы",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+  "image_sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+  "source_image_sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+    "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L11_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L11_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L11_xfiles_ink_v02_style_locked.txt": "a75c591b32a4d11143bc76038fe318d5bccc142aaf12cca8e51aa32ce4ad8bdb"
+  },
+  "prompt_sha256": "a75c591b32a4d11143bc76038fe318d5bccc142aaf12cca8e51aa32ce4ad8bdb",
+  "historical_source_qa": "qa/style_tests/L11_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L11_style_qa.json",
+    "sha256": "3ac329abb3c7eeb6c3704071c564c5d519c41d4128d34d1be33f75e44305cfed"
+  },
+  "limitations": [
+    "Новая версия выбрана для общего каталога после визуального сравнения с пилотом; авторское утверждение ещё требуется.",
+    "Новая точная версия ожидает авторского просмотра; принятие исходного дизайна сохраняется.",
+    "Graphic simplification necessarily recomposes small vegetation shapes, reflection edges and surface marks; the result is not pixel-identical outside a local patch.",
+    "Existing cable/fastening scene staging remains a visual design reference, not an engineering specification."
+  ],
+  "visual_qa": {
+    "four_panels_same_order_and_viewpoints": true,
+    "garage_row_shoreline_wooden_sill_ruined_piles_and_pontoon_preserved": true,
+    "no_restored_intact_mill_or_new_boat_station": true,
+    "upper_left_upper_right_lower_left_remain_evening": true,
+    "lower_right_remains_morning_with_ripples": true,
+    "evening_water_still_without_invented_wave_pattern": true,
+    "exactly_three_fish_on_paper": true,
+    "one_flour_mound_separate_from_fish": true,
+    "grey_cable_coil_and_fastening_on_dry_side_retained": true,
+    "no_added_people_or_creatures": true,
+    "no_text_or_watermarks": true,
+    "opaque_rgb_output": true,
+    "original_target_hash_unchanged": true
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Рисунок приведён к тушевой манере согласованного барного пилота: единый контур, крупные тени, обобщённая фактура и цвет. Содержание и планировка сохранены.",
+  "author_override": "Единая рисовка всех материалов по согласованному барному пилоту, C01 и C11; наполнение каждой сцены по контексту книги.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+      "role": "edit target, scene composition and content",
+      "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "role": "approved bar drawing language only",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "role": "approved pilot drawing language only",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

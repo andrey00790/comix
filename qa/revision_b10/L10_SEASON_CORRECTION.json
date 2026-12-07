@@ -1,0 +1,23 @@
+{
+  "id": "L10",
+  "date": "2026-12-07",
+  "recorded_before_generation": true,
+  "status": "author_request_context_logic_parent_authorised",
+  "source_file": "source/book.pdf",
+  "source_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_evidence": [
+    {
+      "physical_pdf_page": 8,
+      "exact_quote": "Стояло весеннее утро."
+    },
+    {
+      "physical_pdf_page": 88,
+      "exact_quote": "Сначала лес был редким: молодые берёзы, трава, пни."
+    }
+  ],
+  "interpretation": "Spring continuity is explicit early in the story and is carried into this continuing case; the later location passage does not itself repeat the season. Old wet leaf litter is not a defect.",
+  "observed_source_issue": "Birches read as mature yellow autumn foliage.",
+  "narrow_correction": "AUTHORISED CONTEXT CORRECTION — SEASON\nThe story is set in spring (book physical page 8), and the forest approach on page 88 has young birches and grass. In the outdoor birch foliage, replace the distinctly yellow/golden autumn-leaf reading with sparse muted spring green leaves/buds. Do not make a lush summer forest. Keep the existing tree geometry, dark conifers, moss, roots and cold grey daylight. Old dark damp leaf litter and needles on the ground may remain; do not introduce a fresh golden leaf-fall carpet. The supernatural binding network, existing marks and all before/after differences remain exactly the scene focus.",
+  "invariants": "Keep panel layout, weather, light, building and tree topology, objects and narrative states. No new people or vegetation masses.",
+  "author_approved_result": false
+}

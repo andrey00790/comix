@@ -1,0 +1,20 @@
+Use case: style-transfer.
+Asset type: reference environment sheet for the Russian supernatural detective comic «Незакрытый счёт».
+Input roles: Image 1 is the ONLY EDIT TARGET and the sole source of this location, composition, objects and lighting. Image 2 (approved L01 bar interior) and Image 3 (approved bar pilot page 001) are DRAWING-STYLE references only. Use their actual ink drawing method, not their content. Do not transfer people, bar furniture, horns, lanterns or general orange illumination from them.
+
+PRIMARY REQUEST
+Re-illustrate image 1 in the same confident ink-comic language as the style references. Change ONLY the drawing treatment. Preserve all source panel count, positions, proportions, viewpoints, architectural topology, significant objects, time of day and narrative states. This is the same accepted design drawn more graphically, not a new location.
+Use strong purposeful silhouette contours with variable weight, broad connected black or dark shadow masses, a few clearly separated hard-edged colour planes and economical directional hatching. Substantially simplify excess grass strands, brick/wood/stucco microtexture, fabric grain, tiny chips and photographic reflections. Build volume from drawing and designed shadow shapes rather than a soft painted or 3D surface with outlines laid on top. Retain enough structural lines to read doors, stairs, handrails, supports and objects correctly. Distant forms must be calmer than foreground forms.
+Keep the original muted LOCAL colours and each panel's own real light direction and day/night/weather state. The warm bar reference does not impose an orange filter on a daytime street, forest, bathroom or institution. Simplify reflections and light shafts into graphic shapes rather than blurry bloom or noisy glossy speckles.
+
+SPECIFIC INVARIANTS
+Exactly FOUR panels in the same 2-by-2 arrangement. Preserve one hotel bed and the modest room layout, the bathroom with shower and mirror, the cafe table by a window with old TRAM outside, and the room view of rainy courtyard with bench/swing/slide and cylindrical industrial brick water tower. No castle crenellations on the tower. Do not turn the hotel into Max apartment. Preserve the existing windows and rain/cloudy daylight. No new weapons, people or objects. Context correction authorized by the author: the novel PDF page 8 explicitly says «Стояло весеннее утро.». In all exterior views through these hotel/cafe windows, replace the clearly autumnal yellow foliage and fresh yellow leaf fall with sparse spring buds and young muted grey-green leaves on the SAME branches. Keep rain, grey or evening light and wet ground; no lush summer foliage and no new trees. Existing indoor houseplants and vase contents stay unchanged.
+
+PANEL IDENTITIES FROM THE CURRENT SOURCE SHEET
+- Верх слева: номер с одной кроватью и окном.
+- Верх справа: ванная с душем и зеркалом.
+- Низ слева: кафе у окна, снаружи трамвай.
+- Низ справа: вид из номера на дождливый двор и башню.
+
+FINISH
+Keep spaces physically coherent: object support, functional stairs and doors, attached railings, realistic furniture scale, open routes where the source has them. Keep significant counts and before/after differences. Do not add people, monsters, furniture, vehicles, symbols, inscriptions, speech balloons, labels, logos or watermarks. Existing authorised paintings outside the mystical bar stay in their source locations; do not apply the bar's painting-removal instruction to every room. No decorative devil tails and no new pentagram shapes. Preserve blank or unreadable existing lettering rather than inventing text. Opaque background.

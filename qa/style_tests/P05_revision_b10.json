@@ -1,0 +1,126 @@
+{
+  "book_evidence": [
+    "Туристический нож, старый ритуальный нож Семёна с потемневшим лезвием.",
+    "Служебный нож: тяжёлый, матовый почти чёрный клинок, потёртая рукоять, защитные символы.",
+    "Короткий нож с матовым серебряным лезвием.",
+    "Костяной нож Лады.",
+    "Короткий кривой обереговый нож Лешего, тёмный как обугленный корень."
+  ],
+  "design_proposals": [
+    "Контуры рукоятей/ножен и детали символов предложены художником, это не технические спецификации.",
+    "По уточнению задания сохранена актуальная открытая выкладка v03: ножи рядом с пустыми ножнами. Она не демонстрирует техники использования.",
+    "Раскладка имеет шесть отдельных ячеек без внутренних рамок, как исправленный исходный лист."
+  ],
+  "actual_views": [
+    "Верх слева: туристический нож целиком и чёрные пустые ножны.",
+    "Верх справа: старый ритуальный нож Семёна и коричневые пустые ножны.",
+    "Середина слева: почти чёрный служебный клинок с защитными знаками, деревянная рукоять и чёрные ножны.",
+    "Середина справа: короткий серебряный клинок с металлической рукоятью и серые ножны.",
+    "Низ слева: костяной нож Лады и светлые ножны.",
+    "Низ справа: короткий кривой тёмный нож Лешего и соответствующие кривые ножны."
+  ],
+  "source_pdf_pages": [
+    19,
+    26,
+    88,
+    130,
+    148,
+    180
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "P05",
+  "review_id": "P05",
+  "registry_id": "prop_p05",
+  "name": "Шесть ножей — клинки, рукояти и ножны",
+  "category": "prop",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+  "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+  "image_sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+  "source_image_sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+    "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/P05_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/P05_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/P05_v02_style_locked.txt": "fe7c130bfb1df64f680de4db0017f82ffd417020ea0a031513d56a8f85b283f9"
+  },
+  "prompt_sha256": "fe7c130bfb1df64f680de4db0017f82ffd417020ea0a031513d56a8f85b283f9",
+  "historical_source_qa": "qa/style_tests/P05_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/P05_style_qa.json",
+    "sha256": "c01c4d4be8964e6f90989e97308243e476f4e2e003b42da245d8a8c4814cb70e"
+  },
+  "limitations": [
+    "Новая точная версия ожидает авторского просмотра; принятие исходного дизайна сохраняется.",
+    "Это художественная карточка предметов, не размерный чертёж и не схема изготовления.",
+    "Изображена одна сторона каждого ножа; защитные знаки на обратной стороне служебного клинка здесь не показаны."
+  ],
+  "visual_qa": {
+    "reviewed_by": "root",
+    "viewed_final_image": true,
+    "blocking_issues": [],
+    "notes": [
+      "Сохранены шесть разных ножей и шесть соответствующих пустых ножен, без дублирующихся клинков. Сочленения рукояти/клинка и формы предметов непрерывны, различаются чёрный служебный, серебряный, костяной и кривой корневой ножи. Отражения собраны в более крупные графические плоскости."
+    ]
+  },
+  "style_qa": {
+    "anchors": [
+      "pilot001",
+      "C01"
+    ],
+    "criterion": "bible/STYLE_LOCK.md",
+    "result": "matches_unified_ink_direction_after_edit"
+  },
+  "revision_note": "Рисовка приведена к утверждённому барному пилоту: крупнее тени и цветовые плоскости, увереннее контур, меньше мелкой фактуры; принятые формы и предметы сохранены.",
+  "author_override": "Единая рисовка всего комикса по барным страницам, C01 и C11; содержание и принятую конструкцию сохранять.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "role": "edit_target"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "accepted_style_reference_only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "role": "accepted_style_reference_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

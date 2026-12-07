@@ -1,0 +1,78 @@
+{
+  "book_evidence": [
+    "Амнезия и профессиональные рефлексы. Внешность v05 принята автором. Число меток на левом запястье зависит от события."
+  ],
+  "design_proposals": [
+    "Лицо, комплекция и одежда ранее утверждены; меняется только графика меток на запястье."
+  ],
+  "actual_views": [
+    "Крупный портрет, профиль и выражение лица",
+    "Полный рост спереди и сзади",
+    "Анатомически левое запястье: ровно пять лучистых меток"
+  ],
+  "limitations": [],
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    51,
+    52,
+    53,
+    188,
+    189,
+    190,
+    191
+  ],
+  "schema_version": "2.0",
+  "review_id": "C01",
+  "id": "C01",
+  "registry_id": "char_artem",
+  "name": "Артём",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "version": "xfiles_ink_v02_stars",
+  "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+  "image": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+  "output_path": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+  "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "production_method": "built_in_image_gen",
+  "prompt_files": [
+    "prompts/style_tests/C01_xfiles_ink_v02_stars.txt"
+  ],
+  "prompt_file": "prompts/style_tests/C01_xfiles_ink_v02_stars.txt",
+  "prompt_sha256": "75360ca88bab5b8be6cd38e677c9c467d815ae64471d229ed4645acfe06fa129",
+  "prompt_hashes": {
+    "prompts/style_tests/C01_xfiles_ink_v02_stars.txt": "75360ca88bab5b8be6cd38e677c9c467d815ae64471d229ed4645acfe06fa129"
+  },
+  "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+  "revision_note": "Пять пентаграмм на левом запястье заменены пятью лучистыми звёздами. Лицо, тело, одежда и остальные виды сохранены.",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_image": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+  "source_image_sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+  "historical_source_qa": "review/history/B09_qa_before_normalization/C01_revision_2026_12_07.json",
+  "historical_source_qa_role": "Historical generation and old approval only; not current prompts, output paths or approval.",
+  "current_generation_evidence": "qa/revision_2026_12_07/C01_v02.json",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Final selected image inspected by visual auditor and root; source and current files checked by SHA256."
+  },
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

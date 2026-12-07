@@ -1,0 +1,157 @@
+{
+  "id": "E06-B_XFILES_V01",
+  "review_id": "E06-B",
+  "registry_id": "char_denis",
+  "name": "Денис",
+  "batch_id": "INK-B06",
+  "status": "author_approved",
+  "author_approved": true,
+  "original_identity_approved": false,
+  "source_identity_status": "existing_design_candidate_not_approved",
+  "mode": "built_in_image_gen",
+  "api_used": false,
+  "cli_used": false,
+  "code_art_retouch_used": false,
+  "output_path": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+  "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-b1555e40-2f29-4253-bc38-825c38f95d18.png",
+  "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+  "size_pixels": [
+    1536,
+    1024
+  ],
+  "pixels": [
+    1536,
+    1024
+  ],
+  "image_mode": "RGB",
+  "opaque_background": true,
+  "aspect_ratio": "3:2",
+  "prompt_file": "prompts/style_tests/E06-B_xfiles_ink_v01.txt",
+  "prompt_sha256": "d1a688be42c7db6157b9981aecccf9789fdb47488437cc287ed41d162072e357",
+  "prompt": "Use case: reference-based character extraction, expansion into a model sheet, and ink style transfer. Asset E06-B: DENIS, an original adult male archivist from the Russian supernatural detective comic «Незакрытый счёт». Create ONE standalone character design candidate. Output one complete opaque landscape 1536 by 1024 image, aspect ratio 3:2.\n\nREFERENCE ROLES — ESSENTIAL:\nImage 1 is the existing E06 three-person design-candidate board. Use ONLY THE CENTER VERTICAL THIRD, x=512–1024, y=0–1024 of the 1536×1024 board: the slim adult man with a narrow face, short dark-blond/light-brown hair, plain rectangular glasses, a grey knit sweater, worn charcoal hooded windbreaker, earthy dark trousers and ordinary worn lace-up boots. He holds a dark-blue notebook and one loose sheet; a small radio is clipped at his belt. That man is Denis. Preserve his particular face, hairline, glasses, apparent adult age, slender ordinary build, outfit and restrained focused demeanor. This prior identity is a design candidate, NOT author-approved and NOT a detailed portrait specified in the novel. Do NOT include or borrow features from the older man in a brown field jacket at the LEFT or the female nurse at the RIGHT. The new sheet shows five views of DENIS ALONE; it must not reproduce a three-person group board.\n\nImage 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Copy its confident hand-drawn line, coherent black shadows, restrained flat colors and clean neutral background. Do NOT copy that man's face, broad muscular body, square jaw, buzz cut, leather biker jacket, costume, wrist-star tattoos, hand inset or sheet layout. Denis must remain the distinct narrow-faced bespectacled man from the center of Image 1 in every view.\n\nCANON AND IDENTITY:\nDenis is the duty archivist whose sleepy, irritated voice is heard on the phone from Malinsk, and later the same archivist seen with a soaked notebook and a page torn from a register. He consults those records and tracks the ritual's timing by radio from the rear line. Do not confuse him with the separate elderly archive manager or with field operative Koltsov. His detailed physical portrait and exact age are not specified in the cited scenes: preserve the existing candidate's relatively young adult appearance without claiming a numerical age or inventing a biography. Keep the angular narrow face, short slightly untidy dark-blond/light-brown hair, rectangular dark glasses, ordinary unlit eyes and tired but attentive look. No new beard, scar, wound, blood, bandage, magical mark, rank, uniform insignia or supernatural state. He is an ordinary modern Russian archivist, not a medieval scribe, wizard, tactical soldier or superhero.\n\nCOSTUME AND RESTRAININED PROPS:\nPreserve the visible candidate clothing: a practical worn dark-charcoal hooded zip-front windbreaker, open over a medium-grey cable/rib-knit sweater; earthy dark olive-brown straight trousers; a plain belt and dark worn lace-up boots. Draw garment structure and a few purposeful knit lines instead of photographic texture. Natural slim adult proportions, no enlarged muscles. Retain the plain rectangular glasses and keep both temples correctly attached around his ears.\n\nInclude props ONLY on the full figure, in a simple physically coherent arrangement derived from Image 1. One CLOSED dark-blue notebook is held flat against his chest by his forearms; ONE loose off-white register sheet rests against the cover, its lower portion securely held together with the notebook. One hand grips the cover edge and paper together; the other hand supports the notebook's lower edge. The two hands are connected to the appropriate arms with natural wrists and separate plausible fingers; nothing floats or passes through the body. A compact ordinary radio remains visibly clipped to the belt, supported by its clip, not held as a third object. Do not add a second notebook, phone, pen, bag, weapon, headset or equipment display. The notebook and sheet may have restrained damp stains and slightly wavy edges, not dripping water or an invented flood scene. The cover is plain. The sheet's visible face has NO writing, diagrams, symbols or legible marks; the actual ritual diagram is a separate prop-development task and must not be invented here. Cover color, exact radio model and attachment, stains and small material details are design proposals, not literal novel specifications.\n\nNEW SHEET COMPOSITION:\nExactly one person in five separate views, with clear breathing room and no overlap. A large three-quarter head-and-upper-chest portrait at upper left, faithfully matching his source identity and glasses. A smaller clear side profile toward the upper middle. Two smaller head expression studies below these portraits: one weary and mildly irritated, one concentrated and quietly concerned. Keep expressions restrained and human. A complete standing three-quarter figure on the right, head to both boots fully visible, matching the source's ordinary upright slightly guarded posture while holding the notebook and single sheet as described. Weight plausibly supported by two feet on a small neutral ground shadow. Keep the SAME face, glasses, hair, apparent adult age and clothes across all five views. No second full-body figure, no disembodied hand inset, no other person. Do not copy the arrangement of the three-column board. Leave a small safe margin around the entire sheet, particularly the standing figure's hair, elbows and boots. New profile geometry, expressions, grip and previously unreadable seams or hardware remain proposed design development.\n\nAPPROVED GRAPHIC MEDIUM:\nRe-illustrate decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL CONTEMPORARY RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural human anatomy and restrained facial acting. Materials are drawn through construction, folds, seams and silhouette, not photographic microtexture. Keep Denis's local costume colors and a plain light desaturated neutral-grey background; restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue. The result must look fully hand-drawn in ink, not a painterly portrait with a contour filter.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. No anime, caricature, superhero anatomy or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files. No invented narrative scene, archive interior, battlefield, ritual chamber, magic effect, forest or other setting. Hands have natural connected anatomy; no extra or fused fingers. Both complete boots have plausible ground contact. Objects obey gravity and the notebook remains supported by his hands and forearms.\n\nNO TEXT: no captions, labels, titles, letters, ID codes, age numbers, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire standalone Denis sheet on an opaque grey background, never a crop of the reference board.",
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "path": "review/assets/extra_characters/E06.png",
+      "sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "source_pixels": [
+        1536,
+        1024
+      ],
+      "role": "Existing unapproved Denis candidate, CENTER third only",
+      "region": "center_third",
+      "region_pixels_xyxy": [
+        512,
+        0,
+        1024,
+        1024
+      ],
+      "region_normalized_xyxy": [
+        0.3333333333333333,
+        0,
+        0.6666666666666666,
+        1
+      ],
+      "visual_evidence": "В центре стоит худощавый взрослый архивист в прямоугольных очках, сером свитере и тёмной ветровке, с синей тетрадью и одним листом в руках; маленькая рация на ремне.",
+      "excluded_regions": [
+        "left: Кольцов",
+        "right: медсестра"
+      ]
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "Inking, restrained flat colors and neutral background only; not Artyom identity, muscular body, clothes, tattoos or layout"
+    }
+  ],
+  "canon_validation": {
+    "primary_source": "source/book.pdf",
+    "primary_pdf_pages_read": [
+      125,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      181
+    ],
+    "registry": "bible/asset_registry.json#char_denis",
+    "cast_audit": "review/CAST_COVERAGE_AUDIT.json#char_denis",
+    "old_candidate_prompt": "prompts/assets/extra_characters/char_denis.md",
+    "facts": [
+      "Дежурный архивист с сонным раздражённым голосом консультирует по телефону из Малинска (125).",
+      "PDF 172 и 174 прямо отождествляют того дежурного с Денисом; пожилой заведующий архивом — другой персонаж.",
+      "Промокшая тетрадь и страница из регистра находятся у Дениса (174); он объясняет черновик обряда (175–176).",
+      "Денис остаётся на заднем рубеже и ведёт время по рации (177), его сообщение звучит во время штурма (181).",
+      "Подробного внешнего портрета и точного возраста в проверенных сценах нет."
+    ],
+    "exact_age_in_book": null,
+    "presentation_scope": "Нейтральный эталон персонажа с ограниченным характерным реквизитом; не новая сцена и не новая биография."
+  },
+  "design_proposals": [
+    "Конкретные лицо, возрастное впечатление, короткие тёмно-русые волосы, прямоугольные очки и худощавость развивают прежнего кандидата E06 и ещё не утверждены.",
+    "Сохранены свитер, ветровка, брюки, ремень и ботинки из центральной ячейки; новые ракурсы и небольшие детали ткани/фурнитуры — предложения.",
+    "Синяя обложка, форма и модель рации, её клипса и конкретная постановка рук — предложения дизайна; сами тетрадь, вырванная страница и работа по рации подтверждены романом.",
+    "На видимой стороне листа только следы сырости, без текста и неутверждённой геометрии ритуального знака; точный лист регистра требует отдельной разработки реквизита."
+  ],
+  "qa": {
+    "visual_review_completed": true,
+    "viewed_generated_result": true,
+    "saved_file_opened_with_view_image": true,
+    "result": "pass_for_author_review",
+    "views": [
+      "large three-quarter portrait upper left",
+      "profile upper middle",
+      "weary irritated expression lower left",
+      "focused concerned expression lower middle",
+      "complete standing figure right"
+    ],
+    "checks": {
+      "single_correct_center_character_only": true,
+      "other_two_board_characters_absent": true,
+      "face_hair_glasses_consistent_across_five_views": true,
+      "ink_contours_spot_blacks_flat_muted_colors": true,
+      "source_clothes_preserved": true,
+      "natural_slim_adult_proportions": true,
+      "notebook_and_single_sheet_supported_against_chest": true,
+      "radio_clipped_to_belt_not_floating": true,
+      "connected_hands_no_obvious_extra_fingers": true,
+      "complete_two_boots_and_supported_feet": true,
+      "no_new_weapon_injury_tattoo_badge_or_magic": true,
+      "no_text_borders_or_extra_people": true,
+      "full_figure_uncropped": true
+    },
+    "critical_issues": [],
+    "notes": [
+      "Виден один узнаваемый взрослый мужчина в пяти видах; очки сохраняются в каждом.",
+      "Тетрадь и единственный лист прижаты к груди и удерживаются руками/предплечьями; рация висит на ремне.",
+      "На странице нет читаемых букв и ритуальной схемы; показаны только нерегулярные пятна сырости.",
+      "Обе стопы и опора видны."
+    ]
+  },
+  "scope_limitations": [
+    "Ни прежний кандидат E06-B, ни новая тушевая карточка ещё не утверждены автором.",
+    "Подробности внешности и формы реквизита не объявляются буквальными фактами романа.",
+    "Исходный E06, общие JSON/MD и реестры не изменялись."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдавай дальше",
+    "author_message_id": null,
+    "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+    "review_id": "E06-B",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E06-B ink_v01 из PDF INK-B06: внешность, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+    "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+    "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Утверждён финальный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохраняются."
+}

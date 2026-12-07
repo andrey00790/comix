@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B01-A",
+  "id": "B01-A",
+  "audit_id": "char_rusalka_past_case",
+  "registry_id": "char_rusalka_past_case",
+  "name": "Русалка из прежнего дела Антона",
+  "batch_id": "INK-B08",
+  "batch_id_provisional": true,
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+  "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/B01-A_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/B01-A_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "875b5bf6fa9f34ef5659000d7f9f9a5c3d048740d952b413aa18065971e89d83",
+  "prompt_hashes": {
+    "prompts/style_tests/B01-A_xfiles_ink_v01.txt": "875b5bf6fa9f34ef5659000d7f9f9a5c3d048740d952b413aa18065971e89d83"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d9593dca-6b98-4e20-9724-5e7b0e7d82cd.png",
+  "source_board": "review/assets/bestiary/B01.png",
+  "source_region": "upper left",
+  "source_board_sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+  "reference_inputs": [
+    {
+      "file": "review/assets/bestiary/B01.png",
+      "region": "upper left",
+      "sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    53,
+    54,
+    55,
+    60
+  ],
+  "source_pdf_pages_read": [
+    53,
+    54,
+    55,
+    60
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 53–55: Антон рассказывает о прежнем деле у старого омута; это рассказ персонажа, а не независимо показанная сцена настоящего времени.",
+    "PDF 54: чёрные волосы, белая кожа, светящиеся глаза, неестественная красота; у существа крючковатые ногти и жабры чуть ниже шеи.",
+    "PDF 54: женщина возле воды улыбается и манит Антона; сведения не устанавливают рыбий хвост, ноги, чешую, корону, трезубец или подробный костюм.",
+    "PDF 60 повторно связывает пережитый эпизод с рассказом Антона; отдельная новая биография здесь не добавляется."
+  ],
+  "design_proposals": [
+    "Точная геометрия взрослого лица, длина и укладка мокрых волос, тёплый свет глаз, рисунок трёх жаберных щелей и длина ногтей продолжают неутверждённую верхнюю левую ячейку B01.",
+    "Светлая кожа передана приглушённым тёплым серо-бежевым тоном. Количество жаберных щелей, точный их наклон и геометрия ногтей — предлагаемый дизайн, а не буквальные подробности книги.",
+    "Вода скрывает торс и всю нижнюю анатомию. Полнофигурный дизайн, ноги либо хвост, плавники и скрытая одежда не определены и этим листом не утверждаются.",
+    "Пять фактических этюдов сгруппированы в четыре композиционные области: три вида головы и шеи плюс две отдельные детали. Сцена нападения и будущий флешбэк не вводятся."
+  ],
+  "actual_views": [
+    "Верхний левый крупный трёхчетвертной портрет с поднятой кистью; торс и основание руки скрыты водой.",
+    "Верхний правый профиль головы и шеи с читаемыми жабрами; тело скрыто водой.",
+    "Нижний левый фронтальный портрет с открытыми жабрами; тело скрыто водой.",
+    "Нижняя центральная деталь жаберных щелей у основания шеи.",
+    "Нижняя правая отдельная полусжатая кисть с крючковатыми ногтями."
+  ],
+  "actual_study_count": 5,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Три портрета сохраняют одну взрослую внешность: чёрные мокрые волосы, светлую кожу, светящиеся глаза и совпадающую нижнюю форму лица.",
+      "Жабры показаны как чистые анатомические щели без крови и ран. Их положение согласовано между портретами и деталью.",
+      "У поднятой кисти виден непрерывный контур запястья; основание руки скрыто водой. Крючковатые ногти и удлинённые пальцы относятся к канонической нечисти. Пальцы частично перекрываются в полусжатом ракурсе; отдельный подсчёт скрытых пальцев не заявляется.",
+      "Волны закрывают грудь и нижнюю часть фигуры во всех портретах; нет сексуализации, хвоста, ног, новой одежды или вида снизу.",
+      "Опора тела находится вне видимости под водой; лист не используется как утверждение полной телесной анатомии. Для сцены выхода на сушу нужен отдельный ракурс."
+    ],
+    "style": "Чёткая тушь переменной толщины, крупные чёрные тени, редкая штриховка и плоские приглушённые цвета; непрозрачный серый фон.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d9593dca-6b98-4e20-9724-5e7b0e7d82cd.png",
+      "prompt_file": "prompts/style_tests/B01-A_xfiles_ink_v01.txt",
+      "prompt_sha256": "875b5bf6fa9f34ef5659000d7f9f9a5c3d048740d952b413aa18065971e89d83",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый отдельный лист — кандидат на согласование, author_approved:false; исходная ячейка B01 также не утверждена.",
+    "Полнофигурная нижняя анатомия, одежда под водой и сухопутная походка не показаны и не определены.",
+    "Часть пальцев перекрывается в полусжатом ракурсе; будущая сцена захвата требует проверки видимой кисти в конкретной позе.",
+    "Утверждение внешности не означает добавление флешбэка или отдельной сцены, отсутствующей в выбранном сценарии."
+  ],
+  "resolved_registry_id": "char_rusalka_past_case",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

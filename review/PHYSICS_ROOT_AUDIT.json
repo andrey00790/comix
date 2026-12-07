@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "status": "complete",
+  "scope": "P01–P09, K01, S01–S03: 13 текущих изображений, 12 кадров пилота.",
+  "method": "Визуальный просмотр текущих файлов в полном доступном разрешении; отдельная фиксация механики, намеренной мистики и сценической непрерывности.",
+  "approval_policy": "Новых утверждений нет; исправления сохранены отдельными версиями.",
+  "limitations": "Видимая физическая правдоподобность не является инженерным моделированием и не гарантирует отсутствия скрытых ошибок. Масштаб, хваты и движение проверяются повторно на конкретной странице.",
+  "entries": [
+    {
+      "id": "P01",
+      "image": "review/assets/objects/P01_symbol_consistency_v02.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "49ceb475e460acb737ddd5d7b0dbd3ec582f095304a662ef12e546c449febbf5",
+      "checked": true,
+      "severity": "corrected",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Твёрдые и гибкие переплёты, контакт с поверхностью, тени, ткань и две петли бечёвки правдоподобны. Знак унифицирован с P02 в отдельной версии.",
+          "severity": "corrected"
+        }
+      ],
+      "limitations": "Видимый на третьей книге знак — дизайнерское предложение.",
+      "action": "retain_candidate_with_notes"
+    },
+    {
+      "id": "P02",
+      "image": "review/assets/objects/P02_symbols.png",
+      "image_dimensions": [
+        1600,
+        1280
+      ],
+      "source_image_sha256": "5869df88ce8ac28c3660310cf220b4144bb348cf955a0359f10e9a933de6a5ed",
+      "checked": true,
+      "severity": "not_applicable",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Это точная графическая схема, не реалистическая сцена. Количества5→0 сверены, левая рука указана, финальные бледные следы сохранены.",
+          "severity": "not_applicable"
+        }
+      ],
+      "limitations": "Схема не задаёт точное расположение меток на коже.",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "P03",
+      "image": "review/assets/objects/P03.png",
+      "image_dimensions": [
+        1199,
+        1312
+      ],
+      "source_image_sha256": "cf64919d1fc16cbaf03766100afbb676d84aa416351e08f824cb5f668dbda339",
+      "checked": true,
+      "severity": "none",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Ключ, кольцо, блокнот, перчатки и конверт имеют правдоподобную толщину и опору; вещи не пересекаются невозможным образом.",
+          "severity": "none"
+        }
+      ],
+      "limitations": "На страницах сохранять принадлежность предмета и момент раскрытия письма.",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "P04",
+      "image": "review/assets/objects/P04.png",
+      "image_dimensions": [
+        1024,
+        1536
+      ],
+      "source_image_sha256": "4756aed2f9a8b7fc2a688659fff4a0d3e1f5b7ace43eeaeb4eb52ddd4ea5e94b",
+      "checked": true,
+      "severity": "none",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Жидкость во флаконе горизонтальна, узлы и петли видимы, банка/мешок имеют опору. Предметы не зависают.",
+          "severity": "none"
+        }
+      ],
+      "limitations": "Сверять три узла красной нити и три колышка по конкретному состоянию сцены. Амулет обсуждается отдельно от принятого лица Серёги.",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "P05",
+      "image": "review/assets/objects/P05_blades_v03.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "5eddb555104760dd77fcd0062518ffff3285c4552cfa877fb6325dead2754191",
+      "checked": true,
+      "severity": "corrected",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Клинки и ножны показаны раздельно, рукояти не сливаются с лезвиями. Защитные знаки на служебном клинке добавлены; все шесть видов различимы.",
+          "severity": "corrected"
+        }
+      ],
+      "limitations": "Не использовать этот этюд как технический чертёж оружия; хваты и ношение проверять на страницах.",
+      "action": "retain_candidate_with_notes"
+    },
+    {
+      "id": "P06",
+      "image": "review/assets/objects/P06.png",
+      "image_dimensions": [
+        1199,
+        1312
+      ],
+      "source_image_sha256": "e47687902088ae684f85b9278b2ef210dad51806fed369444c6bbd063317a255",
+      "checked": true,
+      "severity": "minor",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Колёса имеют опору, кузова и подвеска не пересекают землю; видимые элементы велосипеда связаны. Открытые/закрытые части машин не висят в воздухе.",
+          "severity": "minor"
+        }
+      ],
+      "limitations": "Багаж на крыше «девятки» является визуальным предложением; упомянутый в книге багаж не переносить из багажника на крышу без решения для сцены.",
+      "action": "retain_candidate_with_notes"
+    },
+    {
+      "id": "P07",
+      "image": "review/assets/objects/P07.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "04a9bd7e32624c020a4e9d705ea3020edd4e0df1ab6ca478388110ec7b4f1fa2",
+      "checked": true,
+      "severity": "none",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Опорные конечности существ связаны с телом, контакт с землёй читается. Аномальная анатомия оценивается как замысел вида, не человеческая норма.",
+          "severity": "none"
+        }
+      ],
+      "limitations": "Бар на фоне чертей — фон этюда, не утверждённая сцена их появления. Для твари штурма есть точнее B03.",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "P08",
+      "image": "review/assets/objects/P08.png",
+      "image_dimensions": [
+        1254,
+        1254
+      ],
+      "source_image_sha256": "b9cc20bd45e5de40993e18de53a4ee4caf3a97e7d4eb78dd5126c72c83714b63",
+      "checked": true,
+      "severity": "none",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Чаша, чек, стаканы и напиток имеют опору и физически правдоподобные края; свободная поверхность жидкости горизонтальна.",
+          "severity": "none"
+        }
+      ],
+      "limitations": "Пустое/полное состояние стакана задаётся сценой, не случайным выбором генератора.",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "P09",
+      "image": "review/assets/objects/P09_trunk_physics_v03.png",
+      "image_dimensions": [
+        1199,
+        1312
+      ],
+      "source_image_sha256": "e50a16ee82f4a2e0d2b5b217dfaac0907f218ea9cd68f2e07ac453bc420f5f04",
+      "checked": true,
+      "severity": "corrected",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Переделаны отсек багажника и вместимость микроавтобуса. Крышка, проём, порог, автомобильные объёмы и компактные грузы теперь согласованы. Семь посадочных мест различимы.",
+          "severity": "corrected"
+        }
+      ],
+      "limitations": "На будущих кадрах отдельно проверить ход крышки, доступ к проходу, ремни, хват и извлечение конкретного предмета.",
+      "action": "retain_candidate_with_notes"
+    },
+    {
+      "id": "K01",
+      "image": "review/assets/covers/K01_cover_lettered.png",
+      "image_dimensions": [
+        1024,
+        1536
+      ],
+      "source_image_sha256": "6c0819cbd05b97222d63fc000b78d5d304c2becc9e18b7d57ff033e2ed9ee84f",
+      "checked": true,
+      "severity": "none",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Фигура Артёма, одежда, плечевой пояс, стекло и стол имеют правдоподобную геометрию; фонари висят на цепях, предметы опираются на поверхности.",
+          "severity": "none"
+        }
+      ],
+      "limitations": "Лицевая концепция не является печатным разворотом; разрешение и экспорт проверяются отдельно.",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "S01",
+      "image": "exports/page_001_preview.png",
+      "image_dimensions": [
+        1024,
+        1536
+      ],
+      "source_image_sha256": "554be97b152a20923c301165a047b6390becaeae51663a27dc7a464d7e235b08",
+      "checked": true,
+      "severity": "minor",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Просмотрены все4кадра: контакт руки с виском, опора официантки на стол, подача стакана и хват при питье читаются. Явных лишних конечностей и висящих предметов не обнаружено.",
+          "severity": "minor"
+        }
+      ],
+      "limitations": "В кадре4 выбранная рука расходится с первоначальным постановочным указанием. Книга не задаёт сторону питья; закрепить сторону по следующей раскадровке. Одна метка официантки должна появляться только в верном месте и не дублироваться.",
+      "action": "retain_candidate_with_notes"
+    },
+    {
+      "id": "S02",
+      "image": "exports/page_002_preview.png",
+      "image_dimensions": [
+        1024,
+        1536
+      ],
+      "source_image_sha256": "1455ab70f523920bd740677a5de23b6ab233417c1e8627fe805f2d04ec7ac994",
+      "checked": true,
+      "severity": "minor",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Просмотрены все4кадра: столы, стулья и люди имеют опору; лампы закреплены; пустой стакан остаётся пустым.",
+          "severity": "minor"
+        }
+      ],
+      "limitations": "Общий вид требует закрепления пространственной оси относительно парных планов. Утверждённый L01 не доказывает неизменность всей геометрии сцены.",
+      "action": "retain_candidate_with_notes"
+    },
+    {
+      "id": "S03",
+      "image": "exports/page_003_preview.png",
+      "image_dimensions": [
+        1024,
+        1536
+      ],
+      "source_image_sha256": "c563813f9f43c9d1094dabae1b9953c267dcf917d32299fd8c995e3b2f108cdb",
+      "checked": true,
+      "severity": "minor",
+      "findings": [
+        {
+          "area": "Видимая геометрия, опора и непрерывность",
+          "observation": "Просмотрены все4кадра: обе позы у стола и уход официантки имеют правдоподобную опору; стаканы во всех кадрах пустые после прежнего исправления.",
+          "severity": "minor"
+        }
+      ],
+      "limitations": "Количество и взаимное положение свечей немного меняются между кадрами. Для финальной последовательности закрепить один набор. Усмешка/вздрагивание и тон разговора остаются вопросами режиссуры, не анатомической ошибкой.",
+      "action": "retain_candidate_with_notes"
+    }
+  ]
+}

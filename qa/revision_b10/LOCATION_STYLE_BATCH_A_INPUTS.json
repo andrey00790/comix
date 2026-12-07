@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-07",
+  "style_refs": [
+    "review/assets/style_tests/L01_xfiles_ink_v01.png",
+    "pages/raw/xfiles/page_001_xfiles_v01.png"
+  ],
+  "items": [
+    {
+      "id": "L02",
+      "source": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+      "source_sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+      "source_qa": "qa/style_tests/L02_xfiles_v01.json",
+      "source_pdf_pages": [
+        8,
+        9,
+        11,
+        57,
+        58,
+        81,
+        134,
+        137
+      ],
+      "actual_views": [
+        "Верх слева: Кольцевая, мокрые пятиэтажки и башня.",
+        "Верх справа: глухой кирпичный переулок с пожарной лестницей.",
+        "Низ слева: троллейбус на перекрёстке, аптека и ларёк.",
+        "Низ справа: дождливый двор, качели, горка, лавка и башня."
+      ],
+      "book_evidence": [
+        "PDF 8: Весеннее утро; узкий мокрый булыжный переулок между кирпичных стен. После выхода дверь и вывеска исчезли; осталась глухая стена и пожарная лестница.",
+        "PDF 8-9: Кольцевая: потрескавшиеся сталинские пятиэтажки, захламлённые балконы; старая кирпичная водонапорная башня с заколоченными окнами. Аптека, ларёк, мёртвый троллейбус с оборванными проводами.",
+        "PDF 81: Дождливый двор, лавочка, старые качели и детская горка; башня видна над крышами.",
+        "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+      ],
+      "design_proposals": [
+        "Единая кирпичная башня с лаконичной цилиндрической верхней частью; точный силуэт предлагается для дальнейшего закрепления.",
+        "Охристо-серые фасады, серо-зелёные мокрые поверхности; небольшие тёплые окна.",
+        "Лист собирает виды города, а не утверждает расстояния между ними.",
+        "Общий цилиндрический промышленный силуэт башни сверялся с верхней левой ячейкой L19_water_tower_physics_v03; точные пропорции остаются предложением.",
+        "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+      ],
+      "prompt": "prompts/style_tests/L02_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "0052c283064a58828d7c663a9eda342799ecec1a2b3901ef965931371909574e",
+      "expected_output": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve five-storey residential street, cylindrical brick water tower, the blind brick alley and connected fire-escape structure, broken-wire stationary trolleybus, pharmacy/kiosk, wet courtyard with slide, TWO swing seats and bench. Keep SPRING buds/young muted green foliage; no autumn leaves or snow. The blind alley wall stays blank: no door, portal or sign. Preserve the grey wet-day/evening distinction and existing small warm practical lights. No new signs or text."
+    },
+    {
+      "id": "L03",
+      "source": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+      "source_sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+      "source_qa": "qa/style_tests/L03_xfiles_v01.json",
+      "source_pdf_pages": [
+        11,
+        12,
+        100,
+        112,
+        113,
+        160,
+        163,
+        164
+      ],
+      "actual_views": [
+        "Верх слева: первый вход и слегка выдвинутый ящик.",
+        "Верх справа: комната с отодвинутым креслом и раскрытым кругом.",
+        "Низ слева: обратный вид той же комнаты.",
+        "Низ справа: поздняя кухня, тайник у окна и банка с горбушкой."
+      ],
+      "book_evidence": [
+        "PDF 11-12: Старый пятиэтажный дом рядом с парком; старая деревянная входная дверь. В квартире подозрительно чисто: холодный кофе, надкусанный бутерброд, слегка выдвинутый ящик, нарушенный порядок одной книги, исчезнувший предмет оставил чистый прямоугольник в пыли. Под прижатым креслом ковром меловой круг; письменный стол, блокнот, диван.",
+        "PDF 100, 160: Позднее вторая книга спрятана под половицей кухни у окна, в ткани и промасленной бумаге; кухня освещается жёлтым светом.",
+        "PDF 112-113, 164: Позднее на подоконнике маленькая дорожная банка из-под чая с угольком и горбушка; в кухне есть плитка на стене.",
+        "PDF 163: книга падает на плитку; PDF 164 упоминает стеновую плитку и щель между половицами; PDF 160 задаёт тайник под доской у окна."
+      ],
+      "design_proposals": [
+        "Скромная жилaя квартира с письменным столом у боковой стены, низким книжным шкафом, креслом и диваном; относительное расположение предлагается.",
+        "Грязновато-серые обои и простая кухонная плитка; без роскоши и без тавернных сводов.",
+        "Четвёртый кадр — отдельное позднее состояние кухни, не одновременное с первым поиском.",
+        "Смешанный пол: доски у окна и плитка в проходе предложены для совмещения указаний книги; не утверждает правку текста.",
+        "Меловая геометрия условна и требует приведения к окончательному реквизитному эталону перед страницами."
+      ],
+      "prompt": "prompts/style_tests/L03_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "ea4023f1f55e2855e683f0ec0303e0c4302e43921bbabedf91dfc95b0bf6afc5",
+      "expected_output": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Keep the same modest apartment/office furniture and recurring viewpoints. Retain the slightly open drawer; distinguish the first visit from the moved-chair/revealed chalk-circle state. Keep the late kitchen as a separate later state, with the window-side floorboard hiding place, small tea tin and bread crust. The chalk mark remains the same simple existing geometry; do not invent star knots or pentagrams. No new people or luxury furnishings. Preserve the existing differences in daylight and later yellow kitchen light."
+    },
+    {
+      "id": "L04",
+      "source": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+      "source_sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+      "source_qa": "qa/style_tests/L04_xfiles_v01.json",
+      "source_pdf_pages": [
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        25,
+        26,
+        27,
+        34
+      ],
+      "actual_views": [
+        "Верх слева: улица Лихоборов, дом Семёна и колодец.",
+        "Верх по центру: комната Алексея, нерастопленная печь и зеркало.",
+        "Верх справа: ранний ночной двор, мешочки с травами и соль, ещё без мелового круга.",
+        "Низ слева: тот же двор следующей ритуальной ночью, круг внутри ограды.",
+        "Низ справа: спокойный солнечный речной берег после событий."
+      ],
+      "book_evidence": [
+        "PDF 16-17, 19: Сельская деревня с магазином и электричеством; собак не видно. Дом Алексея последний у леса; дом Семёна возле колодца, рядом летний домик, во дворе колют дрова.",
+        "PDF 21, 26-27: У Алексея кровать, зеркало и печь; ночью огня в печи нет. Забор ограничивает двор; защитный круг чертят у входа в дом, за оградой. Ночь полнолуния.",
+        "PDF 34: После ритуала солнечный речной берег и чайный стол в доме Семёна.",
+        "PDF 20: плотные тканевые мешочки с сухими травами привязаны к ограде через равные промежутки; свежая соль вдоль земли полностью изолирует двор.",
+        "PDF 27: калитка закрывается; круг появляется лишь после входа Артёма во вторую ночь."
+      ],
+      "design_proposals": [
+        "Обычные сельские деревянные дома с современными электрическими столбами и простыми заборами, не сказочная деревня.",
+        "Для четырёх кадров объединены общий вид с домом Семёна, внутреннее место Алексея, отдельный ритуальный двор и берег после событий.",
+        "Форма защитного круга условная, не окончательный паспорт ритуального реквизита.",
+        "Добавлена пятая контрольная ячейка раннего двора.",
+        "Точная форма мешочков, узлов, трав, склянок и условного круга — постановочные предложения. Склянки на доске раннего двора являются фоновой предметной постановкой, а не указанием на уже проведённый ритуал."
+      ],
+      "prompt": "prompts/style_tests/L04_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "8f62726fba8fb77ee53b26c8da0b286c06d4cc1a6973ddab85fbcb763939fb72",
+      "expected_output": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FIVE panels in the existing layout: three upper panels and two lower panels, with their original proportions. Preserve village street/well; Alexey room with mirror and UNLIT stove; early night fenced yard with cloth herb pouches and salt line but NO chalk circle; later ritual night of the same fenced yard with chalk circle INSIDE the closed boundary; sunny riverbank after the events. Do not mix the two night states. Retain existing village electrical poles; no new dogs, supernatural beings or characters. Preserve daylight, full-moon night and sunny aftermath differences."
+    },
+    {
+      "id": "L05",
+      "source": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+      "source_sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "source_qa": "qa/style_tests/L05_xfiles_v01.json",
+      "source_pdf_pages": [
+        36,
+        37,
+        55,
+        58,
+        81,
+        83,
+        84,
+        85,
+        86
+      ],
+      "actual_views": [
+        "Верх слева: ночной фасад Отдела, пять надземных этажей.",
+        "Верх справа: коридор пятого этажа и кофемашина.",
+        "Низ слева: кабинет Виталия с рамкой лицом вниз.",
+        "Низ справа: подвальный архив."
+      ],
+      "book_evidence": [
+        "PDF 36, 55: Здание похоже на старый советский НИИ: бетонная коробка с рядами одинаковых окон, вахта; почти все окна горят глубокой ночью. На пятом этаже коридор, потёртые стулья и кофемашина.",
+        "PDF 55, 58, 84: Кабинет Виталия: стол, папки, монитор, кружка; рамка с фотографией перевёрнута лицом вниз.",
+        "PDF 85-86: Архив в подвале: длинный коридор, низкий потолок, жёлтый свет, стойка заведующего, металлические шкафы и старый деревянный стол.",
+        "PDF 58, 81: Есть кафе в цоколе; изъятую книгу внесли в опись и заперли в сейф. Пространственная связь сейфа и архива не уточнена."
+      ],
+      "design_proposals": [
+        "Сухая позднесоветская административная эстетика: бетон, линолеум, крашеные стены, люминесцентный свет.",
+        "В лист включены четыре опорные зоны; кафе, медосмотр и сейф требуют отдельных деталей при раскадровке.",
+        "Положение стола и шкафа в кабинете — кандидатная сценография.",
+        "Пять надземных этажей, план мебели и расположение проходов сохраняют исходное дизайн-предложение; книга однозначно задаёт пятый этаж, но не полный архитектурный проект."
+      ],
+      "prompt": "prompts/style_tests/L05_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "48fdd756bad3feb5161f85b942679f08395dbe176c13958e0b3a6fdcd4d82bcf",
+      "expected_output": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve the FIVE above-ground storeys of the Soviet research-institute-like building; rows of lit windows in the night exterior. Preserve fifth-floor corridor chairs and coffee machine; Vitaly office with desk, computer, folders, mug and picture frame turned FACE DOWN; basement archive with low ceiling, cabinets, counter and old wooden desk. Keep clear walkways. Do not import bar furnishings or extra library decorations. Preserve night exterior and each interior practical-light arrangement."
+    },
+    {
+      "id": "L06",
+      "source": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+      "source_sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+      "source_qa": "qa/style_tests/L06_xfiles_v01.json",
+      "source_pdf_pages": [
+        37,
+        81,
+        82,
+        105,
+        106
+      ],
+      "actual_views": [
+        "Верх слева: номер с одной кроватью и окном.",
+        "Верх справа: ванная с душем и зеркалом.",
+        "Низ слева: кафе у окна, снаружи трамвай.",
+        "Низ справа: вид из номера на дождливый двор и башню."
+      ],
+      "book_evidence": [
+        "PDF 37: При отеле кафе: стол у окна, кофе с завтраком; за окном серый дождливый день, старый трамвай на остановке.",
+        "PDF 81-82: Номер с ванной и горячим душем, подоконник; вид на дождливый двор с лавочкой, старыми качелями и горкой. Над крышами города видна кирпичная водонапорная башня.",
+        "PDF 105-106: После затона Артём чистит оружие в номере и засыпает на кровати; это всё тот же отель, не квартира Макса."
+      ],
+      "design_proposals": [
+        "Небольшой простой номер с одной кроватью, рабочим столиком, окном и обычной ванной; мебель и цвета автору ещё не показывались.",
+        "Блеклые бежевые стены, серо-зелёное покрывало; гостиница среднего уровня без лоска.",
+        "Вид кафе и жилого номера направлен на разные стороны здания как постановочная гипотеза.",
+        "Навершие башни приведено к цилиндрической промышленной форме L02 вместо зубцов старого L06."
+      ],
+      "prompt": "prompts/style_tests/L06_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "184ab21d251a023046d96630862b9d8d77dfc6774ea9dd1783dc0f72c5aec66a",
+      "expected_output": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve one hotel bed and the modest room layout, the bathroom with shower and mirror, the cafe table by a window with old TRAM outside, and the room view of rainy courtyard with bench/swing/slide and cylindrical industrial brick water tower. No castle crenellations on the tower. Do not turn the hotel into Max apartment. Preserve the existing windows and rain/cloudy daylight. No new weapons, people or objects.",
+      "additional_context_correction": "qa/revision_b10/L06_SEASON_CORRECTION.json"
+    },
+    {
+      "id": "L07",
+      "source": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+      "source_sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "source_qa": "qa/style_tests/L07_xfiles_v01.json",
+      "source_pdf_pages": [
+        8,
+        38,
+        39,
+        40,
+        42,
+        43,
+        46,
+        48,
+        50,
+        51
+      ],
+      "actual_views": [
+        "Верх слева: квартира жертвы без тела.",
+        "Верх по центру: суши-бар днём.",
+        "Верх справа: ночной проход у суши-бара.",
+        "Низ слева: офис застройщика.",
+        "Низ по центру: неизвестный бетонный подвал.",
+        "Низ справа: особняк, перекопанный двор и сломанная площадка."
+      ],
+      "book_evidence": [
+        "PDF 38-39: Чистая однокомнатная квартира жертвы на третьем этаже: нет борьбы, телевизор и пищевые коробки, на столе пластиковый контейнер с суши.",
+        "PDF 40, 42-43: Суши-бар во дворах одинаковых многоэтажек; ночная засада у кирпичной стены, асфальт. Рядом в районе дореволюционный особняк с кованым забором.",
+        "PDF 46: Офис застройщика на первом этаже нового стеклянного дома; витрина, картонная семья, камеры над козырьком. После удара герои приходят в себя в неизвестном сыром бетонном подвале с одной потолочной лампой и металлическими стульями.",
+        "PDF 50-51: У особняка перекопанный двор с заменой труб, ржавый забор; рядом горка без ступенек и качели с одной цепью, нависающие многоэтажки.",
+        "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+      ],
+      "design_proposals": [
+        "Шесть раздельных панелей отделяют подлокации: квартира, суши-бар, ночной двор, офис, подвал, особняк.",
+        "Суши-бар — отдельное небольшое современное помещение у двора; не помещать его внутрь особняка.",
+        "Для презентации локаций тела жертв и персонажи опущены; следы среды сохранены.",
+        "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+        "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+      ],
+      "prompt": "prompts/style_tests/L07_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "a54cee57a0887369cd79964515bb62f94185fd9e245f3b32a4acdacb5de4c811",
+      "expected_output": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly SIX panels in the same 3-columns-by-2-rows arrangement. Preserve victim apartment with no body and the sushi container; daytime sushi bar; separate nighttime brick alley; developer office with existing cardboard family cutout and cameras; unknown damp concrete basement with one overhead lamp and metal chairs; manor with rusty fence, dug-up pipe-work yard, broken slide without stairs and damaged swing with one chain. Existing cardboard advertising figures remain flat cutouts, not new living people. Do not relocate the sushi bar into the manor. Preserve spring young greenery and all daytime/night-time differences."
+    },
+    {
+      "id": "L08",
+      "source": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+      "source_sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "source_qa": "qa/style_tests/L08_xfiles_v01.json",
+      "source_pdf_pages": [
+        8,
+        63,
+        64,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        76,
+        77,
+        79,
+        80,
+        81
+      ],
+      "actual_views": [
+        "Верх слева: участок и площадь городка.",
+        "Верх по центру: дежурная часть.",
+        "Верх справа: двор Игоря и Алёны.",
+        "Низ слева: интерьер семейного дома и закрытая детская дверь.",
+        "Низ по центру: кабинет мэра.",
+        "Низ справа: дом Громова и два внедорожника."
+      ],
+      "book_evidence": [
+        "PDF 63-64: Маленький город: магазины, автовокзал, рынок, в центре трёхэтажки, далее деревенские дома. Участок двухэтажный, штукатурка потрескалась; внутри линолеум, люминесцентные лампы, дежурное окно, скамьи, два выхода.",
+        "PDF 68-69: Дом мэра близ центра — большой коттедж в стиле средневекового замка с высоким забором. Внутри картины, шкафы с безделушками, позолоченные ручки; кабинет, бумаги и мелкий тёмный пепел.",
+        "PDF 70-71, 76-77: Дом семьи у леса: старый деревянный, покосившаяся ограда; пустые ящики, ржавый велосипед и перевёрнутая тележка во дворе. Внутри чисто. Есть общая комната, кухня, спальня со столом и чёрной книгой; дальняя детская дверь заперта.",
+        "PDF 74-75: Дом Громова новый, двухэтажный, панорамные окна, два дорогих внедорожника; в гостиной паркет, стол и мелкий чёрный пепел.",
+        "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+      ],
+      "design_proposals": [
+        "Шесть панелей: участок с контекстом городка; дежурка; семейный двор; семейный интерьер; кабинет мэра; дом Громова.",
+        "Кабинет мэра смотрит на фрагмент высокого забора, подчёркивая коттеджную роскошь; точная планировка предложена.",
+        "Дом семьи: вид общей комнаты и короткого коридора с закрытой дальней дверью; точная планировка не утверждена.",
+        "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+        "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+      ],
+      "prompt": "prompts/style_tests/L08_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "7656f6fe3fa89779525c2145bd8326c2d6139d309367f5f99f832631a39b003e",
+      "expected_output": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly SIX panels in the same 3-columns-by-2-rows arrangement. Preserve the TWO-storey police station and surrounding small town; duty room with benches/window and access routes; Igor and Alyona wooden house yard with empty boxes, rusty bicycle and overturned cart; clean family interior with the distant child door CLOSED; mayor office with its existing furniture, pictures, papers and dark ash; Gromov TWO-storey house with panoramic windows and exactly TWO parked SUVs. These are distinct places, do not mix objects or architectural styles between them. Preserve spring muted young greenery. No new people."
+    },
+    {
+      "id": "L09",
+      "source": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+      "source_sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "source_qa": "qa/style_tests/L09_xfiles_v01.json",
+      "source_pdf_pages": [
+        85,
+        86,
+        87,
+        88,
+        94,
+        95,
+        96,
+        98
+      ],
+      "actual_views": [
+        "Верх слева: вечерний въезд и бывший магазин.",
+        "Верх справа: магазин с прилавком и старым холодильником.",
+        "Низ слева: кухня хозяйки.",
+        "Низ справа: подсобка с раскладушкой и закрытым свёртком."
+      ],
+      "book_evidence": [
+        "PDF 85-87: Северное направление примерно в восьми часах от Затонска; лесная дорога между елями. Деревня: старые деревянные избы, тёмные крыши и редкие огни.",
+        "PDF 87: Бывший магазин в старом деревянном здании: тепло, несколько столов, советский холодильник и прилавок.",
+        "PDF 95-96, 98: Кухня хозяйки с тусклой лампой и чашками; для ночлега раскладушка в тёмной подсобке; на столе позднее лежит книга.",
+        "PDF 94/98: вторая книга имеет берестяную обложку; закрытая ткань на паспорте среды не заменяет её канонический вид в сцене раскрытия."
+      ],
+      "design_proposals": [
+        "Четыре бытовых пространства: вечерняя деревня, торговая комната, кухня, подсобка.",
+        "Север передаётся еловым лесом, влажностью и неброскими домами, без добавления зимнего снега.",
+        "Кухня и подсобка поданы как сцены хозяйки магазина, без утверждения точного пристроя/плана здания.",
+        "Свёрток сохранён из исправленного source v02 как нейтральная реквизитная заглушка."
+      ],
+      "prompt": "prompts/style_tests/L09_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "8e96bef2ee9d65370860a695aee782a61ac5d569daf93c4c652f17f7b5941510",
+      "expected_output": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve northern village approach at evening with conifers and ordinary wooden buildings, the former shop room with counter and old Soviet refrigerator, the owner kitchen with cups and dim lamp, and the dark backroom with folding camp bed and CLOSED cloth bundle on table. No snow, no new people, no book-title text. Keep the bundle closed; the placeholder does not reveal the book. Preserve individual evening and dim-interior light sources."
+    },
+    {
+      "id": "L10",
+      "source": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+      "source_sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "source_qa": "qa/style_tests/L10_xfiles_v01.json",
+      "source_pdf_pages": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "actual_views": [
+        "Верх слева: исчезающая лесная тропа.",
+        "Верх справа: малый перевязанный пень.",
+        "Низ слева: центральный пень и сеть красных лент.",
+        "Низ справа: тот же центральный узел после освобождения."
+      ],
+      "book_evidence": [
+        "PDF 88-90: Сначала молодые берёзы и трава, далее плотные ели, старые стволы, перекрученные корни и тёмный мох. Тропы исчезают. Пни перевязаны выцветшими красными лентами, на коре вырезаны знаки.",
+        "PDF 91-92: В глубине огромный старый центральный пень с узловатыми корнями; много красных лент тянутся к соседним деревьям и обратно сетью. Последняя толстая лента проходит через корни.",
+        "PDF 90, 92, 94: После разрезания пут возвращаются ветер, движение ветвей, птицы и тропа; у корней под мхом скрыта книга."
+      ],
+      "design_proposals": [
+        "Четыре вида дают вход, малый узел пут, центральный узел до разрезания и тот же узел после.",
+        "Условные резные геометрические зарубки без читаемой письменности; точные магические символы ещё не утверждены.",
+        "Без фигуры Лешего: согласовывается среда, а его карточка создаётся отдельно.",
+        "Геометрические зарубки условны, не закрепляют магический алфавит; точный рисунок должен быть согласован с реквизитом."
+      ],
+      "prompt": "prompts/style_tests/L10_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "9c36e40c9e6c63e40429c885d685b52f76896ac7959607a3f26d863b13a4c59a",
+      "expected_output": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve disappearing forest path, smaller bound stump, huge central old stump with gnarled roots and red ribbon NETWORK tied to surrounding trees, and the SAME central knot AFTER the bindings have been cut. Keep the distinct before/after state and the underlying tree/root positions. Retain existing red ribbon routes, including the thick ribbon through the roots, and current simple bark notches; invent no new alphabet or pentagram. Do not add a visible Leshy or other creature. Graphic simplification of foliage must not erase the narrative bindings.",
+      "additional_context_correction": "qa/revision_b10/L10_SEASON_CORRECTION.json"
+    },
+    {
+      "id": "L12",
+      "source": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+      "source_sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+      "source_qa": "qa/style_tests/L12_xfiles_v01.json",
+      "source_pdf_pages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "actual_views": [
+        {
+          "panel": 1,
+          "position": "верхний левый",
+          "view": "Девятиэтажный расселяемый дом, заколоченные окна, контейнер с выброшенными вещами."
+        },
+        {
+          "panel": 2,
+          "position": "верхний средний",
+          "view": "Межэтажная площадка, камера, окно, герань."
+        },
+        {
+          "panel": 3,
+          "position": "верхний правый",
+          "view": "Комната Кости: матрас, чайник, ноутбук с пустой лестницей."
+        },
+        {
+          "panel": 4,
+          "position": "нижний левый",
+          "view": "Кухня Зои до переезда: жёлтый абажур, растения, занавески; хлеб и молоко на полке за короткой шторкой."
+        },
+        {
+          "panel": 5,
+          "position": "нижний правый",
+          "view": "Та же кухня после переезда: нет абажура и обстановки; горшочек с золой на оставшейся старой плите."
+        }
+      ],
+      "book_evidence": [
+        "PDF 106–107: девятиэтажный дом под снос; часть окон забита фанерой, выцветший баннер, контейнер со старой мебелью и вещами; облезлый подъезд, камера, мигающая лампа, повреждённые косяки.",
+        "PDF 108: кухня Зои на пятом этаже, выцветший жёлтый абажур, за занавеской на угловой полке чёрный хлеб и блюдце молока.",
+        "PDF 109: у Кости матрас, чайник и ноутбук с изображением подъездной камеры; почти пустая комната.",
+        "PDF 110: площадка между четвёртым и пятым этажами. PDF 112: у Зои нет печи; зола в горшке на старой чугунной плите.",
+        "Физическая с.111: Зоя снимает жёлтый абажур; с.112: квартира пустая, печи нет, горшочек с золой на старой чугунной плите."
+      ],
+      "design_proposals": [
+        "Серая бетонная отделка фасада, точное расположение лестницы и дверей, размеры кухни и окна — художественное предложение.",
+        "Показываем обжитую кухню Зои до отъезда; её пустое состояние после отъезда остаётся последующим вариантом.",
+        "Добавлена пятая контрольная ячейка: кухня после отъезда Зои.",
+        "Внешность старой плиты сохранена от исправленного sourceboard: эмалированный корпус и тёмные чугунные элементы варочной поверхности."
+      ],
+      "prompt": "prompts/style_tests/L12_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "e5f173402f5a0f82ed181e4a192599684c695872bce507bdb16f1029b4758f5d",
+      "expected_output": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+      "specific_invariants": "Exactly FIVE panels in the existing layout: three upper and two lower, with the same proportions. Preserve the NINE-storey house being emptied, boarded windows and container with discarded furnishings; stair landing with camera/window/geranium; Kostya sparse room with mattress, kettle, laptop displaying an EMPTY stairwell; Zoya inhabited kitchen BEFORE departure with yellow lampshade, curtains, plants and bread/milk behind the short shelf curtain; SAME kitchen AFTER departure, empty of those furnishings and with NO yellow lampshade, with a small ash pot on the remaining old cast-iron cooking stove. Do not replace the stove with a masonry fireplace or oven. Preserve chronological states and existing architecture.",
+      "additional_context_correction": "qa/revision_b10/L12_SEASON_CORRECTION.json"
+    }
+  ]
+}

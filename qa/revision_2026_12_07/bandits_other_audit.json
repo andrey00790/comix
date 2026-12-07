@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-07",
+  "scope_count": 26,
+  "all_requested_ids_inspected": true,
+  "method": "Visual triage of every requested current sheet via five 1400px-wide contact boards, followed by full original-image inspection of anatomy, weapon grips, vehicle mechanics and flagged details; no AI-origin detection claims.",
+  "art_direction": "Confident hand-drawn mystery-comic ink, deliberate tonal hierarchy, matte restrained colour, coherent construction. No claim that AI use becomes undetectable.",
+  "entries": [
+    {
+      "review_id": "E13-D",
+      "name": "Рыжий дворовый кот",
+      "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Рыжий кот: изорванное ухо сохраняется в трёх видах, лапы и хвост имеют ясную конструкцию; фактура шерсти подчинена форме.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "E08",
+      "name": "Трое бандитов застройщика",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+      "sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Три исходных различимых лица и их одежда конструктивно читаемы, но автор запросил больше отвращения/угрозы; выполнен новый вариант выражений. Шесть видов и пустые руки сохранены.",
+      "severity": "requested_revision"
+    },
+    {
+      "review_id": "G01",
+      "name": "Свидетели и выжившие",
+      "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Группы имеют различимые лица, понятное перекрытие плеч; жест пожилой женщины читается. Выразительная тушь, без новых заметных деформаций.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "G02",
+      "name": "Группы Отдела, люди Семёна и медицинские типажи",
+      "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Крупно проверены хват и ремни оружия, кисти с бумагами, ручка медицинской сумки и скрещённые руки. Предметы конструктивно связаны с телами; повтор формы униформы объясним группой.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "G03",
+      "name": "Полиция, свидетели алиби и гражданские Малинска",
+      "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Гражданские и полицейские имеют читаемые отдельные силуэты/лица. Ключи висят под рукой и не сливаются с пальцами. Нет лишних конечностей или случайного текста.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "B01-A",
+      "name": "Русалка из прежнего дела Антона",
+      "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Мокрые волосы, жабры, крючковатые ногти и светлые глаза — намеренные особенности. Поднятая согнутая кисть просмотрена крупно: перекрытие пальцев соответствует сжатому жесту; не требовать пяти раздельных кончиков при перекрытии. Не добавлять рыбий хвост.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "B01-B",
+      "name": "Волчья тварь с человеческими глазами",
+      "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Волчья тварь показана в связанных формах, человеческие глаза/профиль намеренны; шерсть собрана в читаемые массы. Нечеловеческие пропорции не объявлялись артефактом.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "B01-C",
+      "name": "Упыри: худой и широкий типы",
+      "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Худой и широкий тип различимы, длинные руки и тяжёлые ладони заданы видом; сидящая фигура опирается на камень, стоящая — на стопы. Одежда не сливается с конечностями.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "B01-D",
+      "name": "Навьи: прозрачные фигуры без лиц",
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+      "sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Найден подтверждённый дефект исходника: у обеих крупных открытых кистей читались только четыре пальца; пятого большого/длинного пальца не было. Исходный промпт требовал пять, канон четырёхпалость не устанавливает. Исправлено двумя точечными редакциями, без замены мистического дизайна.",
+      "severity": "technical_defect_fixed"
+    },
+    {
+      "review_id": "B02",
+      "name": "Неопределённый тёмный силуэт и корнеподобная рука",
+      "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Тёмный неопределённый силуэт и разветвлённая корнеподобная рука — намеренные формы, не дефекты человеческой анатомии. Чёткие силуэты, без навязанных лиц/символов.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "B03",
+      "name": "Неназванная тварь на длинных локтях",
+      "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Длинные локти, нечеловеческие лапы и влажные потёки обусловлены существом. Четыре опорные конечности читаются. Блики матовые рисованные; не принимать их автоматически за пластиковую кожу человека.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "V01",
+      "name": "Брат-перевёртыш — проявление и тело после смерти",
+      "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Проверены крупно пальцы/ступни и лишний сустав брата. Дополнительный локтевой сустав — каноническая особенность. Пять пальцев передней кисти читаются, ткань отделена от тела.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "V02",
+      "name": "Сестра-перевёртыш — маски и поведение тени",
+      "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Не совпадающая с движением тень показана намеренно как сюжетное состояние. Три маски и обе стадии тени ясно разделены; нет случайного срастания конечностей.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "V04",
+      "name": "Возрастные варианты памяти Алексея и Ольги",
+      "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Возрастные версии различимы, ткань/ступни/табурет читаемы. Мелкий принт платья похож на цветочные/звёздчатые элементы, а не пересечённую пентаграмму; это не метки счёта.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "V05",
+      "name": "Субъективные состояния Макса и Игоря",
+      "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+      "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Варианты Макса последовательно меняют тон/прозрачность, состояние Игоря отделено. Эти эффекты намеренные, не дефект светотени. Лица и воротники устойчивы.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "V06",
+      "name": "Вячеслав: пальцы-клинки и уход в тень",
+      "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Пять клинков на пальцах, уход в тень и отдельная тень — намеренные сверхъестественные действия. Кисть/запястье связаны, нет дополнительных рук.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "V07",
+      "name": "Хозяйка северного магазина: лесная одежда",
+      "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+      "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Лесная одежда и корзина имеют последовательные передний/задний виды; ручки корзины удерживаются кистями, ботинки на опорной плоскости. Чёткие складки и швы.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P01",
+      "name": "Три книги",
+      "file": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+      "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Три книги различимы, переплёты/верёвка/слои страниц читаются. Три треугольника на обложке не являются пентаграммой. Текстура старения локальная, не подменяет форму.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P02",
+      "name": "Метки и ритуальные знаки",
+      "file": "review/assets/style_tests/P02_xfiles_ink_v01.png",
+      "sha256": "07b0207297f32287fd51a3847562fcef3f030c60bc0353d9c028aa584498b0fe",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Открытый дефект по новому авторскому решению: метки счёта и центральная звезда башни рисуются пересечёнными пятиконечными линиями, также присутствует вставка старого C11. Коррекцию выполняет root в связке с новым мастером официантки. В этом аудите исходник не менялся.",
+      "severity": "author_symbol_revision_root"
+    },
+    {
+      "review_id": "P03",
+      "name": "Письмо, ключи и бумажные следы",
+      "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+      "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Письмо/ключи/бумажник/перчатки и пустой блокнот конструктивно разделены, нет случайных читаемых букв. Блики бумаги не трактовались как новые знаки.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P04",
+      "name": "Домовой и ритуальные предметы",
+      "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Коробка, крышка, узлы, бутылки, травы и амулет имеют ясные опоры. Амулет — круглый солнечный знак с лучами, без пятиконечного пересечения; не путать со счётной звездой.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P05",
+      "name": "Шесть ножей — клинки, рукояти и ножны",
+      "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Шесть ножей и отдельные ножны: клинки соединены с рукоятями, длины ножен сопоставимы; линии гравировки не превращаются в буквы. Без механически невозможных деталей.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P06",
+      "name": "Транспорт",
+      "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+      "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Крупно просмотрены колёса, багажник, крыша с грузом и велосипед: обода/вилка/рама/цепь и опора читаются, груз связан ремнями, кейс помещается в отсек. Случайных букв не найдено.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P07",
+      "name": "Нечисть и проявления границы",
+      "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+      "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Четыре разных проявления/среды разделены. Тварь, ночная улица, арка и мгла читаются; необычная биология и мгла намеренны. Гравитационные связи мебели/улицы сохранены.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P08",
+      "name": "Предметы бара и счёт",
+      "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "inspected": true,
+      "method": "contact_sheet_visual_triage",
+      "observation": "Тумблеры, уровни жидкости, свечи и чаша-череп ясны, поверхности имеют опору и последовательный свет. Бумага в чаше без ошибочного текста; сцены счёта не переносить в ранний пилот.",
+      "severity": "no_new_actionable_defect"
+    },
+    {
+      "review_id": "P09",
+      "name": "Поздний транспорт и повторяющиеся салоны",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+      "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+      "inspected": true,
+      "method": "contact_sheet_triage_and_individual_full_image",
+      "observation": "Конструкция транспорта и предметов в целом ясна, но исходник выделялся плотным зерном, мелкими грязевыми брызгами и густыми отражениями веток. Выполнена заметная художественная чистка: более крупные тональные массы, матовые материалы, отбор деталей. Семь мест/шесть панелей/багажник и его содержимое сохранены.",
+      "severity": "artistic_cleanup_fixed"
+    }
+  ],
+  "revisions": [
+    {
+      "schema_version": "1.0",
+      "review_id": "E08",
+      "date": "2026-12-07",
+      "source_file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+      "source_sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "output_path": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "version": "xfiles_ink_v02_hostile",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "generation_tool": "built-in image_gen",
+      "generation_calls": 1,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6aa6f0fa-fb19-4c2e-b94b-89f911a0defe.png",
+      "generated_attempts": [
+        "/workspace/scratch/89b0d549f118/generated_images/exec-6aa6f0fa-fb19-4c2e-b94b-89f911a0defe.png"
+      ],
+      "prompt_files": [
+        "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt"
+      ],
+      "prompt_hashes": {
+        "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt": "7f7a0272c8691ba88b8b873a300b7b7f98a7d5d6af6bff5526f385b47e514954"
+      },
+      "visual_qa": {
+        "reviewed": true,
+        "reviewer": "bandits_remaining_revision",
+        "method": "Entire generated image visually inspected after each generation; B01-D right hand additionally inspected in enlarged crop before second correction.",
+        "checks": [
+          "Лица стали заметно злее и презрительнее; сохранена индивидуальность всех троих.",
+          "Три портрета соответствуют трём полным фигурам.",
+          "Пустые руки, все шесть ботинок, швы/вороты/слои одежды сохранены.",
+          "Нет новых травм, шрамов, оружия, этнических маркеров, текста или новых символов."
+        ],
+        "remaining_blocking_issues": []
+      },
+      "original_unchanged": true,
+      "copied_without_raster_processing": true,
+      "scope_note": "New rendering is a review candidate. The existing author approval of unchanged designs does not automatically approve this exact new image."
+    },
+    {
+      "schema_version": "1.0",
+      "review_id": "P09",
+      "date": "2026-12-07",
+      "source_file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+      "source_sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v02_clean_ink.png",
+      "output_path": "review/assets/style_tests/P09_xfiles_ink_v02_clean_ink.png",
+      "sha256": "50f2168505c3c665b6753c4440a78421394fb205f5986fcbd680bae119660ca3",
+      "pixels": [
+        1199,
+        1312
+      ],
+      "mode": "RGB",
+      "version": "xfiles_ink_v02_clean_ink",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "generation_tool": "built-in image_gen",
+      "generation_calls": 1,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-1f146b96-9eba-48b7-ae46-32f847de1cf7.png",
+      "generated_attempts": [
+        "/workspace/scratch/89b0d549f118/generated_images/exec-1f146b96-9eba-48b7-ae46-32f847de1cf7.png"
+      ],
+      "prompt_files": [
+        "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt"
+      ],
+      "prompt_hashes": {
+        "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt": "b1fcb00b1ef771160dea615925d1dc20f45bd2414441956b347819a550a4019c"
+      },
+      "visual_qa": {
+        "reviewed": true,
+        "reviewer": "bandits_remaining_revision",
+        "method": "Entire generated image visually inspected after each generation; B01-D right hand additionally inspected in enlarged crop before second correction.",
+        "checks": [
+          "Шесть панелей и прежние автомобильные силуэты сохранены.",
+          "Грязь и отражения упрощены в осмысленные крупные формы; объём авто сохранён.",
+          "Открытая крышка багажника, низкий скрытый отсек, два кейса, мешочки, закреплённые травы и флаконы различимы.",
+          "В салоне семь мест: два спереди, два в среднем ряду и три на ближней скамье.",
+          "Число сидений и существующая ориентация сохранены, новая схема салона не придумывалась.",
+          "Номера пустые, новых надписей/людей/оружия не добавлено."
+        ],
+        "remaining_blocking_issues": []
+      },
+      "original_unchanged": true,
+      "copied_without_raster_processing": true,
+      "scope_note": "New rendering is a review candidate. The existing author approval of unchanged designs does not automatically approve this exact new image."
+    },
+    {
+      "schema_version": "1.0",
+      "review_id": "B01-D",
+      "date": "2026-12-07",
+      "source_file": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+      "source_sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "output_path": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "version": "xfiles_ink_v02_hands",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "generation_tool": "built-in image_gen",
+      "generation_calls": 2,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-65607e8f-7e3e-4801-b295-46227b09f77b.png",
+      "generated_attempts": [
+        "/workspace/scratch/89b0d549f118/generated_images/exec-da62b274-5b6f-441d-8fc4-ed2c4a6ba0fc.png",
+        "/workspace/scratch/89b0d549f118/generated_images/exec-65607e8f-7e3e-4801-b295-46227b09f77b.png"
+      ],
+      "prompt_files": [
+        "prompts/style_tests/B01-D_xfiles_ink_v02_hands.txt",
+        "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt"
+      ],
+      "prompt_hashes": {
+        "prompts/style_tests/B01-D_xfiles_ink_v02_hands.txt": "a5b294c49fb960020337f1644bfde2207b97eb2e0b49a9ee31801c99f61f9634",
+        "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt": "eb3a06434420afe1efe0916db68d9a127b7b9e502a409046c72d0a62b496646f"
+      },
+      "visual_qa": {
+        "reviewed": true,
+        "reviewer": "bandits_remaining_revision",
+        "method": "Entire generated image visually inspected after each generation; B01-D right hand additionally inspected in enlarged crop before second correction.",
+        "checks": [
+          "У обеих больших раскрытых кистей теперь четыре длинных пальца и один отдельный большой палец.",
+          "Пальцы прикреплены к ладоням, соединение запястий сохранено.",
+          "Малая фигура сохраняет прежний масштаб, её кисти приведены к тому же решению.",
+          "Безликая полость, полупрозрачность, две фигуры, парение, пряди и пятно воды сохранены.",
+          "Первая попытка отклонена: правая кисть ещё имела четыре пальца. Финальный файл взят только из второй попытки."
+        ],
+        "remaining_blocking_issues": []
+      },
+      "original_unchanged": true,
+      "copied_without_raster_processing": true,
+      "scope_note": "New rendering is a review candidate. The existing author approval of unchanged designs does not automatically approve this exact new image."
+    }
+  ],
+  "symbol_map": {
+    "requires_change": [
+      "P02"
+    ],
+    "review_notes": [
+      "P02 includes old C11 insert and cross-line stars; handled by root.",
+      "V04 dress print is decorative floral/star-like, not a pentagram.",
+      "P04 charm is a radial sun, not a five-point intersecting mark.",
+      "P01 three triangles are not a star."
+    ]
+  },
+  "unchanged_author_approval_not_modified": true,
+  "shared_manifests_not_modified": true,
+  "library_not_used": true,
+  "remaining_action": "Root integrates three selected revisions, updates approval scope and completes P02/new symbol map. New images remain for author review."
+}

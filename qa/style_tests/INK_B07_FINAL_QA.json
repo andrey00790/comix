@@ -1,0 +1,474 @@
+{
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "status": "ready_for_author_review",
+  "author_approved": true,
+  "entries": [
+    {
+      "review_id": "E06-C",
+      "image": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "qa": "qa/style_tests/E06-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Портрет спокойной обеспокоенности",
+        "Портрет сосредоточенности",
+        "Полный рост с закрытой сумкой"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E07-A",
+      "image": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "qa": "qa/style_tests/E07-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Фронтальный портрет",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E09-A",
+      "image": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "qa": "qa/style_tests/E09-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E09-B",
+      "image": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "qa": "qa/style_tests/E09-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Фронтальный портрет",
+        "Полная фигура после бега с руками на коленях"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E09-C",
+      "image": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+      "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+      "qa": "qa/style_tests/E09-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E09-D",
+      "image": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+      "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+      "qa": "qa/style_tests/E09-D_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E10-A",
+      "image": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "qa": "qa/style_tests/E10-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E10-B",
+      "image": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+      "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+      "qa": "qa/style_tests/E10-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика",
+        "Нижняя середина — вторая мимика/жест",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E10-C",
+      "image": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+      "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "qa": "qa/style_tests/E10-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика",
+        "Нижняя середина — вторая мимика/жест",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E10-D",
+      "image": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+      "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+      "qa": "qa/style_tests/E10-D_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика",
+        "Нижняя середина — вторая мимика/жест",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E11-A",
+      "image": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+      "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+      "qa": "qa/style_tests/E11-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика или жест",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E11-B",
+      "image": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+      "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "qa": "qa/style_tests/E11-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — этюд письма за поверхностью с бумагой",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E11-C",
+      "image": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+      "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+      "qa": "qa/style_tests/E11-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика или жест",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E11-D",
+      "image": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+      "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+      "qa": "qa/style_tests/E11-D_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика или жест",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E12-A",
+      "image": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+      "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+      "qa": "qa/style_tests/E12-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4 с сигаретой",
+        "Профиль",
+        "Фронтальное скептическое выражение",
+        "Полная сидящая фигура в офисном кресле"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E12-B",
+      "image": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+      "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+      "qa": "qa/style_tests/E12-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Поджатые губы",
+        "Озабоченная реакция",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E12-C",
+      "image": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+      "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+      "qa": "qa/style_tests/E12-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет в три четверти",
+        "Профиль",
+        "Фронтальный сосредоточенный портрет",
+        "Спокойный портрет в три четверти",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E12-D",
+      "image": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+      "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+      "qa": "qa/style_tests/E12-D_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет в три четверти",
+        "Профиль",
+        "Фронтальный портрет",
+        "Полная сидящая фигура под одеялом"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E13-A",
+      "image": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+      "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+      "qa": "qa/style_tests/E13-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный портрет в три четверти",
+        "Профиль",
+        "Фронтальный портрет",
+        "Взгляд в сторону",
+        "Полный рост"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E13-B",
+      "image": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+      "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "qa": "qa/style_tests/E13-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Крупный лежащий портрет в три четверти с закрытыми глазами",
+        "Профиль головы на подушке",
+        "Полная горизонтально лежащая фигура"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    },
+    {
+      "review_id": "E13-C",
+      "image": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+      "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "qa": "qa/style_tests/E13-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": [
+        "Камерный портрет с опущенным взглядом",
+        "Отведённый профиль с опущенными глазами",
+        "Полная сидящая фигура с тканью в руках"
+      ],
+      "approval_decision": "INK_B07_ALL_21_APPROVED"
+    }
+  ],
+  "source_book_unchanged": true,
+  "historical_B06_pdf_unchanged": true,
+  "approved_ink_master_count": 32,
+  "all_approved_master_hashes_verified": true,
+  "generation_calls": 22,
+  "successful_generations": 22,
+  "book_evidence": "Individual QA files cite primary PDF pages and distinguish facts from design proposals.",
+  "root_visual_review": "qa/style_tests/INK_B07_ROOT_REVIEW.json",
+  "final_pdf_layout_reviews": [
+    "qa/style_tests/INK_B07_PDF_REVIEW_A.json",
+    "qa/style_tests/INK_B07_PDF_REVIEW_B.json",
+    "qa/style_tests/INK_B07_PDF_REVIEW_C.json"
+  ],
+  "root_visual_checks": [
+    "Root visually inspected all 21 final sheets. Generating agents independently checked their own final sheets.",
+    "Checked obvious anatomical inconsistencies, support and contact of feet, hands, chairs and carried props; findings recorded per card.",
+    "Higher vampire matte black eyes were corrected before presentation. The superseded draft remains technical history only.",
+    "Different minor roles remain separate: cafe waitress versus bar waitress, old trainee versus Max, archive head versus Denis, taxi driver versus Sergei, real sergeant versus the shapeshifter.",
+    "Mother of Alexey has a proposed face for the memory sequence; the uncanny facial shift remains a separate scene state. The first victim is an identity reference, not an added scene showing the victim alive.",
+    "All 21 full PNGs are embedded with identical RGB pixels; one linked contents page and 21 readable titled pages."
+  ],
+  "pdf": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+  "pdf_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+  "build_receipt": "exports/batches/INK_B07/build_receipt.json",
+  "limitations": [
+    "All 21 new designs await author approval. No future approval or acceptance of unseen states is recorded.",
+    "The first murder victim identity card does not replace the separately staged examination scene.",
+    "Epilogue pair, cat, groups, creatures, states, environments, props and cover remain separate work.",
+    "This review PDF is not the final printed comic; the saved project snapshot is not the final Codex handoff."
+  ],
+  "approval_decision": "INK_B07_ALL_21_APPROVED",
+  "approval_quote": "согласовано\nчто дальше ?",
+  "approval_scope": "All 21 exact final INK-B07 masters; technical drafts excluded."
+}

@@ -1,0 +1,41 @@
+{
+  "review_id": "C03",
+  "output_image": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+  "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "prompt_file": "prompts/style_tests/C03_xfiles_ink_v01.txt",
+  "source_image": "review/assets/characters/C03_anton_v03_combat.png",
+  "style_reference": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+  "generated_source": "/workspace/scratch/89b0d549f118/generated_images/exec-a8f873ba-c165-4f35-8494-f54313437a2e.png",
+  "tool": "built_in_image_gen",
+  "author_approved": true,
+  "review_status": "generated_and_visually_checked_for_batch_review",
+  "visual_checks": [
+    "Сохранён принятый сильный боевой Антон v03, угловатое волевое лицо и короткая стрижка с сединой у висков.",
+    "Сухая мощная атлетическая фигура, широкие плечи, узкая талия и прямая выправка; прежний мягкий образ не возвращён.",
+    "Пять ракурсов, одежда с прямой молнией, оливковая футболка и ботинки сохранены; не скопирована косуха Артёма.",
+    "Без позднего пластыря, ран, бинтов, сутулости, оружия, званий и татуировок.",
+    "Руки анатомически связаны, кисти и ступни целиком, опора и складки одежды читаются.",
+    "Рисованная тушь и крупные цветовые плоскости соответствуют принятому формату."
+  ],
+  "limitations": [
+    "Новая конкретная карточка Антона ещё не утверждена."
+  ],
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "утверждаю все, дальше",
+    "decision_id": "INK_B01_C03_C07_APPROVED",
+    "batch_id": "INK-B01",
+    "accepted_scope": [
+      "C03: exact displayed ink_v01 character sheet in the five-card batch"
+    ],
+    "limitations": [
+      "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+    "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+  }
+}

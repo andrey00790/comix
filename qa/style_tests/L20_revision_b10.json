@@ -1,0 +1,120 @@
+{
+  "book_evidence": [
+    "PDF 190: светлая пыльная дорога, высокая трава, тёплый ветер, запах дыма и хлеба; дом в конце дороги, медовый свет окон, открытая дверь.",
+    "PDF 191: на пороге женский силуэт и маленькая тень, бегущая навстречу; свет не даёт разглядеть лица. Свет становится всем."
+  ],
+  "design_proposals": [
+    "Предлагается простой низкий жилой дом; материал, фасад и время суток детально не заданы.",
+    "Четвёртый вид — субъективное растворение пространства в свете, не утверждение физического воскрешения."
+  ],
+  "actual_views": [
+    "Светлая пыльная дорога к дому",
+    "Один и тот же низкий деревянный дом с медовым светом и открытой дверью",
+    "Дальние силуэты женщины и ребёнка у того же дома",
+    "Крыльцо и путь растворяются в тёплом свете"
+  ],
+  "source_pdf_pages": [
+    190,
+    191
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L20",
+  "review_id": "L20",
+  "registry_id": "loc_epilogue_home",
+  "name": "Дорога и дом эпилога",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+  "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+  "image_sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+  "source_image_sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+    "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L20_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L20_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L20_xfiles_ink_v02_style_locked.txt": "69c5bcfdf49e224e30b0b9185939243cb23e2a94bfe74c4514e6ace7bbcf0fc0"
+  },
+  "prompt_sha256": "69c5bcfdf49e224e30b0b9185939243cb23e2a94bfe74c4514e6ace7bbcf0fc0",
+  "historical_source_qa": "qa/style_tests/L20_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L20_style_qa.json",
+    "sha256": "c53063d5b7a8d0b8cda134438964d5f93bad285639b7fe28b1408ed3b48319b1"
+  },
+  "limitations": [
+    "Имена, лица и точная биография ожидающих не раскрыты; метафизический статус финального дома не объяснён однозначно.",
+    "Лист не раскрывает имён и лиц семьи и не подтверждает буквальное физическое воскрешение.",
+    "Материал и фасад дома, растительность и время суток остаются предложением визуализации.",
+    "Новая версия ожидает авторского просмотра.",
+    "Стилевое редактирование не является утверждением будущих сюжетных кадров или инженерным обмером."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "/root/b10_creature",
+    "blocking_issues": [],
+    "whole_output_reviewed": true,
+    "style_comparison": "Контур стал сильнее, фактура укрупнена, тени объединены. Сравнено с реальными L01 и пилотом 001, прикреплёнными к генерации.",
+    "checks": [
+      "Все четыре вида показывают один и тот же дом, дорогу и сильный тёплый свет.",
+      "Женщина и ребёнок остаются дальними силуэтами без читаемых лиц; новые личности не раскрыты.",
+      "Трава/дорога/древесина собраны в более крупные формы; эпилог не затемнён."
+    ],
+    "text": "Не добавлены подписи, логотипы или реплики."
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Единая отделка по согласованным L01 и пилоту: крупные чёрные тени, плоские локальные цвета, экономный штрих; композиция и предметы сохранены.",
+  "author_override": "Все материалы должны соответствовать ранее согласованной манере барных страниц, Артёма и официантки.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "role": "exact structural edit target"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style only; content/palette not transferred"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style only; content/palette not transferred"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

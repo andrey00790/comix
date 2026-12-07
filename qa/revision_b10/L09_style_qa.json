@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-07",
+  "id": "L09",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+  "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9d62194f-cf7d-41d2-b024-1f38609ad435.png",
+  "prompt_file": "prompts/style_tests/L09_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "8e96bef2ee9d65370860a695aee782a61ac5d569daf93c4c652f17f7b5941510",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+    "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    85,
+    86,
+    87,
+    88,
+    94,
+    95,
+    96,
+    98
+  ],
+  "actual_views": [
+    "Верх слева: вечерний въезд и бывший магазин.",
+    "Верх справа: магазин с прилавком и старым холодильником.",
+    "Низ слева: кухня хозяйки.",
+    "Низ справа: подсобка с раскладушкой и закрытым свёртком."
+  ],
+  "book_evidence": [
+    "PDF 85-87: Северное направление примерно в восьми часах от Затонска; лесная дорога между елями. Деревня: старые деревянные избы, тёмные крыши и редкие огни.",
+    "PDF 87: Бывший магазин в старом деревянном здании: тепло, несколько столов, советский холодильник и прилавок.",
+    "PDF 95-96, 98: Кухня хозяйки с тусклой лампой и чашками; для ночлега раскладушка в тёмной подсобке; на столе позднее лежит книга.",
+    "PDF 94/98: вторая книга имеет берестяную обложку; закрытая ткань на паспорте среды не заменяет её канонический вид в сцене раскрытия."
+  ],
+  "design_proposals": [
+    "Четыре бытовых пространства: вечерняя деревня, торговая комната, кухня, подсобка.",
+    "Север передаётся еловым лесом, влажностью и неброскими домами, без добавления зимнего снега.",
+    "Кухня и подсобка поданы как сцены хозяйки магазина, без утверждения точного пристроя/плана здания.",
+    "Свёрток сохранён из исправленного source v02 как нейтральная реквизитная заглушка."
+  ],
+  "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve northern village approach at evening with conifers and ordinary wooden buildings, the former shop room with counter and old Soviet refrigerator, the owner kitchen with cups and dim lamp, and the dark backroom with folding camp bed and CLOSED cloth bundle on table. No snow, no new people, no book-title text. Keep the bundle closed; the placeholder does not reveal the book. Preserve individual evening and dim-interior light sources.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four village/shop/kitchen/backroom views retained with their evening/interior light.",
+      "Counter and Soviet refrigerator, cups, folding camp bed and closed cloth bundle preserved; no snow or people added.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false
+}

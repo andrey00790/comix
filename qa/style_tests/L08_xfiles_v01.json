@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L08",
+  "id": "L08",
+  "registry_id": "L08",
+  "stable_audit_id": "L08",
+  "name": "Безымянный городок дела Игоря и Алёны",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01_spring_fix",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+  "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "prompt_file": "prompts/style_tests/L08_xfiles_ink_v01_spring_fix.txt",
+  "prompt_files": [
+    "prompts/style_tests/L08_xfiles_ink_v01.txt",
+    "prompts/style_tests/L08_xfiles_ink_v01_spring_fix.txt"
+  ],
+  "prompt_sha256": "f236f39e6e4d62d3c8ef32252575366c01a1a124fe85d1b26406d878d6fcef43",
+  "prompt_hashes": {
+    "prompts/style_tests/L08_xfiles_ink_v01.txt": "27da3193ad0a2c07455f422c9fdaf9f4b31cfad53074e0c7479d3d4fe22f4d86",
+    "prompts/style_tests/L08_xfiles_ink_v01_spring_fix.txt": "f236f39e6e4d62d3c8ef32252575366c01a1a124fe85d1b26406d878d6fcef43"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-7882e0f3-8935-488f-b547-ec97e331bcff.png",
+  "source_board": "review/assets/locations/L08_igor_alyona_town.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "ac6e72bec3345a5a7f0950c6be9d9ce0c965734a8cc26cded7a5b38ae1bb0ce8",
+  "source_design_prompt": "prompts/assets/locations/L08_igor_alyona_town.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L08_igor_alyona_town.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "ac6e72bec3345a5a7f0950c6be9d9ce0c965734a8cc26cded7a5b38ae1bb0ce8"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    },
+    {
+      "file": "review/assets/style_tests/drafts/L08_xfiles_ink_v01_autumn_draft.png",
+      "sha256": "77d1e956f8396ad12152753207a549c4cd7cd9ec0fcc7d7a9d06b5e77a7228c3",
+      "role": "Exact first ink candidate used as sole reference for local season correction; geometry and panels preserved",
+      "author_approved": false
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    8,
+    63,
+    64,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75,
+    76,
+    77,
+    79,
+    80,
+    81
+  ],
+  "source_pdf_pages_read": [
+    8,
+    63,
+    64,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75,
+    76,
+    77,
+    79,
+    80,
+    81
+  ],
+  "book_evidence": [
+    "PDF 63-64: Маленький город: магазины, автовокзал, рынок, в центре трёхэтажки, далее деревенские дома. Участок двухэтажный, штукатурка потрескалась; внутри линолеум, люминесцентные лампы, дежурное окно, скамьи, два выхода.",
+    "PDF 68-69: Дом мэра близ центра — большой коттедж в стиле средневекового замка с высоким забором. Внутри картины, шкафы с безделушками, позолоченные ручки; кабинет, бумаги и мелкий тёмный пепел.",
+    "PDF 70-71, 76-77: Дом семьи у леса: старый деревянный, покосившаяся ограда; пустые ящики, ржавый велосипед и перевёрнутая тележка во дворе. Внутри чисто. Есть общая комната, кухня, спальня со столом и чёрной книгой; дальняя детская дверь заперта.",
+    "PDF 74-75: Дом Громова новый, двухэтажный, панорамные окна, два дорогих внедорожника; в гостиной паркет, стол и мелкий чёрный пепел.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Шесть панелей: участок с контекстом городка; дежурка; семейный двор; семейный интерьер; кабинет мэра; дом Громова.",
+    "Кабинет мэра смотрит на фрагмент высокого забора, подчёркивая коттеджную роскошь; точная планировка предложена.",
+    "Дом семьи: вид общей комнаты и короткого коридора с закрытой дальней дверью; точная планировка не утверждена.",
+    "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "actual_views": [
+    "Верх слева: участок и площадь городка.",
+    "Верх по центру: дежурная часть.",
+    "Верх справа: двор Игоря и Алёны.",
+    "Низ слева: интерьер семейного дома и закрытая детская дверь.",
+    "Низ по центру: кабинет мэра.",
+    "Низ справа: дом Громова и два внедорожника."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual comparison of full first ink candidate and built-in image_gen seasonal edit. PNG copied unchanged; no retouching or resizing.",
+    "checks": [
+      "Шесть раздельных сред, сетка 3×2. Участок имеет два надземных этажа; служебное окно и проходы читаются.",
+      "Старый семейный дом, замковая роскошь кабинета мэра и современный дом Громова различны.",
+      "Тележка в семейном дворе явно перевёрнута колёсами вверх; велосипед и ящики опираются на землю.",
+      "Дальняя детская дверь закрыта; чёрная книга лежит на столе в спальне, без сюжетного свечения.",
+      "В кабинете мэра картины в рамах сохранены: запрет бара сюда не перенесён. Есть небольшая кучка пепла, нет тела.",
+      "Два внедорожника стоят на колёсах у двухэтажного современного дома, людей и животных нет.",
+      "Наружные ветви теперь с редкой молодой листвой; трава стала приглушённой серо-зелёной, свежий осенний листопад удалён.",
+      "Повторно сверены шесть ячеек: полицейская архитектура и вход, деревянный дом, забор, велосипед, перевёрнутая телега колёсами вверх, современный особняк и два автомобиля сохраняются.",
+      "Внутренние виды дежурной части, семьи и мэрского кабинета сохранены по планировке и состоянию; картины и комнатные цветы не удалялись.",
+      "Новых людей, читабельных надписей, внешних дверей, неподтверждённых разрушений и физических ошибок не выявлено."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "superseded_seasonal_cue_autumn",
+      "file": "review/assets/style_tests/drafts/L08_xfiles_ink_v01_autumn_draft.png",
+      "sha256": "77d1e956f8396ad12152753207a549c4cd7cd9ec0fcc7d7a9d06b5e77a7228c3",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-485d3b49-74de-4923-b3ff-a4d3243c7fb2.png",
+      "prompt_file": "prompts/style_tests/L08_xfiles_ink_v01.txt",
+      "prompt_sha256": "27da3193ad0a2c07455f422c9fdaf9f4b31cfad53074e0c7479d3d4fe22f4d86",
+      "author_approved": false,
+      "rejection_reason": "Жёлтая листва и свежий осенний листопад противоречат весеннему началу на физической PDF8."
+    },
+    {
+      "attempt": 2,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+      "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-7882e0f3-8935-488f-b547-ec97e331bcff.png",
+      "prompt_file": "prompts/style_tests/L08_xfiles_ink_v01_spring_fix.txt",
+      "prompt_sha256": "f236f39e6e4d62d3c8ef32252575366c01a1a124fe85d1b26406d878d6fcef43",
+      "reference_inputs": [
+        {
+          "file": "review/assets/style_tests/drafts/L08_xfiles_ink_v01_autumn_draft.png",
+          "sha256": "77d1e956f8396ad12152753207a549c4cd7cd9ec0fcc7d7a9d06b5e77a7228c3"
+        }
+      ],
+      "author_approved": false,
+      "reason": "Local spring-season continuity repair only"
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Дальний городской фон показан условно; точные фасады жилых трёхэтажек и полный план города потребуется закрепить при раскадровке.",
+    "Книга в спальне — условный тёмный закрытый объём; точную обложку в крупных планах заменить согласованным P01."
+  ],
+  "source_design_prompt_sha256": "1db82ad2c91202ceae469977409585ec789bd9c88786c069fdbd70d420d7b955",
+  "resolved_registry_id": "loc_igor_village",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

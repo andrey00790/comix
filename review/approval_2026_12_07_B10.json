@@ -1,0 +1,494 @@
+{
+  "id": "INK_B10_ALL_43_APPROVED",
+  "date": "2026-12-07",
+  "author_quote": "согласовано",
+  "status": "author_approved",
+  "batch_id": "INK-B10",
+  "accepted_scope": "All 43 exact visual reference sheets displayed in the attached and delivered B10 changes PDF. Previously approved other 73 current sheets remain approved.",
+  "approval_document": {
+    "file": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "sha256": "78931638374d0fb27f058a07a68ab36fffd8ddb032e379033a7d8fc129623eaf",
+    "bytes": 27481802,
+    "pages": 50,
+    "visual_sheets": 43,
+    "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_000000009a2881f4acd9b71fcf19170a",
+    "version": 1,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_b10/INK_B10_CHANGES_PDF_BUILD.json",
+    "style_reference_page": 7,
+    "key_pages": {
+      "G04": 8,
+      "P02": 9,
+      "P07": 10,
+      "E07-B": 11,
+      "C01": 12,
+      "C11": 13
+    }
+  },
+  "full_catalogue_context": {
+    "file": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "sha256": "9a9b0a8a1fe935e244c77d5fe13623d58fca038b534b22d9c039fde74cec4fd1",
+    "bytes": 37637943,
+    "pages": 118,
+    "visual_sheets": 65,
+    "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_000000001e9081f4b71ecf809f3f3e44",
+    "version": 1,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_b10/INK_CURRENT_UPDATED_PDF_BUILD.json",
+    "style_reference_page": 7,
+    "key_pages": {
+      "C01": 11,
+      "C11": 12,
+      "E07-B": 13,
+      "G04": 19,
+      "P02": 67,
+      "P07": 72
+    }
+  },
+  "entries": [
+    {
+      "review_id": "G04",
+      "registry_id": "review_g04",
+      "name": "Бар, кафе Отдела, сельская и городская массовка",
+      "file": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "version": "xfiles_ink_v03_young_bar_no_tails",
+      "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "qa": "qa/style_tests/G04_revision_b10.json"
+    },
+    {
+      "review_id": "P02",
+      "registry_id": "prop_p02",
+      "name": "Метки и ритуальные знаки",
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "version": "xfiles_ink_v02_celestial",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "qa": "qa/style_tests/P02_revision_2026_12_07.json"
+    },
+    {
+      "review_id": "P07",
+      "registry_id": "prop_p07",
+      "name": "Нечисть и проявления границы",
+      "file": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+      "qa": "qa/style_tests/P07_revision_b10.json"
+    },
+    {
+      "review_id": "E07-B",
+      "registry_id": "char_epilogue_silhouettes",
+      "name": "Женщина и ребёнок в эпилоге",
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+      "qa": "qa/style_tests/E07-B_revision_b10.json"
+    },
+    {
+      "review_id": "C01",
+      "registry_id": "char_artem",
+      "name": "Артём",
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "version": "xfiles_ink_v02_stars",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "qa": "qa/style_tests/C01_revision_2026_12_07.json"
+    },
+    {
+      "review_id": "C11",
+      "registry_id": "char_waitress",
+      "name": "Официантка бара",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "version": "xfiles_ink_v04_no_tail_celestial",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "qa": "qa/style_tests/C11_revision_2026_12_07.json"
+    },
+    {
+      "review_id": "E08",
+      "registry_id": "group_developer_thugs",
+      "name": "Трое бандитов застройщика",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "version": "xfiles_ink_v02_hostile",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "qa": "qa/style_tests/E08_revision_2026_12_07.json"
+    },
+    {
+      "review_id": "B01-D",
+      "registry_id": "navii",
+      "name": "Навьи: прозрачные фигуры без лиц",
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "version": "xfiles_ink_v02_hands",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "qa": "qa/style_tests/B01-D_revision_2026_12_07.json"
+    },
+    {
+      "review_id": "L02",
+      "registry_id": "loc_zaton_sk",
+      "name": "Затонск и выходной переулок",
+      "file": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+      "qa": "qa/style_tests/L02_revision_b10.json"
+    },
+    {
+      "review_id": "L03",
+      "registry_id": "loc_max_flat",
+      "name": "Квартира-кабинет Макса",
+      "file": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492",
+      "qa": "qa/style_tests/L03_revision_b10.json"
+    },
+    {
+      "review_id": "L04",
+      "registry_id": "loc_likhobory",
+      "name": "Лихоборы",
+      "file": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8",
+      "qa": "qa/style_tests/L04_revision_b10.json"
+    },
+    {
+      "review_id": "L05",
+      "registry_id": "loc_department",
+      "name": "Отдел",
+      "file": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+      "qa": "qa/style_tests/L05_revision_b10.json"
+    },
+    {
+      "review_id": "L06",
+      "registry_id": "loc_zaton_hotel",
+      "name": "Отель Артёма в Затонске",
+      "file": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421",
+      "qa": "qa/style_tests/L06_revision_b10.json"
+    },
+    {
+      "review_id": "L07",
+      "registry_id": "loc_criminal_basement",
+      "name": "Места дела Вячеслава",
+      "file": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+      "qa": "qa/style_tests/L07_revision_b10.json"
+    },
+    {
+      "review_id": "L08",
+      "registry_id": "loc_igor_village",
+      "name": "Безымянный городок дела Игоря и Алёны",
+      "file": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77",
+      "qa": "qa/style_tests/L08_revision_b10.json"
+    },
+    {
+      "review_id": "L09",
+      "registry_id": "loc_north_village",
+      "name": "Северная деревня и магазин",
+      "file": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4",
+      "qa": "qa/style_tests/L09_revision_b10.json"
+    },
+    {
+      "review_id": "L10",
+      "registry_id": "loc_leshy_forest",
+      "name": "Лес Лешего",
+      "file": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+      "qa": "qa/style_tests/L10_revision_b10.json"
+    },
+    {
+      "review_id": "L11",
+      "registry_id": "loc_mill_pool",
+      "name": "Затон у старой мельницы",
+      "file": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+      "qa": "qa/style_tests/L11_revision_b10.json"
+    },
+    {
+      "review_id": "L12",
+      "registry_id": "loc_parkovaya_house",
+      "name": "Дом под снос на Парковой",
+      "file": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+      "qa": "qa/style_tests/L12_revision_b10.json"
+    },
+    {
+      "review_id": "L14",
+      "registry_id": "loc_construction",
+      "name": "Стройка «Сосновый берег»",
+      "file": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+      "qa": "qa/style_tests/L14_revision_b10.json"
+    },
+    {
+      "review_id": "L15",
+      "registry_id": "loc_lada_flat",
+      "name": "Городская квартира Лады на Витебской линии",
+      "file": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+      "qa": "qa/style_tests/L15_revision_b10.json"
+    },
+    {
+      "review_id": "L16",
+      "registry_id": "loc_lada_ritual_house",
+      "name": "Дом бабки Лады и вход в Навь",
+      "file": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+      "qa": "qa/style_tests/L16_revision_b10.json"
+    },
+    {
+      "review_id": "L18",
+      "registry_id": "loc_refuge_hut",
+      "name": "Лесная изба-убежище и река",
+      "file": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14",
+      "qa": "qa/style_tests/L18_revision_b10.json"
+    },
+    {
+      "review_id": "L19",
+      "registry_id": "loc_tower",
+      "name": "Водонапорная башня: ориентир, видение и штурм",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+      "qa": "qa/style_tests/L19_revision_b10.json"
+    },
+    {
+      "review_id": "L20",
+      "registry_id": "loc_epilogue_home",
+      "name": "Дорога и дом эпилога",
+      "file": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+      "qa": "qa/style_tests/L20_revision_b10.json"
+    },
+    {
+      "review_id": "L21",
+      "registry_id": "loc_artem_past",
+      "name": "Сны и прошлое: наблюдение и коридор выстрела",
+      "file": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4",
+      "qa": "qa/style_tests/L21_revision_b10.json"
+    },
+    {
+      "review_id": "LA01",
+      "registry_id": "loc_la01",
+      "name": "Затонск: три разных кафе и больница",
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+      "qa": "qa/style_tests/LA01_revision_b10.json"
+    },
+    {
+      "review_id": "LA02",
+      "registry_id": "loc_la02",
+      "name": "Лихоборы: гостевой домик, дом Семёна и дорога",
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645",
+      "qa": "qa/style_tests/LA02_revision_b10.json"
+    },
+    {
+      "review_id": "LA03",
+      "registry_id": "loc_la03",
+      "name": "Чужая память: четыре среды Алексея",
+      "file": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3",
+      "qa": "qa/style_tests/LA03_revision_b10.json"
+    },
+    {
+      "review_id": "LA04",
+      "registry_id": "loc_la04",
+      "name": "Дело Игоря и Алёны: недостающие пространства",
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+      "version": "xfiles_ink_v03_style_locked_spring",
+      "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+      "qa": "qa/style_tests/LA04_revision_b10.json"
+    },
+    {
+      "review_id": "LA05",
+      "registry_id": "loc_la05",
+      "name": "Малинск: расследование и больница",
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+      "qa": "qa/style_tests/LA05_revision_b10.json"
+    },
+    {
+      "review_id": "LA06",
+      "registry_id": "loc_la06",
+      "name": "Сны Артёма: зал, круг, тепло и пустой мир",
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+      "qa": "qa/style_tests/LA06_revision_b10.json"
+    },
+    {
+      "review_id": "LA07",
+      "registry_id": "loc_la07",
+      "name": "Квартира Макса: дополнительные ракурсы",
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+      "qa": "qa/style_tests/LA07_revision_b10.json"
+    },
+    {
+      "review_id": "LA08",
+      "registry_id": "loc_la08",
+      "name": "У дома Лады: засада, побег и лесовозный карман",
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+      "qa": "qa/style_tests/LA08_revision_b10.json"
+    },
+    {
+      "review_id": "LA09",
+      "registry_id": "loc_la09",
+      "name": "Отдел: сейф, первый этаж и путь уцелевших",
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8",
+      "qa": "qa/style_tests/LA09_revision_b10.json"
+    },
+    {
+      "review_id": "LA10",
+      "registry_id": "loc_la10",
+      "name": "Башня: поле, левый фланг и железная дверь",
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+      "qa": "qa/style_tests/LA10_revision_b10.json"
+    },
+    {
+      "review_id": "LA11",
+      "registry_id": "loc_la11",
+      "name": "Башня: лестница, галерея, зал и прерванный ритуал",
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+      "version": "xfiles_ink_v03_style_locked",
+      "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+      "qa": "qa/style_tests/LA11_revision_b10.json"
+    },
+    {
+      "review_id": "P01",
+      "registry_id": "prop_p01",
+      "name": "Три книги",
+      "file": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712",
+      "qa": "qa/style_tests/P01_revision_b10.json"
+    },
+    {
+      "review_id": "P03",
+      "registry_id": "prop_p03",
+      "name": "Письмо, ключи и бумажные следы",
+      "file": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+      "qa": "qa/style_tests/P03_revision_b10.json"
+    },
+    {
+      "review_id": "P04",
+      "registry_id": "prop_p04",
+      "name": "Домовой и ритуальные предметы",
+      "file": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+      "qa": "qa/style_tests/P04_revision_b10.json"
+    },
+    {
+      "review_id": "P05",
+      "registry_id": "prop_p05",
+      "name": "Шесть ножей — клинки, рукояти и ножны",
+      "file": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+      "qa": "qa/style_tests/P05_revision_b10.json"
+    },
+    {
+      "review_id": "P06",
+      "registry_id": "prop_p06",
+      "name": "Транспорт",
+      "file": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+      "version": "xfiles_ink_v02_style_locked",
+      "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c",
+      "qa": "qa/style_tests/P06_revision_b10.json"
+    },
+    {
+      "review_id": "P09",
+      "registry_id": "prop_p09",
+      "name": "Поздний транспорт и повторяющиеся салоны",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+      "version": "xfiles_ink_v04_style_locked",
+      "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+      "qa": "qa/style_tests/P09_revision_b10.json"
+    }
+  ],
+  "approved_review_ids": [
+    "G04",
+    "P02",
+    "P07",
+    "E07-B",
+    "C01",
+    "C11",
+    "E08",
+    "B01-D",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "L11",
+    "L12",
+    "L14",
+    "L15",
+    "L16",
+    "L18",
+    "L19",
+    "L20",
+    "L21",
+    "LA01",
+    "LA02",
+    "LA03",
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA08",
+    "LA09",
+    "LA10",
+    "LA11",
+    "P01",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P09"
+  ],
+  "new_exact_version_approvals": 43,
+  "resulting_current_reference_total": 116,
+  "resulting_current_reference_approved": 116,
+  "resulting_pending_visual_versions": 0,
+  "unchanged_scope": [
+    "No new image generation or pixel changes.",
+    "Editorial D01-D16 and unshown future pages retain their specific statuses.",
+    "D17 production workflow was already accepted."
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19"
+}

@@ -1,0 +1,1121 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T09:59:40.285299+00:00",
+  "status": "passed",
+  "page_count": 7,
+  "files": [
+    {
+      "path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/exports/Nezakryty_Schet_Codex_Start.pdf",
+      "bytes": 10734162,
+      "sha256": "1add1c5397ae865cbd5ad3aea24ef6c51d8f70dc28ec591f187433506559c1a5"
+    },
+    {
+      "path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Codex_Start.pdf",
+      "bytes": 10734162,
+      "sha256": "1add1c5397ae865cbd5ad3aea24ef6c51d8f70dc28ec591f187433506559c1a5"
+    }
+  ],
+  "copies_identical": true,
+  "generator": {
+    "file": "scripts/build_codex_start_guide.py",
+    "sha256": "e4463bc291e05dd780e55be815ce5fb4b258187ffc24b1cf57809a4eb2933255"
+  },
+  "input_sources": [
+    {
+      "path": "START_HERE.md",
+      "sha256": "7106dade84ca642f8c231e8b03ee4d6659e56b2d751877895c6b57957328ea4d"
+    },
+    {
+      "path": "CODEX_START_HERE.md",
+      "sha256": "177996cca67a2afcaa056e655ae63a8bb009360515eeb029e632abef35830f0c"
+    },
+    {
+      "path": "CODEX_FIRST_TASK.md",
+      "sha256": "70e22e8d831f0706deeab545570c8cb873449b164f23cbcfe3eda1a5f9991483"
+    },
+    {
+      "path": "SKILLS.md",
+      "sha256": "d82435bcf5ba767d5d05f424b0adb26e94d865ea9433378c67a7125a8f6fff30"
+    },
+    {
+      "path": "comic_project.json",
+      "sha256": "737b1da86b14fc3e34ee0e1ac62ed718d59059f4b14a4d559feb288e38f8183f"
+    },
+    {
+      "path": "production/chapters.json",
+      "sha256": "5f3126ff4f0e2cab6f387c09117c864b02f3033a43de3ddcf48909d82c1483d8"
+    },
+    {
+      "path": "publishing/profiles.json",
+      "sha256": "ca947f675d85f8bcc1f15703cddf1fa64f868a13a4226411387de4de5b439c9d"
+    },
+    {
+      "path": "review/approval_2026_12_07_B10.json",
+      "sha256": "66204f55f97d04290f0debe06210d13b2833ba2e6c9ebd8a9d952307bdb5b1d6"
+    },
+    {
+      "path": "qa/release_preflight/PROFILE_SMOKE_TEST.json",
+      "sha256": "6cf79e24faa564d8fec4939330b431b688ca817ac34729b0888039079d4067c6"
+    }
+  ],
+  "layout_bounds_check": "passed",
+  "content_elements": [
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 29.0,
+      "bottom": 709.89,
+      "label": "Полный проект для производства комикса по книге.<br/>Рабочий план: 11 глав и эпилог. Дата состояния: <b>7 декабря 2026 г"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 55,
+      "top": 665.89,
+      "width": 224.64,
+      "height": 11.8,
+      "bottom": 654.09,
+      "label": "эталонных листов утверждено"
+    },
+    {
+      "page": 1,
+      "kind": "stat",
+      "x": 43,
+      "top": 701.89,
+      "width": 248.64,
+      "height": 60,
+      "bottom": 641.89,
+      "label": "эталонных листов утверждено"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 315.64,
+      "top": 665.89,
+      "width": 224.64,
+      "height": 11.8,
+      "bottom": 654.09,
+      "label": "индивидуальных мастера"
+    },
+    {
+      "page": 1,
+      "kind": "stat",
+      "x": 303.64,
+      "top": 701.89,
+      "width": 248.64,
+      "height": 60,
+      "bottom": 641.89,
+      "label": "индивидуальных мастера"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 55,
+      "top": 595.89,
+      "width": 224.64,
+      "height": 11.8,
+      "bottom": 584.09,
+      "label": "референсов на согласовании"
+    },
+    {
+      "page": 1,
+      "kind": "stat",
+      "x": 43,
+      "top": 631.89,
+      "width": 248.64,
+      "height": 60,
+      "bottom": 571.89,
+      "label": "референсов на согласовании"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 315.64,
+      "top": 595.89,
+      "width": 224.64,
+      "height": 11.8,
+      "bottom": 584.09,
+      "label": "страницы частичной пробы"
+    },
+    {
+      "page": 1,
+      "kind": "stat",
+      "x": 303.64,
+      "top": 631.89,
+      "width": 248.64,
+      "height": 60,
+      "bottom": 571.89,
+      "label": "страницы частичной пробы"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 550.89,
+      "width": 245,
+      "height": 19,
+      "bottom": 531.89,
+      "label": "Следующий результат"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 523.89,
+      "width": 245,
+      "height": 43.5,
+      "bottom": 480.39,
+      "label": "<b>Один PDF со сценарием и миниатюрной раскадровкой всей главы 1.</b> Источник: физические страницы 3-8 книги."
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 472.39,
+      "width": 245,
+      "height": 72.5,
+      "bottom": 399.89,
+      "label": "Вы просматриваете новые страницы, сокращения и конкретные сюжетные решения. После замечаний или утверждения начинаются ф"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 391.89,
+      "width": 245,
+      "height": 58.0,
+      "bottom": 333.89,
+      "label": "<b>Персонажей, локации и выбранную рисовку повторно не согласовываем.</b> Точные принятые версии закреплены в проекте."
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 325.89,
+      "width": 245,
+      "height": 58.0,
+      "bottom": 267.89,
+      "label": "Три барные страницы задают визуальную опору. Они охватывают начало главы и не означают, что первая глава или вся книга у"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "x": 312,
+      "top": 550.89,
+      "width": 237,
+      "height": 355.5,
+      "bottom": 195.39,
+      "label": "exports/xfiles_style_test/page_001_preview.png"
+    },
+    {
+      "page": 1,
+      "kind": "paragraph",
+      "x": 312,
+      "top": 189.39,
+      "width": 237,
+      "height": 10.5,
+      "bottom": 178.89,
+      "label": "Страница существующей барной пробы."
+    },
+    {
+      "page": 1,
+      "kind": "box",
+      "x": 43,
+      "top": 149.39,
+      "width": 509.28,
+      "height": 85.0,
+      "bottom": 64.39,
+      "label": "<b>Что переносится:</b> книга и исходные материалы, утверждённые мастера, сценарные исходники, промпты, редактируемый пи"
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 29.0,
+      "bottom": 709.89,
+      "label": "<b>1.</b> Распакуйте <b>Nezakryty_Schet_Codex_Project.zip</b>. Откройте в Codex всю папку <b>Nezakryty_Schet_Comic_Kit</"
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 701.89,
+      "width": 509.28,
+      "height": 29.0,
+      "bottom": 672.89,
+      "label": "<b>2.</b> Отправьте сообщение из блока ниже. Контекст, текущие версии и решения читаются из файлов проекта."
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 664.89,
+      "width": 509.28,
+      "height": 29.0,
+      "bottom": 635.89,
+      "label": "<b>3.</b> Просмотрите сценарий и миниатюры главы 1 в одном PDF. Дайте замечания по страницам или подтвердите этот конкре"
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 621.89,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 602.89,
+      "label": "Скопировать в Codex"
+    },
+    {
+      "page": 2,
+      "kind": "box",
+      "x": 43,
+      "top": 594.89,
+      "width": 509.28,
+      "height": 277,
+      "bottom": 317.89,
+      "label": "Используй $comic-studio и продолжи проект «Незакрытый счёт».<br/>Прочитай AGENTS.md, comic_project.json, START_HERE.md<b"
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 304.89,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 285.89,
+      "label": "Если имя навыка не распознаётся"
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 277.89,
+      "width": 509.28,
+      "height": 43.5,
+      "bottom": 234.39,
+      "label": "Попросите прочитать <b>.agents/skills/comic-studio/SKILL.md</b> и выполнить его вместе с AGENTS.md. Это инструкции проек"
+    },
+    {
+      "page": 2,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 226.39,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 202.79,
+      "label": "При недостающем файле проверяется комплектность по CODEX_PACKAGE_MANIFEST.json. Отсутствующий сценарий или изображение н"
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 29.0,
+      "bottom": 709.89,
+      "label": "Обычно достаточно <b>$comic-studio</b> и названия результата. Отдельные навыки поддерживают общий процесс и читают актуа"
+    },
+    {
+      "page": 3,
+      "kind": "table",
+      "x": 43,
+      "top": 701.89,
+      "width": 509.28,
+      "height": 323.2,
+      "bottom": 378.69,
+      "label": "['Навык', 'Что он делает']"
+    },
+    {
+      "page": 3,
+      "kind": "box",
+      "x": 43,
+      "top": 364.69,
+      "width": 509.28,
+      "height": 61.4,
+      "bottom": 303.29,
+      "label": "<b>Где находятся инструкции:</b> .agents/skills/&lt;название&gt;/SKILL.md.<br/>Описание и вызовы: SKILLS.md. Копии инстр"
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 290.29,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 271.29,
+      "label": "Генерация изображений"
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 263.29,
+      "width": 509.28,
+      "height": 43.5,
+      "bottom": 219.79,
+      "label": "Используется доступный встроенный инструмент. Если его нет, Codex готовит промпт и точные изображения-референсы для Chat"
+    },
+    {
+      "page": 3,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 211.79,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 188.19,
+      "label": "Новая подписка, платный API и облачный перенос не включены в этот процесс. Полная автономная отрисовка не обещается в ср"
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 29.0,
+      "bottom": 709.89,
+      "label": "Строгая визуальная опора: три страницы барного пилота и текущие <b>C01, C11, L01</b>. В новый промпт прикладываются реал"
+    },
+    {
+      "page": 4,
+      "kind": "image",
+      "x": 43,
+      "top": 701.89,
+      "width": 247.64,
+      "height": 165.09,
+      "bottom": 536.8,
+      "label": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    },
+    {
+      "page": 4,
+      "kind": "image",
+      "x": 304.64,
+      "top": 701.89,
+      "width": 247.64,
+      "height": 165.09,
+      "bottom": 536.8,
+      "label": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png"
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 531.8,
+      "width": 247.64,
+      "height": 10.5,
+      "bottom": 521.3,
+      "label": "C01 / утверждённый Артём"
+    },
+    {
+      "page": 4,
+      "kind": "paragraph",
+      "x": 304.64,
+      "top": 531.8,
+      "width": 247.64,
+      "height": 10.5,
+      "bottom": 521.3,
+      "label": "C11 / утверждённая официантка"
+    },
+    {
+      "page": 4,
+      "kind": "table",
+      "x": 43,
+      "top": 503.8,
+      "width": 509.28,
+      "height": 239.6,
+      "bottom": 264.2,
+      "label": "['Что сохраняем', 'Правило кадра']"
+    },
+    {
+      "page": 4,
+      "kind": "box",
+      "x": 43,
+      "top": 250.2,
+      "width": 509.28,
+      "height": 61.4,
+      "bottom": 188.8,
+      "label": "<b>Локальная правка проверяется на всём изображении.</b> Агент осматривает также соседние и формально нетронутые панели:"
+    },
+    {
+      "page": 5,
+      "kind": "table",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 228.0,
+      "bottom": 510.89,
+      "label": "['Этап', 'Результат и ваше участие']"
+    },
+    {
+      "page": 5,
+      "kind": "box",
+      "x": 43,
+      "top": 496.89,
+      "width": 509.28,
+      "height": 49.6,
+      "bottom": 447.29,
+      "label": "<b>Размер пакета определяется связностью сцены.</b> Просмотр идёт пакетами. Не фиксируем заранее объём всего комикса и н"
+    },
+    {
+      "page": 5,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 434.29,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 415.29,
+      "label": "Карта источника: 11 глав и эпилог"
+    },
+    {
+      "page": 5,
+      "kind": "table",
+      "x": 43,
+      "top": 407.29,
+      "width": 509.28,
+      "height": 154.8,
+      "bottom": 252.49,
+      "label": "['Раздел', 'PDF книги', 'Раздел', 'PDF книги']"
+    },
+    {
+      "page": 5,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 238.49,
+      "width": 509.28,
+      "height": 21.0,
+      "bottom": 217.49,
+      "label": "Диапазоны - физические страницы source/book.pdf, а не будущие страницы комикса. Индекс и стадии: production/chapters.jso"
+    },
+    {
+      "page": 5,
+      "kind": "box",
+      "x": 43,
+      "top": 209.49,
+      "width": 509.28,
+      "height": 61.4,
+      "bottom": 148.09,
+      "label": "<b>Поздние развилки решаются у соответствующей сцены.</b> Например, D07 о последней звезде и D14 о доступе к карте машин"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 715.29,
+      "label": "Выбор пути делается по готовому выпуску и реальным условиям. Следующие маршруты различаются по подаче, расходам и способ"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 707.29,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 688.29,
+      "label": "Литрес Авторы"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 684.29,
+      "width": 509.28,
+      "height": 47.2,
+      "bottom": 637.09,
+      "label": "Готовый PDF-комикс: минимум 4 страницы, до 70 МБ, отдельная обложка, модерация. Самопубликация бесплатна. Стартовые став"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 633.09,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 622.59,
+      "label": "<link href=\"https://blog.selfpub.ru/vozmozhnosti-formata-pdf\" color=\"#365E61\">https://blog.selfpub.ru/vozmozhnosti-forma"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 618.59,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 608.09,
+      "label": "<link href=\"https://selfpub.ru/status/\" color=\"#365E61\">https://selfpub.ru/status/</link>"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 595.09,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 576.09,
+      "label": "Ridero"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 572.09,
+      "width": 509.28,
+      "height": 35.4,
+      "bottom": 536.69,
+      "label": "Собственный цифровой PDF требует PRO и продаётся только в магазине Ridero. Цветной авторский тираж - отдельный согласова"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 532.69,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 522.19,
+      "label": "<link href=\"https://ridero.ru/faq/elektronnaya-kniga-v-formate-pdf/\" color=\"#365E61\">https://ridero.ru/faq/elektronnaya-"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 518.19,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 507.69,
+      "label": "<link href=\"https://ridero.ru/faq/kak-podgotovit-maket-tekstovogo-blo/\" color=\"#365E61\">https://ridero.ru/faq/kak-podgot"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 494.69,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 475.69,
+      "label": "Яндекс Книги"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 471.69,
+      "width": 509.28,
+      "height": 35.4,
+      "bottom": 436.29,
+      "label": "Коммерческая поставка идёт через издателя/партнёра. Личная загрузка EPUB/FB2 доступна только владельцу и не монетизирует"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 432.29,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 421.79,
+      "label": "<link href=\"https://yandex.ru/support/books/ru/partners\" color=\"#365E61\">https://yandex.ru/support/books/ru/partners</li"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 417.79,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 407.29,
+      "label": "<link href=\"https://yandex.ru/support/books/ru/search\" color=\"#365E61\">https://yandex.ru/support/books/ru/search</link>"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 394.29,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 375.29,
+      "label": "BUBBLE"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 371.29,
+      "width": 509.28,
+      "height": 35.4,
+      "bottom": 335.89,
+      "label": "Редакционный питч: синопсис, сценарий и последовательные страницы. Приглашение BUBBLE ГАМ не гарантирует издание всего р"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 331.89,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 321.39,
+      "label": "<link href=\"https://bubble.ru/category/pecatnye-komiksy/bubble-gam/about\" color=\"#365E61\">https://bubble.ru/category/pec"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 317.39,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 306.89,
+      "label": "<link href=\"https://bubble.ru/news/magiya-tvorchestva-kak-sozdat-svoi-komiks-s-nulya\" color=\"#365E61\">https://bubble.ru/"
+    },
+    {
+      "page": 6,
+      "kind": "box",
+      "x": 43,
+      "top": 293.89,
+      "width": 509.28,
+      "height": 62.0,
+      "bottom": 231.89,
+      "label": "<b>ИИ: уточнение необходимо до внешней подачи.</b> FAQ Литрес описывает источник нейросетевой обложки, но это не общее р"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 226.89,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 216.39,
+      "label": "<link href=\"https://selfpub.ru/faq/ebook/\" color=\"#365E61\">https://selfpub.ru/faq/ebook/</link>"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 212.39,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 201.89,
+      "label": "<link href=\"https://selfpub.ru/publication_rules/\" color=\"#365E61\">https://selfpub.ru/publication_rules/</link>"
+    },
+    {
+      "page": 6,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 197.89,
+      "width": 509.28,
+      "height": 10.5,
+      "bottom": 187.39,
+      "label": "<link href=\"https://landing.selfpub.ru/rumixes_terms\" color=\"#365E61\">https://landing.selfpub.ru/rumixes_terms</link>"
+    },
+    {
+      "page": 7,
+      "kind": "box",
+      "x": 43,
+      "top": 738.89,
+      "width": 509.28,
+      "height": 61.4,
+      "bottom": 677.49,
+      "label": "<b>Текущие файлы не готовы к подаче как полное издание.</b> Пилот - RGB-проба 170×255 мм, примерно 153 ppi, без печатных"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 664.49,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 645.49,
+      "label": "Проверка конкретного экспортного файла"
+    },
+    {
+      "page": 7,
+      "kind": "box",
+      "x": 43,
+      "top": 637.49,
+      "width": 509.28,
+      "height": 63,
+      "bottom": 574.49,
+      "label": "python scripts/release_preflight.py --profile litres_pdf<br/>--pdf exports/xfiles_style_test/comic_pilot.pdf<br/>--repor"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 561.49,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 537.89,
+      "label": "Команду выше выполнить одной строкой. Для готового выпуска заменить путь PDF; отдельную обложку передать параметром <b>-"
+    },
+    {
+      "page": 7,
+      "kind": "table",
+      "x": 43,
+      "top": 529.89,
+      "width": 509.28,
+      "height": 178.4,
+      "bottom": 351.49,
+      "label": "['Результат на текущем пилоте', 'Что означает']"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 337.49,
+      "width": 509.28,
+      "height": 19,
+      "bottom": 318.49,
+      "label": "Последние действия по выпуску"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 310.49,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 286.89,
+      "label": "<b>1.</b> Закончить страницы, общую корректуру и просмотр в реальном размере. Сохранить исходники, набор и точные утверж"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 280.89,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 257.29,
+      "label": "<b>2.</b> Заполнить metadata.json и provenance.json в publishing/: авторы, возраст, источники, ИИ-помощь, шрифты, права "
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 251.29,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 227.69,
+      "label": "<b>3.</b> Получить недостающее ТЗ и договор, подготовить цифровой и при необходимости отдельный печатный экспорт. Пройти"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 221.69,
+      "width": 509.28,
+      "height": 23.6,
+      "bottom": 198.09,
+      "label": "<b>4.</b> Зафиксировать решение автора о конкретной отправке, публикации или платеже. Только после реального выхода вест"
+    },
+    {
+      "page": 7,
+      "kind": "paragraph",
+      "x": 43,
+      "top": 192.09,
+      "width": 509.28,
+      "height": 35.4,
+      "bottom": 156.69,
+      "label": "При следующем открытии Codex: прочитать comic_project.json, progress.json и production/chapters.json, проверить файлы и "
+    }
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "characters": 1207,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-1.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "Status cards show 116/116, 53, zero pending and three partial pilot pages. Pilot preview is complete and undistorted; title, body, caption and footer do not overlap."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "b3c507b3c187ce0173126c6bb09ef2ba95b3ce18be0e8d8bee336dd64e80d7e0",
+      "web_link_count": 0
+    },
+    {
+      "number": 2,
+      "characters": 1731,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-2.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "All three start steps and the full copy/paste prompt are readable. File paths and the validation command are intact; Cyrillic and skill name render correctly."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "541044881735a7c559ce41ac0beee46344ea1f2f4923804a9037ddba00b51acc",
+      "web_link_count": 0
+    },
+    {
+      "number": 3,
+      "characters": 1639,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-3.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "All seven skills and their descriptions fit. Updated portable-project wording is readable and does not assert personal installation or universal tool availability."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "ebb1f9512c173c2a73bd735214027c9f0f0109d6971814a2a9e63331417f21fb",
+      "web_link_count": 0
+    },
+    {
+      "number": 4,
+      "characters": 1401,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-4.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "C01 and C11 thumbnails preserve full approved sheets. Canon/style table and local-correction warning fit without clipped text."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "04cf9e8a18a4f06153accc15e48987321d486202e4fa0c55eceb19c440739cf8",
+      "web_link_count": 0
+    },
+    {
+      "number": 5,
+      "characters": 1607,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-5.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "Five production stages and all 12 source sections are shown. Physical PDF ranges are aligned; late open decisions remain explicitly unapproved."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "009f2e490fb1edf0c625617df7c7dfe378394470146d4a0f14a7e807fd949ef4",
+      "web_link_count": 0
+    },
+    {
+      "number": 6,
+      "characters": 2261,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-6.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "All four publishing routes, current rates with licence distinction, source URLs and the AI caveat are readable. Latest citation additions fit and links are present."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "c7b45870b29a2bb4b362478bb62cf4282ead44a4f31700c3b9b30d0cffe4441c",
+      "web_link_count": 11
+    },
+    {
+      "number": 7,
+      "characters": 2051,
+      "replacement_character_present": false,
+      "page_size_points": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "font_resources": [
+        {
+          "name": "Helvetica",
+          "type": "Type1",
+          "embedded": false
+        },
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "type": "TrueType",
+          "embedded": true
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "type": "TrueType",
+          "embedded": true
+        }
+      ],
+      "render": "qa/codex_handoff/guide_pages/page-7.png",
+      "visual_review": "passed",
+      "viewed_with": "functions view_image of Poppler-rendered full-page PNG",
+      "observations": [
+        "Canonical comic_pilot.pdf path is complete. Pilot preflight outcomes, internal RGB/size/ppi limits and four final release actions are legible; no print/readiness claim."
+      ],
+      "blocking_issues": [],
+      "render_sha256": "803684c945d5c6ddc6fb3ea72cf9eed9dd801211e528ea5e32a7cad8525012ea",
+      "web_link_count": 0
+    }
+  ],
+  "renderer": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override/pdftoppm",
+  "visual_review_method": "Viewed all seven full-page Poppler PNGs. After final citation update, pages 1-5 and 7 matched previously viewed PNGs byte-for-byte; page 6 was viewed again in its final state.",
+  "reference_status": {
+    "total_sheets": 116,
+    "approved": 116,
+    "pending": 0,
+    "individual_masters": 53,
+    "unit": "reference_sheet",
+    "not_comic_completion_percent": true
+  },
+  "chapters": 12,
+  "publisher_acceptance_claimed": false,
+  "print_ready_claimed": false,
+  "personal_skills_installation_claimed": false,
+  "rights_clearance_claimed": false,
+  "source_files_changed": false,
+  "source_summary_scope": "Compact route facts and links; no extended quotation or more than 300 words summarising one site in the guide.",
+  "final_citation_update": {
+    "unchanged_previously_viewed_render_files": [
+      "page-1.png",
+      "page-2.png",
+      "page-3.png",
+      "page-4.png",
+      "page-5.png",
+      "page-7.png"
+    ],
+    "changed_render_files_requiring_final_view": [
+      "page-6.png"
+    ]
+  },
+  "text_extraction_check": "passed_no_replacement_glyphs_canonical_pilot_path_present",
+  "visual_layout_review": "passed",
+  "all_pages_viewed": true,
+  "blocking_issues": [],
+  "delivery_frozen": true
+}

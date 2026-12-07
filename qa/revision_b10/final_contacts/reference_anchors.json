@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Pilot 001",
+    "image": "pages/raw/xfiles/page_001_xfiles_v01.png",
+    "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+    "pixels": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "C01",
+    "image": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+    "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+    "pixels": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "C11",
+    "image": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+    "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+    "pixels": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "L01",
+    "image": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+    "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+    "pixels": [
+      1536,
+      1024
+    ]
+  }
+]

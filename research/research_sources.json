@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-05",
+  "reports": [
+    {
+      "title": "Исследование: MVP-комикс по «Незакрытому счёту» с ChatGPT и Codex",
+      "library_file_id": "libfile_fde3_f-5547772e32f08191b4bc064456352580_317ef82ee35c8191872b043b5cf52448",
+      "export": "source_reports/01_mvp_report.md",
+      "source_sha256": "90daee13de43c972534450f6be2c7635de629b98385cf5c74d16e3e58a650e60",
+      "source_status": "completed",
+      "role": "primary",
+      "report_created_moscow": "2026-12-05T00:09:32.892908+03:00"
+    },
+    {
+      "title": "Исследование: лучший конвейер «книга → последовательный комикс» для «Незакрытого счёта»",
+      "library_file_id": "libfile_fde3_f-eb75a43cf4208191805cd64b6de3128b_317ef82ee35c8191872b043b5cf52448",
+      "export": "source_reports/02_pipeline_report.md",
+      "source_sha256": "479b690a419b3872c53a6559c8fa7114083b10e49911b1dfb4def57ffba8f02e",
+      "source_status": "completed",
+      "role": "primary",
+      "report_created_moscow": "2026-12-05T00:13:46.996632+03:00"
+    },
+    {
+      "title": "Адаптация метода StudyAI с Хабра под «Незакрытый счёт» и Comic Production Kit для Codex",
+      "library_file_id": "libfile_fde3_f-5cb2c86bddd481918a4c412bfc9c8a66_317ef82ee35c8191872b043b5cf52448",
+      "export": "source_reports/03_habr_adaptation_report.md",
+      "source_sha256": "8acb401084bc59e684ec331a88b538c31c2f27018e55ce0c96d43b7bd991bebe",
+      "source_status": "completed",
+      "role": "supplement",
+      "report_created_moscow": "2026-12-05T00:10:51.711833+03:00"
+    },
+    {
+      "title": "Как превратить вашу книгу в полноценный комикс и коммерчески издать его",
+      "library_file_id": "libfile_fde3_f-97f563c057a48191bfac9237890be8b4_317ef82ee35c8191872b043b5cf52448",
+      "export": "source_reports/04_market_report.md",
+      "source_sha256": "33308e3e67090f50ddb3825721d25392aa4f5a1bdf2a1e39ed85aa915a035360",
+      "source_status": "completed",
+      "role": "supplement",
+      "report_created_moscow": "2026-12-04T20:07:38.403187+03:00"
+    },
+    {
+      "title": "Как организовать процесс «загрузил всю книгу → превратил в комикс → редактирую страницы»",
+      "library_file_id": "libfile_fde3_f-4a35ac32a3588191a9ab40d324415bb0_317ef82ee35c8191872b043b5cf52448",
+      "export": "source_reports/05_project_workflow_report.md",
+      "source_sha256": "422d14edca32d948a81e1e2f994712c0711abd26373dfa60064dbe5acd5c5e82",
+      "source_status": "completed",
+      "role": "supplement",
+      "report_created_moscow": "2026-12-04T20:05:33.376552+03:00"
+    }
+  ],
+  "note": "Read-only research inputs; no original report was changed. Exports are reference history, not operative instructions."
+}

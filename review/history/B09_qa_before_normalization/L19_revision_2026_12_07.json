@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L19",
+  "id": "L19",
+  "source_board_id": "L19",
+  "registry_id": "L19",
+  "name": "Водонапорная башня: ориентир, видение и штурм",
+  "category": "locations",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+  "image": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+  "output_path": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+  "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-131fd8c1-29d2-4add-bb0c-f429dc758d47.png",
+  "prompt_file": "prompts/style_tests/L19_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L19_xfiles_ink_v02_radial_sign.txt"
+  ],
+  "prompt_sha256": "9215b464ca70bf0af14b4c0bab522243c7d6f601c1d8a8710f758c4647377285",
+  "prompt_hashes": {
+    "prompts/style_tests/L19_xfiles_ink_v01.txt": "9215b464ca70bf0af14b4c0bab522243c7d6f601c1d8a8710f758c4647377285",
+    "prompts/style_tests/L19_xfiles_ink_v01_correction_01.txt": "48ed2c5feaa2f92f623ba7abc222809f85170ae1560e46d248d09c4f63a65d98"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations/L19_water_tower_physics_v03.png",
+  "source_region": "whole board",
+  "source_board_sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+  "source_prompt_file": "prompts/assets/physics/L19_iron_door_v03.txt",
+  "source_prompt_sha256": "df4478d07f6119ceffbd9e24182920b5dddd766254f8be8b33d355b6ade1678e",
+  "legacy_prompt_locator": "prompts/assets/physics/L19_iron_door_v03.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L19_water_tower_physics_v03.png",
+      "sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    },
+    {
+      "file": "review/assets/locations_additional/LA10_physics_v02.png",
+      "sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+      "role": "shared tower architecture/geometry continuity only",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/locations_additional/LA11.png",
+      "sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+      "role": "shared tower architecture/geometry continuity only",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/drafts/L19_xfiles_ink_v01_attempt01.png",
+      "sha256": "6843ec90d135710bbc9189653aeba1b31b4c402daec02dcd599f223799c805e0",
+      "role": "initial ink candidate, selected edit input for narrow correction",
+      "author_approved": false
+    }
+  ],
+  "source_pdf_pages": [
+    8,
+    81,
+    117,
+    164,
+    165,
+    166,
+    170,
+    175,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187
+  ],
+  "source_pdf_pages_read": [
+    8,
+    81,
+    117,
+    164,
+    165,
+    166,
+    170,
+    175,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 8: старая кирпичная водонапорная башня с заколоченными окнами в конце городской улицы. PDF 81,117: ориентир над крышами/рекой.",
+    "PDF 164–166,170: в видении узнаваемая башня стала чёрной, гладкой, без окон, с узким тёмно-алым поясом света; огромная красная луна и поле, искажающееся как вода. Это особое пророческое состояние.",
+    "PDF 179–183: физическая башня при штурме узкая и чёрная, с вертикальными окнами/багровыми вспышками; широкое плоское поле, бетонные блоки, ямы старых траншей; ступени и железная дверь с узором.",
+    "PDF 183–185: внутри спиральная лестница, каменный ритуальный зал на верхней площадке без отдельной двери; багровый круг на полу, три разные книги в вершинах треугольника, перила и тёмный карниз. PDF 178: вентиляционная галерея с наружным техническим люком.",
+    "PDF8: ранний выход в городской Затонск происходит весной; новая листва и почки относятся только к раннему городскому кадру."
+  ],
+  "design_proposals": [
+    "Силуэт цилиндрической промышленной башни, число ярусов, форма кровли, поле зрения и схема лестницы — проектные решения.",
+    "В одном листе строго разделены временные состояния; ранний вид сохраняет кирпич, физический штурм — окна, видение — гладкие стены без окон.",
+    "Дверной знак унифицирован с исправленным LA10: небольшой круг с четырьмя короткими штрихами и слабым зелёным оттенком; прежняя пентаграмма L19 не перенесена.",
+    "Физическая кладка затемнена, но остаётся читаемой в локальном входном свете. Точный одинаковый размер символа между общим и крупным планом ещё не является производственным мастер-чертежом."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Ранняя кирпичная башня с заколоченными окнами в городской улице",
+    "Отдельное видение: гладкая чёрная башня без окон, алая полоса и красная луна",
+    "Физическая башня ночью: вертикальные окна, железная дверь и ступени",
+    "Каменный верхний зал с перилами, кругом и тремя книгами"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Reviewed by the responsible visual auditor and root; exact reports in qa/revision_2026_12_07/."
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": false,
+      "status": "superseded_for_specific_consistency_correction",
+      "file": "review/assets/style_tests/drafts/L19_xfiles_ink_v01_attempt01.png",
+      "sha256": "6843ec90d135710bbc9189653aeba1b31b4c402daec02dcd599f223799c805e0",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-21c8b983-eebb-41c2-a3f9-daac4fc5dec5.png",
+      "prompt_file": "prompts/style_tests/L19_xfiles_ink_v01.txt",
+      "prompt_sha256": "9215b464ca70bf0af14b4c0bab522243c7d6f601c1d8a8710f758c4647377285",
+      "author_approved": false,
+      "issues": [
+        "Ранняя городская сцена источника переносила жёлтую листву и свежий осенний опад при весне по PDF8."
+      ]
+    },
+    {
+      "attempt": 2,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+      "sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-131fd8c1-29d2-4add-bb0c-f429dc758d47.png",
+      "prompt_file": "prompts/style_tests/L19_xfiles_ink_v01_correction_01.txt",
+      "prompt_sha256": "48ed2c5feaa2f92f623ba7abc222809f85170ae1560e46d248d09c4f63a65d98",
+      "edit_input_file": "review/assets/style_tests/drafts/L19_xfiles_ink_v01_attempt01.png",
+      "edit_input_sha256": "6843ec90d135710bbc9189653aeba1b31b4c402daec02dcd599f223799c805e0",
+      "reference_inputs": [],
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Точное устройство водяного резервуара, число ступеней и план ритуального узора не раскрыты.",
+    "Кровавая луна не подтверждена над физическим штурмом: ритуал начат до её ожидаемого окна.",
+    "Точная архитектурная планировка, высота ярусов, размеры лестниц и графика ритуала остаются кандидатами, а не техническим чертежом.",
+    "Ранний городской вид и позднее поле не образуют доказанную единую карту. Допустимо обсуждать городскую сторону и прилегающий пустырь; точный переход книгой не дан.",
+    "Три книги и ритуальный узор здесь условны: при производстве страниц использовать будущие утверждённые мастера соответствующего реквизита.",
+    "Красная луна и гладкая безоконная поверхность относятся только к видению, не к физической сцене штурма.",
+    "Сезонная коррекция касается раннего городского вида, не объявляет три другие сверхъестественные среды обычной весенней географией."
+  ],
+  "selected_prompt_file": "prompts/style_tests/L19_xfiles_ink_v01_correction_01.txt",
+  "correction_notes": [
+    "Ранняя городская сцена источника переносила жёлтую листву и свежий осенний опад при весне по PDF8."
+  ],
+  "resolved_registry_id": "loc_tower",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json",
+  "source_image": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+  "source_image_sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+  "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+  "revision_note": "С обложки третьей книги удалена звёздная сеть. Архитектура башни, ритуальный круг, три книги и освещение сохранены."
+}

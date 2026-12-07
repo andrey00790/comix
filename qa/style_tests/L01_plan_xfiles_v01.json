@@ -1,0 +1,39 @@
+{
+  "review_id": "L01_plan",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "author_approved": false,
+  "production_method": "deterministic_vector_diagram",
+  "image": "review/assets/style_tests/L01_plan_xfiles_ink_v01.png",
+  "sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "prompt_files": [
+    "prompts/style_tests/L01_plan_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "998f71052deccdb7ddbe6ac619cd2b960c566788a59bd7d0c60143774d8e05f1",
+  "generation_calls": 0,
+  "actual_views": [
+    "Условная постановочная схема без масштаба"
+  ],
+  "vector_source": "review/assets/style_tests/L01_plan_xfiles_ink_v01.svg",
+  "vector_pdf": "review/assets/style_tests/L01_plan_xfiles_ink_v01.pdf",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "checks": [
+      "Ориентиры соответствуют L01: стойка справа, олень левее, лестница ещё левее.",
+      "Условные положение стола/прохода и ось камеры помечены предложением; масштаб не заявлен."
+    ]
+  },
+  "resolved_registry_id": "layout_bar",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

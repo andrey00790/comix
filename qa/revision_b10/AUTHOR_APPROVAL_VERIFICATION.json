@@ -1,0 +1,11 @@
+{
+  "result": "pass",
+  "approved_exact_new_versions": 43,
+  "current_approved": 116,
+  "current_pending": 0,
+  "all116image_hashes_unchanged": true,
+  "source_book_unchanged": true,
+  "attached_pdf_exact_match": true,
+  "editorial_statuses_changed": false,
+  "approval_record": "review/approval_2026_12_07_B10.json"
+}

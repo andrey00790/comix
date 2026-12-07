@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L01",
+  "id": "L01",
+  "registry_id": "L01",
+  "stable_audit_id": "L01",
+  "name": "Мистический бар — принятый основной вид",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": true,
+  "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+  "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L01_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L01_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "67723b45bddd4b8b08c4ca69e5e45507190f79d81967f610645912927d8aa6a6",
+  "prompt_hashes": {
+    "prompts/style_tests/L01_xfiles_ink_v01.txt": "67723b45bddd4b8b08c4ca69e5e45507190f79d81967f610645912927d8aa6a6"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-81557350-fc13-488a-84fa-f8bf85b7e97d.png",
+  "source_board": "review/assets/locations/L01_bar.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+  "source_design_prompt": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L01_bar.png",
+      "role": "accepted bar architecture, no paintings",
+      "author_approved": true,
+      "sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink medium only",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    189,
+    190
+  ],
+  "source_pdf_pages_read": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    189,
+    190
+  ],
+  "book_evidence": [
+    "Стойка, каменный пол и оленья голова. Дверь под головой проявляется по сюжету; в начале её нет.",
+    "PDF 3–4: в начале нет наружных выходов и окон. Удаление картин и рам — отдельное авторское решение, переопределяющее их упоминание в тексте."
+  ],
+  "design_proposals": [
+    "Архитектура принятого bar_v03_no_paintings сохранена; новая тушевая интерпретация предъявляется как кандидат."
+  ],
+  "actual_views": [
+    "Один общий ранний вид принятого бара: своды, антресоль, лестница, столы, стойка и оленья голова."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Основная геометрия принятого L01 сохранена: лестница и стойка на прежних местах, проходы между мебелью свободны.",
+      "Под оленьей головой сплошная стена; наружных дверей, окон, картин и пустых рам нет.",
+      "Свет исходит от свечей и подвешенных на цепях фонарей с пламенем; мебель и ноги стульев стоят на каменном полу.",
+      "Рисунок выполнен тушью с крупными чёрными тенями и приглушёнными заливками; людей нет."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-81557350-fc13-488a-84fa-f8bf85b7e97d.png",
+      "prompt_file": "prompts/style_tests/L01_xfiles_ink_v01.txt",
+      "prompt_sha256": "67723b45bddd4b8b08c4ca69e5e45507190f79d81967f610645912927d8aa6a6",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры."
+  ],
+  "resolved_registry_id": "loc_bar",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

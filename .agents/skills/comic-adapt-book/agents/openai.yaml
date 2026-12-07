@@ -1,0 +1,13 @@
+interface:
+  display_name: Адаптация книги
+  short_description: Превращает главы книги в проверяемый сценарий
+  default_prompt: Используй $comic-adapt-book для сценарной адаптации выбранной главы.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

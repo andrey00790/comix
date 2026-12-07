@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-07",
+  "reviewer_task": "/root/b10_tail_context_audit",
+  "status": "completed",
+  "scope": "Targeted tail and narrative-population audit only; no art, approvals or shared manifests edited.",
+  "source_book": {
+    "file": "source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_pages_read": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      58
+    ]
+  },
+  "page_mapping": [
+    {
+      "id": "G04",
+      "old_compact_104_page": 11,
+      "current_updated_107_page": 14
+    },
+    {
+      "id": "P02",
+      "old_compact_104_page": 59,
+      "current_updated_107_page": 62
+    },
+    {
+      "id": "P07",
+      "old_compact_104_page": 64,
+      "current_updated_107_page": 67
+    }
+  ],
+  "pdf_comparison": [
+    {
+      "file": "/workspace/scratch/89b0d549f118/recovered/b10/Nezakryty_Schet_Review_Compact.pdf",
+      "sha256": "add6a85de8e859188d16413a48b9c3314fa1ad3ac36439dc60fab8af5df8804d",
+      "page": 59,
+      "result": "Old P02 embeds tail-bearing C11v01 and five-point star geometry."
+    },
+    {
+      "file": "/workspace/scratch/89b0d549f118/recovered/b10/Nezakryty_Schet_Review_Updated.pdf",
+      "sha256": "ea8c393987020218387dee06ed1ff4054a827d2760602bc90db514aca90449b6",
+      "page": 62,
+      "result": "Current P02 embeds tail-free C11v04 and celestial radiating marks; visually inspected at page and source-sheet scale."
+    }
+  ],
+  "files": [
+    {
+      "id": "C11",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "result": "no_tail_visible",
+      "visual_observation": "All five views inspected, including full-body silhouette at right. Horns remain headband costume; no appendage exits waist, skirt, thighs or boots."
+    },
+    {
+      "id": "P02",
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "result": "no_tail_visible",
+      "visual_observation": "Current celestial-symbol plate embeds the tail-free C11v04 sheet. Full figure has clear empty space around right and left thigh; old tail is absent."
+    },
+    {
+      "id": "G04_B09_input",
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "result": "no_tail_visible_age_change_required",
+      "visual_observation": "Both upper-left waitresses have no tail in v02. The four bar visitors include older faces and dated/chunky clothing; latest author request calls for a young contemporary bar sample. The elderly newspaper reader in the other panel is a separate book-mandated role."
+    },
+    {
+      "id": "L01",
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "result": "no_people_architecture_reference",
+      "visual_observation": "An empty architectural master, not the populated narrative opening. No tail or costume exists. Architecture contains no exterior opening or framed paintings."
+    },
+    {
+      "id": "L01b",
+      "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+      "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "result": "no_people_state_reference",
+      "visual_observation": "Separate architecture states: door absent, door appears, washroom, late doorway light. The four states must not be combined into an early-scene panel."
+    },
+    {
+      "id": "E09-A",
+      "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "result": "no_tail_distinct_role",
+      "visual_observation": "Ordinary city-cafe waitress, source PDF14–15. No horns or tail; phone is a contextual object. Do not copy bar costume onto her."
+    },
+    {
+      "id": "P08",
+      "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "result": "no_people_prop_reference",
+      "visual_observation": "Separate drink/cup states; no figure or tail. Berry drink, empty glass, skull bill cup and bartender tincture belong to different story beats."
+    },
+    {
+      "id": "pilot_001",
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "result": "no_tail_visible_context_compatible",
+      "visual_observation": "Horned waitress leans towards Artyom and serves one glass. Visitors are ordinary contemporary adults, no wrong-location cast. No early skull cup, letter or door."
+    },
+    {
+      "id": "pilot_002",
+      "file": "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "sha256": "ed87bd5c7e0688f0c55d28597d8bf6fed68dd9e4fce73b7227743d34e98336d1",
+      "result": "no_tail_visible_context_compatible",
+      "visual_observation": "Ordinary mostly young/adult bar visitors eat/talk at tables; a clear aisle remains, bartender stays behind counter. Wide framing shows a subset of the room, not every one of the source’s roughly forty patrons."
+    },
+    {
+      "id": "pilot_003",
+      "file": "pages/raw/xfiles/page_003_xfiles_v01.png",
+      "sha256": "cd67b6e8d30e5cd001ec373af32f85eec87d84987de9fe9194f1c60d2a99f1b7",
+      "result": "no_tail_visible_context_compatible",
+      "visual_observation": "Waitress front, seated/leaning and rear walking views inspected. Rear view explicitly shows no waist/skirt appendage; modern background adults remain in the bar."
+    }
+  ],
+  "book_facts": [
+    {
+      "physical_page": 4,
+      "fact": "Opening bar has roughly forty patrons, ranging from students to older adults. They eat, drink and converse. Clear aisles remain between tables. Artyom first checks exits and hands, counter about six steps away."
+    },
+    {
+      "physical_pages": [
+        3,
+        4,
+        7
+      ],
+      "fact": "No outside door/window is visible in the opening. The door under the deer head appears after the later bartender exchange."
+    },
+    {
+      "physical_page": 4,
+      "fact": "The book describes red skirts, black tops/boots, horn headbands and decorative tails. The author’s later visual instruction explicitly removes tails and paintings."
+    },
+    {
+      "physical_page": 58,
+      "fact": "The department-basement cafe has an elderly man reading a two-week-old newspaper; a waitress brings Artyom coffee as he opens his case folder. This is separate from the mystical bar."
+    },
+    {
+      "physical_pages": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "fact": "Opening berry drink precedes pocket inventory/letter and washroom mirror; the skull-shaped bill cup and bartender’s untouched tincture occur later."
+    }
+  ],
+  "current_author_overrides": [
+    "All bar waitresses have no tails, whether natural or decorative; costume horn headbands remain.",
+    "For the G04 bar sample, use young adults in modern clothing. This is an author-directed adaptation of the former sample, not a claim that the source excludes every older adult.",
+    "Preserve the specific older man in the separate department cafe, approved older named characters, rural elders and workers; do not globally de-age them.",
+    "Celestial marks replace five-point interlaced pentagrams; the source book is not rewritten."
+  ],
+  "scene_population_rules": [
+    {
+      "rule": "Anchor before filling",
+      "implementation": "Each storyboard panel names a source scene/page, location, time/story beat, necessary characters, allowed extras, required objects and forbidden premature objects."
+    },
+    {
+      "rule": "Place people by roles and action",
+      "implementation": "Patrons sit with drinks/food or converse; waitresses use passable aisles and carry supported trays; bartender works at the counter. Village, office, cafe and street cast cannot be mixed because they share a reference sheet."
+    },
+    {
+      "rule": "Show plausible density",
+      "implementation": "Treat roughly forty as room-wide occupancy, not a demand to force forty visible faces into each panel. Use a few readable foreground actions and consistent background groups, preserving exits, aisles, sight lines and seating capacity."
+    },
+    {
+      "rule": "Maintain modern bar appearance",
+      "implementation": "Selected foreground bar extras should look like young adults in contemporary everyday Russian-city clothing; avoid turning a modern mystical bar into a historical tavern crowd."
+    },
+    {
+      "rule": "Retain relevant source ages",
+      "implementation": "Do not replace an explicitly old cafe reader, villager or other plot-specific elder with a young generic extra. A change to one bar sample does not change all locations."
+    },
+    {
+      "rule": "Use props with owners and purpose",
+      "implementation": "A glass, plate, newspaper, folder, phone or box should belong to a person/action supported by the scene. Objects rest on surfaces or are gripped correctly; keep tableware and tray counts plausible."
+    },
+    {
+      "rule": "Protect chronology",
+      "implementation": "No early exit, revealing stars, letter display, skull cup or separate bartender tincture in the opening before its source beat. Match drink state to whether Artyom has drunk."
+    },
+    {
+      "rule": "Separate references from narrative",
+      "implementation": "An empty architecture sheet or prop-state montage is not a ready comic frame. Populate the architectural master for the selected scene rather than copying all reference states and objects at once."
+    },
+    {
+      "rule": "Audit adjoining frames",
+      "implementation": "Retain who sits where, clothing, tray/glass ownership, furniture and direction of movement across adjacent panels. Check young/modern crowd continuity and tail-free silhouettes from side/rear views."
+    }
+  ],
+  "actions_recommended": [
+    "Keep P02v02 and C11v04 unchanged for this tail complaint; deliver a PDF using these exact current files.",
+    "Edit only G04 upper-left bar group for age/modern dress while preserving tail-free waitresses and other three groups.",
+    "P07 anatomical correction handled by the dedicated creature agent.",
+    "No author approvals inferred from this comment; B09 pending revisions remain pending."
+  ],
+  "author_approvals_changed": false,
+  "art_changed": false,
+  "other_concrete_tail_defects_found": []
+}

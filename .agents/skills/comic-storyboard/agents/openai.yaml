@@ -1,0 +1,14 @@
+interface:
+  display_name: Раскадровка комикса
+  short_description: Ставит сцены, панели и переходы по сценарию
+  default_prompt: Используй $comic-storyboard для раскадровки главы по согласованному
+    сценарию.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

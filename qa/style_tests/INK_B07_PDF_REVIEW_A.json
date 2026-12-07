@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "INK-B07",
+  "reviewer": "remaining_cast_a",
+  "date": "2026-12-06",
+  "review_scope": "Visual review of the final PDF layout for seven assigned character pages; not author approval.",
+  "author_approved": false,
+  "status": "passed_layout_review",
+  "pdf_file": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+  "pdf_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+  "pdf_pages_total": 22,
+  "checks": [
+    "Заголовок и ID читаются полностью.",
+    "Описание, строка источника и нижний колонтитул читаемы и не накладываются друг на друга.",
+    "Изображение целиком внутри страницы, без обрезки полной фигуры.",
+    "Имя и краткое описание соответствуют показанному персонажу.",
+    "В подвале правильные ID и номер физической страницы."
+  ],
+  "items": [
+    {
+      "id": "E06-C",
+      "pdf_page": 2,
+      "name": "Медсестра Отдела",
+      "preview": "exports/batches/INK_B07/E06-C.png",
+      "preview_sha256": "ffd921354ae33e2361b1427d1e95d81dc09844455bc59d7bc76b24dd775b74ab",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    },
+    {
+      "id": "E07-A",
+      "pdf_page": 3,
+      "name": "Высший вампир",
+      "preview": "exports/batches/INK_B07/E07-A.png",
+      "preview_sha256": "5b4df66c31bb63190eae6dab0a8f559daf0bc92272c816709c884e9a0e231322",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    },
+    {
+      "id": "E09-A",
+      "pdf_page": 4,
+      "name": "Официантка обычного кафе",
+      "preview": "exports/batches/INK_B07/E09-A.png",
+      "preview_sha256": "e3c80878a18839a5731e004d51527c073457803be2e94d0f38422f9c3bc3e6ce",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    },
+    {
+      "id": "E09-B",
+      "pdf_page": 5,
+      "name": "Мальчик-посыльный из Лихоборов",
+      "preview": "exports/batches/INK_B07/E09-B.png",
+      "preview_sha256": "86152a71da758db8555abd539069959991d69d9f8f2cc7ac2775fdaa50920f53",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    },
+    {
+      "id": "E09-C",
+      "pdf_page": 6,
+      "name": "Сопровождающий Виталия у BMW",
+      "preview": "exports/batches/INK_B07/E09-C.png",
+      "preview_sha256": "b29c73f047afb1310852883d25ded87a39200b71eca35a75f13eff7ba7428249",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    },
+    {
+      "id": "E09-D",
+      "pdf_page": 7,
+      "name": "Молодой оперативник с перевязанной рукой",
+      "preview": "exports/batches/INK_B07/E09-D.png",
+      "preview_sha256": "5de8e015489ab8e8af5f2eaf5e3ceef3e0f899ff2d4bd3a03e5dd2f027642d00",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    },
+    {
+      "id": "E10-A",
+      "pdf_page": 8,
+      "name": "Менеджер суши-бара",
+      "preview": "exports/batches/INK_B07/E10-A.png",
+      "preview_sha256": "d13d55a35d58f757744e50c7c0c970e9faf3f2f86d5189584f89f0b15f6d22d2",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "status": "passed",
+      "findings": []
+    }
+  ],
+  "resolved_observations": [
+    {
+      "ids": [
+        "E09-C",
+        "E09-D"
+      ],
+      "observation": "При первичном просмотре уменьшенного превью возникло сомнение в полноте ID в заголовке.",
+      "verification": "Извлечённый текст PDF и увеличенный рендер заголовков непосредственно из PDF показывают полные правильные E09-C / E09-D.",
+      "result": "No defect; no correction required."
+    }
+  ],
+  "blocking_findings": [],
+  "changes_made_to_pdf_or_assets": false
+}

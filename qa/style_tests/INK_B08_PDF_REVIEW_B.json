@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "review_id": "INK_B08_PDF_REVIEW_B",
+  "reviewer": "bestiary_ink",
+  "date": "2026-12-07",
+  "pdf_file": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+  "pdf_sha256": "615ba36b2847f5f54765be90c94307519b1ab587eff5ebd7c016e0fd110a8af3",
+  "page_count": 104,
+  "reviewed_pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "per_page_png_sha256": {
+    "36": "c69d79dd71a4a8c79822748ee4f19a9f5cefb9b1625897a46af64f8f41512da5",
+    "37": "f19dbe32d5bdb0a6b9e8f683919f0bfe2c375a0c428ac0cbb3186c8e3962d1d7",
+    "38": "98f394b5fd0b83cc2ad7bb5576ce8f52c2f5c735bf638d9a655f310293066713",
+    "39": "1f59560b56e7f98018aea4a3ef02d98b41d90ec6fea4aea47298d13187bc971d",
+    "40": "608b29c9e7a57318138c48b2c368aa3efa4868ae0667910b8c1e98e2795dc217",
+    "41": "2ffcd78aece590399cad084058131e6a04822441b2ca86447094f71461cc416a",
+    "42": "58e3064afee46d520838c6ce2c3fb8daf936bc2a65f9c50b6ca0425524a425f7",
+    "43": "5d02fc772c11b55daa78667abd9c39e1c6e411c47a25bd8e244d1a12830fecab",
+    "44": "d0c35bc7955777eaa7de1c1b49e43e85e540379c4d5db3ca6a04e9aeb117fce8",
+    "45": "41bb5b303eb6b9476e0fb818a522a270fcda413a89acd84e63326cfda60448a7",
+    "46": "24434ce6d98ec306a073487b148a3ec851e73214aefacd1882e598b4b201ffba",
+    "47": "8dee1e4c5e7d50289e785c6779c901947c1a3af88c5609fa8299d00b063d778b",
+    "48": "04b5078f147f21ea35887698c6bad7dc8a1c321d2087ec213cfcec0a0851324b",
+    "49": "d4e0555e44db722fcd53a1db4a977362e45f5ee0f295cdd476eacc17dad11e82",
+    "50": "b546b172d2ffb70d01d85dff8353f40e1e29dc55c43f46842d91bb6bcc1904b3",
+    "51": "cc54ef4216c6bb7f990d407866b35cc4798a260b770cf9f3918c0c55302ea303",
+    "52": "70f2af89da645c15567f65bd7d8a916ce615d22731f172006481fe4de6891c34",
+    "53": "17379b97714e453a8e185e0414d730d2ff962e5f0868ea75afb5a4d4cbc987a3",
+    "54": "56b070a250c509f71d77ef168d2a65d29c0a8864cb593d58bf1ed4d871e327a4",
+    "55": "ce035cc8ed441fffdd8a593333afe994287fa5143001aa48078aa5b0e6b2cd75",
+    "56": "e2d39e04153402e080ecfbfa971fc52a06697543d806affe3768bd607fbbde7d",
+    "57": "0c1057c238f17dab8d48c9848f174b2b92f9ec60d2747a0c25b6f2648cd9ecb3",
+    "58": "c4141e36b3fc50243176f758fc773920fab4cf7cc07391f5752bf505fecd9ad1",
+    "59": "7ba90c512a49287a069e5d4df2596a47a40f783f80562a941d1b7c5d7aaf7e32",
+    "60": "a89198d10e1c3f9d17db9f980ebcbd9998c08e8bd963f79cd824a2fc9befc36d",
+    "61": "7d3bb9dd3e34f49723e90b1d8f72a92d22bc3b665e34dac9508430d5f36b5bec",
+    "62": "513e8fde7d7b602bf6e2d28fffa40cf881272fe362e53276b506610970ca5cd4",
+    "63": "653e2a3dcaee9b6250523689b52df1b2b27ced55cc6c41551358979bba300cd0",
+    "64": "14be519c249e40d2aadfe714901ad9407b47fdb1a4ebc03a27f7e0ebab9e7023",
+    "65": "f4a1356bcd016cd4018964fc1648f22201746f53ebe85869e2e07665792dbd5c",
+    "66": "6fc7a711f7d04d70428e9b33a657a68b968cf6461d108a7a4bc4918c3e9dbb1f",
+    "67": "346bda711e526485ae3de05b97e25e3316cd51070dddb5b8be971114248b0605",
+    "68": "11bbb4c88ec6af78a43e9ef1d7040367d3838254c3e35a950e668bbad70f9ade",
+    "69": "c0421d6a8003a6e89dd6e1c367529477bb27a06bad68366a1f3c4185e4bda4c9",
+    "70": "c71e236f0bbb26270b57edf778ff2a0b9d729290e815d7debf8e4b12f42cefe3"
+  },
+  "author_approved": false,
+  "status": "layout_pass_text_cleanup_required",
+  "method": {
+    "visual_review": "Every page 36–70 inspected individually at its complete supplied PNG size 1170×827; no contact-only acceptance.",
+    "magnified_review": [
+      {
+        "page": 59,
+        "method": "PyMuPDF 3× render of lower small-caption region",
+        "clip_pdf_points": [
+          140,
+          365,
+          705,
+          540
+        ]
+      },
+      {
+        "page": 60,
+        "method": "PyMuPDF 2.5× render of long lower legend and source line",
+        "clip_pdf_points": [
+          20,
+          470,
+          580,
+          570
+        ]
+      }
+    ],
+    "supporting_checks": [
+      "PDF SHA256 matches assigned snapshot.",
+      "Text extraction scanned for raw dictionary tokens and English panel-position labels.",
+      "All text span bounds checked against page rectangle.",
+      "Placed image aspect ratios compared to source pixel ratios within 1 percent.",
+      "Internal GOTO links checked for destinations inside the 104-page document."
+    ]
+  },
+  "checks": {
+    "all_assigned_pages_visually_reviewed": true,
+    "clipped_text_or_illustrations_found": false,
+    "overlapping_text_or_illustrations_found": false,
+    "image_panel_counts_and_full_bounds_visible": true,
+    "portrait_P06_P09_not_stretched_or_cropped": true,
+    "body_legends_sources_readable": true,
+    "small_schema_text_readable_when_zoomed": true,
+    "footer_page_numbers_match_physical_pages": true,
+    "sources_and_book_page_numbers_present": true,
+    "raw_dict_or_list_serialization_found": false,
+    "english_panel_position_labels_found": false,
+    "technical_english_words_found": [
+      {
+        "pages": [
+          37,
+          40,
+          41
+        ],
+        "word": "sourceboard"
+      },
+      {
+        "pages": [
+          46
+        ],
+        "word": "source_prompt_file"
+      }
+    ],
+    "text_spans_outside_page": 0,
+    "bad_image_aspect_ratios": 0,
+    "invalid_internal_link_destinations": 0,
+    "final_spring_LA08_on_page54": true,
+    "LA08_three_candles_visible": true,
+    "root_review_scope": "Root separately reviews schema semantics and cover concept; this report assesses placement and explanatory text."
+  },
+  "blocking_issues": [
+    {
+      "id": "B_TEXT_01",
+      "severity": "editorial_before_final_export",
+      "pages": [
+        37,
+        40,
+        41,
+        46
+      ],
+      "description": "Service vocabulary leaked into Russian author-facing text: sourceboard and source_prompt_file.",
+      "requested_fix": "Replace with appropriate grammatical forms of исходный лист and исходный промпт in PDF display text. No image changes needed.",
+      "root_notified": true
+    },
+    {
+      "id": "B_TEXT_02",
+      "severity": "editorial_before_final_export",
+      "pages": [
+        67
+      ],
+      "description": "K01 explanatory text says that titles are absent/in a future layer, while the PDF visibly includes the book title and author name. Caption also says верхняя тёмная зона без букв.",
+      "requested_fix": "Clarify that the source illustration PNG has no generated lettering, while this PDF already shows a separately typeset title/author mock-up.",
+      "root_notified": true
+    }
+  ],
+  "nonblocking_notes": [
+    "P02 on page 59 contains small notes around 6.76 pt; inspected in 3× PDF rendering and readable without clipping.",
+    "Appendix pages 68–70 continue groups across pages; text remains readable and complete. A return link at page 70 belongs to preceding G03 continuation.",
+    "Scope is visual PDF layout and explanatory text. This does not constitute author approval or a fresh full canon/season review of every illustration."
+  ],
+  "files_edited": "Only this QA report; PDF, rendered page PNGs and shared registries unchanged."
+}

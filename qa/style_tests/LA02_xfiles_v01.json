@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA02",
+  "id": "LA02",
+  "source_board_id": "LA02",
+  "registry_id": "LA02",
+  "name": "Лихоборы: гостевой домик, дом Семёна и дорога",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+  "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-982db5b2-9209-43fb-9f0f-a0fd67b9835b.png",
+  "prompt_file": "prompts/style_tests/LA02_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA02_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "c3ae3c59b461cdf9e210edc3f8e9c26a794a238a1cd5f44b533811b1c449d45f",
+  "prompt_hashes": {
+    "prompts/style_tests/LA02_xfiles_ink_v01.txt": "c3ae3c59b461cdf9e210edc3f8e9c26a794a238a1cd5f44b533811b1c449d45f"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA02.png",
+  "source_region": "whole board",
+  "source_board_sha256": "1551d6732bef81e6f65e8de48ee940cce48e5a8187e948f2db386cb8b85991b6",
+  "source_prompt_file": null,
+  "source_prompt_sha256": null,
+  "legacy_prompt_locator": "review/complete_manifest.json#entries/LA02/prompt_ru",
+  "legacy_prompt_sha256": "0dccbc59813f8c543daa41a2c77c5d42a45cffe12a367f7641a29bcc0fda0ccc",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA02.png",
+      "sha256": "1551d6732bef81e6f65e8de48ee940cce48e5a8187e948f2db386cb8b85991b6",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "source_pdf_pages_read": [
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 16: на лесной поляне пень, платок, куски хлеба, соль и прижатая монетами бумага.",
+    "PDF 17,19: в Лихоборах есть магазин; Артём покупает консервы, фонарь и туристический нож.",
+    "PDF 19,22–25,32–33: отдельный летний домик Семёна, душ, холодильник, чайный стол, низкий деревянный потолок и жёсткая кровать с шерстяным одеялом.",
+    "PDF 34–36: в основном доме Семёна беседа за чайным столом; снаружи тёмный BMW."
+  ],
+  "design_proposals": [
+    "Точные планы комнат, положение душа и холодильника, фасад во дворе, модель мебели и форма инструмента — предложения.",
+    "Открытый компактный нож в витрине не фиксирует окончательный дизайн туристического ножа; для сцен действует будущий мастер P05."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Летний гостевой домик Семёна: кровать, стол, холодильник, душевой уголок",
+    "Основной дом Семёна: чайный стол и три стула",
+    "Магазин в Лихоборах с фонарём и ножом на прилавке",
+    "Обычный пень с требами у лесной тропы"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Все четыре исходных места различимы; поздняя лесная изба L18 не подменяет гостевой домик.",
+      "Дверь душевого уголка связана с коробкой и открывается в свободный промежуток, холодильник не пересекается со створкой.",
+      "Чайный стол и три стула опираются на пол; чайник, чашки и посуда стоят на столе.",
+      "Фонарик и небольшой открытый нож лежат на прилавке; клинок соединён с рукоятью. Промпт просил рядом ножны, но отдельные ножны не появились; это не лист утверждения P05.",
+      "Хлеб, соль, бумага и монеты лежат на ткани и пне; обычная геометрия лесной тропы, без новых символов или пут."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-982db5b2-9209-43fb-9f0f-a0fd67b9835b.png",
+      "prompt_file": "prompts/style_tests/LA02_xfiles_ink_v01.txt",
+      "prompt_sha256": "c3ae3c59b461cdf9e210edc3f8e9c26a794a238a1cd5f44b533811b1c449d45f",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Пень с требами не является центральным пнём Лешего; магазин не равен северному магазину другого эпизода.",
+    "Гостевой домик и основной дом Семёна разделены; поздняя изба-убежище — отдельная локация.",
+    "Полного ножевого мастер-листа здесь нет; ножны не показаны."
+  ],
+  "resolved_registry_id": "loc_la02",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

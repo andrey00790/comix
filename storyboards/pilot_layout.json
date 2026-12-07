@@ -1,0 +1,420 @@
+{
+  "title": "Незакрытый счёт — три страницы пилота",
+  "author": "Андрей Яров",
+  "version": "0.1.0",
+  "status": "lettering_candidate_awaiting_author_review",
+  "date": "2026-12-05",
+  "width": 1024,
+  "height": 1536,
+  "trim_width_mm": 170,
+  "trim_height_mm": 255,
+  "source_script": "storyboards/pilot_script.json",
+  "pages": [
+    {
+      "id": "p001",
+      "image": "pages/raw/page_001.png",
+      "footer": "",
+      "labels": [
+        {
+          "id": "P001-01-C1",
+          "kind": "caption",
+          "x": 32,
+          "y": 30,
+          "w": 322,
+          "h": 88,
+          "text": "Глубокий вдох. Медленный выдох.",
+          "lines": [
+            "Глубокий вдох.",
+            "Медленный выдох."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "narrator",
+          "source_page": 3,
+          "source_excerpt": "Глубокий вдох. Медленный выдох.",
+          "quotation_type": "verbatim",
+          "theme": "dark",
+          "fill": "#241918",
+          "text_color": "#FAF1E2",
+          "stroke": "#BDA78B",
+          "stroke_width": 1.4,
+          "align": "left"
+        },
+        {
+          "id": "P001-02-S1",
+          "kind": "speech",
+          "x": 540,
+          "y": 173,
+          "w": 300,
+          "h": 90,
+          "text": "Пожалуй, хватит на сегодня?",
+          "lines": [
+            "Пожалуй, хватит",
+            "на сегодня?"
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "waitress",
+          "source_page": 3,
+          "source_excerpt": "Пожалуй, хватит на сегодня?",
+          "quotation_type": "verbatim",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            797,
+            328
+          ]
+        },
+        {
+          "id": "P001-03-S1",
+          "kind": "speech",
+          "x": 32,
+          "y": 802,
+          "w": 300,
+          "h": 66,
+          "text": "Выпей. Полегчает.",
+          "lines": [
+            "Выпей. Полегчает."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "waitress",
+          "source_page": 3,
+          "source_excerpt": "Выпей. Полегчает.",
+          "quotation_type": "verbatim",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            493,
+            804
+          ]
+        },
+        {
+          "id": "P001-04-S1",
+          "kind": "speech",
+          "x": 540,
+          "y": 799,
+          "w": 340,
+          "h": 66,
+          "text": "Да не отравлено, пей.",
+          "lines": [
+            "Да не отравлено, пей."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "waitress",
+          "source_page": 3,
+          "source_excerpt": "Да не отравлено, пей",
+          "quotation_type": "contiguous_excerpt",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            1000,
+            825
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p002",
+      "image": "pages/raw/page_002.png",
+      "footer": "",
+      "labels": [
+        {
+          "id": "P002-01-C1",
+          "kind": "caption",
+          "x": 32,
+          "y": 34,
+          "w": 328,
+          "h": 66,
+          "text": "Боли больше не было.",
+          "lines": [
+            "Боли больше не было."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "narrator",
+          "source_page": 3,
+          "source_excerpt": "Боли больше не было.",
+          "quotation_type": "verbatim",
+          "theme": "dark",
+          "fill": "#241918",
+          "text_color": "#FAF1E2",
+          "stroke": "#BDA78B",
+          "stroke_width": 1.4,
+          "align": "left"
+        },
+        {
+          "id": "P002-02-C1",
+          "kind": "caption",
+          "x": 540,
+          "y": 34,
+          "w": 390,
+          "h": 66,
+          "text": "До стойки — шесть шагов.",
+          "lines": [
+            "До стойки — шесть шагов."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "narrator",
+          "source_page": 4,
+          "source_excerpt": "До стойки — шесть шагов.",
+          "quotation_type": "verbatim",
+          "theme": "dark",
+          "fill": "#241918",
+          "text_color": "#FAF1E2",
+          "stroke": "#BDA78B",
+          "stroke_width": 1.4,
+          "align": "left"
+        },
+        {
+          "id": "P002-03-C1",
+          "kind": "caption",
+          "x": 32,
+          "y": 817,
+          "w": 346,
+          "h": 90,
+          "text": "Ни двери наружу, ни окон, ни щели.",
+          "lines": [
+            "Ни двери наружу,",
+            "ни окон, ни щели."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "narrator",
+          "source_page": 3,
+          "source_excerpt": "Ни двери наружу, ни окон, ни щели",
+          "quotation_type": "contiguous_excerpt",
+          "theme": "dark",
+          "fill": "#241918",
+          "text_color": "#FAF1E2",
+          "stroke": "#BDA78B",
+          "stroke_width": 1.4,
+          "align": "left"
+        },
+        {
+          "id": "P002-04-C1",
+          "kind": "caption",
+          "x": 540,
+          "y": 817,
+          "w": 402,
+          "h": 66,
+          "text": "Что за человек так думает?",
+          "lines": [
+            "Что за человек так думает?"
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "narrator",
+          "source_page": 4,
+          "source_excerpt": "Что за человек так думает?",
+          "quotation_type": "verbatim",
+          "theme": "dark",
+          "fill": "#241918",
+          "text_color": "#FAF1E2",
+          "stroke": "#BDA78B",
+          "stroke_width": 1.4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "p003",
+      "image": "pages/raw/page_003.png",
+      "footer": "",
+      "labels": [
+        {
+          "id": "P003-01-S1",
+          "kind": "speech",
+          "x": 32,
+          "y": 116,
+          "w": 300,
+          "h": 74,
+          "text": "Ну как, отпустило?",
+          "lines": [
+            "Ну как, отпустило?"
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "waitress",
+          "source_page": 4,
+          "source_excerpt": "Ну как, отпустило?",
+          "quotation_type": "verbatim",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            301,
+            280
+          ]
+        },
+        {
+          "id": "P003-02-S1",
+          "kind": "speech",
+          "x": 542,
+          "y": 46,
+          "w": 298,
+          "h": 122,
+          "text": "Спасибо. Думал, на тот свет отправлюсь.",
+          "lines": [
+            "Спасибо. Думал,",
+            "на тот свет",
+            "отправлюсь."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "artem",
+          "source_page": 4,
+          "source_excerpt": "Спасибо. Думал, на тот свет отправлюсь.",
+          "quotation_type": "verbatim",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            683,
+            276
+          ]
+        },
+        {
+          "id": "P003-02-S2",
+          "kind": "speech",
+          "x": 732,
+          "y": 181,
+          "w": 264,
+          "h": 94,
+          "text": "Тогда вы выбрали не тот бар.",
+          "lines": [
+            "Тогда вы выбрали",
+            "не тот бар."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "waitress",
+          "source_page": 4,
+          "source_excerpt": "Тогда вы выбрали не тот бар.",
+          "quotation_type": "verbatim",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            851,
+            328
+          ]
+        },
+        {
+          "id": "P003-03-S1",
+          "kind": "speech",
+          "x": 30,
+          "y": 798,
+          "w": 204,
+          "h": 86,
+          "text": "Можно рассчитаться?",
+          "lines": [
+            "Можно",
+            "рассчитаться?"
+          ],
+          "font_size": 23,
+          "padding": 10,
+          "line_height": 28.06,
+          "speaker": "artem",
+          "source_page": 5,
+          "source_excerpt": "Можно рассчитаться?",
+          "quotation_type": "contiguous_excerpt",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            163,
+            1007
+          ]
+        },
+        {
+          "id": "P003-03-S2",
+          "kind": "speech",
+          "x": 244,
+          "y": 804,
+          "w": 252,
+          "h": 114,
+          "text": "Конечно. Надеюсь, вы хорошо провели время.",
+          "lines": [
+            "Конечно. Надеюсь,",
+            "вы хорошо",
+            "провели время."
+          ],
+          "font_size": 23,
+          "padding": 10,
+          "line_height": 28.06,
+          "speaker": "waitress",
+          "source_page": 5,
+          "source_excerpt": "Конечно. Надеюсь, вы хорошо провели время.",
+          "quotation_type": "verbatim",
+          "fill": "#F8EEDD",
+          "text_color": "#201815",
+          "stroke": "#201815",
+          "stroke_width": 2.1,
+          "align": "center",
+          "tail": [
+            367,
+            995
+          ]
+        },
+        {
+          "id": "P003-04-C1",
+          "kind": "caption",
+          "x": 540,
+          "y": 804,
+          "w": 300,
+          "h": 118,
+          "text": "Не помнил ничего: ни имени, ни лиц, ни прошлого.",
+          "lines": [
+            "Не помнил ничего:",
+            "ни имени, ни лиц,",
+            "ни прошлого."
+          ],
+          "font_size": 24,
+          "padding": 14,
+          "line_height": 29.28,
+          "speaker": "narrator",
+          "source_page": 5,
+          "source_excerpt": "Не помнил ничего: ни имени, ни лиц, ни прошлого.",
+          "quotation_type": "verbatim",
+          "theme": "dark",
+          "fill": "#241918",
+          "text_color": "#FAF1E2",
+          "stroke": "#BDA78B",
+          "stroke_width": 1.4,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

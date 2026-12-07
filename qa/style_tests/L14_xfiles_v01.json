@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L14",
+  "id": "L14",
+  "registry_id": "L14",
+  "stable_audit_id": "L14",
+  "name": "Стройка «Сосновый берег»",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+  "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L14_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L14_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "61a4a949bd2e96d59fb111802fc1dd198c6482f578bd794ef02f2425a103f672",
+  "prompt_hashes": {
+    "prompts/style_tests/L14_xfiles_ink_v01.txt": "61a4a949bd2e96d59fb111802fc1dd198c6482f578bd794ef02f2425a103f672"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fa9fdbae-63d5-40a5-8bb6-3a57a0c94065.png",
+  "source_board": "review/assets/locations/L14_sosnovy_bereg.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "9668e991e34b9776eb859bceefd55b52eca5ca3682d5bdfd66a9367957b8c3bc",
+  "source_design_prompt": "prompts/assets/locations/L14_sosnovy_bereg.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L14_sosnovy_bereg.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "9668e991e34b9776eb859bceefd55b52eca5ca3682d5bdfd66a9367957b8c3bc"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133
+  ],
+  "source_pdf_pages_read": [
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133
+  ],
+  "book_evidence": [
+    "PDF 126–127: бывший лес и снесённый частный сектор заменены бетоном, кранами и котлованами; ночью прожекторы, ржавый забор, сетка, плиты, пустота без животных.",
+    "PDF 127–128: за штабелями плит пустырь со пнями, сломанными корнями, глиной и строительным мусором; на пне почти стёртый знак, тотем разрублен.",
+    "PDF 129: подвал недостроя за вторым краном, фундамент на корнях бывшего лесного дома.",
+    "PDF 131–132: влажный бетон, арматура, лужи, гниющие под плитами корни, бетонный столб."
+  ],
+  "design_proposals": [
+    "Точная форма недостроя, размещение двух кранов, схема забора и абстрактный вид истёртого знака — предложение.",
+    "Физическое происхождение подвальных корней уточнено: остатки из вскрытого грунта и края основания, не живое дерево из голого потолка."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Ночная стройка, два крана, бетонные каркасы, котлован и ограждение."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Старый разрушенный пень у штабеля пустотных плит."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Спуск в подвал недостроенного дома, второй кран остаётся наружным ориентиром."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Бетонный подвал с колоннами, водой и мёртвыми корнями из вскрытого грунтового края."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Осмотрены все четыре кадра; два раздельных крана опираются на грунт, стрелы связаны с башнями и противовесами.",
+      "Колонны поддерживают перекрытия, пустотные плиты имеют повторяющиеся отверстия и устойчивые штабели; пролёты лестницы непрерывны.",
+      "Древесина пня мёртвая, корни сломанные; нового живого дерева или идола не добавлено.",
+      "Подвальные корни связаны с тёмным грунтовым краем у разрушенной левой стены/края плиты и опускаются к полу; это не дерево, растущее из голого бетона.",
+      "Подвал не превращён в камеру похитителей: нет стульев с цепями, тел, крови или оружия.",
+      "Тушевой рисунок, холодный бетон, приглушённая земля и локальный свет; без надписей и людей."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fa9fdbae-63d5-40a5-8bb6-3a57a0c94065.png",
+      "prompt_file": "prompts/style_tests/L14_xfiles_ink_v01.txt",
+      "prompt_sha256": "61a4a949bd2e96d59fb111802fc1dd198c6482f578bd794ef02f2425a103f672",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Полустёртая метка пня видна лишь как слабые резы; её окончательная форма потребует отдельного крупного плана при сцене узнавания.",
+    "Это паспорт ночной стройки: точный проект конструкций, армирования, подъёмных механизмов и схема прохода не утверждаются как инженерный чертёж."
+  ],
+  "source_design_prompt_sha256": "675d91cf278e4df34bad3aedff1d8bcd7aef8471bd13813731ab99d53ba5346c",
+  "resolved_registry_id": "loc_construction",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

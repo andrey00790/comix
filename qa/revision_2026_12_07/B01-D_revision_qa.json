@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B01-D",
+  "date": "2026-12-07",
+  "source_file": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+  "source_sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+  "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+  "output_path": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+  "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "version": "xfiles_ink_v02_hands",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-65607e8f-7e3e-4801-b295-46227b09f77b.png",
+  "generated_attempts": [
+    "/workspace/scratch/89b0d549f118/generated_images/exec-da62b274-5b6f-441d-8fc4-ed2c4a6ba0fc.png",
+    "/workspace/scratch/89b0d549f118/generated_images/exec-65607e8f-7e3e-4801-b295-46227b09f77b.png"
+  ],
+  "prompt_files": [
+    "prompts/style_tests/B01-D_xfiles_ink_v02_hands.txt",
+    "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/B01-D_xfiles_ink_v02_hands.txt": "a5b294c49fb960020337f1644bfde2207b97eb2e0b49a9ee31801c99f61f9634",
+    "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt": "eb3a06434420afe1efe0916db68d9a127b7b9e502a409046c72d0a62b496646f"
+  },
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bandits_remaining_revision",
+    "method": "Entire generated image visually inspected after each generation; B01-D right hand additionally inspected in enlarged crop before second correction.",
+    "checks": [
+      "У обеих больших раскрытых кистей теперь четыре длинных пальца и один отдельный большой палец.",
+      "Пальцы прикреплены к ладоням, соединение запястий сохранено.",
+      "Малая фигура сохраняет прежний масштаб, её кисти приведены к тому же решению.",
+      "Безликая полость, полупрозрачность, две фигуры, парение, пряди и пятно воды сохранены.",
+      "Первая попытка отклонена: правая кисть ещё имела четыре пальца. Финальный файл взят только из второй попытки."
+    ],
+    "remaining_blocking_issues": []
+  },
+  "original_unchanged": true,
+  "copied_without_raster_processing": true,
+  "scope_note": "New rendering is a review candidate. The existing author approval of unchanged designs does not automatically approve this exact new image."
+}

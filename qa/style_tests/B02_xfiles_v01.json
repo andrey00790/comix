@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B02",
+  "id": "B02",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [
+    "dark_silhouette",
+    "unnamed_ancient"
+  ],
+  "name": "Высокий тёмный силуэт и корнеподобная рука",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+  "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-8b3df69a-8dd5-42db-b777-49b1710728f5.png",
+  "prompt_file": "prompts/style_tests/B02_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/B02_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "475f1e43dda6a1cd500efb99df6b185bb8b1c7f18edd7aa9c3077641aaae8cff",
+  "prompt_hashes": {
+    "prompts/style_tests/B02_xfiles_ink_v01.txt": "475f1e43dda6a1cd500efb99df6b185bb8b1c7f18edd7aa9c3077641aaae8cff",
+    "prompts/assets/bestiary/B02.txt": "8bb141cac9ce4a6e245781f2c428fd33d708a5881a8a8e681cdb47be9c5666d4"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/bestiary/B02.txt"
+  ],
+  "source_board_id": "B02",
+  "source_board": "review/assets/bestiary/B02.png",
+  "source_region": "whole board",
+  "source_board_sha256": "bc5650abbf272760990a0c14e59fb5c443cfedcc9da0bdfc9a8e8f88f1f9a8ce",
+  "reference_inputs": [
+    {
+      "file": "review/assets/bestiary/B02.png",
+      "sha256": "bc5650abbf272760990a0c14e59fb5c443cfedcc9da0bdfc9a8e8f88f1f9a8ce",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    96,
+    97,
+    137,
+    168
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 96,97:  — В видении высокий неподвижный силуэт слишком тёмен даже для темноты; пространство выглядит вырезанным из мира. Лица не видно.",
+    "PDF 97:  — У поднятой руки вместо пальцев длинные чёрные отростки, похожие на корни.",
+    "PDF 137:  — Высокий нечеловеческий силуэт без чётких границ, темнота, сгустившаяся в форму; давление в висках.",
+    "PDF 168:  — В дальней части видения бара — тот же силуэт без лица и голоса, с давлением в висках."
+  ],
+  "design_proposals": [
+    "Пропорции неясного объёма, расположение и число корневых отростков — предложенная визуализация, не подробная анатомия из текста.",
+    "Два этюда на нейтральном фоне являются отдельными исследованиями формы, не монтажом новой сцены.",
+    "Силуэт оставлен без имени и без определённой мифологической принадлежности; не объявляется буквальным портретом Бога."
+  ],
+  "actual_views": [
+    "Высокий безликий тёмный силуэт",
+    "Корнеподобная рука крупно"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Силуэт не имеет лица, глаз, имени или божественных атрибутов.",
+      "Отростки вырастают из руки непрерывно; их необычная геометрия намеренно заменяет человеческие пальцы.",
+      "Нет отдельной новой сущности в правом этюде, надписей или символов."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/B02_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-8b3df69a-8dd5-42db-b777-49b1710728f5.png",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "prompt_sha256": "475f1e43dda6a1cd500efb99df6b185bb8b1c7f18edd7aa9c3077641aaae8cff",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Концы части корневых отростков выходят за верхнюю кромку крупного этюда; точная длина и число корней не являются анатомической нормой.",
+    "Связь всех проявлений с безымянной древней угрозой не утверждается как установленное портретное тождество.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_b02",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

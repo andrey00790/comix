@@ -1,0 +1,2600 @@
+{
+  "schema_version": "2.2",
+  "project": "Незакрытый счёт",
+  "date": "2026-12-07",
+  "current_batch": "INK-B10",
+  "last_approved_batch": "INK-B10",
+  "scope": "Точные текущие визуальные листы. Сценические вставки, будущие страницы и редакционные решения учитываются отдельно.",
+  "progress_summary": {
+    "prior_individual_designs_approved": 53,
+    "b08_original_sheets": 63,
+    "b08_original_versions_approved": 59,
+    "current_reference_sheets_total": 116,
+    "current_reference_sheets_approved": 116,
+    "current_revisions_pending": 0,
+    "artwork_audited": 116,
+    "pilot_pages_audited": 3,
+    "latest_round_updated_sheets": 38,
+    "latest_round_unchanged_pending": 5,
+    "last_explicit_batch_approval_count": 43
+  },
+  "summary": [
+    {
+      "id": "core",
+      "name": "Основные персонажи",
+      "total": 12,
+      "approved": 12,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "additional",
+      "name": "Дополнительные индивидуальные персонажи",
+      "total": 41,
+      "approved": 41,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "epilogue_pair",
+      "name": "Женщина и ребёнок в эпилоге",
+      "total": 1,
+      "approved": 1,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "animal",
+      "name": "Кот",
+      "total": 1,
+      "approved": 1,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "group",
+      "name": "Групповые листы",
+      "total": 5,
+      "approved": 5,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "bestiary",
+      "name": "Листы существ",
+      "total": 6,
+      "approved": 6,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "state",
+      "name": "Состояния и маски",
+      "total": 6,
+      "approved": 6,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "location",
+      "name": "Локации и план бара",
+      "total": 34,
+      "approved": 34,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "prop",
+      "name": "Предметы, транспорт, знаки и проявления",
+      "total": 9,
+      "approved": 9,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    },
+    {
+      "id": "cover",
+      "name": "Обложка",
+      "total": 1,
+      "approved": 1,
+      "remaining": 0,
+      "unit": "визуальный лист"
+    }
+  ],
+  "active_review_scope": {
+    "batch_id": "INK-B10",
+    "pending_total": 0,
+    "latest_round_revised": 38,
+    "pending_individual_roles": 0,
+    "status": "author_approved"
+  },
+  "current_visual_sheets": {
+    "total": 116,
+    "ready": 116,
+    "approved": 116,
+    "remaining": 0,
+    "items": [
+      {
+        "id": "C01",
+        "name": "Артём",
+        "category": "core",
+        "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+        "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+        "version": "xfiles_ink_v02_stars",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C02",
+        "name": "Максим Лебедев / Макс",
+        "category": "core",
+        "file": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+        "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C03",
+        "name": "Антон",
+        "category": "core",
+        "file": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+        "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C04",
+        "name": "Виталий Сергеевич",
+        "category": "core",
+        "file": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+        "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C05",
+        "name": "Семён",
+        "category": "core",
+        "file": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+        "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C06",
+        "name": "Вячеслав",
+        "category": "core",
+        "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+        "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C07",
+        "name": "Лада / Яга",
+        "category": "core",
+        "file": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+        "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C08",
+        "name": "Леший",
+        "category": "core",
+        "file": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+        "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C09",
+        "name": "Домовой / дедушка-соседушка",
+        "category": "core",
+        "file": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+        "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C10",
+        "name": "Сестра-перевёртыш",
+        "category": "core",
+        "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+        "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C11",
+        "name": "Официантка бара",
+        "category": "core",
+        "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+        "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+        "version": "xfiles_ink_v04_no_tail_celestial",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "C12",
+        "name": "Бармен",
+        "category": "core",
+        "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+        "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+        "version": "xfiles_ink_v02_mystic",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E01-A",
+        "name": "Алексей Карпов",
+        "category": "additional",
+        "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+        "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E01-B",
+        "name": "Ольга / лихорадка",
+        "category": "additional",
+        "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+        "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E01-C",
+        "name": "Серёга",
+        "category": "additional",
+        "file": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+        "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E02-A",
+        "name": "Игорь",
+        "category": "additional",
+        "file": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+        "sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E02-B",
+        "name": "Алёна",
+        "category": "additional",
+        "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+        "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E02-C",
+        "name": "Дочь Игоря и Алёны",
+        "category": "additional",
+        "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+        "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E02-D",
+        "name": "Громов",
+        "category": "additional",
+        "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+        "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E03-A",
+        "name": "Хозяйка северного магазина",
+        "category": "additional",
+        "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+        "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E03-B",
+        "name": "Сын хозяйки магазина",
+        "category": "additional",
+        "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+        "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E03-W",
+        "name": "Водяной",
+        "category": "additional",
+        "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+        "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E03-C",
+        "name": "Участковый Затона",
+        "category": "additional",
+        "file": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+        "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E04-A",
+        "name": "Костя",
+        "category": "additional",
+        "file": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+        "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E04-B",
+        "name": "Баба Зоя",
+        "category": "additional",
+        "file": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+        "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E04-C",
+        "name": "Дима",
+        "category": "additional",
+        "file": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+        "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E04-D",
+        "name": "Марина",
+        "category": "additional",
+        "file": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+        "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E05-A",
+        "name": "Елена Воронцова",
+        "category": "additional",
+        "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+        "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E05-B",
+        "name": "Брат-перевёртыш",
+        "category": "additional",
+        "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+        "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E05-C",
+        "name": "Настя",
+        "category": "additional",
+        "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+        "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E06-A",
+        "name": "Кольцов",
+        "category": "additional",
+        "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+        "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E06-B",
+        "name": "Денис",
+        "category": "additional",
+        "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+        "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E06-C",
+        "name": "Медсестра Отдела",
+        "category": "additional",
+        "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+        "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E07-A",
+        "name": "Высший вампир",
+        "category": "additional",
+        "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+        "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E09-A",
+        "name": "Официантка обычного кафе",
+        "category": "additional",
+        "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+        "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E09-B",
+        "name": "Мальчик-посыльный из Лихоборов",
+        "category": "additional",
+        "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+        "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E09-C",
+        "name": "Сопровождающий Виталия у BMW",
+        "category": "additional",
+        "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+        "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E09-D",
+        "name": "Молодой оперативник с перевязанной рукой",
+        "category": "additional",
+        "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+        "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E10-A",
+        "name": "Менеджер суши-бара",
+        "category": "additional",
+        "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+        "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E10-B",
+        "name": "Укушенный клиент в халате",
+        "category": "additional",
+        "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+        "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E10-C",
+        "name": "Прежний стажёр Антона",
+        "category": "additional",
+        "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+        "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E10-D",
+        "name": "Дежурный маленького участка",
+        "category": "additional",
+        "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+        "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E11-A",
+        "name": "Хозяйка коровы Зорьки",
+        "category": "additional",
+        "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+        "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E11-B",
+        "name": "Начальник маленького участка",
+        "category": "additional",
+        "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+        "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E11-C",
+        "name": "Заведующий архивом Отдела",
+        "category": "additional",
+        "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+        "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E11-D",
+        "name": "Секретарь Виталия",
+        "category": "additional",
+        "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+        "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E12-A",
+        "name": "Следователь Малинска",
+        "category": "additional",
+        "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+        "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E12-B",
+        "name": "Дочь бабы Зои",
+        "category": "additional",
+        "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+        "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E12-C",
+        "name": "Настоящий сержант",
+        "category": "additional",
+        "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+        "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E12-D",
+        "name": "Раненый сотрудник в избе",
+        "category": "additional",
+        "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+        "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E13-A",
+        "name": "Таксист первой поездки",
+        "category": "additional",
+        "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+        "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E13-B",
+        "name": "Первая жертва земельного дела",
+        "category": "additional",
+        "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+        "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E13-C",
+        "name": "Мать Алексея в воспоминании",
+        "category": "additional",
+        "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+        "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E07-B",
+        "name": "Женщина и ребёнок в эпилоге",
+        "category": "epilogue_pair",
+        "file": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+        "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+        "version": "xfiles_ink_v03_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E13-D",
+        "name": "Рыжий дворовый кот",
+        "category": "animal",
+        "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+        "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "E08",
+        "name": "Трое бандитов застройщика",
+        "category": "group",
+        "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+        "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+        "version": "xfiles_ink_v02_hostile",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "G01",
+        "name": "Свидетели и выжившие",
+        "category": "group",
+        "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+        "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "G02",
+        "name": "Группы Отдела, люди Семёна и медицинские типажи",
+        "category": "group",
+        "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+        "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "G03",
+        "name": "Полиция, свидетели алиби и гражданские Малинска",
+        "category": "group",
+        "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+        "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "G04",
+        "name": "Бар, кафе Отдела, сельская и городская массовка",
+        "category": "group",
+        "file": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+        "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+        "version": "xfiles_ink_v03_young_bar_no_tails",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "B01-A",
+        "name": "Русалка из прежнего дела Антона",
+        "category": "bestiary",
+        "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+        "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "B01-B",
+        "name": "Волчья тварь с человеческими глазами",
+        "category": "bestiary",
+        "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+        "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "B01-C",
+        "name": "Упыри: худой и широкий типы",
+        "category": "bestiary",
+        "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+        "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "B01-D",
+        "name": "Навьи: прозрачные фигуры без лиц",
+        "category": "bestiary",
+        "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+        "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+        "version": "xfiles_ink_v02_hands",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "B02",
+        "name": "Неопределённый тёмный силуэт и корнеподобная рука",
+        "category": "bestiary",
+        "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+        "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "B03",
+        "name": "Неназванная тварь на длинных локтях",
+        "category": "bestiary",
+        "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+        "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "V01",
+        "name": "Брат-перевёртыш — проявление и тело после смерти",
+        "category": "state",
+        "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+        "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "V02",
+        "name": "Сестра-перевёртыш — маски и поведение тени",
+        "category": "state",
+        "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+        "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "V04",
+        "name": "Возрастные варианты памяти Алексея и Ольги",
+        "category": "state",
+        "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+        "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "V05",
+        "name": "Субъективные состояния Макса и Игоря",
+        "category": "state",
+        "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+        "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "V06",
+        "name": "Вячеслав: пальцы-клинки и уход в тень",
+        "category": "state",
+        "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+        "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "V07",
+        "name": "Хозяйка северного магазина: лесная одежда",
+        "category": "state",
+        "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+        "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L01",
+        "name": "Мистический бар — новая тушевая версия",
+        "category": "location",
+        "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+        "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L01_plan",
+        "name": "Постановочная схема бара",
+        "category": "location",
+        "file": "review/assets/style_tests/L01_plan_xfiles_ink_approved.png",
+        "sha256": "815f8e481cdd344d6bfd2403be9374d16f2d668b3cfbc302aaf8bba872b2b5bc",
+        "version": "xfiles_ink_approved_caption",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L01b",
+        "name": "Бар — дополнительные ракурсы и состояния",
+        "category": "location",
+        "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+        "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L02",
+        "name": "Затонск и выходной переулок",
+        "category": "location",
+        "file": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+        "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L03",
+        "name": "Квартира-кабинет Макса",
+        "category": "location",
+        "file": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+        "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L04",
+        "name": "Лихоборы",
+        "category": "location",
+        "file": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+        "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L05",
+        "name": "Отдел",
+        "category": "location",
+        "file": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+        "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L06",
+        "name": "Отель Артёма в Затонске",
+        "category": "location",
+        "file": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+        "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L07",
+        "name": "Места дела Вячеслава",
+        "category": "location",
+        "file": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+        "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L08",
+        "name": "Безымянный городок дела Игоря и Алёны",
+        "category": "location",
+        "file": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+        "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L09",
+        "name": "Северная деревня и магазин",
+        "category": "location",
+        "file": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+        "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L10",
+        "name": "Лес Лешего",
+        "category": "location",
+        "file": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+        "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L11",
+        "name": "Затон у старой мельницы",
+        "category": "location",
+        "file": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+        "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L12",
+        "name": "Дом под снос на Парковой",
+        "category": "location",
+        "file": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+        "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L13",
+        "name": "Малинск: банк, магазин, участок и гостиница",
+        "category": "location",
+        "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+        "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L14",
+        "name": "Стройка «Сосновый берег»",
+        "category": "location",
+        "file": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+        "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L15",
+        "name": "Городская квартира Лады на Витебской линии",
+        "category": "location",
+        "file": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+        "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L16",
+        "name": "Дом бабки Лады и вход в Навь",
+        "category": "location",
+        "file": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+        "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L17",
+        "name": "Навь",
+        "category": "location",
+        "file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+        "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L18",
+        "name": "Лесная изба-убежище и река",
+        "category": "location",
+        "file": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+        "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L19",
+        "name": "Водонапорная башня: ориентир, видение и штурм",
+        "category": "location",
+        "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+        "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+        "version": "xfiles_ink_v03_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L20",
+        "name": "Дорога и дом эпилога",
+        "category": "location",
+        "file": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+        "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "L21",
+        "name": "Сны и прошлое: наблюдение и коридор выстрела",
+        "category": "location",
+        "file": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+        "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA01",
+        "name": "Затонск: три разных кафе и больница",
+        "category": "location",
+        "file": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+        "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA02",
+        "name": "Лихоборы: гостевой домик, дом Семёна и дорога",
+        "category": "location",
+        "file": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+        "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA03",
+        "name": "Чужая память: четыре среды Алексея",
+        "category": "location",
+        "file": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+        "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA04",
+        "name": "Дело Игоря и Алёны: недостающие пространства",
+        "category": "location",
+        "file": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+        "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+        "version": "xfiles_ink_v03_style_locked_spring",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA05",
+        "name": "Малинск: расследование и больница",
+        "category": "location",
+        "file": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+        "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA06",
+        "name": "Сны Артёма: зал, круг, тепло и пустой мир",
+        "category": "location",
+        "file": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+        "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA07",
+        "name": "Квартира Макса: дополнительные ракурсы",
+        "category": "location",
+        "file": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+        "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA08",
+        "name": "У дома Лады: засада, побег и лесовозный карман",
+        "category": "location",
+        "file": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+        "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA09",
+        "name": "Отдел: сейф, первый этаж и путь уцелевших",
+        "category": "location",
+        "file": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+        "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA10",
+        "name": "Башня: поле, левый фланг и железная дверь",
+        "category": "location",
+        "file": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+        "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "LA11",
+        "name": "Башня: лестница, галерея, зал и прерванный ритуал",
+        "category": "location",
+        "file": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+        "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+        "version": "xfiles_ink_v03_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P01",
+        "name": "Три книги",
+        "category": "prop",
+        "file": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+        "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P02",
+        "name": "Метки и ритуальные знаки",
+        "category": "prop",
+        "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+        "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+        "version": "xfiles_ink_v02_celestial",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P03",
+        "name": "Письмо, ключи и бумажные следы",
+        "category": "prop",
+        "file": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+        "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P04",
+        "name": "Домовой и ритуальные предметы",
+        "category": "prop",
+        "file": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+        "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P05",
+        "name": "Шесть ножей — клинки, рукояти и ножны",
+        "category": "prop",
+        "file": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+        "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P06",
+        "name": "Транспорт",
+        "category": "prop",
+        "file": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+        "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c",
+        "version": "xfiles_ink_v02_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P07",
+        "name": "Нечисть и проявления границы",
+        "category": "prop",
+        "file": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+        "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+        "version": "xfiles_ink_v03_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P08",
+        "name": "Предметы бара и счёт",
+        "category": "prop",
+        "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+        "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "P09",
+        "name": "Поздний транспорт и повторяющиеся салоны",
+        "category": "prop",
+        "file": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+        "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+        "version": "xfiles_ink_v04_style_locked",
+        "author_approved": true,
+        "status": "author_approved"
+      },
+      {
+        "id": "K01",
+        "name": "Лицевая обложка — концепт 01",
+        "category": "cover",
+        "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+        "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+        "version": "xfiles_ink_v01",
+        "author_approved": true,
+        "status": "author_approved"
+      }
+    ]
+  },
+  "current_pdf_scope": {
+    "full_catalogue_cards": 65,
+    "approved": 65,
+    "revised_pending": 0,
+    "unchanged_individuals_indexed": 51,
+    "individual_current_versions_approved": 53,
+    "pdf_role": "Exact previously reviewed evidence; the approval record supplies subsequent current statuses."
+  },
+  "individual_roles": {
+    "total": 53,
+    "designs_approved": 53,
+    "approved_current_versions": 53,
+    "remaining_current_versions": 0,
+    "remaining_ids": [],
+    "note": "Все текущие индивидуальные версии утверждены; лица, костюмы и локальные исправления закреплены."
+  },
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "visual_audit": "qa/revision_b10/FINAL_STYLE_AND_CONTEXT_AUDIT.json",
+  "counting_rules": [
+    "116 — эталонные листы, не люди, адреса или страницы готового комикса.",
+    "53 базовых индивидуальных образа сохранены; утверждённых текущих индивидуальных версий — 53.",
+    "Автор утвердил все 43 точные версии последнего пакета. Повторное согласование этих файлов не требуется.",
+    "Замена текущего рисунка не аннулирует историю согласованного дизайна. Техническая проверка не заменяет авторское утверждение.",
+    "Редакционные решения и непоказанные сценические вставки считаются отдельно."
+  ],
+  "editorial": {
+    "total": 17,
+    "counts": {
+      "partially_defined": 5,
+      "awaiting_specific_decision": 11,
+      "accepted_workflow": 1
+    },
+    "items": [
+      {
+        "id": "D01",
+        "name": "Способ издания",
+        "proposal": "Готовить полноценный цветной постраничный комикс. Подать законченный фрагмент и питч в BUBBLE; параллельно сохранить возможность самостоятельного цифрового выпуска через Литрес. Яндекс Книги рассматривать как канал через подтверждённого поставщика. Пока не выбирать эксклюзивный договор и не заказывать тираж.",
+        "choice": "Утвердить этот маршрут либо указать приоритет: издатель / самостоятельный цифровой выпуск / авторский печатный тираж.",
+        "depends": "PUB01–PUB06; никакие деньги не тратятся и заявки не отправляются этим согласованием.",
+        "current_review": {
+          "status": "partially_defined",
+          "accepted_scope": [
+            "Полноценный цветной комикс и направления подготовки к Литрес, BUBBLE и Ridero прямо названы автором.",
+            "Смена ориентира рисовки с BUBBLE на The X-Files не отменяет BUBBLE как возможного издателя."
+          ],
+          "remaining_scope": [
+            "Приоритет и конкретный маршрут выпуска: издатель, самостоятельный цифровой выпуск, печать; порядок и состав подачи.",
+            "Параллельная схема BUBBLE + Литрес, договорные условия, тираж и расходы не выбраны. Яндекс Книги остаются необязательной предложенной опцией, а не утверждённой целью."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Нельзя снова спрашивать, нужен ли полноценный комикс и интересуют ли три прямо названные площадки. Их упоминание не утверждает договор, подачу или тираж.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D02",
+        "name": "Размер и форма страницы",
+        "proposal": "Сохранить постраничное чтение слева направо. Рабочая пропорция2:3 остаётся пробой. Панели, баблы и текст хранить отдельно, чтобы перенести их в точный печатный формат после получения ТЗ. Генерировать финальные панели с запасом разрешения, проверять эффективные300ppi при печати.",
+        "choice": "Утвердить модульную постраничную подготовку. Точный обрезной формат, вылеты и профиль цвета согласовать отдельным решением под выбранную площадку.",
+        "depends": "Текущий170×255мм и сетка2×2 не объявляются требованиями BUBBLE.",
+        "current_review": {
+          "status": "partially_defined",
+          "accepted_scope": [
+            "Показанный постраничный визуальный формат трёхстраничной пробы, тушевая цветная подача и размещение текста приняты.",
+            "Рабочую пропорцию и подачу пилота можно сохранять; общий формат не требуется согласовывать повторно. Раздельные рисунок и набор уже используются в проекте."
+          ],
+          "remaining_scope": [
+            "Конкретный обрезной формат издания, вылеты, цветовой профиль и требования выбранной типографии/площадки.",
+            "Финальное разрешение и пригодность к печати должны проверяться на производственных файлах; 170×255 мм, 300 ppi и сетка 2×2 не объявлены универсальным издательским ТЗ."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Принят видимый формат пилота; не принят печатный технический паспорт всего издания. Модульную сборку не превращать в новый запрос разрешения.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": false
+        }
+      },
+      {
+        "id": "D03",
+        "name": "Объём адаптации и выпусков",
+        "proposal": "Сохранить все11глав и эпилог как сюжетный охват. Сначала разбить роман на сцены и затем на страницы. Не назначать число томов и общую пагинацию по числу страниц прозы. Первый рабочий этап — завершённая глава1; редакционный демонстрационный фрагмент — ориентировочно8–12последовательных страниц, если сцена естественно укладывается.",
+        "choice": "Утвердить полный сюжетный охват и поэтапное производство. После раскадровки отдельно утвердить объём и границы выпусков.",
+        "depends": "8–12 — наш ориентир демонстрации, не прогноз полного объёма и не официальная норма издательства.",
+        "current_review": {
+          "status": "partially_defined",
+          "accepted_scope": [
+            "Цель — полноценный комикс по книге, а не остановка на трёхстраничной пробе.",
+            "Подготовка материалов и согласования здесь, последующее производство полного комикса в Codex, движение по этапам/пакетам."
+          ],
+          "remaining_scope": [
+            "Конкретная сценарная разбивка, общая пагинация, число и границы выпусков/томов.",
+            "Предложенные глава 1 как самостоятельный производственный этап и демонстрационный фрагмент 8–12 страниц не являются отдельно подтверждённым окончательным объёмом."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "FINISH_HERE_CODEX_AFTER_APPROVALS",
+            "ADAPTIVE_BATCH_SIZE_CHOSEN"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "FINISH_HERE_CODEX_AFTER_APPROVALS",
+              "quote": "в общем доделай все здась как мы планировали; после всех утверждений подготовь все необходимое для кодекса; забей на облака"
+            },
+            {
+              "decision_id": "ADAPTIVE_BATCH_SIZE_CHOSEN",
+              "quote": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч"
+            }
+          ],
+          "scope_note": "Полный роман — подтверждённая цель. Это не утверждение ещё не созданного сценария или числа страниц.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D04",
+        "name": "Сжатие прозы и реплик",
+        "proposal": "Передавать действие изображением. Сокращать повторяющиеся пояснения, бытовые переходы и длинные опросы при сохранении причинности, мотивации, результата и авторской интонации. Реплики хранить с привязкой к PDF; сокращения и новые связующие фразы явно отмечать в сценарии.",
+        "choice": "Разрешить редакционное сокращение без изменения ключевых событий. Перестановки, объединение персонажей, новая биография и другой финал требуют отдельного согласования.",
+        "depends": "Карта глав и журнал происхождения текста.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [
+            "Исходная книга, русский мир и уже показанные согласованные образы сохраняются. Утверждение формата отдельно исключает автоматическое принятие полной сценарной адаптации."
+          ],
+          "remaining_scope": [
+            "Допустимая степень сокращения прозы/реплик и способы маркировки адаптированного текста.",
+            "Конкретные сокращения, перестановки и связующие фразы будущего сценария; нельзя считать разрешёнными новые биографии, объединения героев или другой финал."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Принятие внешнего вида баблов не даёт общего согласия на любые сокращения диалогов.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D05",
+        "name": "Флешбэки и упоминания",
+        "proposal": "Воспоминания, реально увиденные Артёмом, показывать. Чужие рассказы давать короткими вставками только там, где они меняют понимание сцены: старое дело Антона, расследование Водяного, алиби в Малинске, разгром Отдела. Остальные упоминания оставить репликами, звуком или досье. В приложении перечислены все найденные роли такого типа.",
+        "choice": "Утвердить этот принцип либо назвать рассказы, которым нужна полноценная отдельная сцена. Это определит, какие условные лица и места надо дорисовать перед соответствующей главой.",
+        "depends": "Полный реестр упоминаний; B01, G01–G04, LA03, LA09.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [],
+          "remaining_scope": [
+            "Какие чужие рассказы и упоминания показывать отдельными сценами, короткими вставками или оставлять в речи/досье.",
+            "Конкретный состав дополнительных лиц и мест для этих эпизодов."
+          ],
+          "source_decision_ids": [
+            "GENERATE_ALL_REVIEW_MATERIALS"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "GENERATE_ALL_REVIEW_MATERIALS",
+              "quote": "сгенерируй все и отдай на согласование, я буду комментариями править или утверждать"
+            }
+          ],
+          "scope_note": "Разрешение готовить кандидатов не утверждает предложенный редакторский отбор флешбэков.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D06",
+        "name": "Язык снов, памяти и Нави",
+        "proposal": "Различать память Алексея, дом прошлого Артёма, бетонный зал без крыши, выжженную пустошь, Навь, видение башни и эпилог. Сохранять общую технику рисунка, различать светом, температурой и границами кадра. Не объявлять все эти места одной подтверждённой загробной географией.",
+        "choice": "Утвердить различимые состояния и карты LA03/LA06/L17/L19/L20/L21 после визуального просмотра.",
+        "depends": "PDF13–14,29–31,51–52,61–62,96–98,136–137,150–153,164–168,189–191.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [
+            "Общая тушевая рисовка проекта принята и не переоткрывается; это связанная основа, а не отдельное принятие системы снов/Нави."
+          ],
+          "remaining_scope": [
+            "Конкретный визуальный язык и различимость памяти, снов, Нави, видения башни и эпилога.",
+            "Просмотр соответствующих карт/состояний; предложенные свет, палитры и границы кадров не приняты автоматически."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Книжно различные пространства нельзя самовольно объявлять одним местом. Это ограничение источника, не уже состоявшееся утверждение всех LA/L-карт.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D07",
+        "name": "Звёзды, книги и раскрытия",
+        "proposal": "Сохранить точную последовательность5→4→3→2→1→0 на анатомически левом запястье. Не выдавать счёт за жизни или награду за убийство. Три книги различать материалами. Скрывать имя, письмо, выход из бара и поздние мотивы до соответствующего момента источника.",
+        "choice": "Утвердить правила непрерывности; точную графику знаков — отдельно по P02. На PDF158 последнюю звезду трактовать как меркнущую, но ещё сохраняющуюся, поскольку на170 она явно есть.",
+        "depends": "PDF6,32,45,98,105,112,137,142,148,158,170,188,190; P01/P02.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [
+            "Конкретный показанный мастер C01 принят; источник романа и границы раскрытий сохраняются. Это не утверждение всех схем P01/P02 и всей предложенной трактовки меток."
+          ],
+          "remaining_scope": [
+            "Точная отдельная графика знаков и трёх книг, ещё не принятые схемы/состояния.",
+            "Неоднозначное место PDF 158: предложенная постановочная трактовка меркнущей, но сохраняющейся последней звезды не имеет отдельного авторского подтверждения."
+          ],
+          "source_decision_ids": [
+            "C01_INK_V01_APPROVED",
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "C01_INK_V01_APPROVED",
+              "quote": "артема согласовал\nдальше"
+            },
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Однозначные факты книги не нужно заново ставить на голосование. Открытый остаток относится к визуальным схемам и спорной интерпретации, а не разрешению соблюдать канон.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D08",
+        "name": "Личины и тождество персонажей",
+        "proposal": "Пять масок брата воспроизводят исходные лица: сержант, Дима, Елена, Антон, Артём. Сестра отдельно копирует Артёма и носит другое финальное лицо. Денис по телефону и в избе — один человек. Древний вампир83 и высший184 используются с одним дизайном E07-A как наша интерпретация, а не доказанная фразой идентичность.",
+        "choice": "Утвердить карту V03 и единство вампирского дизайна либо разделить последнее в адаптации.",
+        "depends": "PDF83,118–132,157–159,172,174,184–185; V01/V02/V03.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [
+            "Уже принятые опорные лица сохраняются в границах конкретных карточек; это не принятие всех их поздних личин и состояний."
+          ],
+          "remaining_scope": [
+            "Карта V03 с конкретными масками и способы их воспроизведения.",
+            "Использовать ли один дизайн для древнего вампира на PDF 83 и высшего на PDF 184: это предложенная интерпретация, не доказанная идентичность."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "INK_B01_C03_C07_APPROVED",
+            "INK_B02_C08_C11_APPROVED",
+            "INK_B05_ALL_FIVE_APPROVED"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "INK_B01_C03_C07_APPROVED",
+              "quote": "утверждаю все, дальше"
+            },
+            {
+              "decision_id": "INK_B02_C08_C11_APPROVED",
+              "quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано"
+            },
+            {
+              "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+              "quote": "согласовано \nдальше"
+            }
+          ],
+          "scope_note": "Не переносить согласование базового героя на все чужие личины. Каноническое тождество Дениса по телефону и в избе не является новым творческим выбором.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D09",
+        "name": "Непрерывность ран и костюма",
+        "proposal": "В каждой сцене вести состояния до/после: одежда, мокрые участки, повязки, усталость, доступность руки, предметы и число меток. Не дорисовывать постоянные шрамы, звания и военную форму для передачи характера. Точные повреждения рисовать по тексту конкретной сцены, без натуралистических добавлений.",
+        "choice": "Утвердить сценический учёт состояний как обязательный этап; отдельные новые состояния не считать автоматически принятыми вместе с базовым лицом.",
+        "depends": "V-раздел и полная таблица состояний в реестре.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [
+            "Границы утверждений уже заданы: принимаются конкретные показанные файлы; новые состояния и непоказанные страницы не утверждаются вместе с базовым лицом.",
+            "Частичные правки относятся к названным карточкам, прежние принятые версии сохраняются."
+          ],
+          "remaining_scope": [
+            "Конкретные сценические состояния V-раздела и неочевидные переходы одежды, ран, повязок и доступности руки.",
+            "Именно эти состояния требуют своего просмотра; общего авторского подтверждения всей предложенной таблицы не найдено."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "FIVE_ITEM_BATCH_REVIEW",
+            "ADAPTIVE_BATCH_SIZE_CHOSEN"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "FIVE_ITEM_BATCH_REVIEW",
+              "quote": "все же очень долго по одному ) давай по 5 сразу ? батчем пойдем )))"
+            },
+            {
+              "decision_id": "ADAPTIVE_BATCH_SIZE_CHOSEN",
+              "quote": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч"
+            }
+          ],
+          "scope_note": "Технический учёт непрерывности можно и нужно вести уже сейчас без нового вопроса «разрешаете ли вести таблицу». Консервативно не закрываем тему целиком: конкретные состояния ещё не приняты.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D10",
+        "name": "Реплики, внутренний голос и звуки",
+        "proposal": "Русские реплики набирать отдельно от рисунка. Речь — светлый бабл; короткая внутренняя мысль Артёма — прямоугольная подпись; голоса Нави — отдельная форма подписи с сохранением читаемости. Звуки остаются редкими и поддерживают действие. Шрифт пилота DejaVu Sans — рабочий, его окончательный вид проверить на готовой странице.",
+        "choice": "Утвердить систему набора и затем оценить видимые примеры T01. Шрифт и плотность текста можно поменять без перерисовки персонажей.",
+        "depends": "T01; пилот S01–S03; проверка на реальном размере и экране телефона.",
+        "current_review": {
+          "status": "partially_defined",
+          "accepted_scope": [
+            "Визуальный формат показанной трёхстраничной пробы и русский набор уже приняты.",
+            "Показанные русские баблы/подписи, их рабочая графическая подача и отделение текста от рисунка не требуют повторного общего утверждения."
+          ],
+          "remaining_scope": [
+            "Ещё не показанные специальные голоса Нави, звуковые обозначения и другие режимы T01.",
+            "Плотность текста и окончательная читаемость в будущих страницах и итоговом размере; утверждение примера не принимает все будущие реплики автоматически."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Не просить заново согласовать весь формат lettering. Открыты только непоказанные режимы и конкретные будущие страницы.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": false
+        }
+      },
+      {
+        "id": "D11",
+        "name": "Режиссура страницы",
+        "proposal": "Один кадр — одно основное действие или реакция. Размер кадра задаёт паузу, поворот и напряжение. Диалоги не ограничивать одинаковыми портретами; включать общий план, руки с предметом, реакцию и смену дистанции. Сетку2×2 сохранить как тест, далее менять осмысленно.",
+        "choice": "Утвердить принцип и оценить пилот целиком. Для сложного действия сначала простая раскадровка и план пространства, затем финальная графика.",
+        "depends": "S01–S03; схемы повторяющихся действий.",
+        "current_review": {
+          "status": "partially_defined",
+          "accepted_scope": [
+            "Показанная режиссура трёхстраничной пробы и её визуальная подача приняты как формат.",
+            "Кинематографические ракурсы и выразительная постановка были явно запрошены автором."
+          ],
+          "remaining_scope": [
+            "Режиссура конкретных будущих сцен и сложных действий; вариативность сеток и плотности за пределами пилота.",
+            "Новые раскадровки/страницы показываются по действующему порядку; универсальная сетка 2×2 на всю книгу не утверждена."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "CINEMATIC_COMICS_REFERENCES",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD",
+            "ADAPTIVE_BATCH_SIZE_CHOSEN"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "CINEMATIC_COMICS_REFERENCES",
+              "quote": "именно кинематографические черты бери за пример возьми комиксы топовые от dc hellraiser с джон константином что маг как вариант или песочный человек мара и морок и т д"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            },
+            {
+              "decision_id": "ADAPTIVE_BATCH_SIZE_CHOSEN",
+              "quote": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч"
+            }
+          ],
+          "scope_note": "Не возвращать пилот на общее согласование формата. Обычные режиссёрские приёмы применять в работе, автору показывать конкретный результат.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": false
+        }
+      },
+      {
+        "id": "D12",
+        "name": "Степень хоррора и маркировка",
+        "proposal": "Ставить напряжение, угрозу и последствия выше подробностей травм. Жестокие события романа сохраняются; способ показа выбирать сценически. Ребёнка и взрослых жертв на референсах показывать уважительно; их гибель не превращать в декоративный натюрморт.",
+        "choice": "Утвердить сдержанную степень натурализма. Возрастную маркировку определить по итоговым страницам и требованиям выбранной площадки.",
+        "depends": "Не обещает автоматическую модерацию или принятие издателем.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [],
+          "remaining_scope": [
+            "Конкретная степень натурализма и способы показа тяжёлых событий по сценам.",
+            "Возрастная маркировка по готовому комиксу и требованиям площадки."
+          ],
+          "source_decision_ids": [
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "CINEMATIC_COMICS_REFERENCES",
+            "XFILES_COMIC_INK_RUSSIAN_WORLD"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "CINEMATIC_COMICS_REFERENCES",
+              "quote": "именно кинематографические черты бери за пример возьми комиксы топовые от dc hellraiser с джон константином что маг как вариант или песочный человек мара и морок и т д"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "за ориентир рисовки возьми плиз комикс майор гром чумной доктор"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "переработай все ) в стиле бабл"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а лучше в стиле комикс секретные материалы ) он ближе по духу"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "покажи пример плиз"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "было-стало"
+            },
+            {
+              "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+              "quote": "а теперь первые 3 страницы комикса сцены в баре покажи"
+            }
+          ],
+          "scope_note": "Принятые мистическая атмосфера и отдельные существа не равны согласию на весь диапазон изображения жестокости или конкретную возрастную маркировку.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D13",
+        "name": "Кухня Макса: дерево и плитка",
+        "proposal": "В PDF160 тайник находится под половицей у окна, а в поздней сцене упомянут плиточный пол. В LA07 предложены деревянная полоса у окна с тайником и плиточная проходная часть кухни.",
+        "choice": "Утвердить совмещение покрытий как постановочное решение комикса или выбрать другой вариант. Исходный роман не редактируется.",
+        "depends": "PDF160,163–164; LA07.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [],
+          "remaining_scope": [
+            "Утвердить или изменить предложенное сочетание деревянной полосы с тайником и плиточной части кухни Макса."
+          ],
+          "source_decision_ids": [],
+          "source_quotes": [],
+          "scope_note": "Частное постановочное разрешение противоречия PDF 160/163–164. Подтверждения не найдено.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D14",
+        "name": "Ключ-карта запертой «Шкоды»",
+        "proposal": "На PDF159 машина заперта, а карта указана под внутренним козырьком. Предлагаю минимальную адаптационную поправку: водительская дверь оставлена незапертой, Артём садится и находит карту под козырьком; фразу о щелчке замков использовать после доступа либо опустить. Это ещё не принято.",
+        "choice": "Утвердить этот способ или предложить место доступной карты. Не изображать прохождение руки сквозь закрытое стекло.",
+        "depends": "PDF159; LA08/P09. Новые виды показывают автомобиль, но не навязывают способ отпирания.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [],
+          "remaining_scope": [
+            "Выбрать способ доступа в запертую «Шкоду» и к ключ-карте: предложенная незапертая водительская дверь либо другой допустимый вариант."
+          ],
+          "source_decision_ids": [],
+          "source_quotes": [],
+          "scope_note": "Предложенная адаптационная поправка PDF 159 точно не принята; нельзя считать её решённой по рисунку автомобиля.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D15",
+        "name": "Башня: город и поле",
+        "proposal": "Сохранить один узнаваемый контур башни. Городские крыши видны с одной стороны, поле и лесная кромка — с другой. Видение допускает иные материалы и отсутствие окон; реальный штурм179 сохраняет вертикальные окна, железную дверь и каменное перекрытие.",
+        "choice": "Утвердить такую общую географию и разделение состояний. Точная карта не дана книгой и остаётся постановочным предложением.",
+        "depends": "PDF8,81,117,164–165,179,183,187; L19/LA10/LA11.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [],
+          "remaining_scope": [
+            "Общая постановочная география башни относительно города, поля и леса.",
+            "Разделение физической башни и её видения; согласование общего узнаваемого контура и соответствующих карт/состояний."
+          ],
+          "source_decision_ids": [],
+          "source_quotes": [],
+          "scope_note": "Принятие бара или общего стиля не утверждает башню. Предложенное разрешение географической неоднозначности не принято.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D16",
+        "name": "Обложка и описание книги",
+        "proposal": "Оставить K01 как первую лицевую концепцию с Артёмом и баром. Подготовить короткую аннотацию без поздних раскрытий, логлайн для редакции и отдельный полный синопсис. Корешок и оборот верстать после выбора формата, бумаги и объёма.",
+        "choice": "Утвердить или поправить концепцию K01 и текстовую подачу. Согласование лицевой стороны не утверждает печатный разворот.",
+        "depends": "K01; PUB01/PUB02; окончательный план выпуска.",
+        "current_review": {
+          "status": "awaiting_specific_decision",
+          "accepted_scope": [],
+          "remaining_scope": [
+            "Конкретная концепция обложки K01, логлайн, аннотация и полный синопсис.",
+            "Позднее — корешок/оборот под подтверждённые формат, бумагу и объём."
+          ],
+          "source_decision_ids": [
+            "GENERATE_ALL_REVIEW_MATERIALS",
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "GENERATE_ALL_REVIEW_MATERIALS",
+              "quote": "сгенерируй все и отдай на согласование, я буду комментариями править или утверждать"
+            },
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            }
+          ],
+          "scope_note": "Предоставленная исходная обложка и разрешение подготовить кандидата не являются утверждением новой K01 или текста подачи.",
+          "counts_as_open_topic": true,
+          "remaining_scope_kind": "specific_decisions_or_unshown_outputs",
+          "format_reapproval_required": null
+        }
+      },
+      {
+        "id": "D17",
+        "name": "Рабочая передача в Codex",
+        "proposal": "Передать самодостаточный проект с книгой, актуальными изображениями, реестром решений, сценарными данными, промптами, схемами, шрифтами, экспортными профилями и воспроизводимой сборкой. Начальная задача — сценарная разбивка главы1, затем раскадровка и проверяемые страницы. Ссылка на этот чат не является единственным носителем контекста.",
+        "choice": "После решения нужных пунктов собрать финальный архив и стартовое задание. Здесь согласуется состав, а не выполняется публикация или перенос в облако.",
+        "depends": "Раздел Codex; текущий комплект остаётся review-проектом.",
+        "current_review": {
+          "status": "accepted_workflow",
+          "accepted_scope": [
+            "Завершить материалы и согласования в этом чате; финальный самодостаточный проект для Codex собрать после нужных утверждений.",
+            "В Codex затем производить полноценный комикс по книге. Ссылка на чат не должна быть единственным носителем контекста.",
+            "Облачный перенос и самостоятельная публикация в GitHub отменены.",
+            "Действует пакетный процесс: 5 персонажей, 3 локации, 5 предметов, 3 последовательные страницы; обложка отдельно. Строгий одиночный режим отменён более поздним решением.",
+            "Пакет INK-B07 из 21 карточки завершён и принят; все 53 индивидуальных мастера утверждены. Следующий документ запрошен одним PDF.",
+            "Полный оставшийся пакет после закрытия53 индивидуальных мастеров показать единым PDF; запрос автора от7декабря2026."
+          ],
+          "remaining_scope": [
+            "Исполнение: завершить оставшиеся согласования и собрать фактический архив, актуальные мастера, решения, сценарные данные, промпты, шрифты, сборку и стартовое задание.",
+            "Это работа к выполнению, а не новое авторское разрешение на порядок действий. Финальный пакет пока не объявляется готовым."
+          ],
+          "source_decision_ids": [
+            "FINISH_HERE_CODEX_AFTER_APPROVALS",
+            "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+            "APPROVAL_WORKFLOW_ACCEPTED",
+            "FIVE_ITEM_BATCH_REVIEW",
+            "ADAPTIVE_BATCH_SIZE_CHOSEN",
+            "ALL_REMAINING_21_INDIVIDUAL_CARDS_SINGLE_PDF",
+            "INK_B07_ALL_21_APPROVED"
+          ],
+          "source_quotes": [
+            {
+              "decision_id": "FINISH_HERE_CODEX_AFTER_APPROVALS",
+              "quote": "в общем доделай все здась как мы планировали; после всех утверждений подготовь все необходимое для кодекса; забей на облака"
+            },
+            {
+              "decision_id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+              "quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу"
+            },
+            {
+              "decision_id": "APPROVAL_WORKFLOW_ACCEPTED",
+              "quote": "супер мне нравится"
+            },
+            {
+              "decision_id": "FIVE_ITEM_BATCH_REVIEW",
+              "quote": "все же очень долго по одному ) давай по 5 сразу ? батчем пойдем )))"
+            },
+            {
+              "decision_id": "ADAPTIVE_BATCH_SIZE_CHOSEN",
+              "quote": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч"
+            },
+            {
+              "decision_id": "ALL_REMAINING_21_INDIVIDUAL_CARDS_SINGLE_PDF",
+              "quote": "давай все 21 карточку в одном файле конечном сделаем"
+            }
+          ],
+          "scope_note": "Закрыто именно решение о порядке работы. Это не утверждает отсутствующие файлы, финальные страницы, публикацию или платные действия.",
+          "counts_as_open_topic": false,
+          "remaining_scope_kind": "implementation_only",
+          "format_reapproval_required": false
+        }
+      }
+    ]
+  },
+  "conditional_mentions": [
+    {
+      "audit_id": "role_surveillance_partner",
+      "name": "Неназванный напарник в машине наблюдения",
+      "review_assets": [],
+      "source_pdf_pages": [
+        9,
+        10
+      ],
+      "notes": "В коридорном сне 51 напарник прямо Макс; тождество всех ранних фрагментов не объявлять доказанным без прямой привязки.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Руки/кофе/след кольца; затенённая сценическая роль."
+    },
+    {
+      "audit_id": "role_past_door_person",
+      "name": "Человек за дверью в сне",
+      "review_assets": [],
+      "source_pdf_pages": [
+        14,
+        51
+      ],
+      "notes": "Имя, пол и лицо не заданы; отдельный узнаваемый портрет не нужен.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Неясный силуэт/поднятая рука в выбранном кадре."
+    },
+    {
+      "audit_id": "role_family_memory",
+      "name": "Женский смех, детские шаги и тёплая память",
+      "review_assets": [],
+      "source_pdf_pages": [
+        13,
+        61,
+        93,
+        96
+      ],
+      "notes": "Не умножать родственников и не приписывать им доказанные лица из эпилога. E07-B — визуальная опора, не подтверждение биографии.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Голоса, свет и неясные силуэты."
+    },
+    {
+      "audit_id": "prop_sergey_photo_people",
+      "name": "Мужчина и девушка на фото Серёги",
+      "review_assets": [],
+      "source_pdf_pages": [
+        15
+      ],
+      "notes": "Не установлено, что мужчина — молодой Серёга.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Фоновая фотография как реквизит."
+    },
+    {
+      "audit_id": "mention_anton_exwife",
+      "name": "Бывшая жена Антона",
+      "review_assets": [],
+      "source_pdf_pages": [
+        50
+      ],
+      "notes": "Не приравнивать к Марине: Марина названа бывшей девушкой Антона, тождество с женой не заявлено.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текст реплики/воспоминания, портрет пока не нужен."
+    },
+    {
+      "audit_id": "mention_fire_demon_widow",
+      "name": "Огненный демон, вдова и маска её мужа",
+      "review_assets": [],
+      "source_pdf_pages": [
+        36
+      ],
+      "notes": "Не смешивать с Ольгой/Алексеем; не создавать отдельное человеческое лицо демона без потребности сцены.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Только рассказ; групповой флешбэк — если адаптация решит его показать."
+    },
+    {
+      "audit_id": "mention_rusalka_victims",
+      "name": "Пятеро пропавших парней и девушка-свидетельница",
+      "review_assets": [],
+      "source_pdf_pages": [
+        53,
+        54
+      ],
+      "notes": "Тела тогда не нашли; не объявлять подтверждённую гибель каждого.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовый состав истории о русалке; изображение при выбранном флешбэке."
+    },
+    {
+      "audit_id": "mention_wishing_couple",
+      "name": "Пара из истории о вечной молодости",
+      "review_assets": [],
+      "source_pdf_pages": [
+        63
+      ],
+      "notes": "Имена, пол и лица не заданы; не нужны отдельные основные карточки.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовая история, при необходимости один групповой флешбэк."
+    },
+    {
+      "audit_id": "mention_wish_granter",
+      "name": "Исполнитель желаний",
+      "review_assets": [],
+      "source_pdf_pages": [
+        63
+      ],
+      "notes": "Облик и природа не описаны; джинн не является установленным каноном.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Только текстовое упоминание."
+    },
+    {
+      "audit_id": "mention_alyona_grandmother",
+      "name": "Бабушка Алёны",
+      "review_assets": [],
+      "source_pdf_pages": [
+        59,
+        64,
+        71,
+        76
+      ],
+      "notes": "Не Лада, не бабка Лады и не хозяйка северного магазина.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текст о происхождении книги/сарае и смерти бабушки."
+    },
+    {
+      "audit_id": "mention_zorka",
+      "name": "Корова Зорька",
+      "review_assets": [],
+      "source_pdf_pages": [
+        64
+      ],
+      "notes": "Не человеческая героиня; отдельный портрет животного необязателен.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовая запись гибели животного."
+    },
+    {
+      "audit_id": "group_other_murder_victims",
+      "name": "Две другие жертвы земельного дела",
+      "review_assets": [],
+      "source_pdf_pages": [
+        38,
+        40,
+        45
+      ],
+      "notes": "С осмотренной жертвой всего три убийства; не смешивать с четырьмя живыми укушенными клиентами.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Досье/адреса/упоминания."
+    },
+    {
+      "audit_id": "mention_misc_unseen",
+      "name": "Сосед, неизвестный наблюдатель/посетитель квартиры, владельцы животных и старики Отдела",
+      "review_assets": [],
+      "source_pdf_pages": [
+        8,
+        11,
+        12,
+        55,
+        58
+      ],
+      "notes": "Не превращать неопределённые следы/голоса в доказанных самостоятельных антагонистов.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текст, звуки, следы чужого поиска; лица необязательны."
+    },
+    {
+      "audit_id": "water_previous_deaths",
+      "name": "Предшествующие погибшие из историй жертв Водяного",
+      "review_assets": [],
+      "source_pdf_pages": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "notes": "Пять старых смертей и четыре нынешние жертвы — разные группы; изображение только при выбранном флешбэке.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовый инвентарь: пять старых утопленников; приятель пловца; чужой ребёнок; сосед рыбака; должники; сестра участкового."
+    },
+    {
+      "audit_id": "mayor",
+      "name": "Умерший мэр городка",
+      "review_assets": [],
+      "source_pdf_pages": [
+        66,
+        67,
+        68,
+        69,
+        71,
+        72,
+        74,
+        77
+      ],
+      "notes": "Не Громов; в настоящем действия живым не появляется.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Досье и меловой контур; портрет только при отдельном показе прошлого."
+    },
+    {
+      "audit_id": "mayor_agents",
+      "name": "Люди мэра, изъявшие и уничтожившие бумаги Игоря",
+      "review_assets": [],
+      "source_pdf_pages": [
+        67,
+        72
+      ],
+      "notes": "Не объявлять их полицейскими или конкретными сотрудниками Отдела без текста.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Пересказ; группа для флешбэка только при адаптационном решении."
+    },
+    {
+      "audit_id": "local_veterinarian",
+      "name": "Ветеринар в деле Алёны",
+      "review_assets": [],
+      "source_pdf_pages": [
+        73
+      ],
+      "notes": "Не связывать с другими врачами.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Пересказ диагноза, отдельный портрет не нужен."
+    },
+    {
+      "audit_id": "mysterious_city_man_north",
+      "name": "Человек из города, давший знаки хозяйке",
+      "review_assets": [],
+      "source_pdf_pages": [
+        95
+      ],
+      "notes": "Хозяйка не может вспомнить лицо или имя. Тождество с другими организаторами не объявлять установленным.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текст/безликий фрагмент прошлого."
+    },
+    {
+      "audit_id": "mysterious_city_man_developer",
+      "name": "Человек в штатском с выправкой, указавший Диме лес",
+      "review_assets": [],
+      "source_pdf_pages": [
+        121
+      ],
+      "notes": "Сходство функции с человеком 95 не доказывает единственную личность.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текст/безликий фрагмент прошлого."
+    },
+    {
+      "audit_id": "forest_man",
+      "name": "Организатор вырубки из рассказа сестры",
+      "review_assets": [],
+      "source_pdf_pages": [
+        158
+      ],
+      "notes": "Не назначать новое узнаваемое лицо и не объявлять это Виталием без прямого подтверждения.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовый намёк: лицо не удерживается в памяти, он среди преследующих с фонарями."
+    },
+    {
+      "audit_id": "realtor_parkovaya",
+      "name": "Риелторша из рассказа Зои",
+      "review_assets": [],
+      "source_pdf_pages": [
+        108
+      ],
+      "notes": "Внешность и имя не даны.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Рассказ о нарушении уговора с домовым; флешбэк по необходимости."
+    },
+    {
+      "audit_id": "mikhalna",
+      "name": "Михална",
+      "review_assets": [],
+      "source_pdf_pages": [
+        108
+      ],
+      "notes": "В действии не показана; разговорное отчество не требует отдельной карточки.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовое упоминание пустой квартиры."
+    },
+    {
+      "audit_id": "zoya_mother",
+      "name": "Мать Зои",
+      "review_assets": [],
+      "source_pdf_pages": [
+        108
+      ],
+      "notes": "Не дочь Зои, которая действует в настоящем.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Упоминание семейной традиции оставлять хлеб."
+    },
+    {
+      "audit_id": "kostya_former_landlady",
+      "name": "Прежняя хозяйка жилья Кости",
+      "review_assets": [],
+      "source_pdf_pages": [
+        109
+      ],
+      "notes": "Не объединять с риелторшей 108 без подтверждения.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовое упоминание повышения платы."
+    },
+    {
+      "audit_id": "earlier_armed_visitor_to_house_spirit",
+      "name": "Прежний посетитель домового с железом",
+      "review_assets": [],
+      "source_pdf_pages": [
+        110
+      ],
+      "notes": "Не назначать имя Макса, Антона или другого оперативника.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Неопределённый прошлый визит, без нового портрета."
+    },
+    {
+      "audit_id": "vitaly_daughter",
+      "name": "Дочь Виталия, мать Насти",
+      "review_assets": [],
+      "source_pdf_pages": [
+        161
+      ],
+      "notes": "Не Настя и не другая существующая героиня.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовая запись семейного последствия, портрет пока не нужен."
+    },
+    {
+      "audit_id": "lada_grandmother",
+      "name": "Бабка Лады",
+      "review_assets": [],
+      "source_pdf_pages": [
+        146
+      ],
+      "notes": "Жива ли она и как выглядит, не установлено.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Упоминание дома для ритуала."
+    },
+    {
+      "audit_id": "vyacheslav_dispatcher",
+      "name": "Рабочий диспетчер Вячеслава",
+      "review_assets": [],
+      "source_pdf_pages": [
+        172
+      ],
+      "notes": "В рабочем контексте 41 тоже есть диспетчер; не вводить второе лицо и не заявлять идентичность конкретных работников без текста.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Упоминание контакта; отдельный портрет не нужен."
+    },
+    {
+      "audit_id": "contact_anton",
+      "name": "Контакт Антона для освобождения Димы",
+      "review_assets": [],
+      "source_pdf_pages": [
+        133
+      ],
+      "notes": "Имя/лицо не заданы.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Телефонное упоминание без самостоятельной сцены."
+    },
+    {
+      "audit_id": "attackers_family",
+      "name": "Неназванные пришедшие в дом Виталия",
+      "review_assets": [],
+      "source_pdf_pages": [
+        161
+      ],
+      "notes": "Кто и сколько — не установлено; лица и сцену гибели внучки не выдумывать.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Текстовая запись события."
+    },
+    {
+      "audit_id": "other_department",
+      "name": "Остальные вырвавшиеся из Отдела и твари в вентиляции",
+      "review_assets": [],
+      "source_pdf_pages": [
+        172
+      ],
+      "notes": "Не заказывать 12 карточек. Поимённый состав пятерых не дан; медсестра и раненый не разрешают автоматически арифметику без постановочного решения.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Пересказ событий: вырвались 12, до переправы дошли 5."
+    },
+    {
+      "audit_id": "dog",
+      "name": "Лающая собака за стеной",
+      "review_assets": [],
+      "source_pdf_pages": [
+        164
+      ],
+      "notes": "Визуальный паспорт не нужен, пока животное не показано.",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "future_material": "Звуковой эффект."
+    }
+  ],
+  "scene_inserts": [
+    {
+      "id": "bar_fever",
+      "name": "Бар в горячечном видении",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Сценическое состояние: факелы гаснут; использовать тот же принятый зал."
+    },
+    {
+      "id": "alexey_ward_first",
+      "name": "Двор Алексея: первая защитная ночь",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Отдельный вариант до появления круга Артёма: соль и мешочки по периметру."
+    },
+    {
+      "id": "department_onboarding",
+      "name": "Оформление, фото, отпечатки, медосмотр",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Монтаж обычных служебных кабинетов без отдельного полного паспорта."
+    },
+    {
+      "id": "victim_landing",
+      "name": "Подъезд и третий этаж первого потерпевшего",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Обычный короткий входной ракурс перед квартирой L07."
+    },
+    {
+      "id": "bitten_doorways",
+      "name": "Двери четырёх живых покусанных клиентов",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Монтаж нескольких бытовых порогов, без четырёх отдельных архитектурных паспортов."
+    },
+    {
+      "id": "anton_rusalka_memory",
+      "name": "Старое дело Антона: лесной омут и дерево",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Если рассказ показывать: отдельный ночной омут, низкий туман, коряга и дерево; без мельницы."
+    },
+    {
+      "id": "road_gas_station",
+      "name": "Заправка перед городком Игоря",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Нейтральный короткий дорожный кадр; отдельный паспорт не нужен."
+    },
+    {
+      "id": "leshy_ravine",
+      "name": "Старый овраг, поляна вещей и спасённых",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Не новый лес; 2–3 монтажных ракурса в существующей среде L10."
+    },
+    {
+      "id": "zaton_inquiries",
+      "name": "Дворы, чужие кухни и кладбище Затона",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Монтаж: одна типовая кухня, двор и ряд надгробий без текста; не отдельные паспорта каждого адреса."
+    },
+    {
+      "id": "zaton_old_deaths",
+      "name": "Места прежних утоплений из рассказов",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Решить: только диалоги или короткие отдельные вспышки канала/пляжа/реки/моста."
+    },
+    {
+      "id": "zaton_officer_desk",
+      "name": "Стол спящего участкового Затона",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Если нужен кадр: нейтральный рабочий стол, без придуманного отдельного фасада участка."
+    },
+    {
+      "id": "zoya_empty",
+      "name": "Пустая кухня Зои и уголёк",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Нужен вариант существующего интерьера после выноса вещей: старая плита и горшок с золой."
+    },
+    {
+      "id": "anton_home",
+      "name": "Подъезд дома Антона",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Короткий нейтральный внешний ракурс у машины; новый интерьер не нужен."
+    },
+    {
+      "id": "void_dream",
+      "name": "Сон: дом исчезает в темноте",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Переход дом→пустая тьма; отдельный архитектурный лист не требуется."
+    },
+    {
+      "id": "lada_route",
+      "name": "Железнодорожный мост и Витебская линия",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Дорожный переход под мостом; затем существующий L15."
+    },
+    {
+      "id": "fever_montage",
+      "name": "Горячечные переходы: порог, коридор, лестница Отдела",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Использовать знакомые среды как субъективный монтаж."
+    }
+  ],
+  "scene_inserts_count": 16,
+  "scene_insert_status": "storyboard_stage_not_separate_reference_approval",
+  "next_action": "Собрать самодостаточный проект для Codex с утверждёнными точными версиями и журналом решений; затем начать сценарную разбивку главы 1 с привязкой к страницам книги и раскадровку. Открытые редакционные вопросы сохраняют отдельные статусы.",
+  "historical_audit_reference": "review/history/before_2026_12_07_author_changes/review/APPROVAL_PROGRESS.json",
+  "status": "visual_reference_stage_approved"
+}

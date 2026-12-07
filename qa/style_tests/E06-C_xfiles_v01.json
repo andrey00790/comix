@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E06-C",
+  "id": "E06-C",
+  "registry_id": "char_nurse",
+  "name": "Медсестра Отдела",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+  "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/E06-C_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E06-C_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "0d01b39f67571cd2409a099efdc4ec38b4231dad4e6a4ceb2212b21c6d7f6163",
+  "prompt_hashes": {
+    "prompts/style_tests/E06-C_xfiles_ink_v01.txt": "0d01b39f67571cd2409a099efdc4ec38b4231dad4e6a4ceb2212b21c6d7f6163"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b4683354-98f7-4fe9-af75-baa46d87e89c.png",
+  "source_board": "review/assets/extra_characters/E06.png",
+  "source_region": "right third",
+  "source_board_sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E06.png",
+      "region": "right third",
+      "sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "author_approved": false,
+      "role": "identity candidate, selected person only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "drawing medium and muted flat colors only; no face/body/tattoo/costume transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    169,
+    172,
+    174,
+    178
+  ],
+  "source_pdf_pages_read": [
+    169,
+    172,
+    174,
+    178
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF169: медсестра Отдела помогает вывезти Артёма и дежурит у него в лесном убежище.",
+    "PDF172/174/178: остаётся в избе с другим раненым, не уходит с отрядом к башне. Подробный возраст, лицо и одежда текстом не заданы."
+  ],
+  "design_proposals": [
+    "Возраст около45, конкретное лицо и светло-русый пучок перенесены из неутверждённой правой ячейки E06.",
+    "Серо-голубой медицинский костюм, серая кофта, закрытая сумка и обувь — визуальные предложения исходной доски, не подробный книжный портрет."
+  ],
+  "actual_views": [
+    "Крупный портрет3/4",
+    "Профиль",
+    "Портрет спокойной обеспокоенности",
+    "Портрет сосредоточенности",
+    "Полный рост с закрытой сумкой"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_a",
+    "checks": [
+      "Фигура, лицо, волосы и одежда согласованы в пяти видах.",
+      "Две кисти держат ручки одной сумки; ручки закреплены на сумке, сумка висит под действием веса.",
+      "Обе ступни целиком, опора читается; пациент и процедура отсутствуют."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b4683354-98f7-4fe9-af75-baa46d87e89c.png",
+      "prompt_file": "prompts/style_tests/E06-C_xfiles_ink_v01.txt",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Исходная групповая ячейка и этот новый отдельный лист ещё не утверждены автором. Решение ожидается по точному показанному PNG/PDF.",
+    "Нейтральный эталон внешности не утверждает автоматически будущие сюжетные состояния или сцены."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E06-C",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E06-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

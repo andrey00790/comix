@@ -1,0 +1,5 @@
+Make ONE precise continuity correction to this 4-panel comic page. Artyom drank the berry drink on the earlier page, so the clear cylindrical tumbler must be COMPLETELY EMPTY in ALL FOUR panels.
+
+Change ONLY the liquid content inside the two tumblers in the TOP-LEFT and TOP-RIGHT panels: REMOVE the red/brown beverage and its horizontal liquid meniscus. Retain the same transparent clear glass walls, base, size, shape, reflections, position on the table and realistic amber candlelight. The top-left tumbler is near the lower-middle of that panel; the top-right tumbler is near the lower-middle of that panel. They must match the EMPTY tumblers already shown in the two bottom panels. No dark red pool or visible drink level; just transparent empty glass with natural reflections. Do not remove the glass itself. Do not refill any lower-panel glass.
+
+Preserve literally everything else: all four panel layouts, all faces and expressions, hairstyles, clean-shaven Artyom, clothes, waitress, body poses, hands, candles, background architecture, lighting, colors, painting texture, margins. No new objects, no text, no speech bubbles. This is a local object-state fix only.

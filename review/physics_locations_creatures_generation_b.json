@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "scope": "Исправления текущих кандидатов после проверки физики и механики, блок B",
+  "generation_method": "builtin_image_gen",
+  "source_pdf": "source/book.pdf",
+  "source_page_numbering": "physical_pdf_pages_1_based",
+  "approval_rule": "Все новые версии не утверждены. Исходники сохранены, общие реестры не меняются.",
+  "entries": [
+    {
+      "id": "LA08",
+      "input": "review/assets/locations_additional/LA08_v01_draft.png",
+      "image": "review/assets/locations_additional/LA08.png",
+      "prompt_file": "prompts/assets/physics/LA08_physics_v02.txt",
+      "source_pdf_pages": [
+        156
+      ],
+      "reason": "Выход через другое окно на156: добавлены явный подоконник и стена под ним; путь от выбитого входного окна освобождён от стола.",
+      "qa_notes": [
+        "Два разных окна видны в верхнем правом кадре; дальнее имеет подоконник выше пола.",
+        "Проход и приземление у входного окна свободны. Печь, круг и три свечи сохранены.",
+        "Остальные три кадра визуально сохранены."
+      ],
+      "generated_image_original": "/workspace/scratch/89b0d549f118/generated_images/exec-d7a132dc-ba32-4c50-a053-7418baad5d54.png",
+      "sha256": "1f113be575212bb822914c264aa9db60274301a417b560690032a7c6a9c277b7",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "status": "pending_review",
+      "author_approved": false,
+      "visual_qa": "checked",
+      "replaces_for_current_review": "review/assets/locations_additional/LA08_v01_draft.png"
+    },
+    {
+      "id": "LA10",
+      "input": "review/assets/locations_additional/LA10.png",
+      "image": "review/assets/locations_additional/LA10_physics_v02.png",
+      "prompt_file": "prompts/assets/physics/LA10_physics_v02.txt",
+      "source_pdf_pages": [
+        183
+      ],
+      "reason": "По183 железная дверь открывается внутрь. Исходный открытый вид показывал наружную створку.",
+      "qa_notes": [
+        "Открытая дверь размещена внутри правой стороны проёма; у порога видна плоская площадка до лестницы.",
+        "Зона хода створки не пересекается с перилами и ступенями.",
+        "Закрытый и открытый виды сохраняют правую ось навески. Два верхних вида площадки сохранены."
+      ],
+      "generated_image_original": "/workspace/scratch/89b0d549f118/generated_images/exec-a418b203-7692-4d3d-bc08-a0057773afc9.png",
+      "sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "status": "pending_review",
+      "author_approved": false,
+      "visual_qa": "checked",
+      "replaces_for_current_review": "review/assets/locations_additional/LA10.png"
+    },
+    {
+      "id": "L19",
+      "input": "review/assets/locations/L19_water_tower.png",
+      "image": "review/assets/locations/L19_water_tower_physics_v02.png",
+      "prompt_file": "prompts/assets/physics/L19_physics_v02.txt",
+      "source_pdf_pages": [
+        187
+      ],
+      "reason": "В ритуальном зале по187 каменный потолок; деревянные фермы старого кандидата расходились с текстом и LA11.",
+      "qa_notes": [
+        "В нижнем правом кадре сплошной каменный свод опирается на стены.",
+        "Ровно три книги, круг, перила и свободное место вокруг круга сохранены.",
+        "Три остальных кадра визуально сохранены; красная луна остаётся отдельным видением."
+      ],
+      "generated_image_original": "/workspace/scratch/89b0d549f118/generated_images/exec-2fd10aa5-4344-4217-af8f-f995d4cc553f.png",
+      "sha256": "46fb3eec5cb0b2eb46f00f6ad7c9ebed5e9a6902ef6d31a0b142c7df7ea88d2a",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "status": "pending_review",
+      "author_approved": false,
+      "visual_qa": "checked",
+      "replaces_for_current_review": "review/assets/locations/L19_water_tower.png"
+    },
+    {
+      "id": "L12",
+      "input": "review/assets/locations/L12_parkovaya_house.png",
+      "image": "review/assets/locations/L12_parkovaya_house_state_v02.png",
+      "prompt_file": "prompts/assets/physics/L12_state_v02.txt",
+      "source_pdf_pages": [
+        108,
+        109,
+        111,
+        112
+      ],
+      "reason": "Хлеб и молоко на108 находятся на угловой полке за занавеской, не на обеденном столе. Кухонный кадр относится к состоянию ДО отъезда Зои.",
+      "qa_notes": [
+        "Подношение убрано со стола; небольшой кусок чёрного хлеба и блюдце молока стоят на закреплённой полке, занавеска отодвинута.",
+        "Жёлтый абажур и обжитая кухня сохранены как состояние108, до отъезда.",
+        "Состояние112 НЕ показано: после отъезда квартира пустая, абажур унесён Зоей, горшок с золой стоит на старой чугунной плите; текст отдельно говорит, что печи нет.",
+        "Три других кадра визуально сохранены."
+      ],
+      "generated_image_original": "/workspace/scratch/89b0d549f118/generated_images/exec-2f516712-aa9b-43f0-9954-c5616d7fbbcb.png",
+      "sha256": "9232d107c885bba8f79a9bc3f4913a724d3fe97a2f08ae58cd984f0144d7fd79",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "status": "pending_review",
+      "author_approved": false,
+      "visual_qa": "checked",
+      "replaces_for_current_review": "review/assets/locations/L12_parkovaya_house.png"
+    }
+  ]
+}

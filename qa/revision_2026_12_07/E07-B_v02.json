@@ -1,0 +1,21 @@
+{
+  "id": "E07-B",
+  "old_file": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+  "new_file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+  "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+  "prompt": "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt",
+  "production_method": "built_in_image_gen",
+  "author_approved": false,
+  "visual_qa": {
+    "inspected": true,
+    "result": "pass",
+    "notes": [
+      "Два ракурса той же анонимной пары сохранены.",
+      "Свет усилен, жёсткие чёрные силуэты стали светлее.",
+      "Лица и пол ребёнка не раскрыты.",
+      "Положение рук и ног читается, лишних пальцев не обнаружено.",
+      "Сдержанная графическая штриховка и исходные позы сохранены."
+    ]
+  },
+  "date": "2026-12-07"
+}

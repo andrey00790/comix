@@ -1,0 +1,721 @@
+{
+  "batch": "INK-B09",
+  "book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "entries": [
+    {
+      "id": "C01",
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "C02",
+      "file": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+      "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8",
+      "status": "author_approved"
+    },
+    {
+      "id": "C03",
+      "file": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+      "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3",
+      "status": "author_approved"
+    },
+    {
+      "id": "C04",
+      "file": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+      "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8",
+      "status": "author_approved"
+    },
+    {
+      "id": "C05",
+      "file": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+      "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728",
+      "status": "author_approved"
+    },
+    {
+      "id": "C06",
+      "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+      "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+      "status": "author_approved"
+    },
+    {
+      "id": "C07",
+      "file": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+      "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413",
+      "status": "author_approved"
+    },
+    {
+      "id": "C08",
+      "file": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+      "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee",
+      "status": "author_approved"
+    },
+    {
+      "id": "C09",
+      "file": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+      "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232",
+      "status": "author_approved"
+    },
+    {
+      "id": "C10",
+      "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+      "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8",
+      "status": "author_approved"
+    },
+    {
+      "id": "C11",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "C12",
+      "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+      "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+      "status": "author_approved"
+    },
+    {
+      "id": "E01-A",
+      "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+      "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+      "status": "author_approved"
+    },
+    {
+      "id": "E01-B",
+      "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+      "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878",
+      "status": "author_approved"
+    },
+    {
+      "id": "E01-C",
+      "file": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+      "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c",
+      "status": "author_approved"
+    },
+    {
+      "id": "E02-A",
+      "file": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+      "sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21",
+      "status": "author_approved"
+    },
+    {
+      "id": "E02-B",
+      "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+      "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+      "status": "author_approved"
+    },
+    {
+      "id": "E02-C",
+      "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+      "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+      "status": "author_approved"
+    },
+    {
+      "id": "E02-D",
+      "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+      "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3",
+      "status": "author_approved"
+    },
+    {
+      "id": "E03-A",
+      "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+      "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+      "status": "author_approved"
+    },
+    {
+      "id": "E03-B",
+      "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+      "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+      "status": "author_approved"
+    },
+    {
+      "id": "E03-W",
+      "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef",
+      "status": "author_approved"
+    },
+    {
+      "id": "E03-C",
+      "file": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+      "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4",
+      "status": "author_approved"
+    },
+    {
+      "id": "E04-A",
+      "file": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+      "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268",
+      "status": "author_approved"
+    },
+    {
+      "id": "E04-B",
+      "file": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+      "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8",
+      "status": "author_approved"
+    },
+    {
+      "id": "E04-C",
+      "file": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+      "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a",
+      "status": "author_approved"
+    },
+    {
+      "id": "E04-D",
+      "file": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+      "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b",
+      "status": "author_approved"
+    },
+    {
+      "id": "E05-A",
+      "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+      "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+      "status": "author_approved"
+    },
+    {
+      "id": "E05-B",
+      "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "status": "author_approved"
+    },
+    {
+      "id": "E05-C",
+      "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+      "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+      "status": "author_approved"
+    },
+    {
+      "id": "E06-A",
+      "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+      "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb",
+      "status": "author_approved"
+    },
+    {
+      "id": "E06-B",
+      "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+      "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+      "status": "author_approved"
+    },
+    {
+      "id": "E06-C",
+      "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "status": "author_approved"
+    },
+    {
+      "id": "E07-A",
+      "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "status": "author_approved"
+    },
+    {
+      "id": "E09-A",
+      "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "status": "author_approved"
+    },
+    {
+      "id": "E09-B",
+      "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "status": "author_approved"
+    },
+    {
+      "id": "E09-C",
+      "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+      "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+      "status": "author_approved"
+    },
+    {
+      "id": "E09-D",
+      "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+      "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+      "status": "author_approved"
+    },
+    {
+      "id": "E10-A",
+      "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "status": "author_approved"
+    },
+    {
+      "id": "E10-B",
+      "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+      "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+      "status": "author_approved"
+    },
+    {
+      "id": "E10-C",
+      "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+      "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "status": "author_approved"
+    },
+    {
+      "id": "E10-D",
+      "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+      "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+      "status": "author_approved"
+    },
+    {
+      "id": "E11-A",
+      "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+      "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+      "status": "author_approved"
+    },
+    {
+      "id": "E11-B",
+      "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+      "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "status": "author_approved"
+    },
+    {
+      "id": "E11-C",
+      "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+      "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+      "status": "author_approved"
+    },
+    {
+      "id": "E11-D",
+      "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+      "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+      "status": "author_approved"
+    },
+    {
+      "id": "E12-A",
+      "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+      "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+      "status": "author_approved"
+    },
+    {
+      "id": "E12-B",
+      "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+      "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+      "status": "author_approved"
+    },
+    {
+      "id": "E12-C",
+      "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+      "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+      "status": "author_approved"
+    },
+    {
+      "id": "E12-D",
+      "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+      "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+      "status": "author_approved"
+    },
+    {
+      "id": "E13-A",
+      "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+      "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+      "status": "author_approved"
+    },
+    {
+      "id": "E13-B",
+      "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+      "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "status": "author_approved"
+    },
+    {
+      "id": "E13-C",
+      "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+      "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "status": "author_approved"
+    },
+    {
+      "id": "E07-B",
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "E13-D",
+      "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "status": "author_approved"
+    },
+    {
+      "id": "E08",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "G01",
+      "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "status": "author_approved"
+    },
+    {
+      "id": "G02",
+      "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "status": "author_approved"
+    },
+    {
+      "id": "G03",
+      "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "status": "author_approved"
+    },
+    {
+      "id": "G04",
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "B01-A",
+      "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "status": "author_approved"
+    },
+    {
+      "id": "B01-B",
+      "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "status": "author_approved"
+    },
+    {
+      "id": "B01-C",
+      "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "status": "author_approved"
+    },
+    {
+      "id": "B01-D",
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "B02",
+      "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "status": "author_approved"
+    },
+    {
+      "id": "B03",
+      "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "status": "author_approved"
+    },
+    {
+      "id": "V01",
+      "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "status": "author_approved"
+    },
+    {
+      "id": "V02",
+      "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "status": "author_approved"
+    },
+    {
+      "id": "V04",
+      "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "status": "author_approved"
+    },
+    {
+      "id": "V05",
+      "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+      "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+      "status": "author_approved"
+    },
+    {
+      "id": "V06",
+      "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "status": "author_approved"
+    },
+    {
+      "id": "V07",
+      "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+      "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+      "status": "author_approved"
+    },
+    {
+      "id": "L01",
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "status": "author_approved"
+    },
+    {
+      "id": "L01_plan",
+      "file": "review/assets/style_tests/L01_plan_xfiles_ink_approved.png",
+      "sha256": "815f8e481cdd344d6bfd2403be9374d16f2d668b3cfbc302aaf8bba872b2b5bc",
+      "status": "author_approved"
+    },
+    {
+      "id": "L01b",
+      "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+      "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "status": "author_approved"
+    },
+    {
+      "id": "L02",
+      "file": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+      "sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+      "status": "author_approved"
+    },
+    {
+      "id": "L03",
+      "file": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+      "sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+      "status": "author_approved"
+    },
+    {
+      "id": "L04",
+      "file": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+      "sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+      "status": "author_approved"
+    },
+    {
+      "id": "L05",
+      "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+      "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "status": "author_approved"
+    },
+    {
+      "id": "L06",
+      "file": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+      "sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+      "status": "author_approved"
+    },
+    {
+      "id": "L07",
+      "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+      "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "status": "author_approved"
+    },
+    {
+      "id": "L08",
+      "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+      "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "status": "author_approved"
+    },
+    {
+      "id": "L09",
+      "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+      "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "status": "author_approved"
+    },
+    {
+      "id": "L10",
+      "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+      "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "status": "author_approved"
+    },
+    {
+      "id": "L11",
+      "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+      "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+      "status": "author_approved"
+    },
+    {
+      "id": "L12",
+      "file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+      "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+      "status": "author_approved"
+    },
+    {
+      "id": "L13",
+      "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+      "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+      "status": "author_approved"
+    },
+    {
+      "id": "L14",
+      "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "status": "author_approved"
+    },
+    {
+      "id": "L15",
+      "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "status": "author_approved"
+    },
+    {
+      "id": "L16",
+      "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "status": "author_approved"
+    },
+    {
+      "id": "L17",
+      "file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+      "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+      "status": "author_approved"
+    },
+    {
+      "id": "L18",
+      "file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "status": "author_approved"
+    },
+    {
+      "id": "L19",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "L20",
+      "file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "status": "author_approved"
+    },
+    {
+      "id": "L21",
+      "file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA01",
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA02",
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA03",
+      "file": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+      "sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA04",
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+      "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA05",
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+      "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA06",
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+      "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA07",
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+      "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA08",
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+      "sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA09",
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+      "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA10",
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+      "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+      "status": "author_approved"
+    },
+    {
+      "id": "LA11",
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "P01",
+      "file": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+      "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+      "status": "author_approved"
+    },
+    {
+      "id": "P02",
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "P03",
+      "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+      "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+      "status": "author_approved"
+    },
+    {
+      "id": "P04",
+      "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "status": "author_approved"
+    },
+    {
+      "id": "P05",
+      "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "status": "author_approved"
+    },
+    {
+      "id": "P06",
+      "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+      "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+      "status": "author_approved"
+    },
+    {
+      "id": "P07",
+      "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+      "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+      "status": "author_approved"
+    },
+    {
+      "id": "P08",
+      "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "status": "author_approved"
+    },
+    {
+      "id": "P09",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "status": "ready_for_author_review"
+    },
+    {
+      "id": "K01",
+      "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+      "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+      "status": "author_approved"
+    }
+  ],
+  "approved": 106,
+  "pending": [
+    "E07-B",
+    "E08",
+    "C01",
+    "C11",
+    "G04",
+    "P02",
+    "L19",
+    "LA11",
+    "P09",
+    "B01-D"
+  ],
+  "existing_pdf_versions": {
+    "changes": 0,
+    "full": 0,
+    "archive": 8
+  },
+  "history": "review/history/pre_B10"
+}

@@ -1,0 +1,1590 @@
+{
+  "date": "2026-12-07",
+  "source": "explicit author message in this chat",
+  "status": "all_current_visual_references_author_approved",
+  "decisions": [
+    {
+      "id": "ARTEM_LIKENESS",
+      "description": "Use author photo source/author_face.png for the face, short haircut and full short beard. Previous invented gaunt face rejected."
+    },
+    {
+      "id": "ARTEM_BUILD",
+      "description": "Make Artyom more brutal and muscular: broad shoulders, strong neck and arms, natural athletic proportions. This author-approved comic interpretation overrides lean body wording in novel for visual portrayal only; original PDF is unchanged."
+    },
+    {
+      "id": "KEEP_STYLE",
+      "description": "Author said the rest is OK: keep leather biker jacket, palette and general painterly style. This does not approve any unseen comic pages."
+    },
+    {
+      "id": "BAR_BASE",
+      "description": "Author prefers uploaded source/author_bar_reference.png as bar base: curved timber vaults, hanging warm lanterns, mezzanine, antique wood and stone. Adapt minimally to the no-exterior-windows/no-exit state of chapter1. Previous generated room is not the environment master."
+    },
+    {
+      "id": "STYLE_CONFIRMED",
+      "description": "European graphic novel with mystical horror, muted colors; latest user explicitly selected this style. Keep author face and muscular build from preceding message."
+    },
+    {
+      "id": "ARTEM_REFINEMENT_02",
+      "supersedes": [
+        "ARTEM_BUILD"
+      ],
+      "description": "Latest author correction: previous sheet too heavy and not cinematic enough; remove beard. Current target: recognizable author likeness, short buzz cut, completely clean-shaven, fit athletic build with trim waist and defined shoulders, not bulky or gaunt. More cinematic lighting within European painted graphic novel. New rendered sheet still awaits review.",
+      "partially_supersedes": {
+        "ARTEM_LIKENESS": "facial hair only; user-photo likeness remains active"
+      }
+    },
+    {
+      "id": "ARTEM_V04_ACCEPTED_VETERAN",
+      "description": "Author says current Artyom v04 appearance is good. Keep likeness, clean-shaven face and lean athletic body. Make subtle veteran cues via upright balanced posture, economy of gesture and attentive composed gaze; civilian biker jacket stays. No invented rank, branch, uniform, weapons or scars. v04 likeness direction accepted; revised v05 candidate pending review."
+    },
+    {
+      "id": "BAR_NO_PAINTINGS",
+      "description": "Explicit author override: remove ALL paintings and their frames from accepted bar atmosphere. Keep timber vaults, flame lanterns, mezzanine, counter, deer head, furniture and stone floor. Replace art with continuous walls/panelling. First scene still has no exterior doors/windows. Novel unchanged; visual adaptation differs deliberately."
+    },
+    {
+      "id": "APPROVAL_WORKFLOW_ACCEPTED",
+      "description": "Author likes the concrete production/approval plan with 12 main characters, 21 location groups, episodic designs and props.",
+      "author_quote": "супер мне нравится"
+    },
+    {
+      "id": "GENERATE_ALL_REVIEW_MATERIALS",
+      "description": "Author authorizes preparation of source-based prompts and generation of all visual reference candidates for comment/approval. This authorizes generation before individual review; unseen results are not pre-approved.",
+      "author_quote": "сгенерируй все и отдай на согласование, я буду комментариями править или утверждать"
+    },
+    {
+      "id": "CINEMATIC_COMICS_REFERENCES",
+      "description": "Hellblazer/John Constantine, The Sandman and Mara and Morok are visual mood/cinematic references. Keep approved painterly realism, subdued colours, faces and architecture; use references for motivated light, staging, expressive faces and dark urban/Slavic fantasy atmosphere. Do not copy their characters or settings.",
+      "author_quote": "именно кинематографические черты бери за пример возьми комиксы топовые от dc hellraiser с джон константином что маг как вариант или песочный человек мара и морок и т д"
+    },
+    {
+      "id": "ARTEM_BAR_WAITRESS_APPROVED",
+      "description": "Current Artyom v05 appearance and bar v03 are explicitly accepted. Waitress face/hair/body/clothing as seen in the pilot are accepted. Preserve these designs; create new views only without redesign. This does not approve each pilot page, unseen new characters, floor plan or print output.",
+      "author_quote": "ну и локацию бара и как выглядит артем и официанка - топ сохрани это мне нравится"
+    },
+    {
+      "id": "FINISH_HERE_CODEX_AFTER_APPROVALS",
+      "date": "2026-12-05",
+      "author_quote": "в общем доделай все здась как мы планировали; после всех утверждений подготовь все необходимое для кодекса; забей на облака",
+      "decision": "Завершить визуальные материалы и согласования в текущем чате. Остановить Cloud/GitHub-перенос. Финальный пакет для Codex подготовить после утверждений.",
+      "supersedes": [
+        "active_cloud_transfer_plan"
+      ]
+    },
+    {
+      "id": "CORE_CAST_APPROVED_EXCEPT_ANTON",
+      "date": "2026-12-05",
+      "author_quote": "мы сейчас работаем только с основными персонажами c01-c12 и там я согласовал всех кроме антона, оснальное пока не согласовывал для инфо, чтобы ты лишнее не согласовал",
+      "scope": [
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "decision": "Приняты только перечисленные основные персонажи. C03 Антон требует переделки. E-доски, остальные локации, предметы и обложка не утверждены; прежнее принятие бара сохранено.",
+      "excluded": [
+        "C03",
+        "all E boards",
+        "all new location candidates",
+        "all props",
+        "K01"
+      ],
+      "anton_direction": "Боевой, сильный, смелый и волевой человек системы; жёсткий, твёрдый в убеждениях.",
+      "audit_scope": "Проверить полноту персонажей по всей книге; не принимать и не менять остальные образы автоматически."
+    },
+    {
+      "id": "ANTON_V03_AND_WATER_SPIRIT_APPROVED",
+      "date": "2026-12-05",
+      "author_quote": "утверждаю Антона и водяного",
+      "scope": [
+        "C03",
+        "E03-W"
+      ],
+      "decision": "Приняты новый боевой Антон v03 и отдельный лист Водяного E03-W. Основной состав C01–C12 утверждён полностью; Водяной принят как дополнительный персонаж. Другие материалы E03 и остальные E/L/P/K не утверждаются этим сообщением; прежний L01 сохраняется.",
+      "supersedes_pending_status_for": [
+        "C03",
+        "E03-W"
+      ],
+      "approved_masters": {
+        "C03": {
+          "file": "review/assets/characters/C03_anton_v03_combat.png",
+          "version": "v03_combat",
+          "sha256": "ea842b65050b2ee58c0bd5814452910d3e40a0ed6673cb2191b468163f753a71"
+        },
+        "E03-W": {
+          "file": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png",
+          "version": "standalone_v01",
+          "sha256": "d42c4b23f20d8f54104d69b88b4ef064daf66aca104a23b27efaa48236786004"
+        }
+      }
+    },
+    {
+      "id": "E01_CAST_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "да слушай мне нравится\nутверждаю",
+      "scope": [
+        "E01"
+      ],
+      "asset_ids": [
+        "char_alexey",
+        "char_olga_fever",
+        "char_sergey"
+      ],
+      "decision": "Утверждены только три показанных образа E01: Алексей Карпов, Ольга / лихорадка (женский облик и отражение) и Серёга. Амулет Серёги будет согласован отдельно как реквизит. Остальные материалы не приняты автоматически.",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E01.png",
+        "version": "E01_v01",
+        "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405"
+      },
+      "next_review": "E02",
+      "continuation_quote": "давай"
+    },
+    {
+      "id": "E02_V02_CAST_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "да все ок всех утверждаю",
+      "scope": [
+        "E02"
+      ],
+      "asset_ids": [
+        "char_igor",
+        "char_alyona",
+        "char_igor_daughter",
+        "char_gromov"
+      ],
+      "decision": "Утверждены только четыре образа последнего показанного E02 v02: Игорь, Алёна, их дочь и Громов. Решение не распространяется на остальные дополнительные листы. Прикреплённый прежний E01 уже был принят; повторного расширения согласования нет.",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46"
+      },
+      "next_review": "E03",
+      "next_review_scope": [
+        "char_north_shopkeeper",
+        "char_north_son",
+        "char_district_officer"
+      ],
+      "limitations": [
+        "Приняты только четыре показанных образа актуального E02 v02; другие E/L/P/K и страницы не утверждены этим сообщением.",
+        "Образ Водяного остаётся принятым только по отдельному E03-W; старое изображение в общем E03 и остальные персонажи E03 этим решением не утверждаются."
+      ],
+      "additional_confirmation": {
+        "author_quote": "согласовал же",
+        "attached_file": "E02_Characters.pdf",
+        "meaning": "Дополнительное прямое подтверждение уже принятого E02; объём согласования не расширен."
+      }
+    },
+    {
+      "id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+      "date": "2026-12-06",
+      "author_quotes": [
+        "за ориентир рисовки возьми плиз комикс майор гром чумной доктор",
+        "переработай все ) в стиле бабл",
+        "а лучше в стиле комикс секретные материалы ) он ближе по духу",
+        "но в русском стиле как ты делал - топ, стиль ток под комикс секретные материалы",
+        "покажи пример плиз",
+        "было-стало",
+        "а теперь первые 3 страницы комикса сцены в баре покажи"
+      ],
+      "decision": "Новейший ориентир рисовки — внутренние страницы комиксов The X-Files / «Секретные материалы»: выраженная тушь, крупные тени, обобщённый реализм и сдержанный локальный цвет. Сохранить российский мир, славянскую мистику, принятые личности, костюмы, архитектуру и события. Предварительное направление BUBBLE заменено. Автор запросил переработку всего набора; текущий конкретный просмотр — проба Артёма было/стало и первые три страницы бара.",
+      "supersedes_rendering_only": [
+        "KEEP_STYLE",
+        "STYLE_CONFIRMED",
+        "CINEMATIC_COMICS_REFERENCES"
+      ],
+      "preserves": [
+        "all_explicit_existing_character_identity_approvals",
+        "bar_architecture_and_no_paintings_override",
+        "source_book_and_dialogue",
+        "Russian_Slavic_world"
+      ],
+      "scope": "style_direction_and_authorization_to_prepare_candidates",
+      "not_an_approval_of_generated_outputs": true,
+      "current_sample": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "current_pilot_layout": "storyboards/pilot_layout_xfiles_v01.json"
+    },
+    {
+      "id": "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW",
+      "date": "2026-12-06",
+      "author_quote": "супер согласован формат\nтеперь двигаемся по шагам\nприсылай сюда по одному персонажу, локации и т д для ознакомления и утверждения\nне нужно скопом как ранее, строго по одному шагу и итерации\nкак только говорю подтверждаю - переходим к следующему персонажу, локации и тд чтобы подготовить проект к кодекс и уже в кодекс сделать полноценный комикс что я в литрес и бабл  и в ридеро издать смогу",
+      "decision": "Утверждён показанный визуальный формат комикса: новая тушевая рисовка, русский мир и подача страниц. Далее строго один персонаж, одна локация или один предмет на одну итерацию; следующий только после явного подтверждения текущего. При правке сначала возвращается исправленная версия того же объекта. Здесь готовим согласованные материалы, затем в проекте Codex создаём полный комикс для последующей подготовки к Литрес, BUBBLE и Ridero.",
+      "approved_scope": [
+        "visual_style_direction_as_shown_in_three_page_bar_sample",
+        "visual_page_and_lettering_presentation"
+      ],
+      "excludes_automatic_approval": [
+        "individual_new_character_renderings",
+        "all_locations_or_objects",
+        "future_pages",
+        "full_script_adaptation",
+        "printing_specs_or_publisher_acceptance"
+      ],
+      "workflow": "one_review_unit_at_a_time",
+      "current_review_id": "C01",
+      "current_registry_id": "char_artem",
+      "supersedes_workflow": [
+        "multi_card_review_blocks",
+        "batch_author_approval_queue"
+      ]
+    },
+    {
+      "id": "C01_INK_V01_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "артема согласовал\nдальше",
+      "scope": [
+        "C01"
+      ],
+      "asset_ids": [
+        "char_artem"
+      ],
+      "decision": "Утверждена показанная новая комиксная карточка Артёма C01. Следующий активный шаг — только C02 Макс.",
+      "approved_master": {
+        "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+        "version": "xfiles_ink_v01",
+        "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+      },
+      "next_review": "C02",
+      "not_approved": [
+        "C02_and_all_other_new_renderings",
+        "locations",
+        "props",
+        "unshown_or_future_pages"
+      ]
+    },
+    {
+      "id": "C02_INK_V01_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "согласовано дальше",
+      "scope": [
+        "C02"
+      ],
+      "asset_ids": [
+        "char_max"
+      ],
+      "decision": "Утверждена только показанная новая комиксная карточка обычного Макса C02. Следующий шаг — один Антон C03. Поздние состояния Нави и сна в этот лист не входят.",
+      "approved_master": {
+        "file": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+        "version": "xfiles_ink_v01",
+        "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8"
+      },
+      "next_review": "C03"
+    },
+    {
+      "id": "FIVE_ITEM_BATCH_REVIEW",
+      "date": "2026-12-06",
+      "author_quote": "все же очень долго по одному ) давай по 5 сразу ? батчем пойдем )))",
+      "decision": "Перейти на пакеты по пять отдельных карточек. Рисовка и прежние утверждения сохраняются. Автор может принять пакет целиком или дать замечания к отдельным карточкам.",
+      "review_mode": "five_items_per_batch",
+      "first_batch": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "supersedes_workflow": [
+        "INK_FORMAT_APPROVED_SINGLE_ITEM_REVIEW: strict one-item rule only"
+      ],
+      "preserves": [
+        "format_approval",
+        "C01_INK_V01_APPROVED",
+        "C02_INK_V01_APPROVED",
+        "all_older_base_identity_approvals"
+      ],
+      "not_an_approval_of_unseen_outputs": true
+    },
+    {
+      "id": "ADAPTIVE_BATCH_SIZE_CHOSEN",
+      "date": "2026-12-06",
+      "author_quote": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+      "decision_kind": "assistant_workflow_choice_author_requested",
+      "decision": "По просьбе автора выбрать оптимальный рабочий шаг: 5 персонажей, 3 локации, 5 предметов, 3 последовательные страницы; обложка одним вариантом. Текущий пакет C03–C07 не меняется. Частичные правки относятся только к названным карточкам.",
+      "batching_policy": {
+        "mode": "adaptive_batches",
+        "default_cards": 5,
+        "characters": 5,
+        "locations": 3,
+        "props": 5,
+        "consecutive_comic_pages": 3,
+        "cover_concepts": 1,
+        "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+        "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+        "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+        "chosen_by": "assistant_workflow_choice_author_requested",
+        "current_batch_unchanged": [
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07"
+        ]
+      },
+      "not_an_approval_of_unseen_outputs": true
+    },
+    {
+      "id": "INK_B01_C03_C07_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "утверждаю все, дальше",
+      "scope": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "asset_ids": [
+        "char_anton",
+        "char_vitaly",
+        "char_semyon",
+        "char_vyacheslav",
+        "char_lada"
+      ],
+      "decision": "Утверждены все пять показанных новых карточек C03–C07 ink_v01; оттенок кожи Вячеслава принят в показанном варианте. Продолжить C08–C12.",
+      "approved_masters": [
+        {
+          "review_id": "C03",
+          "file": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3"
+        },
+        {
+          "review_id": "C04",
+          "file": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8"
+        },
+        {
+          "review_id": "C05",
+          "file": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728"
+        },
+        {
+          "review_id": "C06",
+          "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e"
+        },
+        {
+          "review_id": "C07",
+          "file": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413"
+        }
+      ],
+      "approved_review_document": {
+        "file": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+        "sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3",
+        "attached_copy_matches": true
+      },
+      "next_review_batch": "INK-B02",
+      "next_review_ids": [
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "limitations": [
+        "Только показанные C03–C07; другие новые изображения этим сообщением не утверждены."
+      ]
+    },
+    {
+      "id": "INK_B02_C08_C11_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+      "author_message_id": null,
+      "scope": [
+        "C08",
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "asset_ids": [
+        "char_leshy",
+        "char_house_spirit",
+        "char_shapeshifter_sister",
+        "char_waitress"
+      ],
+      "decision": "Утверждены только четыре показанных новых карточки C08–C11 ink_v01. Бармен C12 явно исключён из утверждения: автор просит отдельный мудрый/мистический вариант и допускает сохранение прежнего.",
+      "approved_masters": [
+        {
+          "review_id": "C08",
+          "file": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee"
+        },
+        {
+          "review_id": "C09",
+          "file": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232"
+        },
+        {
+          "review_id": "C10",
+          "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8"
+        },
+        {
+          "review_id": "C11",
+          "file": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1"
+        }
+      ],
+      "approved_review_document": {
+        "file": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+        "sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+        "attached_filename": "Nezakryty_Schet_Review_Batch_02.pdf",
+        "attached_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+        "attached_copy_matches": true,
+        "approved_review_ids": [
+          "C08",
+          "C09",
+          "C10",
+          "C11"
+        ],
+        "excluded_review_ids": [
+          "C12"
+        ]
+      },
+      "next_review_ids": [
+        "C12"
+      ],
+      "next_action": "Дождаться выбора автора после отдельного показа альтернативы C12.",
+      "limitations": [
+        "Only C08–C11. C12 ink_v01 is retained, not approved and not rejected.",
+        "No new approval or next-batch presentation for E/L/P/K assets, later states or complete pages."
+      ]
+    },
+    {
+      "id": "C12_MYSTIC_ALTERNATIVE_REQUESTED",
+      "date": "2026-12-06",
+      "author_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+      "author_message_id": null,
+      "scope": [
+        "C12"
+      ],
+      "asset_ids": [
+        "char_bartender"
+      ],
+      "status": "author_requested_alternative_for_comparison",
+      "decision": "Подготовить и показать отдельно более мудрый/мистический образ бармена с намёком на мистику. Прежний ink_v01 сохранить как полноценный вариант выбора. Альтернатива уже показана; окончательное решение автора не получено.",
+      "retained_option": {
+        "file": "review/assets/style_tests/C12_xfiles_ink_v01.png",
+        "version": "xfiles_ink_v01",
+        "sha256": "f3daee870426910697e766666c22e3344f4579feab05c786a39a999dafb80928",
+        "author_approved": false,
+        "rejected": false
+      },
+      "choice_manifest": "review/ACTIVE_C12_CHOICE.json",
+      "selected_option": null,
+      "not_an_approval_of_C12_outputs": true
+    },
+    {
+      "id": "C12_INK_V02_MYSTIC_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "согласована вторая версия",
+      "scope": [
+        "C12"
+      ],
+      "asset_ids": [
+        "char_bartender"
+      ],
+      "decision": "Утверждена вторая показанная версия бармена C12 ink_v02_mystic. Теперь все12 основных персонажей приняты в новой рисовке. Продолжить следующую пятёрку дополнительных персонажей по действующему порядку.",
+      "approved_master": {
+        "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+        "version": "xfiles_ink_v02_mystic",
+        "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b"
+      },
+      "choice_manifest": "review/ACTIVE_C12_CHOICE.json",
+      "selected_option": "B",
+      "not_selected_retained": "review/assets/style_tests/C12_xfiles_ink_v01.png",
+      "next_review_batch": "INK-B03",
+      "next_review_ids": [
+        "E01-A",
+        "E01-B",
+        "E01-C",
+        "E02-A",
+        "E02-B"
+      ]
+    },
+    {
+      "id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+      "date": "2026-12-06",
+      "author_quote": "алену блондинкой сделай а остальное - согласовано",
+      "scope": [
+        "E01-A",
+        "E01-B",
+        "E01-C",
+        "E02-A"
+      ],
+      "asset_ids": [
+        "char_alexey",
+        "char_olga_fever",
+        "char_sergey",
+        "char_igor"
+      ],
+      "status": "author_approved",
+      "decision": "Утверждены только четыре показанных ink_v01: Алексей Карпов, Ольга/лихорадка, Серёга, Игорь. Алёна требует изменения цвета волос.",
+      "approved_masters": {
+        "E01-A": {
+          "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b"
+        },
+        "E01-B": {
+          "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878"
+        },
+        "E01-C": {
+          "file": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c"
+        },
+        "E02-A": {
+          "file": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21"
+        }
+      },
+      "excluded_scope": [
+        "E02-B initial and revised sheet",
+        "Sergey amulet",
+        "unshown characters, locations, props, states and pages"
+      ]
+    },
+    {
+      "id": "E02_B_ALYONA_BLONDE_REQUESTED",
+      "date": "2026-12-06",
+      "author_quote": "алену блондинкой сделай а остальное - согласовано",
+      "scope": [
+        "E02-B"
+      ],
+      "asset_ids": [
+        "char_alyona"
+      ],
+      "status": "superseded_by_explicit_return_to_original",
+      "decision": "Алёна должна быть блондинкой. Меняется только цвет волос во всех пяти ракурсах; сохраняются лицо, причёска, возраст, тело, одежда, кружка и компоновка.",
+      "supersedes": "Прежний рыжевато-каштановый цвет волос в визуальных референсах Алёны; роман не изменяется.",
+      "baseline": {
+        "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+        "version": "xfiles_ink_v01",
+        "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+        "author_approved": false,
+        "status": "hair_revision_requested_retained_history"
+      },
+      "candidate": {
+        "file": "review/assets/style_tests/E02-B_xfiles_ink_v02_blonde.png",
+        "version": "xfiles_ink_v02_blonde",
+        "sha256": "65b867cca6bf94aeec12b8c7d0dae23d525341ffd90d5d07fb4dc4cd4325080f",
+        "status": "awaiting_author_review",
+        "author_approved": false,
+        "ink_review_id": "E02-B",
+        "batch_id": "INK-B03",
+        "qa": "qa/style_tests/E02-B_xfiles_v02_blonde.json"
+      },
+      "author_approved_candidate": false,
+      "superseded_by": "E02_B_ORIGINAL_INK_V01_RESTORED_APPROVED"
+    },
+    {
+      "id": "E02_B_ORIGINAL_INK_V01_RESTORED_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "не верни алену как было\nсогласуй и приступай дальше",
+      "scope": [
+        "E02-B"
+      ],
+      "asset_ids": [
+        "char_alyona"
+      ],
+      "status": "author_approved",
+      "decision": "Вернуть и утвердить исходный E02-B ink_v01, затем продолжить следующий пакет. Каштановые волосы восстановлены выбором исходного файла, без повторной генерации.",
+      "approved_master": {
+        "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+        "version": "xfiles_ink_v01",
+        "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8"
+      },
+      "supersedes": "E02_B_ALYONA_BLONDE_REQUESTED",
+      "not_selected_retained": {
+        "file": "review/assets/style_tests/E02-B_xfiles_ink_v02_blonde.png",
+        "version": "xfiles_ink_v02_blonde",
+        "sha256": "65b867cca6bf94aeec12b8c7d0dae23d525341ffd90d5d07fb4dc4cd4325080f",
+        "status": "not_selected_author_returned_to_v01",
+        "author_approved": false,
+        "ink_review_id": "E02-B",
+        "batch_id": "INK-B03",
+        "qa": "qa/style_tests/E02-B_xfiles_v02_blonde.json"
+      },
+      "next_batch": "INK-B04"
+    },
+    {
+      "id": "INK_B04_ALL_FIVE_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "согласовано",
+      "scope": [
+        "E02-C",
+        "E02-D",
+        "E03-A",
+        "E03-B",
+        "E03-W"
+      ],
+      "asset_ids": [
+        "char_igor_daughter",
+        "char_gromov",
+        "char_north_shopkeeper",
+        "char_north_son",
+        "char_water_spirit"
+      ],
+      "status": "author_approved",
+      "decision": "Утверждены все пять показанных карточек INK-B04: дочь Игоря и Алёны, Громов, хозяйка северного магазина, её сын и Водяной. Продолжить следующую пятёрку.",
+      "approved_masters": {
+        "E02-C": {
+          "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336"
+        },
+        "E02-D": {
+          "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3"
+        },
+        "E03-A": {
+          "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d"
+        },
+        "E03-B": {
+          "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71"
+        },
+        "E03-W": {
+          "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef"
+        }
+      },
+      "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+      "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+      "next_batch": "INK-B05"
+    },
+    {
+      "id": "INK_B05_ALL_FIVE_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "согласовано \nдальше",
+      "scope": [
+        "E03-C",
+        "E04-A",
+        "E04-B",
+        "E04-C",
+        "E04-D"
+      ],
+      "asset_ids": [
+        "char_district_officer",
+        "char_kostya",
+        "char_zoya",
+        "char_dima",
+        "char_marina"
+      ],
+      "status": "author_approved",
+      "decision": "Утверждены участковый Затона, Костя, баба Зоя, Дима и Марина в точных показанных ink_v01. Продолжить следующую пятёрку.",
+      "approved_masters": {
+        "E03-C": {
+          "file": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4"
+        },
+        "E04-A": {
+          "file": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268"
+        },
+        "E04-B": {
+          "file": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8"
+        },
+        "E04-C": {
+          "file": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a"
+        },
+        "E04-D": {
+          "file": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b"
+        }
+      },
+      "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_05.pdf",
+      "review_document_sha256": "98163d4958c84c6f70238dcb409bdfc3827e89c115efc8edc4f150c46adb5fb6",
+      "next_batch": "INK-B06"
+    },
+    {
+      "id": "INK_B06_ALL_FIVE_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "согласовано \nдавай дальше",
+      "scope": [
+        "E05-A",
+        "E05-B",
+        "E05-C",
+        "E06-A",
+        "E06-B"
+      ],
+      "asset_ids": [
+        "char_elena",
+        "char_shapeshifter_brother",
+        "char_nastya",
+        "char_koltsov",
+        "char_denis"
+      ],
+      "status": "author_approved",
+      "decision": "Елена, брат-перевёртыш, Настя, Кольцов и Денис приняты в точных финальных ink_v01 из PDF INK-B06.",
+      "approved_masters": {
+        "E05-A": {
+          "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a"
+        },
+        "E05-B": {
+          "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da"
+        },
+        "E05-C": {
+          "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c"
+        },
+        "E06-A": {
+          "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb"
+        },
+        "E06-B": {
+          "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592"
+        }
+      },
+      "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+      "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+      "next_batch": "INK-B07"
+    },
+    {
+      "id": "ALL_REMAINING_21_INDIVIDUAL_CARDS_SINGLE_PDF",
+      "date": "2026-12-06",
+      "author_quote": "давай все 21 карточку в одном файле конечном сделаем",
+      "status": "author_requested_workflow",
+      "scope": [
+        "E06-C",
+        "E07-A",
+        "E09-A",
+        "E09-B",
+        "E09-C",
+        "E09-D",
+        "E10-A",
+        "E10-B",
+        "E10-C",
+        "E10-D",
+        "E11-A",
+        "E11-B",
+        "E11-C",
+        "E11-D",
+        "E12-A",
+        "E12-B",
+        "E12-C",
+        "E12-D",
+        "E13-A",
+        "E13-B",
+        "E13-C"
+      ],
+      "decision": "Собрать все21 остающихся индивидуальных карточек в один итоговый файл для согласования; размер текущего пакета21 вместо5. Не считать непоказанные материалы принятыми.",
+      "limits": "Только оставшиеся индивидуальные роли. Пара эпилога, кот, группы, бестиарий, состояния, локации и оформление остаются отдельными разделами плана."
+    },
+    {
+      "id": "INK_B07_ALL_21_APPROVED",
+      "date": "2026-12-06",
+      "author_quote": "согласовано\nчто дальше ?",
+      "scope": [
+        "E06-C",
+        "E07-A",
+        "E09-A",
+        "E09-B",
+        "E09-C",
+        "E09-D",
+        "E10-A",
+        "E10-B",
+        "E10-C",
+        "E10-D",
+        "E11-A",
+        "E11-B",
+        "E11-C",
+        "E11-D",
+        "E12-A",
+        "E12-B",
+        "E12-C",
+        "E12-D",
+        "E13-A",
+        "E13-B",
+        "E13-C"
+      ],
+      "asset_ids": [
+        "char_nurse",
+        "char_higher_vampire",
+        "char_cafe_waitress",
+        "char_likhobory_messenger",
+        "char_vitaly_driver",
+        "char_young_department_operative",
+        "char_sushi_manager",
+        "char_bitten_sushi_customer",
+        "char_antons_former_trainee",
+        "char_smalltown_duty_officer",
+        "char_zorka_owner",
+        "char_smalltown_police_chief",
+        "archive_head",
+        "vitaly_secretary",
+        "malinsk_investigator",
+        "zoya_daughter",
+        "malinsk_sergeant_original",
+        "wounded_department",
+        "char_taxi_driver_initial",
+        "char_first_murder_victim",
+        "role_alexey_mother_memory"
+      ],
+      "status": "author_approved",
+      "decision": "Все 21 оставшаяся индивидуальная карточка из приложенного PDF INK-B07 утверждена. Блок индивидуальных мастеров закрыт:53 из53.",
+      "approved_masters": {
+        "E06-C": {
+          "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da"
+        },
+        "E07-A": {
+          "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0"
+        },
+        "E09-A": {
+          "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f"
+        },
+        "E09-B": {
+          "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba"
+        },
+        "E09-C": {
+          "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9"
+        },
+        "E09-D": {
+          "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f"
+        },
+        "E10-A": {
+          "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e"
+        },
+        "E10-B": {
+          "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a"
+        },
+        "E10-C": {
+          "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183"
+        },
+        "E10-D": {
+          "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30"
+        },
+        "E11-A": {
+          "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50"
+        },
+        "E11-B": {
+          "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac"
+        },
+        "E11-C": {
+          "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d"
+        },
+        "E11-D": {
+          "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed"
+        },
+        "E12-A": {
+          "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512"
+        },
+        "E12-B": {
+          "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da"
+        },
+        "E12-C": {
+          "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898"
+        },
+        "E12-D": {
+          "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055"
+        },
+        "E13-A": {
+          "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f"
+        },
+        "E13-B": {
+          "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b"
+        },
+        "E13-C": {
+          "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba"
+        }
+      },
+      "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+      "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+      "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448",
+      "next_phase": "remaining_ensembles_creatures_states_locations_props_cover"
+    },
+    {
+      "id": "INK_B08_ALL_REMAINING_ONE_PDF_REQUESTED",
+      "date": "2026-12-07",
+      "quote": "Все оставшиеся материалы комикса",
+      "scope": "workflow and requested deliverable scope",
+      "decision": "Generate and collect all remaining material in one review PDF. Preserve the53 approved exact individual masters.",
+      "does_not_approve": [
+        "new images",
+        "new environment views",
+        "new state variants",
+        "editorial changes",
+        "publication"
+      ]
+    },
+    {
+      "id": "INK_B08_VISUAL_APPROVAL_WITH_FOUR_CHANGES",
+      "date": "2026-12-07",
+      "quote": "Женщина и ребёнок в эпилоге - добавь больше света как ранее делал ты\n\nбандиты - более неприятными лица сделай как у бандитов чтобы отторжение было у читателя\n\nу официанток убери хвосты, оставь только рожки накладные\n\nтакже звезды сейчас выглядят как пентаграммы - нужно убрать и как реальная звезда сделать а то докопаться могут\n\nостальное - согласовано\n\nно пройдись еще раз, убери признаки ии генерации, иногда проскальзывает в картинках",
+      "scope": "Exact displayed B08 visual sheets except named changes. New renderings remain pending.",
+      "approval_document": {
+        "file": "Nezakryty_Schet_Review_Compact.pdf",
+        "sha256": "add6a85de8e859188d16413a48b9c3314fa1ad3ac36439dc60fab8af5df8804d",
+        "library_file_id": "libfile_fde3_f-d2bc223759948191bb129b66f69a2587_317ef82ee35c8191872b043b5cf52448",
+        "pages": 104
+      },
+      "accepted_ids": [
+        "B01-A",
+        "B01-B",
+        "B01-C",
+        "B01-D",
+        "B02",
+        "B03",
+        "E13-D",
+        "G01",
+        "G02",
+        "G03",
+        "K01",
+        "L01",
+        "L01_plan",
+        "L01b",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L19",
+        "L20",
+        "L21",
+        "LA01",
+        "LA02",
+        "LA03",
+        "LA04",
+        "LA05",
+        "LA06",
+        "LA07",
+        "LA08",
+        "LA09",
+        "LA10",
+        "LA11",
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "V01",
+        "V02",
+        "V04",
+        "V05",
+        "V06",
+        "V07"
+      ],
+      "except_ids": [
+        "E07-B",
+        "E08",
+        "G04",
+        "P02"
+      ],
+      "accepted_versions": [
+        {
+          "id": "B01-A",
+          "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+          "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "B01-B",
+          "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+          "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "B01-C",
+          "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+          "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "B01-D",
+          "file": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+          "sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "B02",
+          "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+          "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "B03",
+          "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+          "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "E13-D",
+          "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+          "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "G01",
+          "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+          "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "G02",
+          "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+          "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "G03",
+          "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+          "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "K01",
+          "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+          "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L01",
+          "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+          "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L01_plan",
+          "file": "review/assets/style_tests/L01_plan_xfiles_ink_v01.png",
+          "sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L01b",
+          "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+          "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L02",
+          "file": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+          "sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L03",
+          "file": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+          "sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L04",
+          "file": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+          "sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L05",
+          "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+          "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L06",
+          "file": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+          "sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L07",
+          "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+          "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L08",
+          "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+          "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L09",
+          "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+          "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L10",
+          "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+          "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L11",
+          "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+          "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L12",
+          "file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+          "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L13",
+          "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+          "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L14",
+          "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+          "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L15",
+          "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+          "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L16",
+          "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+          "sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L17",
+          "file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+          "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L18",
+          "file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+          "sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L19",
+          "file": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+          "sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L20",
+          "file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+          "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "L21",
+          "file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+          "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA01",
+          "file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+          "sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA02",
+          "file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+          "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA03",
+          "file": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+          "sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA04",
+          "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+          "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA05",
+          "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+          "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA06",
+          "file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+          "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA07",
+          "file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+          "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA08",
+          "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+          "sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA09",
+          "file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+          "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA10",
+          "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+          "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "LA11",
+          "file": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+          "sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P01",
+          "file": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+          "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P03",
+          "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+          "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P04",
+          "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+          "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P05",
+          "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+          "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P06",
+          "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+          "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P07",
+          "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+          "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P08",
+          "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+          "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "P09",
+          "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+          "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "V01",
+          "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+          "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "V02",
+          "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+          "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "V04",
+          "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+          "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "V05",
+          "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+          "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "V06",
+          "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+          "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+          "version": "xfiles_ink_v01"
+        },
+        {
+          "id": "V07",
+          "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+          "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+          "version": "xfiles_ink_v01"
+        }
+      ],
+      "additional_related_revisions": [
+        "C01",
+        "C11",
+        "L19",
+        "LA11"
+      ],
+      "technical_cleanup_revisions": [
+        "P09",
+        "B01-D"
+      ],
+      "does_not_approve": [
+        "unseen new renderings",
+        "future story panels",
+        "unshown editorial choices",
+        "publication or payments"
+      ]
+    },
+    {
+      "id": "EPILOGUE_MORE_LIGHT",
+      "scope": [
+        "E07-B"
+      ],
+      "rule": "Усилить свет из двери и свечение контуров; сохранить анонимность женщины и ребёнка, не определять пол ребёнка."
+    },
+    {
+      "id": "BANDITS_REPULSIVE_EXPRESSIONS",
+      "scope": [
+        "E08"
+      ],
+      "rule": "Сделать лица более неприятными за счёт жестоких, презрительных, наглых выражений; сохранить3разных лица и исходные одежду/комплекцию."
+    },
+    {
+      "id": "WAITRESSES_NO_TAILS",
+      "scope": [
+        "C11",
+        "G04",
+        "future_waitress_views"
+      ],
+      "rule": "Удалить все декоративные хвосты официанток; оставить только накладные рожки на ободках. Внешность и одежда сохраняются."
+    },
+    {
+      "id": "CELESTIAL_STARS_NO_PENTAGRAMS",
+      "scope": [
+        "C01",
+        "C11",
+        "P02",
+        "related_scene_symbols",
+        "future_panels"
+      ],
+      "rule": "Маленький светлый центр с тонкими свободными лучами разной длины; без замкнутого пятиконечного контура, пятиугольника, звёздного переплетения или оккультной пентаграммы. Сохранять число, анатомическую сторону и последовательность счёта. Это авторское визуальное решение адаптации; исходный роман не переписывается."
+    },
+    {
+      "id": "PROFESSIONAL_COMIC_FINISH",
+      "scope": "entire_current_visual_package_and_future_production",
+      "rule": "Повторный визуальный аудит всех актуальных листов и пилота. Убирать конкретные генеративные дефекты и слабую отделку: пластик/случайную фактуру, бесцельную штриховку, сломанные руки/предметы/перспективу. Сохранять уверенную тушь, намеренные тени, устойчивую внешность и российскую атмосферу."
+    },
+    {
+      "id": "INK_B10_UNIFIED_STYLE_AND_CONTEXT_REQUEST",
+      "date": "2026-12-07",
+      "author_quotes": [
+        "на 11 странице у барменш все еще есть хвосты демонические - убери\n\nв баре оставь более современных и молодых людей на 11 странице более старые\n\nрационально наполняй персонажами и предметами локации в зависимости от контекста\n\n59 страница у официантки так же есть хвост\n\n64 страница правый верхний монстр физически неправильный - нога отдельно от тела нарисована - ошибка",
+        "и кажется что часть картинок не совсем под стиль комикса ?\n\nориентир - то что мы согласовали где сцена в баре и c01, c11 артем официантка и т д",
+        "все должно быть в одном стиле комикса что мы ранее согласовали"
+      ],
+      "description": "Unify every illustration with approved bar pilot/C01/C11. Remove all waitress tails; younger modern bar visitors; contextual population/props; repair P07 connected limb anatomy. This requests revisions and grants no new approvals.",
+      "implementation": "bible/STYLE_LOCK.md; bible/SCENE_CONTEXT_RULES.md; review/INK_B10_REQUEST.json"
+    },
+    {
+      "id": "INK_B10_ALL_43_APPROVED",
+      "date": "2026-12-07",
+      "author_quote": "согласовано",
+      "record": "review/approval_2026_12_07_B10.json",
+      "approved_review_ids": [
+        "G04",
+        "P02",
+        "P07",
+        "E07-B",
+        "C01",
+        "C11",
+        "E08",
+        "B01-D",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L12",
+        "L14",
+        "L15",
+        "L16",
+        "L18",
+        "L19",
+        "L20",
+        "L21",
+        "LA01",
+        "LA02",
+        "LA03",
+        "LA04",
+        "LA05",
+        "LA06",
+        "LA07",
+        "LA08",
+        "LA09",
+        "LA10",
+        "LA11",
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P09"
+      ],
+      "description": "All 43 displayed B10 current visual versions approved; entire 116-sheet current reference set now approved. Editorial proposals retain specific existing statuses."
+    }
+  ],
+  "current_visual_rules": {
+    "artem": "Лицо по фото автора; короткая стрижка; полностью без бороды, усов и щетины; подтянутое атлетичное тело, без тяжёлого торса. Гражданская косуха. Прошлое военного — через осанку, экономные жесты и внимательный взгляд.",
+    "bar": "Принята архитектура выбранного бара: деревянные своды, антресоль, фонари, стойка, оленья голова, мебель и каменный пол. Удалены все картины и рамы. В начале нет наружных дверей и окон.",
+    "style": "Единая графичная тушевая манера реальных согласованных барных страниц, C01 и C11. Точные опоры и критерии: bible/STYLE_LOCK.md.",
+    "approval_workflow": "Все 116 точных текущих референсных листов утверждены. Новых визуальных согласований по этому каталогу не требуется. Будущие сюжетные страницы и отдельные редакционные вопросы учитываются отдельно.",
+    "bartender": "Утверждён C12 ink_v02_mystic: мягче взгляд, лёгкая знающая улыбка, седина и тонкий отблеск в глазах. Имя, природа и способности остаются нераскрытыми; новых сюжетных фактов это решение не вводит.",
+    "alyona": "Утверждён точный исходный E02-B ink_v01: рыжевато-каштановые волосы в низком пучке. Просьба сделать блондинкой отменена последним указанием; ink_v02_blonde не выбран.",
+    "waitress": "Утверждён C11 v04: принятые лицо, волосы и одежда; хвост отсутствует, рожки накладные; одна лучистая звезда в пламени и льду по сцене.",
+    "stars": "Светлый центр и тонкие свободные лучи без пятиконечного замкнутого контура/переплетения. Счёт и анатомическая сторона строго по сцене.",
+    "professional_finish": "Контур, тени и цвет едины; физические соединения и опоры проверяются вручную. Не заявлять, что изображения нарисованы людьми, или гарантировать нераспознаваемость генерации.",
+    "scene_context": "Состав людей и предметов по конкретному эпизоду; правила bible/SCENE_CONTEXT_RULES.md. Весенние сцены Затонска сохраняют весеннюю растительность.",
+    "bar_crowd": "На G04 молодые взрослые в современной одежде. Старик с газетой относится к другому кафе Отдела и сохраняется."
+  },
+  "approval_scope": {
+    "artem_v04_base": "accepted_by_author; likeness and build stay",
+    "artem_v05_veteran": "author_approved_appearance",
+    "bar_architecture_and_atmosphere": "accepted_by_author",
+    "bar_v03_no_paintings": "author_approved_architecture_atmosphere",
+    "pilot_pages": "generated and lettered, not author approved",
+    "future_characters_and_locations": "not approved by prior general comments",
+    "waitress_pilot_appearance": "author_approved_pilot_appearance_and_dedicated_C11_sheet",
+    "all_other_generated_candidates": "Only exact assets covered by explicit current registry decisions are approved; other candidates await review.",
+    "core_characters_C01_C12": "historical_base_design_masters_and_all12_new_ink_masters_approved; C12_selected_ink_v02_mystic",
+    "anton_C03": "author_approved_v03_combat",
+    "water_spirit_E03_W": "historical_standalone_v01_approved; current_exact_xfiles_ink_v01_approved_in_INK_B04",
+    "E01_characters": "author_approved_alexey_olga_fever_sergey_on_displayed_board; amulet_not_approved",
+    "E02_characters": "author_approved_igor_alyona_daughter_gromov_on_displayed_v02",
+    "xfiles_style_test": "format and all12 core new ink masters approved; additional cast and other new materials require explicit review",
+    "artem_C01_ink_v01": "author_approved_exact_displayed_rendering",
+    "max_C02_ink_v01": "author_approved_exact_displayed_base_rendering",
+    "ink_batch_01_C03_C07": "author_approved_exact_five_displayed_renderings",
+    "ink_batch_02_C08_C11": "author_approved_exact_four_displayed_final_renderings; excludes_C12",
+    "bartender_C12_ink_v01": "retained_comparison_option_not_approved_not_rejected",
+    "bartender_C12_ink_v02_mystic": "author_approved_exact_second_displayed_option",
+    "ink_batch_03_four_cards": "author_approved_exact_E01_A_E01_B_E01_C_E02_A_ink_v01",
+    "alyona_E02_B": "author_approved_exact_original_ink_v01; blonde_variant_not_selected",
+    "ink_batch_03": "all_five_original_ink_v01_sheets_author_approved; individual_decision_records_preserved",
+    "ink_batch_04": "all_five_exact_ink_v01_sheets_author_approved; includes_shown_water_spirit_forms",
+    "ink_batch_05": "all_five_exact_ink_v01_sheets_author_approved",
+    "ink_batch_06": "all_five_exact_final_ink_v01_sheets_author_approved",
+    "ink_batch_07": "all_21_exact_final_individual_ink_v01_sheets_author_approved",
+    "individual_ink_cast": "All53exactcurrentindividualmastersapproved_including_C01v02_C11v04",
+    "ink_batch_08": "59originaldisplayedvisualversionsapproved;4explicitexceptions; latertechnicalrevisionsareseparate",
+    "ink_batch_09": "Historical_review_stage;5unchangedexactversionsapproved_in_B10;supersededversionsremain_history",
+    "ink_batch_10": "All43exactdisplayedversionsauthorapproved;116of116currentreference_sheets_approved"
+  }
+}

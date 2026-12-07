@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "result": "passed",
+  "explicit_author_quote": "да все ок всех утверждаю",
+  "new_approved_registry_ids": [
+    "char_igor",
+    "char_alyona",
+    "char_igor_daughter",
+    "char_gromov"
+  ],
+  "approved_image": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+  "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+  "core_approved": 12,
+  "additional_approved": 8,
+  "approved_registry_records": 21,
+  "unique_approved_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "E01",
+    "E02",
+    "E03-W",
+    "L01"
+  ],
+  "next_review_id": "E03",
+  "next_review_scope": [
+    "char_north_shopkeeper",
+    "char_north_son",
+    "char_district_officer"
+  ],
+  "other_new_approvals": 0,
+  "new_image_generation_calls": 0,
+  "all_approved_hashes_verified": true,
+  "master_path_fallbacks": [],
+  "water_spirit_master_preserved": "E03-W; earlier appearance inside E03 not approved",
+  "artifact_scope": "Only four E02 v02 character appearances; no new prop, location, cover or page approval.",
+  "additional_confirmation": {
+    "author_quote": "согласовал же",
+    "attached_file": "E02_Characters.pdf",
+    "meaning": "Дополнительное прямое подтверждение уже принятого E02; объём согласования не расширен."
+  }
+}

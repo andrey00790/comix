@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-07",
+  "id": "L03",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+  "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fcb8e17a-0208-4273-812b-4cfb6087fed4.png",
+  "prompt_file": "prompts/style_tests/L03_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "ea4023f1f55e2855e683f0ec0303e0c4302e43921bbabedf91dfc95b0bf6afc5",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+    "sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    11,
+    12,
+    100,
+    112,
+    113,
+    160,
+    163,
+    164
+  ],
+  "actual_views": [
+    "Верх слева: первый вход и слегка выдвинутый ящик.",
+    "Верх справа: комната с отодвинутым креслом и раскрытым кругом.",
+    "Низ слева: обратный вид той же комнаты.",
+    "Низ справа: поздняя кухня, тайник у окна и банка с горбушкой."
+  ],
+  "book_evidence": [
+    "PDF 11-12: Старый пятиэтажный дом рядом с парком; старая деревянная входная дверь. В квартире подозрительно чисто: холодный кофе, надкусанный бутерброд, слегка выдвинутый ящик, нарушенный порядок одной книги, исчезнувший предмет оставил чистый прямоугольник в пыли. Под прижатым креслом ковром меловой круг; письменный стол, блокнот, диван.",
+    "PDF 100, 160: Позднее вторая книга спрятана под половицей кухни у окна, в ткани и промасленной бумаге; кухня освещается жёлтым светом.",
+    "PDF 112-113, 164: Позднее на подоконнике маленькая дорожная банка из-под чая с угольком и горбушка; в кухне есть плитка на стене.",
+    "PDF 163: книга падает на плитку; PDF 164 упоминает стеновую плитку и щель между половицами; PDF 160 задаёт тайник под доской у окна."
+  ],
+  "design_proposals": [
+    "Скромная жилaя квартира с письменным столом у боковой стены, низким книжным шкафом, креслом и диваном; относительное расположение предлагается.",
+    "Грязновато-серые обои и простая кухонная плитка; без роскоши и без тавернных сводов.",
+    "Четвёртый кадр — отдельное позднее состояние кухни, не одновременное с первым поиском.",
+    "Смешанный пол: доски у окна и плитка в проходе предложены для совмещения указаний книги; не утверждает правку текста.",
+    "Меловая геометрия условна и требует приведения к окончательному реквизитному эталону перед страницами."
+  ],
+  "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Keep the same modest apartment/office furniture and recurring viewpoints. Retain the slightly open drawer; distinguish the first visit from the moved-chair/revealed chalk-circle state. Keep the late kitchen as a separate later state, with the window-side floorboard hiding place, small tea tin and bread crust. The chalk mark remains the same simple existing geometry; do not invent star knots or pentagrams. No new people or luxury furnishings. Preserve the existing differences in daylight and later yellow kitchen light.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four apartment/kitchen views retained with the moved-chair chalk-circle state separated from first arrival.",
+      "Late kitchen retains the floorboard hiding place, small tin and bread crust; furniture, windows and access routes remain.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B01-C",
+  "id": "B01-C",
+  "registry_id": null,
+  "audit_id": "ghouls",
+  "audit_ids": [
+    "ghouls"
+  ],
+  "name": "Упыри — худой и широкий типы",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+  "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-4ce21f20-85ce-41d0-88fb-c20783c64d0f.png",
+  "prompt_file": "prompts/style_tests/B01-C_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/B01-C_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "626db99b548e7c102b63882632fbb92dd43d3f126632f853a02d9b594dc149bd",
+  "prompt_hashes": {
+    "prompts/style_tests/B01-C_xfiles_ink_v01.txt": "626db99b548e7c102b63882632fbb92dd43d3f126632f853a02d9b594dc149bd",
+    "prompts/assets/bestiary/B01_v02.txt": "e5a0f5953055de55eddcee08184d7287149d99e80b9de20cad16774a528fbce8"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/bestiary/B01_v02.txt"
+  ],
+  "source_board_id": "B01",
+  "source_board": "review/assets/bestiary/B01.png",
+  "source_region": "bottom left",
+  "source_board_sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+  "reference_inputs": [
+    {
+      "file": "review/assets/bestiary/B01.png",
+      "sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "bottom left"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    164,
+    165,
+    182
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF164: упырь на перекошенном камне, длинные руки, впалая грудь, тёмные потёки у рта.",
+    "PDF182: другой широкий упырь с руками как лопаты. Тождество с упырём164 не установлено."
+  ],
+  "design_proposals": [
+    "Точные лица, серый тон кожи и рваная одежда продолжают старый кандидат. Два типа не получают имён.",
+    "У худого типа кожа целая, анатомическая худоба показана рельефом рёбер без открытого тела."
+  ],
+  "actual_views": [
+    "Худой упырь на низком перекошенном камне",
+    "Широкий упырь с большими кистями"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Два разных типа, не Вячеслав и не высший вампир.",
+      "У обоих по две руки и ноги; видимые кисти и ступни связаны с конечностями, основные пальцы различимы.",
+      "Худой тип имеет опору на камень и землю; широкий стоит на двух ступнях.",
+      "Нет боя, жертв, новых открытых ран или графического усиления."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/B01-C_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-4ce21f20-85ce-41d0-88fb-c20783c64d0f.png",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "prompt_sha256": "626db99b548e7c102b63882632fbb92dd43d3f126632f853a02d9b594dc149bd",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это типажи двух представителей группы, а не утверждение превращения одного человека в другого.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "ghouls",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

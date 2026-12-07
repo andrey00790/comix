@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "review_mode": "adaptive_batches",
+  "format_status": "author_approved",
+  "batch_id": "INK-B03",
+  "batch_size": 5,
+  "review_ids": [
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B"
+  ],
+  "names": [
+    "Алексей Карпов",
+    "Ольга / лихорадка",
+    "Серёга",
+    "Игорь",
+    "Алёна"
+  ],
+  "status": "completed_author_approved",
+  "shown_review_ids": [
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B"
+  ],
+  "approved_new_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B"
+  ],
+  "author_approved": true,
+  "batching_policy": {
+    "mode": "adaptive_batches",
+    "default_cards": 5,
+    "characters": 5,
+    "locations": 3,
+    "props": 5,
+    "consecutive_comic_pages": 3,
+    "cover_concepts": 1,
+    "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+    "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+    "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+    "chosen_by": "assistant_workflow_choice_author_requested",
+    "initial_batch_at_policy_choice": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ]
+  },
+  "scope": "Все пять исходных карточек ink_v01 пакета INK-B03 утверждены. Алёна возвращена к исходному цвету волос; светловолосая версия не выбрана.",
+  "source_id_mapping": [
+    {
+      "ink_review_id": "E01-A",
+      "registry_id": "char_alexey",
+      "source_board_id": "E01",
+      "source_region": "слева"
+    },
+    {
+      "ink_review_id": "E01-B",
+      "registry_id": "char_olga_fever",
+      "source_board_id": "E01",
+      "source_region": "в центре"
+    },
+    {
+      "ink_review_id": "E01-C",
+      "registry_id": "char_sergey",
+      "source_board_id": "E01",
+      "source_region": "справа"
+    },
+    {
+      "ink_review_id": "E02-A",
+      "registry_id": "char_igor",
+      "source_board_id": "E02",
+      "source_region": "сверху слева"
+    },
+    {
+      "ink_review_id": "E02-B",
+      "registry_id": "char_alyona",
+      "source_board_id": "E02",
+      "source_region": "сверху справа"
+    }
+  ],
+  "on_confirm": "Completed; no new approval needed for these exact five masters.",
+  "on_changes": "Only new explicit requested changes can alter accepted masters.",
+  "entries": [
+    {
+      "review_id": "E01-A",
+      "registry_id": "char_alexey",
+      "name": "Алексей Карпов",
+      "source_board_id": "E01",
+      "source_region": "слева",
+      "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+      "preview": "exports/batches/INK_B03/E01-A.png",
+      "prompt_files": [
+        "prompts/style_tests/E01-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E01-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E01.png",
+      "base_sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "approval_scope": "Standalone new ink rendering and shown additional design views; original accepted identity retained.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "алену блондинкой сделай а остальное - согласовано",
+        "decision_id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+        "review_id": "E01-A",
+        "accepted_scope": [
+          "Точный показанный отдельный тушевой лист E01-A ink_v01; внешность, одежда, ракурсы и показанные детали."
+        ],
+        "limitations": [
+          "Алёна E02-B исключена из этого утверждения: для неё запрошен блонд. Другие карточки, локации, реквизит и страницы не утверждены этим сообщением."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+        "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+      }
+    },
+    {
+      "review_id": "E01-B",
+      "registry_id": "char_olga_fever",
+      "name": "Ольга / лихорадка в её облике",
+      "source_board_id": "E01",
+      "source_region": "в центре",
+      "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878",
+      "preview": "exports/batches/INK_B03/E01-B.png",
+      "prompt_files": [
+        "prompts/style_tests/E01-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E01-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E01.png",
+      "base_sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "approval_scope": "Standalone new ink rendering and shown additional design views; original accepted identity retained.",
+      "special_state": "The hag is confined to the mirror, from the accepted former board; not a new person or a claim of resurrection.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "алену блондинкой сделай а остальное - согласовано",
+        "decision_id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+        "review_id": "E01-B",
+        "accepted_scope": [
+          "Точный показанный отдельный тушевой лист E01-B ink_v01; внешность, одежда, ракурсы и показанные детали."
+        ],
+        "limitations": [
+          "Алёна E02-B исключена из этого утверждения: для неё запрошен блонд. Другие карточки, локации, реквизит и страницы не утверждены этим сообщением."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+        "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+      }
+    },
+    {
+      "review_id": "E01-C",
+      "registry_id": "char_sergey",
+      "name": "Серёга",
+      "source_board_id": "E01",
+      "source_region": "справа",
+      "file": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c",
+      "preview": "exports/batches/INK_B03/E01-C.png",
+      "prompt_files": [
+        "prompts/style_tests/E01-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E01-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E01.png",
+      "base_sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "approval_scope": "Standalone new ink rendering and shown additional design views; original accepted identity retained.",
+      "excluded_scope": "Amulet design and shape are not part of this card.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "алену блондинкой сделай а остальное - согласовано",
+        "decision_id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+        "review_id": "E01-C",
+        "accepted_scope": [
+          "Точный показанный отдельный тушевой лист E01-C ink_v01; внешность, одежда, ракурсы и показанные детали."
+        ],
+        "limitations": [
+          "Алёна E02-B исключена из этого утверждения: для неё запрошен блонд. Другие карточки, локации, реквизит и страницы не утверждены этим сообщением.",
+          "Отдельный амулет Серёги не показан на карточке и не утверждён."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+        "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+      }
+    },
+    {
+      "review_id": "E02-A",
+      "registry_id": "char_igor",
+      "name": "Игорь",
+      "source_board_id": "E02",
+      "source_region": "сверху слева",
+      "file": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21",
+      "preview": "exports/batches/INK_B03/E02-A.png",
+      "prompt_files": [
+        "prompts/style_tests/E02-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E02-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "base_sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "approval_scope": "Standalone new ink rendering and shown additional design views; original accepted identity retained.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "алену блондинкой сделай а остальное - согласовано",
+        "decision_id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+        "review_id": "E02-A",
+        "accepted_scope": [
+          "Точный показанный отдельный тушевой лист E02-A ink_v01; внешность, одежда, ракурсы и показанные детали."
+        ],
+        "limitations": [
+          "Алёна E02-B исключена из этого утверждения: для неё запрошен блонд. Другие карточки, локации, реквизит и страницы не утверждены этим сообщением."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+        "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+      }
+    },
+    {
+      "review_id": "E02-B",
+      "registry_id": "char_alyona",
+      "name": "Алёна",
+      "source_board_id": "E02",
+      "source_region": "сверху справа",
+      "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+      "prompt_files": [
+        "prompts/style_tests/E02-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E02-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "base_sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "approval_scope": "Standalone new ink rendering and shown additional design views; original accepted identity retained.",
+      "author_request": "алену блондинкой сделай а остальное - согласовано",
+      "not_selected_history": [
+        {
+          "file": "review/assets/style_tests/E02-B_xfiles_ink_v02_blonde.png",
+          "version": "xfiles_ink_v02_blonde",
+          "sha256": "65b867cca6bf94aeec12b8c7d0dae23d525341ffd90d5d07fb4dc4cd4325080f",
+          "status": "not_selected_author_returned_to_v01",
+          "author_approved": false,
+          "ink_review_id": "E02-B",
+          "batch_id": "INK-B03",
+          "qa": "qa/style_tests/E02-B_xfiles_v02_blonde.json"
+        }
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "не верни алену как было\nсогласуй и приступай дальше",
+        "decision_id": "E02_B_ORIGINAL_INK_V01_RESTORED_APPROVED",
+        "review_id": "E02-B",
+        "accepted_scope": [
+          "Точный исходный тушевой лист E02-B ink_v01 с рыжевато-каштановыми волосами, показанный в исходном пакете INK-B03."
+        ],
+        "limitations": [
+          "Светловолосый ink_v02_blonde не выбран. Будущие карточки, локации и страницы этим сообщением не утверждены."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+        "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+      },
+      "preview": "exports/batches/INK_B03/E02-B.png"
+    }
+  ],
+  "previous_batch": "review/batches/INK-B02.json",
+  "next_review_phase": "continue_remaining_additional_cast_creatures_states_then_locations",
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+  "pdf_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384",
+  "pdf_pages": 5,
+  "approved_batch_review_ids": [
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B"
+  ],
+  "pending_review_ids": [],
+  "current_review_ids": [],
+  "pdf_role": "Exact five initial ink_v01 sheets now all approved; original Alyona restored.",
+  "latest_author_quote": "не верни алену как было\nсогласуй и приступай дальше",
+  "completed_date": "2026-12-06",
+  "next_batch_id": "INK-B04"
+}

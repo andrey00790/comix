@@ -1,0 +1,105 @@
+{
+  "book_evidence": [
+    "PDF 183–184: винтовая лестница поднимается в красноватый сумрак, затем зал открывается сразу — без двери и порога.",
+    "PDF 178: выше ритуального зала есть вентиляционная галерея с наружным техническим люком. PDF 185: Вячеслав спрыгивает с тёмного карниза над залом.",
+    "PDF 184: на каменном полу багровый круг, в вершинах треугольника три книги — чёрная, светлая берестяная, третья тёмная.",
+    "PDF 187: круг рвётся в трёх местах, чёрную книгу отбрасывает к стене, белая переворачивается и загорается, третья ломается надвое.",
+    "PDF 187: потолок каменный, с трещинами, через которые сочится серый свет. Башня не описана как полностью обрушившаяся.",
+    "PDF 151: переплёт третьей книги почти чёрный, с вишнёвыми жилами на сгибах; этот признак подтверждён отдельно от описания зала."
+  ],
+  "design_proposals": [
+    "Геометрия лестницы, перил, технической галереи и карниза, конструкция люка — постановочное предложение для согласованного маршрута.",
+    "Точные размеры зала, положение лестницы относительно круга и графика ритуала предложены; это не рабочий архитектурный чертёж.",
+    "Каменный потолок исправляет ошибочную деревянную конструкцию прежнего неутверждённого L19.",
+    "Книги на листе — условные виды до утверждения P01; ритуальная графика относится к P02. Перед выпуском страниц обложки приводятся к принятым предметным мастерам.",
+    "Положение обломков, следы белого света и ракурс после ритуала предложены в рамках описанных последствий; персонажи и их тела не добавлены.",
+    "Отказ от лишнего верхнего участка лестницы исправляет нарушение непрерывности прохода в первом тушевом результате.",
+    "Фрагменты третьей книги уменьшены до двух узких половин одного исходного тома; точный рисунок обложки по-прежнему условен."
+  ],
+  "actual_views": [
+    "Последний поворот винтовой лестницы с выходом заподлицо в верхний зал",
+    "Техническая вентиляционная галерея над залом и наружный люк",
+    "Ритуальный зал с тремя книгами до срыва",
+    "Тот же зал после срыва: погасший круг, две половины третьей книги, треснувший каменный потолок"
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Геометрия башни остаётся художественным предложением; масштаб лестницы, карниза и галереи сохранять при будущих сценах.",
+    "Три книги и графика ритуала здесь условны, не подменяют отдельные будущие мастера P01/P02.",
+    "Расположение городского вида башни и поля не сведено в точную географическую карту.",
+    "Новый лист показывает окружение без персонажей; сценическая постановка боя ещё не утверждена."
+  ],
+  "source_pdf_pages": [
+    151,
+    178,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "date": "2026-12-07",
+  "id": "LA11",
+  "review_id": "LA11",
+  "version": "xfiles_ink_v03_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+  "image": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+  "output_path": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+  "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "source_image": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+  "source_image_sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+  "source_qa": "qa/style_tests/LA11_revision_2026_12_07.json",
+  "source_qa_sha256": "54b6a05cf9c79a0c4315ef008472d54e9db1f1d5c81d1e3f821fc81b3dd863b0",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "prompt_file": "prompts/revision_b10/LA11_style_locked.txt",
+  "prompt_sha256": "80588039e911b8de5351495425e6fb7b227975c609497e4055029ec43a61f94f",
+  "generation_tool": "built_in_image_gen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "generation_output": "/workspace/scratch/89b0d549f118/generated_images/exec-fa56d7ce-0643-43ea-825b-109c3dc181a4.png",
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "style_calibration": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота: увереннее контур, крупнее связанные тени и цветовые плоскости, меньше мелкой фактуры и мягкого рендера. Планировка, состав кадров и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Использован именно v02_radial_sign. Лестница выходит в зал заподлицо, без новой двери и верхнего пролёта; галерея, люк и каменный потолок сохранены. До срыва ровно три книги, после — чёрная у стены, светлая повреждённая и две узкие половины одного третьего тома с обращёнными друг к другу рваными краями. Круг разорван в трёх местах, потолок треснул, но не рухнул. Текущие круги сохранены. Обложка третьей книги проверена увеличенным фрагментом: видны вишнёвые жилы/трещины, пентаграммы и звёздная сеть не добавлены.",
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "author_review_required": true,
+  "preservation_note": "Semantic content and design preserved after full visual review; no claim of pixel-exact preservation during generative style editing."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "batch_id": "INK-B08",
+  "status": "succeeded",
+  "file": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+  "pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+  "pages": 104,
+  "visual_sheets": 63,
+  "bytes": 203608496,
+  "library_file_id": "libfile_fde3_f-03b26c2db4808191870ab12b5bab4bcd_317ef82ee35c8191872b043b5cf52448",
+  "library_version": 0,
+  "link": "https://chatgpt.com/library?file_id=libfile_fde3_f-03b26c2db4808191870ab12b5bab4bcd_317ef82ee35c8191872b043b5cf52448&account_id=personal",
+  "author_approved": false
+}

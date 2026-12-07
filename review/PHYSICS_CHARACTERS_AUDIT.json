@@ -1,0 +1,568 @@
+{
+  "schema_version": 1,
+  "scope": "Только 26 актуальных карточек: C01–C12, E01–E13 и отдельная E03-W. Исторические версии не проверяются и не получают статус.",
+  "date": "2026-12-06",
+  "method": "Визуальный просмотр исходных PNG: анатомия, суставы, кисти, посадка одежды, опора/хват предметов, случайные дубли и плавающие детали. Для мистических существ необычная анатомия оценивается относительно художественного замысла.",
+  "status": "completed",
+  "approval_policy": "Авторские утверждения не изменяются. Принятые лица и дизайн не перерисовываются; при серьёзной ошибке создаётся отдельный кандидат исправления.",
+  "limitations": "Выводы относятся к видимым областям и данному разрешению. Скрытые одеждой/перекрытием пальцы не объявляются дефектом. Финальный масштаб печати и взаимодействия предметов на страницах проверяются дополнительно при вёрстке.",
+  "entries": [
+    {
+      "id": "C01",
+      "name": "Артём",
+      "image": "review/assets/characters/C01_artem.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Фигуры и отдельная ладонь",
+          "observation": "Баланс стоящих фигур, контакт подошв с полом, суставы и посадка кожаной куртки правдоподобны. На вынесенной левой ладони различимы четыре пальца и большой палец; это деталь карточки, не лишняя конечность.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C02",
+      "name": "Максим Лебедев / Макс",
+      "image": "review/assets/characters/C02_max.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "28c2d2252d782b0919357abacd65412da4592068d239540100aadde2d6ff2c5f",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Полнофигурный ракурс",
+          "observation": "Две стопы опираются на пол, локти/кисти и направление складок куртки согласованы с нейтральной стойкой. Портретные повторы являются намеренной картой выражений. Явных лишних пальцев или плавающего реквизита нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C03",
+      "name": "Антон — волевая боевая версия",
+      "image": "review/assets/characters/C03_anton_v03_combat.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "ea842b65050b2ee58c0bd5814452910d3e40a0ed6673cb2191b468163f753a71",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Стойка, кисти и одежда",
+          "observation": "Проверена именно боевая версия v03. Устойчивая стойка, обе подошвы на опоре; руки выходят из рукавов в согласованных направлениях, сгибы локтей и складки одежды правдоподобны. Явных лишних пальцев/конечностей и реквизита без опоры нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C04",
+      "name": "Виталий Сергеевич",
+      "image": "review/assets/characters/C04_vitaly.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "afe2c5cb754c7088e1a2fca2ad33dc9f7432f087e2c5eda403b032fefa553c0a",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Стойка, кисти и одежда",
+          "observation": "Поднятая кисть согласована с предплечьем и согнутым локтем; пальцы частично перекрываются в ракурсе, убедительной лишней фаланги не видно. Вторая кисть закономерно скрыта карманом. Пальто, жилет и стопы не нарушают опору.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C05",
+      "name": "Семён",
+      "image": "review/assets/characters/C05_semyon.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "bfb10a24e59fa8ffcd888d47e0d2cfced070d77aee033f695307a55c040a8997",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Стойка, кисти и реквизит",
+          "observation": "Стоящая фигура опирается на обе стопы, плечи и кисти согласованы с небольшим наклоном корпуса. Рукава и брюки дают правдоподобные складки. Дубли портретов намеренные; самостоятельных предметов без опоры нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C06",
+      "name": "Вячеслав",
+      "image": "review/assets/characters/C06_vyacheslav.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "6525a8f503e662337371e71ab1abcd24ab6f9eb5401a342de486344fd99321da",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Стойка, кисти и реквизит",
+          "observation": "Сумка подвешена на видимом диагональном ремне и прилегает к бедру; не висит без крепления. Кисти и стопы анатомически читаются, сухощавые пропорции соответствуют образу вампира. Явных лишних суставов/пальцев нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C07",
+      "name": "Лада / Яга",
+      "image": "review/assets/characters/C07_lada.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "02bd12f84ad1a71318da8e60938f95e7c704c410020d97dcb7edff71d6003136",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, опора, материал одежды",
+          "observation": "Кружка соприкасается с удерживающей кистью, ручка и положение предплечья дают читаемый хват. Вторая кисть в кармане; обе босые стопы опираются на пол, пальцы ног не дублируются. Складки футболки/брюк согласованы с позой.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C08",
+      "name": "Леший",
+      "image": "review/assets/characters/C08_leshy.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "86591b28549a51dbe0e06ce5086792423a27419aabc7d898c9495b95b609ff00",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, опора, материал одежды",
+          "observation": "Крупные узловатые кисти, древесная кожа и ветви в волосах — намеренная анатомия Лешего. Предплечья связаны с плечами, одежда поддерживается поясом, обувь имеет опору. Убедительных лишних конечностей или оторванных деталей нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C09",
+      "name": "Домовой / дедушка-соседушка",
+      "image": "review/assets/characters/C09_house_spirit.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "69430a779ced65afa7d0b075578aa3ba49f8f192515a9bd99967348c2c195b4c",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Стойка и кисти",
+          "observation": "Сутулая стойка и опора обуви правдоподобны; удлинённые узловатые кисти являются намеренным нечеловеческим дизайном. В полном росте тонкие пальцы кисти слева на изображении частично сливаются с текстурой и перекрывают друг друга: точный рисунок фаланг для крупного кадра по этой миниатюре не фиксировать.",
+          "severity": "minor"
+        }
+      ],
+      "severity": "minor",
+      "action": "retain_approved_design; clarify_finger_silhouette_only_if_used_in_closeup"
+    },
+    {
+      "id": "C10",
+      "name": "Сестра-перевёртыш",
+      "image": "review/assets/characters/C10_shapeshifter_sister.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "89e95f601447ad9f13f77b9c99f089a017bb4c0714dedf84607f57dd36ec578c",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Стойка и кисти",
+          "observation": "Человеческая фигура сбалансирована, обе кисти связаны с предплечьями, суставы не инвертированы; куртка и брюки лежат по телу. Ноги и обувь имеют понятную опору. Непреднамеренных дублей и плавающего реквизита нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C11",
+      "name": "Официантка бара",
+      "image": "review/assets/characters/C11_waitress.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "1c7c8e07cad2cc5457fcb4f2ce7832602896ba0d1318f4a2b860315c85e433df",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти и опора реквизита",
+          "observation": "Рожки закреплены на видимом ободке; декоративный хвост продолжается за одежду, признаков самостоятельного плавающего предмета нет. Поза с переносом веса на одну ногу, колени/сапоги и кисти правдоподобны. Повторные портреты — элементы карточки.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "C12",
+      "name": "Бармен",
+      "image": "review/assets/characters/C12_bartender.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "75839c233b668c9019c93a204907bc62a65c635e24a85bd9e35d1ec8527cf9f6",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти и опора реквизита",
+          "observation": "Стакан зажат кистью, полотенце удерживается другой рукой и свисает под действием тяжести. Обе руки согласованы с локтями; фартук поддерживается поясом. Стопы имеют контакт с плоскостью; лишних пальцев/предметов не выявлено.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E01",
+      "name": "Лихоборы и дорога",
+      "image": "review/assets/extra_characters/E01.png",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "source_image_sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти и удержание предметов",
+          "observation": "Руки Алексея имеют читаемые запястья/фаланги и опору на колени; деревянная лошадка удерживается двумя кистями Ольги; амулет Сергея висит на натянутом шнурке, зажатом пальцами. Иное лицо в зеркале — намеренный мистический образ, не физический дефект отражения.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E02",
+      "name": "Семья Игоря и Громов",
+      "image": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти и удержание предметов",
+          "observation": "Проверена v02 с Алёной около 25 лет. Кружка имеет контакт с обеими кистями; игрушка ребёнка поддерживается руками и прижата к корпусу. Детские стопы стоят на плоскости; кисти Игоря/Громова без убедительных лишних пальцев. Четыре ячейки не смешивают тела.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E03",
+      "name": "Северная деревня и затон",
+      "image": "review/assets/extra_characters/E03.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, сидячие позы, опора предметов",
+          "observation": "Актуальные человеческие ячейки: хозяйка — верх слева, сын — верх справа, участковый — низ справа. Кружка имеет читаемый хват, подросток стоит на обеих стопах, папка участкового поддерживается кистью и предплечьем. Нижняя левая ячейка — прежний водяной, не действующий мастер; его актуальная карточка проверяется отдельно как E03-W.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image",
+      "version_scope_note": "Нижний левый водяной в E03 — историческое изображение; для актуального водяного использовать только E03-W, без переноса согласования на старую ячейку."
+    },
+    {
+      "id": "E04",
+      "name": "Парковая и Малинск",
+      "image": "review/assets/extra_characters/E04.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "5a68f0b1bd2ac6a8df1e2d0faa4326f37efd311390eebd8fb44ea345a1f3631c",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, сидячие позы, опора предметов",
+          "observation": "Планшет прижат к корпусу и поддерживается руками; кисти сидящей Зои опираются на колени, руки Димы свисают в согласованных направлениях. Портрет Марины не содержит отдельного реквизита. Убедительных анатомических дублирований не видно; нижние части некоторых фигур кадрированы намеренно.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E05",
+      "name": "Чужие лица и память",
+      "image": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "source_image_sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, опора реквизита и намеренная мистика",
+          "observation": "Проверена только Nastya canon v02. Переплетённые кисти Елены читаются как две руки с нормальными запястьями; браслет прилегает к коже. Вытянутая изменённая анатомия среднего существа — намеренный образ после потери личины, не эталон обычного человеческого тела. Фотокарточка девочки имеет край и контактную тень, не выглядит случайным парящим предметом.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E06",
+      "name": "Люди Отдела",
+      "image": "review/assets/extra_characters/E06.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, опора реквизита и намеренная мистика",
+          "observation": "Папка и бумага прижаты Денисом к корпусу и поддерживаются кистями; рация висит у пояса с понятным креплением. Сумка медсестры удерживается за ручки двумя руками и свисает вниз. Стоящие фигуры и обувь имеют опору, суставы не инвертированы.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E07",
+      "name": "Финальный противник и эпилог",
+      "image": "review/assets/extra_characters/E07.png",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "source_image_sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, опора и реквизит",
+          "observation": "У высшего вампира кисть имеет связанную с предплечьем форму; удлинённые пальцы и чёрная жила к кругу — намеренные мистические признаки. В правой ячейке рука женщины касается дверного косяка, детские кисти силуэтно читаются; скрытые лица и нижняя обрезка композиционны.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E08",
+      "name": "Трое бандитов строительного бизнеса",
+      "image": "review/assets/extra_characters/E08.png",
+      "image_dimensions": [
+        1774,
+        887
+      ],
+      "source_image_sha256": "f77c7d08b193b025b74aa72eab623c1ab8d97eca5cfa2a8dae935ee505e95980",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти, опора и реквизит",
+          "observation": "Все три фигуры имеют устойчивую опору шести ботинок. Цепь лежит на груди; центральный нож выходит из сжатой кисти, не проходит через брюки и не висит отдельно. У правого мужчины скрещённые руки частично скрывают кисть естественно; лишней руки нет.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E09",
+      "name": "Кафе, посыльный, сопровождающий Виталия и оперативник",
+      "image": "review/assets/extra_characters/E09.png",
+      "image_dimensions": [
+        1086,
+        1448
+      ],
+      "source_image_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти и бытовые предметы",
+          "observation": "Телефон поддерживается кистью; мальчик переносит вес на ноги и упирает обе ладони в колени. У сопровождающего сигарета зажата пальцами, указательный жест имеет нормальные суставы. Стакан оперативника обхвачен двумя руками; повязка следует объёму предплечья, ножны закреплены у пояса.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E10",
+      "name": "Суши-бар, укушенный клиент, прежний стажёр и дежурный",
+      "image": "review/assets/extra_characters/E10.png",
+      "image_dimensions": [
+        1199,
+        1312
+      ],
+      "source_image_sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Кисти и бытовые предметы",
+          "observation": "У менеджера две соединённые кисти с согласованными запястьями; у клиента рука касается боковой поверхности шеи без пересечения тела. Стажёр не имеет лишних конечностей. Дежурный держит ручку пальцами, другая кисть лежит на краю стойки; ручка не парит отдельно.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E11",
+      "name": "Хозяйка Зорьки, начальник участка, заведующий архивом, секретарь Виталия",
+      "image": "review/assets/extra_characters/E11.png",
+      "image_dimensions": [
+        1199,
+        1312
+      ],
+      "source_image_sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Контакт рук, одежда и опора реквизита",
+          "observation": "Сумка хозяйки висит на зажатых ручках; свободный жест имеет связанное запястье. Ручка начальника удерживается кистью, часы прилегают к запястью, другая ладонь опирается на бумаги. Очки архивиста опираются на переносицу/уши, сложенные кисти лежат на стойке. Телефонная трубка секретаря удерживается у уха, шнур уходит к аппарату.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E12",
+      "name": "Следователь Малинска, дочь Зои, настоящий сержант, раненый выживший",
+      "image": "review/assets/extra_characters/E12.png",
+      "image_dimensions": [
+        1086,
+        1448
+      ],
+      "source_image_sha256": "d0d4fa6519754389ce0a52b372db47116ec1f2f2433a7226b3521db3c7ebfc8a",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Контакт рук, одежда и опора реквизита",
+          "observation": "У следователя сигарета касается губ, рука свисает с опоры кресла, кружка/пепельница стоят на столе. Ремень сумки дочери Зои зажат в кисти. У сержанта плечевой пояс без деформации. Кисть раненого лежит поверх пледа; складки ткани следуют сидячей позе, конкретная травма не выдумана.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E13",
+      "name": "Дополнительные сценические персонажи",
+      "image": "review/assets/extra_characters/E13.png",
+      "image_dimensions": [
+        1263,
+        1246
+      ],
+      "source_image_sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "status_at_audit": "generated_for_review",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Опора, кисти и намеренные состояния",
+          "observation": "Кисть водителя охватывает руль, её размытие соответствует переднему плану. Голова лежащего человека поддерживается подушкой; одеяло следует корпусу. Ткань в руке женщины зажата пальцами и свисает. У кота две передние лапы опираются на камень, хвост огибает тело; лишних лап/ушей не видно.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    },
+    {
+      "id": "E03-W",
+      "name": "Водяной — отдельная карточка состояний",
+      "image": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png",
+      "image_dimensions": [
+        1536,
+        1024
+      ],
+      "source_image_sha256": "d42c4b23f20d8f54104d69b88b4ef064daf66aca104a23b27efaa48236786004",
+      "status_at_audit": "author_approved",
+      "checked": true,
+      "findings": [
+        {
+          "area": "Опора, кисти и намеренные состояния",
+          "observation": "Проверен отдельный утверждённый мастер состояний. Верхний левый чужой профиль и глаза бревна — намеренные элементы карты форм, подтверждённые panel_map, а не случайные дубли лиц. Во влажной форме руки опираются на бревно/воду; в сухой — кисти на камне, колени под корпусом. Пальцы-корни и усыхание — заданная нечеловеческая пластика.",
+          "severity": "none"
+        }
+      ],
+      "severity": "none",
+      "action": "retain_current_image"
+    }
+  ],
+  "summary": {
+    "requested": 26,
+    "checked": 26,
+    "none": 25,
+    "minor": 1,
+    "major": 0,
+    "image_corrections_generated": 0
+  },
+  "conclusion": "Все 26 текущих карточек просмотрены. Явных серьёзных анатомических ошибок, случайных лишних конечностей и предметов без опоры не выявлено. Для C09 сохранено одно замечание о читаемости узловатых пальцев в будущем крупном плане. Генеративные исправления не создавались; согласованные лица и все исходные PNG сохранены."
+}
+

@@ -1,0 +1,117 @@
+{
+  "book_evidence": [
+    "PDF 88-90: Сначала молодые берёзы и трава, далее плотные ели, старые стволы, перекрученные корни и тёмный мох. Тропы исчезают. Пни перевязаны выцветшими красными лентами, на коре вырезаны знаки.",
+    "PDF 91-92: В глубине огромный старый центральный пень с узловатыми корнями; много красных лент тянутся к соседним деревьям и обратно сетью. Последняя толстая лента проходит через корни.",
+    "PDF 90, 92, 94: После разрезания пут возвращаются ветер, движение ветвей, птицы и тропа; у корней под мхом скрыта книга."
+  ],
+  "design_proposals": [
+    "Четыре вида дают вход, малый узел пут, центральный узел до разрезания и тот же узел после.",
+    "Условные резные геометрические зарубки без читаемой письменности; точные магические символы ещё не утверждены.",
+    "Без фигуры Лешего: согласовывается среда, а его карточка создаётся отдельно.",
+    "Геометрические зарубки условны, не закрепляют магический алфавит; точный рисунок должен быть согласован с реквизитом."
+  ],
+  "actual_views": [
+    "Верх слева: исчезающая лесная тропа.",
+    "Верх справа: малый перевязанный пень.",
+    "Низ слева: центральный пень и сеть красных лент.",
+    "Низ справа: тот же центральный узел после освобождения."
+  ],
+  "source_pdf_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L10",
+  "review_id": "L10",
+  "registry_id": "loc_leshy_forest",
+  "name": "Лес Лешего",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+  "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+  "image_sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+  "source_image_sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+    "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L10_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L10_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L10_xfiles_ink_v02_style_locked.txt": "9c36e40c9e6c63e40429c885d685b52f76896ac7959607a3f26d863b13a4c59a"
+  },
+  "prompt_sha256": "9c36e40c9e6c63e40429c885d685b52f76896ac7959607a3f26d863b13a4c59a",
+  "historical_source_qa": "qa/style_tests/L10_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L10_style_qa.json",
+    "sha256": "bded5d186c1d39adc46003183e8eed165c72d5df67a914fda5682f694e5d9df0"
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four forest views retained with path, small bound stump, central binding network and released state.",
+      "Red ribbon before/after logic and characteristic roots retained; no Leshy, new symbol or other figure added.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark.",
+      "Outdoor birches are now sparse young muted green foliage; dark old damp leaf litter remains plausible for spring. No new leaf-fall carpet or lush summer growth. Forest tree/root positions and intact versus cut binding states retained."
+    ],
+    "blocking_issues_observed": []
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Рисунок приведён к тушевой манере согласованного барного пилота: единый контур, крупные тени, обобщённая фактура и цвет. Содержание и планировка сохранены. Наружная растительность уточнена как весенняя по книге.",
+  "author_override": "Единая рисовка всех материалов по согласованному барному пилоту, C01 и C11; наполнение каждой сцены по контексту книги.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

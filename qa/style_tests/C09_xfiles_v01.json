@@ -1,0 +1,86 @@
+{
+  "review_id": "C09",
+  "character": "Домовой / дедушка-соседушка",
+  "batch": "INK-B02",
+  "use_case": "style-transfer",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6f3e3f40-44a2-43bc-8850-5b33b9505a07.png",
+  "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/characters/C09_house_spirit.png",
+      "role": "edit_target_author_approved_identity",
+      "sha256": "69430a779ced65afa7d0b075578aa3ba49f8f192515a9bd99967348c2c195b4c"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C09_xfiles_ink_v01.txt",
+  "prompt_sha256": "6d79bd18ef9e9d8671fcd9f6fb0fb0b81ec19cfb88e6e5373db4149972d0c8eb",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC LOCK — C09, DOMOVOY / HOUSE SPIRIT (ДЕДУШКА-СОСЕДУШКА):\nImage 1 is the author-approved C09_house_spirit sheet. Preserve THIS particular very old, small, hunched Slavic house spirit: compact stature below an adult human's waist, bent back and shoulders, exact sober weathered face with heavy brow and low forehead, thinning disordered grey/tawny hair, long sparse fibrous tow-like grey/tawny beard and moustache. Keep the same tiny deeply inset eyes, reading like two very dull embers, not luminous neon or large glowing eyes. Preserve his muted weathered skin and the darker root-like hands, do NOT copy the youthful face, buzz cut, clean-shaven rule, muscular stance or light human hands from Image 2. Preserve gruff wary attention and the same tired relieved expression, without making him a comic mascot or cute garden gnome.\nCANONICAL NONHUMAN HANDS: the target has long dark root-like fingers with EXTRA JOINTS, as deliberately established in the novel. Keep this intentional anatomy, finger count, coherent attachment to each palm/wrist, and the target's exact dangling hand gestures. The generic instruction about natural connected anatomy means internally coherent root-like hands here; do NOT shorten or normalize them into ordinary human fingers, and do not add extra floating digits. Preserve readable finger separation and perspective.\nKeep the same baggy faded grey-brown rough shirt, short dark brown weathered vest with the same buttons, cloth waist tie, loose dark trousers and worn soft brown shoes. Translate cloth, beard and hands into expressive clean ink contours, broad spot-black shadow shapes and restrained mostly flat local colours. No photographic fibre weave, tiny pores, random noisy texture or airbrushed volumes. His old body and hunched posture are part of his established normal form, not a new injury. No new scars, weapons, hats, jewellery, symbols, magic props, tea tin, glass jar or miniature body inside any container.\nPreserve the exact FIVE-view target composition: large three-quarter portrait upper left, large right-facing profile upper middle, full hunched standing figure on right, two smaller busts below (gruff watchfulness and tired relief with eyes closed). Match the target's view sizes and placements, preserve identity, age, silhouette and all body proportions. Full hands and shoes remain visible; shoes rest on the ground with clear contact shadows. No extra person or scale figure. Same landscape 3:2 sheet, opaque light neutral-grey background. Only re-illustrate the medium as the same unequivocally hand-drawn coloured ink comic as Image 2.\n",
+  "source_pdf_pages_checked": [
+    107,
+    110,
+    112
+  ],
+  "canon_notes": [
+    "PDF107: сутулый маленький старик; тёмные пальцы-корни длиннее человеческих, имеют лишние суставы. Это намеренная нечеловеческая анатомия.",
+    "PDF110: ниже пояса взрослого, борода как пакля, глаза — два тусклых уголька.",
+    "PDF112: переносится через уголёк в железной чайной банке, не телом внутри банки. На базовом листе банка вообще не добавляется.",
+    "Конкретные черты, костюм и оттенки — сохранение ранее принятого дизайна, не новые буквальные утверждения о книге."
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source references with visible generated result; invoked view_image on copied file. Checked PNG dimensions, RGB mode and SHA.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "drawn_ink_and_flat_colour": true,
+      "photographic_microtexture_removed": true,
+      "five_views_and_layout_preserved": true,
+      "recognizable_target_old_face_and_hunched_silhouette": true,
+      "tow_like_beard_and_sparse_hair_preserved": true,
+      "dim_inset_eyes_no_added_glow": true,
+      "intentional_root_fingers_extra_joints_preserved": true,
+      "fingers_connected_to_palms_wrists": true,
+      "shirt_vest_trousers_soft_shoes_preserved": true,
+      "shoes_grounded_full_hands_and_feet_in_frame": true,
+      "no_new_jar_tin_weapons_symbols_injuries_text": true
+    },
+    "notes": [
+      "Дополнительные суставы и удлинённые узловатые пальцы сохранены сознательно; это не ошибка человеческой анатомии.",
+      "Образ остаётся серьёзным старым соседом; нет гномьей шапки, карикатуры или новых магических эффектов.",
+      "Материалы читаются тушевыми линиями, чёрными тенями и плоскими локальными цветами; пять видов и два выражения сохранены.",
+      "Новая рисовка утверждена автором в частичном принятии INK-B02. Прежняя внешность C09 не изменяла свой отдельный статус."
+    ]
+  },
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+    "author_message_id": null,
+    "decision_id": "INK_B02_C08_C11_APPROVED",
+    "batch_id": "INK-B02",
+    "accepted_scope": [
+      "C09: exact displayed final ink_v01 character sheet in INK-B02"
+    ],
+    "limitations": [
+      "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+      "No approval of later states, other E/L/P/K assets or complete comic pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+    "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_copy_matches": true
+  },
+  "approval_sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232"
+}

@@ -1,0 +1,69 @@
+{
+  "book_evidence": [
+    "PDF 190: за дверью слышны женский смех и детский голос; имена не приходят. В конце дороги дом с медовым светом в окнах и открытой дверью.",
+    "PDF 191: женский силуэт на пороге поднимает голову, маленькая тень рядом начинает бежать навстречу. Свет не позволяет разглядеть лиц. Имена, личности и пол ребёнка не раскрыты."
+  ],
+  "design_proposals": [
+    "Два постановочных этюда одной пары: почти фронтальный и с небольшим поворотом. Это не четыре разных человека и не новые события.",
+    "Точные пропорции, рост, собранные волосы женщины, длина волос ребёнка, свободные тёмные брюки и рубашки, обувь — предложения дизайна. Одежда ребёнка не устанавливает его пол.",
+    "Вертикальный светлый проём служит только схемой контрового света. Архитектуру дома или двери лист не утверждает."
+  ],
+  "actual_views": [
+    "Светлая анонимная пара почти фронтально",
+    "Та же пара под небольшим углом; ребёнок делает шаг из светлой двери"
+  ],
+  "limitations": [
+    "Лист является кандидатом и ещё не утверждён автором.",
+    "Он не раскрывает личность женщины и ребёнка и не устанавливает связь с другими семейными образами воспоминаний.",
+    "Точные костюмы, пропорции и постановка предложены художником. Будущая архитектура эпилогового дома и монтаж финала согласуются отдельно.",
+    "Показаны только два близких к фронтальным ракурса; неизвестные лица намеренно не проектируются."
+  ],
+  "source_pdf_pages": [
+    190,
+    191
+  ],
+  "schema_version": "2.0",
+  "review_id": "E07-B",
+  "id": "E07-B",
+  "registry_id": "char_epilogue_silhouettes",
+  "name": "Женщина и ребёнок в эпилоге",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "version": "xfiles_ink_v02_light",
+  "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+  "image": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+  "output_path": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+  "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "production_method": "built_in_image_gen",
+  "prompt_files": [
+    "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt"
+  ],
+  "prompt_file": "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt",
+  "prompt_sha256": "d670b0197081754accddcf4528c5e292d59ffb595dfbe0b32c935b8ff779a921",
+  "prompt_hashes": {
+    "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt": "d670b0197081754accddcf4528c5e292d59ffb595dfbe0b32c935b8ff779a921"
+  },
+  "author_override": "Автор попросил больше света. Лица и личности женщины и ребёнка, пол ребёнка и природа финала не раскрываются.",
+  "revision_note": "Усилен тёплый свет из двери. Лица женщины и ребёнка остаются скрытыми; позы и два вида сохранены.",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_image": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+  "source_image_sha256": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+  "historical_source_qa": "review/history/B09_qa_before_normalization/E07-B_revision_2026_12_07.json",
+  "historical_source_qa_role": "Historical generation and old approval only; not current prompts, output paths or approval.",
+  "current_generation_evidence": "qa/revision_2026_12_07/E07-B_v02.json",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Final selected image inspected by visual auditor and root; source and current files checked by SHA256."
+  }
+}

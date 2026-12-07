@@ -1,0 +1,1262 @@
+{
+  "schema_version": "1.1",
+  "review_mode": "all_remaining_individual_cards_single_pdf",
+  "format_status": "author_approved",
+  "batch_id": "INK-B07",
+  "batch_size": 21,
+  "review_ids": [
+    "E06-C",
+    "E07-A",
+    "E09-A",
+    "E09-B",
+    "E09-C",
+    "E09-D",
+    "E10-A",
+    "E10-B",
+    "E10-C",
+    "E10-D",
+    "E11-A",
+    "E11-B",
+    "E11-C",
+    "E11-D",
+    "E12-A",
+    "E12-B",
+    "E12-C",
+    "E12-D",
+    "E13-A",
+    "E13-B",
+    "E13-C"
+  ],
+  "names": [
+    "Медсестра Отдела",
+    "Высший вампир",
+    "Официантка обычного кафе",
+    "Мальчик-посыльный из Лихоборов",
+    "Сопровождающий Виталия у BMW",
+    "Молодой оперативник с перевязанной рукой",
+    "Менеджер суши-бара",
+    "Укушенный клиент в халате",
+    "Прежний стажёр Антона",
+    "Дежурный маленького участка",
+    "Хозяйка коровы Зорьки",
+    "Начальник маленького участка",
+    "Заведующий архивом Отдела",
+    "Секретарь Виталия",
+    "Следователь Малинска",
+    "Дочь бабы Зои",
+    "Настоящий сержант",
+    "Раненый сотрудник в избе",
+    "Таксист первой поездки",
+    "Первая жертва земельного дела",
+    "Мать Алексея в воспоминании"
+  ],
+  "status": "completed_author_approved",
+  "shown_review_ids": [
+    "E06-C",
+    "E07-A",
+    "E09-A",
+    "E09-B",
+    "E09-C",
+    "E09-D",
+    "E10-A",
+    "E10-B",
+    "E10-C",
+    "E10-D",
+    "E11-A",
+    "E11-B",
+    "E11-C",
+    "E11-D",
+    "E12-A",
+    "E12-B",
+    "E12-C",
+    "E12-D",
+    "E13-A",
+    "E13-B",
+    "E13-C"
+  ],
+  "approved_new_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B",
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W",
+    "E03-C",
+    "E04-A",
+    "E04-B",
+    "E04-C",
+    "E04-D",
+    "E05-A",
+    "E05-B",
+    "E05-C",
+    "E06-A",
+    "E06-B",
+    "E06-C",
+    "E07-A",
+    "E09-A",
+    "E09-B",
+    "E09-C",
+    "E09-D",
+    "E10-A",
+    "E10-B",
+    "E10-C",
+    "E10-D",
+    "E11-A",
+    "E11-B",
+    "E11-C",
+    "E11-D",
+    "E12-A",
+    "E12-B",
+    "E12-C",
+    "E12-D",
+    "E13-A",
+    "E13-B",
+    "E13-C"
+  ],
+  "approved_batch_review_ids": [
+    "E06-C",
+    "E07-A",
+    "E09-A",
+    "E09-B",
+    "E09-C",
+    "E09-D",
+    "E10-A",
+    "E10-B",
+    "E10-C",
+    "E10-D",
+    "E11-A",
+    "E11-B",
+    "E11-C",
+    "E11-D",
+    "E12-A",
+    "E12-B",
+    "E12-C",
+    "E12-D",
+    "E13-A",
+    "E13-B",
+    "E13-C"
+  ],
+  "pending_review_ids": [],
+  "author_approved": true,
+  "batching_policy": {
+    "mode": "adaptive_batches",
+    "default_cards": 5,
+    "characters": 5,
+    "locations": 3,
+    "props": 5,
+    "consecutive_comic_pages": 3,
+    "cover_concepts": 1,
+    "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+    "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+    "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+    "chosen_by": "assistant_workflow_choice_author_requested",
+    "initial_batch_at_policy_choice": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ],
+    "current_override": {
+      "batch_id": "INK-B07",
+      "individual_character_cards": 21,
+      "delivery": "one_final_review_pdf",
+      "author_quote": "давай все 21 карточку в одном файле конечном сделаем"
+    }
+  },
+  "scope": "Все 21 точная карточка INK-B07 приняты; всего согласовано 53 из 53 индивидуальных мастеров.",
+  "author_request": "давай все 21 карточку в одном файле конечном сделаем",
+  "entries": [
+    {
+      "review_id": "E06-C",
+      "registry_id": "char_nurse",
+      "audit_id": null,
+      "name": "Медсестра Отдела",
+      "audit_name": "Медсестра Отдела",
+      "source_board_id": "E06",
+      "source_region": "справа",
+      "source_pdf_pages": [
+        169,
+        172,
+        174,
+        178
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E06.png",
+      "base_sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "prompt_files": [
+        "prompts/style_tests/E06-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E06-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E06-C.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Портрет спокойной обеспокоенности",
+        "Портрет сосредоточенности",
+        "Полный рост с закрытой сумкой"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E06-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E06-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E07-A",
+      "registry_id": "char_higher_vampire",
+      "audit_id": null,
+      "name": "Высший вампир",
+      "audit_name": "Высший вампир",
+      "source_board_id": "E07",
+      "source_region": "слева",
+      "source_pdf_pages": [
+        83,
+        184,
+        185,
+        186,
+        187
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E07.png",
+      "base_sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+      "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "prompt_files": [
+        "prompts/style_tests/E07-A_xfiles_ink_v01.txt",
+        "prompts/style_tests/E07-A_xfiles_ink_v01_eyes_correction.txt"
+      ],
+      "qa": "qa/style_tests/E07-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E07-A.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Фронтальный портрет",
+        "Полный рост"
+      ],
+      "technical_drafts": [
+        "review/assets/style_tests/drafts/E07-A_xfiles_ink_v01_draft01.png"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E07-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E07-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди.",
+          "Тождество с вампиром Отдела D08 и ритуальные действия этим нейтральным листом не определяются."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E09-A",
+      "registry_id": "char_cafe_waitress",
+      "audit_id": "char_cafe_waitress",
+      "name": "Официантка обычного кафе",
+      "audit_name": "Официантка обычного кафе",
+      "source_board_id": "E09",
+      "source_region": "верх слева",
+      "source_pdf_pages": [
+        14,
+        15
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E09.png",
+      "base_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "prompt_files": [
+        "prompts/style_tests/E09-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E09-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E09-A.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E09-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E09-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E09-B",
+      "registry_id": "char_likhobory_messenger",
+      "audit_id": "char_likhobory_messenger",
+      "name": "Мальчик-посыльный из Лихоборов",
+      "audit_name": "Мальчик-посыльный из Лихоборов",
+      "source_board_id": "E09",
+      "source_region": "верх справа",
+      "source_pdf_pages": [
+        34
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E09.png",
+      "base_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "prompt_files": [
+        "prompts/style_tests/E09-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E09-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E09-B.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Фронтальный портрет",
+        "Полная фигура после бега с руками на коленях"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E09-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E09-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E09-C",
+      "registry_id": "char_vitaly_driver",
+      "audit_id": "char_vitaly_driver",
+      "name": "Сопровождающий Виталия у BMW",
+      "audit_name": "Сопровождающий Виталия у BMW",
+      "source_board_id": "E09",
+      "source_region": "низ слева",
+      "source_pdf_pages": [
+        34
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E09.png",
+      "base_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+      "prompt_files": [
+        "prompts/style_tests/E09-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E09-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E09-C.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E09-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E09-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E09-D",
+      "registry_id": "char_young_department_operative",
+      "audit_id": "char_young_department_operative",
+      "name": "Молодой оперативник с перевязанной рукой",
+      "audit_name": "Молодой оперативник с перевязанной рукой",
+      "source_board_id": "E09",
+      "source_region": "низ справа",
+      "source_pdf_pages": [
+        36,
+        37,
+        83
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E09.png",
+      "base_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+      "prompt_files": [
+        "prompts/style_tests/E09-D_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E09-D_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E09-D.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E09-D",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E09-D из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E10-A",
+      "registry_id": "char_sushi_manager",
+      "audit_id": "char_sushi_manager",
+      "name": "Менеджер суши-бара",
+      "audit_name": "Менеджер суши-бара",
+      "source_board_id": "E10",
+      "source_region": "верх слева",
+      "source_pdf_pages": [
+        41
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E10.png",
+      "base_sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "prompt_files": [
+        "prompts/style_tests/E10-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E10-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E10-A.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Первое выражение",
+        "Второе выражение",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E10-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E10-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E10-B",
+      "registry_id": "char_bitten_sushi_customer",
+      "audit_id": "char_bitten_sushi_customer",
+      "name": "Укушенный клиент в халате",
+      "audit_name": "Укушенный клиент в халате",
+      "source_board_id": "E10",
+      "source_region": "верх справа",
+      "source_pdf_pages": [
+        41
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E10.png",
+      "base_sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+      "prompt_files": [
+        "prompts/style_tests/E10-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E10-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E10-B.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика",
+        "Нижняя середина — вторая мимика/жест",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E10-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E10-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E10-C",
+      "registry_id": "char_antons_former_trainee",
+      "audit_id": "char_antons_former_trainee",
+      "name": "Прежний стажёр Антона",
+      "audit_name": "Прежний стажёр Антона",
+      "source_board_id": "E10",
+      "source_region": "низ слева",
+      "source_pdf_pages": [
+        53,
+        54,
+        60
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E10.png",
+      "base_sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "prompt_files": [
+        "prompts/style_tests/E10-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E10-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E10-C.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика",
+        "Нижняя середина — вторая мимика/жест",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E10-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E10-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E10-D",
+      "registry_id": "char_smalltown_duty_officer",
+      "audit_id": "char_smalltown_duty_officer",
+      "name": "Дежурный маленького участка",
+      "audit_name": "Дежурный маленького участка",
+      "source_board_id": "E10",
+      "source_region": "низ справа",
+      "source_pdf_pages": [
+        64,
+        65
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E10.png",
+      "base_sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+      "prompt_files": [
+        "prompts/style_tests/E10-D_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E10-D_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E10-D.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика",
+        "Нижняя середина — вторая мимика/жест",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E10-D",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E10-D из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E11-A",
+      "registry_id": "char_zorka_owner",
+      "audit_id": "char_zorka_owner",
+      "name": "Хозяйка коровы Зорьки",
+      "audit_name": "Пожилая хозяйка коровы Зорьки",
+      "source_board_id": "E11",
+      "source_region": "верх слева",
+      "source_pdf_pages": [
+        64,
+        65
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E11.png",
+      "base_sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+      "prompt_files": [
+        "prompts/style_tests/E11-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E11-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E11-A.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика или жест",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E11-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E11-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E11-B",
+      "registry_id": "char_smalltown_police_chief",
+      "audit_id": "char_smalltown_police_chief",
+      "name": "Начальник маленького участка",
+      "audit_name": "Начальник маленького участка в деле Игоря",
+      "source_board_id": "E11",
+      "source_region": "верх справа",
+      "source_pdf_pages": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E11.png",
+      "base_sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "prompt_files": [
+        "prompts/style_tests/E11-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E11-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E11-B.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — этюд письма за поверхностью с бумагой",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E11-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E11-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E11-C",
+      "registry_id": "archive_head",
+      "audit_id": "archive_head",
+      "name": "Заведующий архивом Отдела",
+      "audit_name": "Пожилой заведующий архивом Отдела",
+      "source_board_id": "E11",
+      "source_region": "низ слева",
+      "source_pdf_pages": [
+        85,
+        86
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E11.png",
+      "base_sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+      "prompt_files": [
+        "prompts/style_tests/E11-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E11-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E11-C.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика или жест",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E11-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E11-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E11-D",
+      "registry_id": "vitaly_secretary",
+      "audit_id": "vitaly_secretary",
+      "name": "Секретарь Виталия",
+      "audit_name": "Секретарь Виталия",
+      "source_board_id": "E11",
+      "source_region": "низ справа",
+      "source_pdf_pages": [
+        83,
+        124,
+        125
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E11.png",
+      "base_sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+      "prompt_files": [
+        "prompts/style_tests/E11-D_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E11-D_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E11-D.png",
+      "shown_views": [
+        "Слева сверху — крупный портрет 3/4",
+        "Верхняя середина — профиль",
+        "Слева снизу — отдельная мимика или жест",
+        "Нижняя середина — вторая мимика",
+        "Справа — полный рост с обеими ступнями"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E11-D",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E11-D из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E12-A",
+      "registry_id": "malinsk_investigator",
+      "audit_id": "malinsk_investigator",
+      "name": "Следователь Малинска",
+      "audit_name": "Следователь Малинска",
+      "source_board_id": "E12",
+      "source_region": "верх слева",
+      "source_pdf_pages": [
+        119,
+        120,
+        122,
+        123
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E12.png",
+      "base_sha256": "d0d4fa6519754389ce0a52b372db47116ec1f2f2433a7226b3521db3c7ebfc8a",
+      "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+      "prompt_files": [
+        "prompts/style_tests/E12-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E12-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E12-A.png",
+      "shown_views": [
+        "Крупный портрет3/4 с сигаретой",
+        "Профиль",
+        "Фронтальное скептическое выражение",
+        "Полная сидящая фигура в офисном кресле"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E12-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E12-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E12-B",
+      "registry_id": "zoya_daughter",
+      "audit_id": "zoya_daughter",
+      "name": "Дочь бабы Зои",
+      "audit_name": "Дочь бабы Зои",
+      "source_board_id": "E12",
+      "source_region": "верх справа",
+      "source_pdf_pages": [
+        110,
+        111
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E12.png",
+      "base_sha256": "d0d4fa6519754389ce0a52b372db47116ec1f2f2433a7226b3521db3c7ebfc8a",
+      "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+      "prompt_files": [
+        "prompts/style_tests/E12-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E12-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E12-B.png",
+      "shown_views": [
+        "Крупный портрет3/4",
+        "Профиль",
+        "Поджатые губы",
+        "Озабоченная реакция",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E12-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E12-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E12-C",
+      "registry_id": "malinsk_sergeant_original",
+      "audit_id": "malinsk_sergeant_original",
+      "name": "Настоящий сержант",
+      "audit_name": "Обычный сержант — оригинал скопированного лица",
+      "source_board_id": "E12",
+      "source_region": "низ слева",
+      "source_pdf_pages": [
+        118,
+        119,
+        121
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E12.png",
+      "base_sha256": "d0d4fa6519754389ce0a52b372db47116ec1f2f2433a7226b3521db3c7ebfc8a",
+      "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+      "prompt_files": [
+        "prompts/style_tests/E12-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E12-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E12-C.png",
+      "shown_views": [
+        "Крупный портрет в три четверти",
+        "Профиль",
+        "Фронтальный сосредоточенный портрет",
+        "Спокойный портрет в три четверти",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E12-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E12-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E12-D",
+      "registry_id": "wounded_department",
+      "audit_id": "wounded_department",
+      "name": "Раненый сотрудник в избе",
+      "audit_name": "Безымянный раненый сотрудник в избе",
+      "source_board_id": "E12",
+      "source_region": "низ справа",
+      "source_pdf_pages": [
+        172,
+        174,
+        178
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E12.png",
+      "base_sha256": "d0d4fa6519754389ce0a52b372db47116ec1f2f2433a7226b3521db3c7ebfc8a",
+      "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+      "prompt_files": [
+        "prompts/style_tests/E12-D_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E12-D_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E12-D.png",
+      "shown_views": [
+        "Крупный портрет в три четверти",
+        "Профиль",
+        "Фронтальный портрет",
+        "Полная сидящая фигура под одеялом"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E12-D",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E12-D из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E13-A",
+      "registry_id": "char_taxi_driver_initial",
+      "audit_id": "char_taxi_driver_initial",
+      "name": "Таксист первой поездки",
+      "audit_name": "Таксист первой поездки",
+      "source_board_id": "E13",
+      "source_region": "верх слева",
+      "source_pdf_pages": [
+        9,
+        10,
+        11
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E13.png",
+      "base_sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+      "prompt_files": [
+        "prompts/style_tests/E13-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E13-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E13-A.png",
+      "shown_views": [
+        "Крупный портрет в три четверти",
+        "Профиль",
+        "Фронтальный портрет",
+        "Взгляд в сторону",
+        "Полный рост"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E13-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E13-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E13-B",
+      "registry_id": "char_first_murder_victim",
+      "audit_id": "char_first_murder_victim",
+      "name": "Первая жертва земельного дела",
+      "audit_name": "Первая осмотренная жертва земельного дела",
+      "source_board_id": "E13",
+      "source_region": "верх справа",
+      "source_pdf_pages": [
+        38,
+        39
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E13.png",
+      "base_sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "prompt_files": [
+        "prompts/style_tests/E13-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E13-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E13-B.png",
+      "shown_views": [
+        "Крупный лежащий портрет в три четверти с закрытыми глазами",
+        "Профиль головы на подушке",
+        "Полная горизонтально лежащая фигура"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E13-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E13-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди.",
+          "Утверждён эталон внешности погибшего, без добавления прижизненного события."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E13-C",
+      "registry_id": "role_alexey_mother_memory",
+      "audit_id": "role_alexey_mother_memory",
+      "name": "Мать Алексея в воспоминании",
+      "audit_name": "Мать Алексея в памяти/иллюзии",
+      "source_board_id": "E13",
+      "source_region": "низ слева",
+      "source_pdf_pages": [
+        29
+      ],
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E13.png",
+      "base_sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "prompt_files": [
+        "prompts/style_tests/E13-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E13-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet; the old group-board region was an unapproved proposal.",
+      "preview": "exports/batches/INK_B07/E13-C.png",
+      "shown_views": [
+        "Камерный портрет с опущенным взглядом",
+        "Отведённый профиль с опущенными глазами",
+        "Полная сидящая фигура с тканью в руках"
+      ],
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано\nчто дальше ?",
+        "author_message_id": null,
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "review_id": "E13-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E13-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды.",
+          "Предложенная внешность матери в воспоминании; мистический сдвиг лица остаётся сценическим состоянием."
+        ],
+        "limitations": [
+          "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+        "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+        "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+      }
+    }
+  ],
+  "previous_batch": "review/batches/INK-B06.json",
+  "on_confirm": "Completed; no repeat approval needed.",
+  "on_changes": "Only explicitly requested changes can alter approved masters.",
+  "next_review_phase": "epilogue_pair_animal_groups_creatures_states_then_locations",
+  "pdf": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+  "progress_reference": "review/APPROVAL_PROGRESS.json",
+  "pdf_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+  "pdf_pages": 22,
+  "pdf_cards": 21,
+  "pdf_role": "One contents page and 21 exact reference sheets, all explicitly approved after presentation.",
+  "generation_calls": 22,
+  "successful_generations": 22,
+  "current_review_ids": [],
+  "completed_date": "2026-12-06",
+  "latest_author_quote": "согласовано\nчто дальше ?",
+  "next_batch_id": null
+}

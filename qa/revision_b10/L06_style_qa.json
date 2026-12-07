@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-07",
+  "id": "L06",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+  "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-cef298c1-3b16-4186-b049-23ecc4505988.png",
+  "prompt_file": "prompts/style_tests/L06_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "184ab21d251a023046d96630862b9d8d77dfc6774ea9dd1783dc0f72c5aec66a",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+    "sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    37,
+    81,
+    82,
+    105,
+    106
+  ],
+  "actual_views": [
+    "Верх слева: номер с одной кроватью и окном.",
+    "Верх справа: ванная с душем и зеркалом.",
+    "Низ слева: кафе у окна, снаружи трамвай.",
+    "Низ справа: вид из номера на дождливый двор и башню."
+  ],
+  "book_evidence": [
+    "PDF 37: При отеле кафе: стол у окна, кофе с завтраком; за окном серый дождливый день, старый трамвай на остановке.",
+    "PDF 81-82: Номер с ванной и горячим душем, подоконник; вид на дождливый двор с лавочкой, старыми качелями и горкой. Над крышами города видна кирпичная водонапорная башня.",
+    "PDF 105-106: После затона Артём чистит оружие в номере и засыпает на кровати; это всё тот же отель, не квартира Макса."
+  ],
+  "design_proposals": [
+    "Небольшой простой номер с одной кроватью, рабочим столиком, окном и обычной ванной; мебель и цвета автору ещё не показывались.",
+    "Блеклые бежевые стены, серо-зелёное покрывало; гостиница среднего уровня без лоска.",
+    "Вид кафе и жилого номера направлен на разные стороны здания как постановочная гипотеза.",
+    "Навершие башни приведено к цилиндрической промышленной форме L02 вместо зубцов старого L06."
+  ],
+  "specific_invariants": "Exactly FOUR panels in the same 2-by-2 arrangement. Preserve one hotel bed and the modest room layout, the bathroom with shower and mirror, the cafe table by a window with old TRAM outside, and the room view of rainy courtyard with bench/swing/slide and cylindrical industrial brick water tower. No castle crenellations on the tower. Do not turn the hotel into Max apartment. Preserve the existing windows and rain/cloudy daylight. No new weapons, people or objects.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four panels retained: one-bed room, shower/mirror bathroom, cafe with tram, rainy courtyard view.",
+      "No new people or weapons; industrial cylindrical water tower retained rather than a castle.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark.",
+      "Outdoor autumn leaf fall changed to sparse budding spring branches and muted early foliage, consistent with physical book page 8: «Стояло весеннее утро.» Rain, interior colours, tram, courtyard equipment and tower remain. Indoor potted plants and red-berry vase retained."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false,
+  "context_correction": "qa/revision_b10/L06_SEASON_CORRECTION.json",
+  "additional_source_pdf_pages": [
+    8
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "review_id": "C05",
+  "character": "Семён",
+  "use_case": "style-transfer",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-aaa40fe4-728e-4c1f-93f2-6a8b53c88fe2.png",
+  "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/characters/C05_semyon.png",
+      "role": "edit_target_author_approved_identity",
+      "sha256": "bfb10a24e59fa8ffcd888d47e0d2cfced070d77aee033f695307a55c040a8997"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C05_xfiles_ink_v01.txt",
+  "prompt_sha256": "9bf2d935642a2fcb5a2beaa182c149f9d0d5a2233e3c6892fe42087cec93fd3a",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC LOCK — C05, SEMYON:\nImage 1 is the approved C05_semyon sheet. Preserve THIS particular older grey-haired man: weathered broad face, deeply set attentive eyes, strong brow, short uneven grey hair and close grey beard/moustache, deep mature facial folds and the ALREADY PRESENT MULTIPLE OLD HEALED facial scars in the same locations, anatomical sides and directions. Differentiate scars from wrinkles in economical pen lines; no freshly bleeding wounds and no added scars. Preserve the broad shoulders with lean sinewy build, powerful practical hands, age and exact facial features; do not make him thick-bellied, younger, clean-shaven or a copy of Artyom. Preserve his old worn brown leather work jacket with its distinct lapels, seams and pockets, muted tan/brown checked shirt, dark belt and trousers, worn heavy brown lace-up boots. Show leather wear through selective drawn edges and fold shapes, never photographic microtexture. Keep the identical five-view composition: large three-quarter portrait upper left, large right-facing profile upper middle, full-length figure on right, two smaller expressions below (stern attentive look and wry asymmetrical smile). Preserve all poses, facing directions and relative scales, hands and feet fully shown. Brown jacket and shirt retain their local color while black brush shadows and cooler flat shadow planes deliver the same ink-comic medium as Image 2. No weapons, badges, symbols, magic or added props. Entire landscape 3:2 sheet, opaque light neutral-grey background, no text.\n",
+  "author_approved": true,
+  "status": "ready_for_author_review",
+  "qa": {
+    "method": "Visual inspection of both source references and generated image; copied result opened with view_image. File dimensions/mode/hash checked.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "drawn_ink_and_flat_colour": true,
+      "photographic_microtexture_removed": true,
+      "five_views_and_layout_preserved": true,
+      "recognizable_target_identity_age": true,
+      "grey_hair_and_short_grey_beard_preserved": true,
+      "multiple_old_healed_scars_retained": true,
+      "broad_shoulders_sinewy_build_preserved": true,
+      "old_brown_leather_jacket_checked_shirt_trousers_boots_preserved": true,
+      "hands_and_feet_in_frame": true,
+      "stern_and_wry_expressions_preserved": true,
+      "no_new_weapons_fresh_injuries_symbols_text": true
+    },
+    "notes": [
+      "Получен рисованный тушевой лист с чёрными тенями и плоскими локальными цветами; материал кожаной куртки передан выборочными линиями и плоскостями.",
+      "Сохранены седина, короткая серая борода, жилистое широкоплечее сложение и существующие многочисленные зажившие шрамы; свежих ран и крови нет.",
+      "Сохранены пять видов, жёсткий взгляд и асимметричная усмешка нижних этюдов.",
+      "Это новая версия рисовки для утверждения автором; прежняя внешность C05 уже принята, новый файл не объявляется утверждённым."
+    ]
+  },
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "утверждаю все, дальше",
+    "decision_id": "INK_B01_C03_C07_APPROVED",
+    "batch_id": "INK-B01",
+    "accepted_scope": [
+      "C05: exact displayed ink_v01 character sheet in the five-card batch"
+    ],
+    "limitations": [
+      "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+    "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+  }
+}

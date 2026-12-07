@@ -1,0 +1,82 @@
+{
+  "id": "C07_XFILES_V01",
+  "review_id": "C07",
+  "name": "Лада / Яга",
+  "status": "generated_for_author_review",
+  "author_approved": true,
+  "original_identity_approved": true,
+  "mode": "built_in_image_gen",
+  "api_used": false,
+  "cli_used": false,
+  "output_path": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+  "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-6a082e17-3ed7-44e1-b0e0-c44e1cd99e22.png",
+  "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413",
+  "size_pixels": [
+    1536,
+    1024
+  ],
+  "pixels": [
+    1536,
+    1024
+  ],
+  "image_mode": "RGB",
+  "opaque_background": true,
+  "aspect_ratio": "3:2",
+  "prompt_file": "prompts/style_tests/C07_xfiles_ink_v01.txt",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC INVARIANTS — C07 LADA / YAGA:\nThis is the same young ADULT woman, approximately 27 years old, as Image 1. Preserve her own recognizable face in all five views: pronounced natural eyebrows, pale/light skin, her specific straight nose, lips, cheekbone and jaw shape, and her adult thoughtful, self-possessed expression. She is NOT elderly and is not a storybook Baba Yaga. Preserve her thin natural feminine build, dark hair loosely tied in a messy ponytail with a few loose strands framing the face, ordinary worn light grey/taupe home T-shirt, loose BLACK trousers, and BARE feet. No footwear, dress, folk costume, hat, witch accessories or magical aura. No added makeup, jewellery, scars, blood, bruises, bandages or later injuries.\n\nPreserve the exact model-sheet layout of Image 1: the large three-quarter head-and-shoulders portrait on the left; a right-facing profile at upper centre; two smaller distinct expression portraits along the lower centre (serious and subtly wry); and a complete full-body front view on the right, with one hand in her trouser pocket and the other naturally holding the same ordinary ceramic mug by its handle. Keep every head, the entire figure and all toes within the canvas. Do not lose or add a view. Keep the mug and relaxed pose, same wrist anatomy and natural five-finger hands.\n\nOnly the drawing medium transfers from Image 2: clear confident tapered black ink lines, organized flat colours, broad black shadow shapes and restrained cool grey planes. Do not copy that man's face, body, age, cropped hair, military bearing, leather jacket, wrist stars or masculine jaw. Preserve Lada's exact individual face and civilian domestic outfit. Neutral opaque desaturated light-grey background, landscape 3:2, preferably 1536 by 1024. No letters, labels, speech bubbles, frames or watermark.",
+  "reference_inputs": [
+    {
+      "path": "review/assets/characters/C07_lada.png",
+      "role": "author_approved_edit_target; preserve Lada identity, age, body, outfit, poses and all five views",
+      "sha256": "02bd12f84ad1a71318da8e60938f95e7c704c410020d97dcb7edff71d6003136"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "inking and flat-colour medium reference ONLY; do not copy Artyom identity, physique, clothes or marks",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_pdf_pages": [
+    143,
+    147,
+    148,
+    156,
+    168,
+    169,
+    174,
+    183
+  ],
+  "qa": {
+    "visual_inspection_completed": true,
+    "identity": "Recognizable same young adult Lada: specific brow/nose/lips/jaw geometry and light eyes retained across all five views. No Artyom face or cropped hair transferred.",
+    "age_and_body": "Young adult approximately27, thin natural build, light skin. No elderly/folkloric Baba Yaga treatment, no added muscularity.",
+    "hair": "Dark loose messy ponytail and face-framing strands retained.",
+    "outfit_and_props": "Same ordinary light grey/taupe home T-shirt, loose black trousers, bare feet and ordinary ceramic mug held by handle. Other hand remains in pocket.",
+    "composition": "All five views preserved: large left3/4, upper-centre right-facing profile, two lower expression portraits, full body at right with feet and toes inside canvas. Landscape3:2.",
+    "style": "Confident tapering black contours, broad coherent spot-black shadows and mostly flat local colours, with selective fine hatching. Clearly drawn rather than painterly. Opaque neutral light-grey background.",
+    "story_constraints": "No later wounds, blood, bandages, tattoos, scars, magic effects, folk costume, US/FBI identifiers or Artyom costume introduced.",
+    "text": "No text, labels, balloons, decorative frames or watermark.",
+    "open_notes": [
+      "Fine stippling remains faintly within some skin colour planes, comparable to the supplied ink reference; the sheet nevertheless reads as drawn flat-colour art.",
+      "Hard ink facial contours make the lower serious expression slightly firmer than the painterly source; author may comment during the five-character batch review."
+    ]
+  },
+  "scope_limitations": [
+    "New ink rendering awaits author review; approval of original identity is not treated as approval of this derivative.",
+    "No general registries, original art, typography or PDF changed."
+  ],
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "утверждаю все, дальше",
+    "decision_id": "INK_B01_C03_C07_APPROVED",
+    "batch_id": "INK-B01",
+    "accepted_scope": [
+      "C07: exact displayed ink_v01 character sheet in the five-card batch"
+    ],
+    "limitations": [
+      "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+    "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+  }
+}

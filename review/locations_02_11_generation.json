@@ -1,0 +1,145 @@
+{
+  "entries": [
+    {
+      "id": "L02",
+      "output": "review/assets/locations/L02_zatonsk.png",
+      "prompt_file": "prompts/assets/locations/L02_zatonsk.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-09f214cd-57d6-4614-af18-76415d6747f5.png",
+      "sha256": "eb44fd1ec47442adb0124f75ccecfd35879c2baf8d78c0f2d96a9d01a4c4b3d2",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen, один кандидат с четырьмя видами; не утверждён автором.",
+        "Лист визуально просмотрен: четыре вида, башня, мокрые пятиэтажки, тупик без двери и троллейбус; явных противоречий среды не обнаружено. План города этим не утверждается."
+      ]
+    },
+    {
+      "id": "L03",
+      "output": "review/assets/locations/L03_max_flat.png",
+      "prompt_file": "prompts/assets/locations/L03_max_flat.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-cf25ddb0-fafa-4c49-9a16-982e871fc7e6.png",
+      "sha256": "93d9d44e7f9d56758321c070a7d867c08032c351c16a271b037576d2cf85ffe5",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen, один кандидат с четырьмя видами; не утверждён автором.",
+        "Лист визуально просмотрен. Кухонный тайник и отдельное позднее состояние присутствуют. Точная планировка — предложение. Ящик в прихожей открыт заметнее, чем на два пальца в тексте; для кадра первого осмотра сузить. Меловой узор пока условный."
+      ]
+    },
+    {
+      "id": "L04",
+      "output": "review/assets/locations/L04_likhobory.png",
+      "prompt_file": "prompts/assets/locations/L04_likhobory.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-3333febe-a491-4ae0-9cb6-ca08dd2b66ac.png",
+      "sha256": "4fb8064f785f339892cbfedba1f716d18494aff0ca33b3516d86eeecd5130a9d",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: четыре вида; двор Алексея отделён оградой, круг внутри; печь не горит; нет собак. Точные дома, рисунок круга и география деревни остаются предложениями. Лист не включает отдельный интерьер чайного стола Семёна."
+      ]
+    },
+    {
+      "id": "L05",
+      "output": "review/assets/locations/L05_department.png",
+      "prompt_file": "prompts/assets/locations/L05_department.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-1c559023-db5b-4259-86f0-4f36db005475.png",
+      "sha256": "f2941aa95a7ffc4cf4223c5b4f50503e54b1bec6857de0b374792dc025babc23",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen. Лист визуально просмотрен; не утверждён автором.",
+        "После одной локальной правки фасад содержит пять ясных этажей, рамка лежит лицом вниз. Архив/коридор/кабинет сохраняют бытовую среду НИИ; источник гула не показан. Кафе, медосмотр и сейф на этом листе не детализированы."
+      ],
+      "previous_attempts": [
+        {
+          "output": "review/assets/locations/L05_department_v01_rejected_floor.png",
+          "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d457fe30-8f6a-4836-a8ee-4a91625a87cb.png",
+          "sha256": "bf20f265c41fbe1761a771c08eb8ab3917a445da6ee84644c93969abae8714c0",
+          "reason": "Фасад с четырьмя читаемыми этажами; рамка стояла, а должна лежать лицом вниз."
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "output": "review/assets/locations/L06_zaton_hotel.png",
+      "prompt_file": "prompts/assets/locations/L06_zaton_hotel.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-891bff61-8072-4324-ab50-82c8b1db4128.png",
+      "sha256": "cd47270f3013c678942e7bca86c891259febee93012664b65adbe30391982160",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen. Лист визуально просмотрен; не утверждён автором.",
+        "Номер, душ, кафе с трамваем и вид двора сохранены раздельно. Фасон башни отличается деталями навершия от L02; перед повторяющимися городскими сценами выбрать один окончательный силуэт башни. Номер и мебель являются предложением."
+      ]
+    },
+    {
+      "id": "L07",
+      "output": "review/assets/locations/L07_vyacheslav_case.png",
+      "prompt_file": "prompts/assets/locations/L07_vyacheslav_case.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-8c60a6f1-8588-4860-ac6b-d58f06245a95.png",
+      "sha256": "8caae94b5cb235f8b60bcb77493cceef84b8a0bbef97698bb5f211ff4cdf6169",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen. Лист визуально просмотрен; не утверждён автором.",
+        "Шесть различных мест показаны отдельно; связи подвала с офисом нет, суши-бар не в особняке. Одна локальная правка сделала качели наклонёнными, но ступени горки удалены не полностью: открытое замечание перед сценой PDF51; повторный цикл не делался."
+      ],
+      "previous_attempts": [
+        {
+          "output": "review/assets/locations/L07_vyacheslav_case_v01_rejected_slide.png",
+          "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-74f0013d-8198-4658-98e7-d6b1b5239f51.png",
+          "sha256": "5d8eac4f0319e88ce433897a158c04d9f81f40929c31288184fd6d9b4c5aa45f",
+          "reason": "На старой детской горке нарисованы все ступени, требуется изношенное состояние PDF51."
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "output": "review/assets/locations/L08_igor_alyona_town.png",
+      "prompt_file": "prompts/assets/locations/L08_igor_alyona_town.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-7ae3f660-3f3e-44c7-a946-9b754bd01b42.png",
+      "sha256": "ac6e72bec3345a5a7f0950c6be9d9ce0c965734a8cc26cded7a5b38ae1bb0ce8",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: шесть видов, участок/деревянный семейный дом/интерьер/кабинет мэра с картинами/современный дом Громова различны. Дальняя детская дверь закрыта; два внедорожника присутствуют. Точная планировка и размеры — предложения. Фасад коттеджа мэра и отдельный полный интерьер Громова не детализированы."
+      ]
+    },
+    {
+      "id": "L09",
+      "output": "review/assets/locations/L09_north_village.png",
+      "prompt_file": "prompts/assets/locations/L09_north_village.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-84387926-4d95-4193-8f09-fdbbdd790228.png",
+      "sha256": "4a46ae6c8a1f17cbdffb72a83a5201956214e3f76c32aff112d26b864ee2a1d3",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen. Лист визуально просмотрен; не утверждён автором.",
+        "Четыре бытовых вида; электрический свет, советский холодильник и раскладушка присутствуют. Условная коричневая книга на столе не является утверждённым дизайном второй книги: по PDF94 её обложка берестяная. Перед сюжетной сценой заменить на согласованный реквизит либо закрытый свёрток."
+      ]
+    },
+    {
+      "id": "L10",
+      "output": "review/assets/locations/L10_leshy_forest.png",
+      "prompt_file": "prompts/assets/locations/L10_leshy_forest.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-01c84d62-4c5f-4826-bbe1-4e8354568827.png",
+      "sha256": "3fd15a6196ba8ae58fb46d70c37273017a1d86aec4dcc202235d24f3f1d9495a",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen. Лист визуально просмотрен; не утверждён автором.",
+        "Тропа, отдельный пень и центральная сеть пут читаемы. Нижняя пара сохраняет общий пень до/после разрезания, уцелевшие концы лент лежат на мху. Резные зарубки условные; не утверждённый магический алфавит."
+      ]
+    },
+    {
+      "id": "L11",
+      "output": "review/assets/locations/L11_mill_pool.png",
+      "prompt_file": "prompts/assets/locations/L11_mill_pool.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-1660c099-d242-4cba-a3d7-4dd2b5ddce1b.png",
+      "sha256": "ba96c87e5b01c9a801b716044a9b0b50d478370b3e0728442a743f001d48eda4",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Встроенный imagegen. Лист визуально просмотрен; не утверждён автором.",
+        "Различимы вода, гнилые брёвна сруба и сухой камень; целой мельницы нет. Утренний вид повторяет гаражи/понтон/сваи, но вода с рябью. Трос показан как фактурная верёвка: материал троса требуется уточнить перед крупным планом."
+      ]
+    }
+  ],
+  "summary": {
+    "requested_boards": 10,
+    "generated_boards": 10,
+    "base_generations": 10,
+    "local_edits": 2,
+    "author_approved_by_this_log": 0
+  }
+}

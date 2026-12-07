@@ -1,0 +1,140 @@
+{
+  "book_evidence": [
+    "PDF 8: старая кирпичная водонапорная башня с заколоченными окнами в конце городской улицы. PDF 81,117: ориентир над крышами/рекой.",
+    "PDF 164–166,170: в видении узнаваемая башня стала чёрной, гладкой, без окон, с узким тёмно-алым поясом света; огромная красная луна и поле, искажающееся как вода. Это особое пророческое состояние.",
+    "PDF 179–183: физическая башня при штурме узкая и чёрная, с вертикальными окнами/багровыми вспышками; широкое плоское поле, бетонные блоки, ямы старых траншей; ступени и железная дверь с узором.",
+    "PDF 183–185: внутри спиральная лестница, каменный ритуальный зал на верхней площадке без отдельной двери; багровый круг на полу, три разные книги в вершинах треугольника, перила и тёмный карниз. PDF 178: вентиляционная галерея с наружным техническим люком.",
+    "PDF8: ранний выход в городской Затонск происходит весной; новая листва и почки относятся только к раннему городскому кадру."
+  ],
+  "design_proposals": [
+    "Силуэт цилиндрической промышленной башни, число ярусов, форма кровли, поле зрения и схема лестницы — проектные решения.",
+    "В одном листе строго разделены временные состояния; ранний вид сохраняет кирпич, физический штурм — окна, видение — гладкие стены без окон.",
+    "Дверной знак унифицирован с исправленным LA10: небольшой круг с четырьмя короткими штрихами и слабым зелёным оттенком; прежняя пентаграмма L19 не перенесена.",
+    "Физическая кладка затемнена, но остаётся читаемой в локальном входном свете. Точный одинаковый размер символа между общим и крупным планом ещё не является производственным мастер-чертежом."
+  ],
+  "actual_views": [
+    "Ранняя кирпичная башня с заколоченными окнами в городской улице",
+    "Отдельное видение: гладкая чёрная башня без окон, алая полоса и красная луна",
+    "Физическая башня ночью: вертикальные окна, железная дверь и ступени",
+    "Каменный верхний зал с перилами, кругом и тремя книгами"
+  ],
+  "source_pdf_pages": [
+    8,
+    81,
+    117,
+    164,
+    165,
+    166,
+    170,
+    175,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L19",
+  "review_id": "L19",
+  "registry_id": "loc_tower",
+  "name": "Водонапорная башня: ориентир, видение и штурм",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v03_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+  "image": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+  "output_path": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+  "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+  "image_sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+  "source_image_sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+  "source_version_was_author_approved": false,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+    "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+    "version": "xfiles_ink_v02_radial_sign",
+    "author_approved": false
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L19_xfiles_ink_v03_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L19_xfiles_ink_v03_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L19_xfiles_ink_v03_style_locked.txt": "336b617f9ab541d28d201d914ab6057ffd97172ca89e7a57f69a6cc895d5ba40"
+  },
+  "prompt_sha256": "336b617f9ab541d28d201d914ab6057ffd97172ca89e7a57f69a6cc895d5ba40",
+  "historical_source_qa": "qa/style_tests/L19_revision_2026_12_07.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L19_style_qa.json",
+    "sha256": "a97cbb121388e3b34e29953f55bcc37fba2577b7479d5a15d68a469dc377f796"
+  },
+  "limitations": [
+    "Точное устройство водяного резервуара, число ступеней и план ритуального узора не раскрыты.",
+    "Кровавая луна не подтверждена над физическим штурмом: ритуал начат до её ожидаемого окна.",
+    "Точная архитектурная планировка, высота ярусов, размеры лестниц и графика ритуала остаются кандидатами, а не техническим чертежом.",
+    "Ранний городской вид и позднее поле не образуют доказанную единую карту. Допустимо обсуждать городскую сторону и прилегающий пустырь; точный переход книгой не дан.",
+    "Три книги и ритуальный узор здесь условны: при производстве страниц использовать будущие утверждённые мастера соответствующего реквизита.",
+    "Красная луна и гладкая безоконная поверхность относятся только к видению, не к физической сцене штурма.",
+    "Сезонная коррекция касается раннего городского вида, не объявляет три другие сверхъестественные среды обычной весенней географией.",
+    "Новая версия ожидает авторского просмотра.",
+    "Стилевое редактирование не является утверждением будущих сюжетных кадров или инженерным обмером."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "/root/b10_creature",
+    "blocking_issues": [],
+    "whole_output_reviewed": true,
+    "style_comparison": "Контур стал сильнее, фактура укрупнена, тени объединены. Сравнено с реальными L01 и пилотом 001, прикреплёнными к генерации.",
+    "checks": [
+      "Все четыре времени разделены: городской кирпичный вид, безоконное видение с луной, физический штурм с окнами, зал.",
+      "Исправленные знаки и три книги сохранены; звёздные сети/пентаграммы не возвращены.",
+      "Лестница/перила/круги сохранены; башни и мокрые поверхности обобщены под эталонную тушь."
+    ],
+    "text": "Не добавлены подписи, логотипы или реплики."
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Единая отделка по согласованным L01 и пилоту: крупные чёрные тени, плоские локальные цвета, экономный штрих; композиция и предметы сохранены.",
+  "author_override": "Все материалы должны соответствовать ранее согласованной манере барных страниц, Артёма и официантки.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "role": "exact structural edit target"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style only; content/palette not transferred"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style only; content/palette not transferred"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

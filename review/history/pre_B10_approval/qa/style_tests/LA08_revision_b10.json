@@ -1,0 +1,125 @@
+{
+  "book_evidence": [
+    "PDF 153,154,155,156:  — У ритуального дома Лады стоят две чёрные служебные машины без номеров, дверцы распахнуты; дым склянки Лады серо-белый.",
+    "PDF 156:  — Артём выбивает старую оконную раму, пересекает дом и выходит через другое открытое окно в мокрую траву.",
+    "PDF 156,157,158,159:  — Погоня проходит по мокрому ночному лесу с корнями, ветвями, кустарником, склоном, упавшим стволом и лучами фонарей.",
+    "PDF 159,160:  — К югу находится старый лесовозный карман с бетонной плитой и ржавым знаком; там оставлена грязная серая Шкода без номеров. Доступ к ключ-карте за закрытой дверью не прояснён.",
+    "PDF8 задаёт весенний период начала основной линии. Весенняя растительность здесь поддерживает принятое правило сезонной непрерывности проекта; события листа по-прежнему относятся к PDF153–160."
+  ],
+  "design_proposals": [
+    "Точная взаимная геометрия дома, машин и двух деревьев предложена для постановки.",
+    "Положение двух окон в одной комнате — визуальная версия маршрута; книга устанавливает вход через выбитую раму и выход через другое окно.",
+    "Модельный год автомобиля не установлен. Салон и спорный доступ к ключ-карте намеренно не показаны.",
+    "Дым не превращается в пожар; дом не уничтожается.",
+    "Единый выбор адаптации по P09: две чёрные служебные машины имеют кузов седан, серая Шкода — пятидверный хэтчбек. Книга типы кузова и модельные годы не задаёт.",
+    "Во внешних трёх ячейках редкие молодые приглушённые серо-зелёные листья/почки вместо осенней листвы; старый влажный бурый опад допускается. Сушёные травы внутри комнаты не изменены."
+  ],
+  "actual_views": [
+    "Верх слева: дом Лады, две чёрные служебные машины-седана с открытыми дверями, серо-белый дым.",
+    "Верх справа: комната, выбитое ближнее и отдельное открытое дальнее окно, печь и круг с тремя свечами.",
+    "Низ слева: влажный лесной маршрут со стволом, корнями и дальними лучами.",
+    "Низ справа: серый закрытый хэтчбек Шкода у бетонной плиты и ржавого безымянного знака."
+  ],
+  "source_pdf_pages": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "LA08",
+  "review_id": "LA08",
+  "registry_id": "loc_la08",
+  "name": "У дома Лады: засада, побег и лесовозный карман",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+  "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+  "image_sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+  "source_image_sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+    "sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/LA08_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/LA08_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/LA08_style_locked.txt": "82e2410a1424cf94c2256c3fce5a4d6426cf6d27c78813a2df8d424352099383"
+  },
+  "prompt_sha256": "82e2410a1424cf94c2256c3fce5a4d6426cf6d27c78813a2df8d424352099383",
+  "historical_source_qa": "qa/style_tests/LA08_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/LA08_style_qa.json",
+    "sha256": "9e4cc408fde0bdd60f0b61fc4ac6a50b419a1c69d5b255114c366f82b54b693b"
+  },
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Заблокированная Шкода и карта под внутренним козырьком остаются нерешённой сценарной деталью; иллюстрация не выдумывает способ доступа.",
+    "Две соседние древесные опоры порога читаются как деревья леса, не светящийся портал.",
+    "Модельные годы и точный тип служебных автомобилей — предложение дизайна, не установленный факт книги."
+  ],
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Сохранены два чёрных седана с открытыми дверями, серо-белый дым без пожара дома и отдельный закрытый серый пятидверный хэтчбек. В комнате есть выбитое ближнее окно, другое открытое дальнее окно, ровно три свечи и огонь только внутри печи. Ночной лес, дальние лучи, ствол и корни сохранены; молодая редкая листва не заменена осенней. Ветки, земля, дым и отражения обобщены, люди и способ доступа к машине не выдуманы.",
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота: увереннее контур, крупнее связанные тени и цветовые плоскости, меньше мелкой фактуры и мягкого рендера. Планировка, состав кадров и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

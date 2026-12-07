@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "id": "L14",
+  "review_id": "L14",
+  "registry_id": "L14",
+  "name": "Стройка «Сосновый берег»",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+  "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+  "image_sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+  "source_image_sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+  "historical_source_qa": "qa/style_tests/L14_xfiles_v01.json",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9df158e8-1cfd-407c-a3dd-b7c0c2022e81.png",
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompts/style_tests/L14_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L14_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_sha256": "8ad7624eabe0f6f657d7e0cd1b54d4dd462afc3c1dba411a9c68e0e8c860468a",
+  "prompt_hashes": {
+    "prompts/style_tests/L14_xfiles_ink_v02_style_locked.txt": "8ad7624eabe0f6f657d7e0cd1b54d4dd462afc3c1dba411a9c68e0e8c860468a"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "role": "exact structural edit target"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style only; content/palette not transferred"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style only; content/palette not transferred"
+    }
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133
+  ],
+  "book_evidence": [
+    "PDF 126–127: бывший лес и снесённый частный сектор заменены бетоном, кранами и котлованами; ночью прожекторы, ржавый забор, сетка, плиты, пустота без животных.",
+    "PDF 127–128: за штабелями плит пустырь со пнями, сломанными корнями, глиной и строительным мусором; на пне почти стёртый знак, тотем разрублен.",
+    "PDF 129: подвал недостроя за вторым краном, фундамент на корнях бывшего лесного дома.",
+    "PDF 131–132: влажный бетон, арматура, лужи, гниющие под плитами корни, бетонный столб."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Ночная стройка, два крана, бетонные каркасы, котлован и ограждение."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Старый разрушенный пень у штабеля пустотных плит."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Спуск в подвал недостроенного дома, второй кран остаётся наружным ориентиром."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Бетонный подвал с колоннами, водой и мёртвыми корнями из вскрытого грунтового края."
+    }
+  ],
+  "design_proposals": [
+    "Точная форма недостроя, размещение двух кранов, схема забора и абстрактный вид истёртого знака — предложение.",
+    "Физическое происхождение подвальных корней уточнено: остатки из вскрытого грунта и края основания, не живое дерево из голого потолка."
+  ],
+  "limitations": [
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Полустёртая метка пня видна лишь как слабые резы; её окончательная форма потребует отдельного крупного плана при сцене узнавания.",
+    "Это паспорт ночной стройки: точный проект конструкций, армирования, подъёмных механизмов и схема прохода не утверждаются как инженерный чертёж.",
+    "Новая версия ожидает авторского просмотра.",
+    "Стилевое редактирование не является утверждением будущих сюжетных кадров или инженерным обмером."
+  ],
+  "revision_note": "Единая отделка по согласованным L01 и пилоту: крупные чёрные тени, плоские локальные цвета, экономный штрих; композиция и предметы сохранены.",
+  "author_override": "Все материалы должны соответствовать ранее согласованной манере барных страниц, Артёма и официантки.",
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "/root/b10_creature",
+    "blocking_issues": [],
+    "whole_output_reviewed": true,
+    "style_comparison": "Контур стал сильнее, фактура укрупнена, тени объединены. Сравнено с реальными L01 и пилотом 001, прикреплёнными к генерации.",
+    "checks": [
+      "Четыре вида сохранены: два крана/стройка, сломанный пень, подвальный спуск, мокрый подвал.",
+      "Корни связаны с вскрытой грунтовой кромкой слева, не подвешены отдельно; колонны и проходы читаются.",
+      "Пятна воды/бетона/коры укрупнены, синяя ночная гамма и белые прожекторы сохранены."
+    ],
+    "text": "Не добавлены подписи, логотипы или реплики."
+  }
+}

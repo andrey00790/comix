@@ -1,0 +1,104 @@
+{
+  "batch_id": "INK-B06",
+  "date": "2026-12-06",
+  "status": "ready_for_author_review",
+  "author_approved": true,
+  "entries": [
+    {
+      "review_id": "E05-A",
+      "image": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+      "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+      "qa": "qa/style_tests/E05-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет 3/4 со сцепленными руками, профиль, два выражения, полный рост."
+    },
+    {
+      "review_id": "E05-B",
+      "image": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "qa": "qa/style_tests/E05-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "4 вида: портрет 3/4, профиль, крупный этюд руки, полный рост. Итог после двух технических исправлений кисти и сустава."
+    },
+    {
+      "review_id": "E05-C",
+      "image": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+      "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+      "qa": "qa/style_tests/E05-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: улыбающийся портрет 3/4, профиль, два выражения, полный рост."
+    },
+    {
+      "review_id": "E06-A",
+      "image": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+      "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb",
+      "qa": "qa/style_tests/E06-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "4 вида: портрет 3/4, профиль, фронтальный портрет, полный рост с пустыми руками."
+    },
+    {
+      "review_id": "E06-B",
+      "image": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+      "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+      "qa": "qa/style_tests/E06-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет 3/4, профиль, два выражения, полный рост с тетрадью, листом и рацией."
+    }
+  ],
+  "source_book_unchanged": true,
+  "historical_B05_pdf_unchanged": true,
+  "approved_ink_master_count": 27,
+  "all_approved_master_hashes_verified": true,
+  "generation_calls": 8,
+  "successful_generations": 7,
+  "book_evidence": "Individual QA files cite source PDF pages and distinguish facts from design proposals.",
+  "root_visual_checks": [
+    "Root visually inspected all five final sheets; separate generating agents checked the four human sheets.",
+    "Elena and Nastya retain the canonical fair hair; Nastya is shown alive as a seven-year-old reference for a photograph/memory.",
+    "Brother: first draft had only four visible fingers, second draft had an extra unwanted arm joint. Both were superseded before final review. Final sheet has five visible digits in all three hand views and one consistent extra forearm joint.",
+    "Koltsov is shown with empty hands; no claim to a weapon or grip check is made. The shotgun remains undeveloped scene prop material.",
+    "Denis holds a supported notebook and sheet; radio is carried on the belt. Feet, hands, props and clothing checked for obvious critical inconsistencies.",
+    "Five raw PNGs embedded in PDF with matching RGB pixels, separate readable headings and no cropping."
+  ],
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+  "pdf_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+  "build_receipt": "exports/batches/INK_B06/build_receipt.json",
+  "limitations": [
+    "All five designs are candidates, not approved by earlier unrelated batches.",
+    "Reference-sheet PDF is not the final printed comic; current snapshot is not the final Codex handoff.",
+    "Technical drafts are preserved for provenance only and must not be used as approved masters."
+  ],
+  "approval_decision": "INK_B06_ALL_FIVE_APPROVED",
+  "approval_quote": "согласовано \nдавай дальше",
+  "approval_scope": "Five exact final INK-B06 masters; technical drafts excluded."
+}

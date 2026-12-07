@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0",
+  "updated_date": "2026-12-06",
+  "project": "Незакрытый счёт",
+  "scope": [
+    "L01",
+    "L01b",
+    "L01_plan",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "LA01",
+    "LA02",
+    "LA03",
+    "LA04"
+  ],
+  "purpose": "Проверка визуальной физической правдоподобности актуальных локационных кандидатов и точечные исправления до согласования.",
+  "limitations": [
+    "Это визуальная проверка изображений, не расчёт конструкций и не подтверждение точного масштабного плана.",
+    "По отдельному виду нельзя доказать соответствие всех комнат и обратных ракурсов; перед боевыми сценами нужна расстановка и схема движения.",
+    "Мистика и намеренные пространственные изменения отделены от случайных ошибок опор, тяжести и перспективы.",
+    "Генеративная правка сохраняет композицию и предметный состав, но не гарантирует попиксельную неизменность фактуры за пределами правки."
+  ],
+  "approval_boundary": {
+    "new_author_approvals": 0,
+    "only_previously_approved_location": "L01",
+    "L01_original_unchanged": true,
+    "L01_sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50"
+  },
+  "summary": {
+    "assets_checked": 16,
+    "new_unapproved_versions": 2,
+    "critical_unresolved_physics_errors_found": 0,
+    "corrections": [
+      "L07: каноническая сломанная площадка с физически правдоподобной одноцепной качелью",
+      "L09: книжный свёрток вместо неверной видимой обложки"
+    ],
+    "new_author_approvals": 0
+  },
+  "assets": [
+    {
+      "id": "L01",
+      "name": "Утверждённый мистический бар",
+      "image": "review/assets/locations/L01_bar.png",
+      "severity": "none",
+      "findings": [
+        "У стоек мебели, стульев, настила балкона и лестницы визуально читаются опоры; столы и проходы не пересекаются невозможным образом.",
+        "Фонари подвешены на цепях; тёплый свет соответствует свечам и фонарям. Окон в утверждённом ракурсе нет; источник слабого заполняющего света рисунком не установлен.",
+        "Деревянные криволинейные конструкции стилизованы; по одному рисунку нельзя рассчитать их несущую способность. Явной ошибки, требующей изменения принятого вида, не найдено."
+      ],
+      "action": "retain_approved_master_unchanged",
+      "mystical_exceptions": [
+        "Необычная архитектура бара — согласованный художественный образ; не заменять её бытовой типовой таверной."
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "current_review_image": "review/assets/locations/L01_bar.png",
+      "author_approved": true,
+      "new_author_approval": false,
+      "current_review_sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "review_status": "author_approved_master_retained"
+    },
+    {
+      "id": "L01b",
+      "name": "Дополнительные состояния и ракурсы бара",
+      "image": "review/assets/locations/L01b.png",
+      "severity": "low_metadata",
+      "findings": [
+        "Дверь, проём, пол, зеркало и сантехника визуально имеют опоры и согласованную перспективу.",
+        "Нижний правый кадр смотрит от края стойки на прежнюю стену; это не полный обратный ракурс и не доказательство круговой геометрии бара."
+      ],
+      "action": "retain_candidate_correct_view_label_before_storyboarding",
+      "mystical_exceptions": [
+        "Исчезновение/появление двери — намеренное событие мира книги, а не случайная ошибка физики."
+      ],
+      "issue_links": [
+        "LI12"
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "6cac8db1b282cb604bd19b6c05b9ee2e70300f2a9c6a93fe8b18b7c48e77018c",
+      "current_review_image": "review/assets/locations/L01b.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "6cac8db1b282cb604bd19b6c05b9ee2e70300f2a9c6a93fe8b18b7c48e77018c",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L01_plan",
+      "name": "Условная схема бара",
+      "image": "review/assets/locations/L01_plan.png",
+      "severity": "low_staging",
+      "findings": [
+        "Это векторная топологическая схема, не перспективный рисунок и не масштабный архитектурный план.",
+        "Схема помогает обозначить взаимное расположение зон, но не подтверждает ширину проходов, вместимость, высоты и точные размеры лестницы."
+      ],
+      "action": "retain_as_unscaled_candidate_request_scene_blocking_when_needed",
+      "mystical_exceptions": [],
+      "issue_links": [
+        "LI12"
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+      "current_review_image": "review/assets/locations/L01_plan.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L02",
+      "name": "Затонск и выходной переулок",
+      "image": "review/assets/locations/L02_zatonsk.png",
+      "severity": "low_continuity",
+      "findings": [
+        "Улица, фасады, выходной переулок и транспорт визуально держат перспективу; явных висящих объектов и физически невозможных проходов не найдено.",
+        "Силуэт дальней водонапорной башни отличается от других L-листов: это вопрос постоянства места, а не физики отдельного кадра."
+      ],
+      "action": "retain_candidate_resolve_tower_continuity_before_pages",
+      "mystical_exceptions": [],
+      "issue_links": [
+        "LI04",
+        "LI14"
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "eb44fd1ec47442adb0124f75ccecfd35879c2baf8d78c0f2d96a9d01a4c4b3d2",
+      "current_review_image": "review/assets/locations/L02_zatonsk.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "eb44fd1ec47442adb0124f75ccecfd35879c2baf8d78c0f2d96a9d01a4c4b3d2",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L03",
+      "name": "Квартира-кабинет Макса",
+      "image": "review/assets/locations/L03_max_flat.png",
+      "severity": "low_adaptation",
+      "findings": [
+        "Кровать, стол, шкафы и кухонная мебель стоят на полу; локальные дверные проёмы и путь в комнаты выглядят проходимыми.",
+        "Деревянный тайник и упоминание плитки требуют единого решения; предложенная деревянная полоса у окна с плиткой в проходе вынесена в LA07 и остаётся неутверждённой."
+      ],
+      "action": "retain_candidate_resolve_floor_material_in_LA07",
+      "mystical_exceptions": [
+        "Ритуальный круг и переход/видения относятся к мистике книги; не считать их геометрическим дефектом мебели."
+      ],
+      "issue_links": [
+        "LI09"
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "93d9d44e7f9d56758321c070a7d867c08032c351c16a271b037576d2cf85ffe5",
+      "current_review_image": "review/assets/locations/L03_max_flat.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "93d9d44e7f9d56758321c070a7d867c08032c351c16a271b037576d2cf85ffe5",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L04",
+      "name": "Лихоборы",
+      "image": "review/assets/locations/L04_likhobory.png",
+      "severity": "low_state_continuity",
+      "findings": [
+        "Дома, забор, двор, мебель и речной берег имеют правдоподобные опоры и проходы.",
+        "Состояния первой ночи, позднего ритуала и двора после гибели Лихорадки нужно различать: круг появляется позже; после события темнеет мел, а не сгорает дом."
+      ],
+      "action": "retain_candidate_label_ritual_state",
+      "mystical_exceptions": [
+        "Жар, ритуальная граница и позднее почернение мела — заданные сверхъестественные события."
+      ],
+      "issue_links": [
+        "LI07"
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "4fb8064f785f339892cbfedba1f716d18494aff0ca33b3516d86eeecd5130a9d",
+      "current_review_image": "review/assets/locations/L04_likhobory.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "4fb8064f785f339892cbfedba1f716d18494aff0ca33b3516d86eeecd5130a9d",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L05",
+      "name": "Отдел",
+      "image": "review/assets/locations/L05_department.png",
+      "severity": "none",
+      "findings": [
+        "Пятиэтажный фасад, коридор, кабинет и архив визуально согласованы по эпохе, перспективе и опоре мебели.",
+        "Ступени в глубине коридора сами по себе не доказывают невозможного шестого этажа: назначение верхнего технического доступа рисунком не установлено.",
+        "Архив не следует автоматически отождествлять с неуточнённым местом сейфа; сейф и разрушенный первый этаж добавлены отдельно в LA09."
+      ],
+      "action": "retain_candidate",
+      "mystical_exceptions": [],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "f2941aa95a7ffc4cf4223c5b4f50503e54b1bec6857de0b374792dc025babc23",
+      "current_review_image": "review/assets/locations/L05_department.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "f2941aa95a7ffc4cf4223c5b4f50503e54b1bec6857de0b374792dc025babc23",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L06",
+      "name": "Гостиница «Затон»",
+      "image": "review/assets/locations/L06_zaton_hotel.png",
+      "severity": "low_continuity",
+      "findings": [
+        "Кровать, тумбы, санитарные приборы, стеклянная душевая и кафе имеют визуально правдоподобные опоры; дверные проходы не заблокированы.",
+        "Дальний вид башни требует общего решения с L02/L19; сам гостиничный лист не содержит очевидной структурной невозможности."
+      ],
+      "action": "retain_candidate_resolve_tower_continuity_before_pages",
+      "mystical_exceptions": [],
+      "issue_links": [
+        "LI04"
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "cd47270f3013c678942e7bca86c891259febee93012664b65adbe30391982160",
+      "current_review_image": "review/assets/locations/L06_zaton_hotel.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "cd47270f3013c678942e7bca86c891259febee93012664b65adbe30391982160",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L07",
+      "name": "Дело Вячеслава: город, плен, особняк",
+      "image": "review/assets/locations/L07_vyacheslav_case.png",
+      "replacement": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "severity": "medium_corrected_canon_and_gravity",
+      "findings": [
+        "На исходной площадке сохранялись лестничные перекладины горки и недостаточно явно показанная единственная цепь качели; источник на PDF51 требует горку без ступеней и качели на одной цепи.",
+        "В исправленном нижнем правом кадре между задними опорами горки нет ступеней; верхняя площадка и скат сохраняют опоры.",
+        "Оставшаяся длинная цепь закреплена к одному концу сиденья, и доска отвисает почти вертикально; короткий обрывок второй цепи не держит сиденье.",
+        "Пять остальных сцен сохранены по составу и общей геометрии. Генеративная правка не гарантирует попиксельной неизменности фактуры."
+      ],
+      "action": "use_new_unapproved_version_for_author_review_preserve_original",
+      "mystical_exceptions": [],
+      "issue_links": [
+        "LI05"
+      ],
+      "source_pdf_pages": [
+        51
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "8caae94b5cb235f8b60bcb77493cceef84b8a0bbef97698bb5f211ff4cdf6169",
+      "current_review_image": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L08",
+      "name": "Город Игоря и Алёны",
+      "image": "review/assets/locations/L08_igor_alyona_town.png",
+      "severity": "none",
+      "findings": [
+        "Полицейский участок, жилой дом и внутренние пространства выглядят конструктивно и перспективно правдоподобно; столы, стулья и двери имеют видимые опоры и проходы.",
+        "Групповой лист не доказывает полный план: просторный кабинет начальника, дом мэра и отдельные комнаты дополнены LA04."
+      ],
+      "action": "retain_candidate_with_LA04_supplement",
+      "mystical_exceptions": [],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "ac6e72bec3345a5a7f0950c6be9d9ce0c965734a8cc26cded7a5b38ae1bb0ce8",
+      "current_review_image": "review/assets/locations/L08_igor_alyona_town.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "ac6e72bec3345a5a7f0950c6be9d9ce0c965734a8cc26cded7a5b38ae1bb0ce8",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L09",
+      "name": "Северная деревня",
+      "image": "review/assets/locations/L09_north_village.png",
+      "replacement": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "severity": "low_corrected_canon",
+      "findings": [
+        "У раскладушки читаются опорные ножки; табурет, стол и полки стоят или закреплены правдоподобно; перекрывающихся невозможных объёмов не выявлено.",
+        "Исходная условная коричневая книга не соответствовала берестяному реквизиту. В новом кандидате на том же столе лежит плоский закрытый тканевый книжный свёрток.",
+        "Эта правка устраняет видимую ошибку обложки, но не утверждает её эталон; три книги относятся к отдельному P01."
+      ],
+      "action": "use_new_unapproved_version_for_author_review_preserve_original",
+      "mystical_exceptions": [],
+      "issue_links": [
+        "LI08"
+      ],
+      "source_pdf_pages": [
+        94,
+        98
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "4a46ae6c8a1f17cbdffb72a83a5201956214e3f76c32aff112d26b864ee2a1d3",
+      "current_review_image": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "L10",
+      "name": "Лес Лешего",
+      "image": "review/assets/locations/L10_leshy_forest.png",
+      "severity": "none",
+      "findings": [
+        "Ленты закреплены на деревьях, провисают или имеют свободные концы; пни, стволы и земля визуально согласованы.",
+        "Изменение видимого пути и состояния леса не требует механической реконструкции обычного парка."
+      ],
+      "action": "retain_candidate",
+      "mystical_exceptions": [
+        "Сдвиг пространства леса и появление прохода — намеренная мистика; не исправлять как случайную смену географии."
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "3fd15a6196ba8ae58fb46d70c37273017a1d86aec4dcc202235d24f3f1d9495a",
+      "current_review_image": "review/assets/locations/L10_leshy_forest.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "3fd15a6196ba8ae58fb46d70c37273017a1d86aec4dcc202235d24f3f1d9495a",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "LA01",
+      "name": "Три кафе и больница Затонска",
+      "image": "review/assets/locations_additional/LA01.png",
+      "severity": "none",
+      "findings": [
+        "Четыре отдельные ячейки показывают разные помещения; мебель стоит на полу, проёмы и расстояния до стойки/двери визуально проходимы.",
+        "Свет от окон и местных светильников согласован; предметы не висят без опоры. Архитектурные размеры являются предложением художника."
+      ],
+      "action": "retain_new_unapproved_candidate",
+      "mystical_exceptions": [],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "12094a06cc81e467fa392f1bba3f1e93bffcf83731bdf4c46607a75790f4e7f3",
+      "current_review_image": "review/assets/locations_additional/LA01.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "12094a06cc81e467fa392f1bba3f1e93bffcf83731bdf4c46607a75790f4e7f3",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "LA02",
+      "name": "Лихоборы: гостевой дом, Семён, магазин и требы",
+      "image": "review/assets/locations_additional/LA02.png",
+      "severity": "none",
+      "findings": [
+        "Холодильник, столы, кровать, магазинные полки и пень имеют физические опоры.",
+        "В спальне и столовой сохранены проходы, двери не пересекают мебель невозможным образом; хлеб и соль лежат на ткани на пне."
+      ],
+      "action": "retain_new_unapproved_candidate",
+      "mystical_exceptions": [
+        "Треба — обрядовый реквизит; сама статичная постановка физически обычна."
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "1551d6732bef81e6f65e8de48ee940cce48e5a8187e948f2db386cb8b85991b6",
+      "current_review_image": "review/assets/locations_additional/LA02.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "1551d6732bef81e6f65e8de48ee940cce48e5a8187e948f2db386cb8b85991b6",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "LA03",
+      "name": "Воспоминания Алексея",
+      "image": "review/assets/locations_additional/LA03.png",
+      "severity": "none",
+      "findings": [
+        "Кровати, пустая комната, берег и солнечная кухня выполнены с правдоподобной опорой и перспективой.",
+        "Помещения воспоминаний показаны как предложенные образы, без утверждения точных адресов и внешности отсутствующих людей."
+      ],
+      "action": "retain_new_unapproved_candidate",
+      "mystical_exceptions": [
+        "Солнечная кухня с ложной Ольгой относится к памяти/обману; её иной цветовой тон — намеренное состояние, не ошибка света."
+      ],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "dece2426d0a8b144724454448a55b3b575d1cafa164566ddee3a2713cb532114",
+      "current_review_image": "review/assets/locations_additional/LA03.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "dece2426d0a8b144724454448a55b3b575d1cafa164566ddee3a2713cb532114",
+      "review_status": "candidate_awaiting_author_review"
+    },
+    {
+      "id": "LA04",
+      "name": "Кабинет начальника, дом мэра, Громов и спальня Алёны",
+      "image": "review/assets/locations_additional/LA04.png",
+      "severity": "none",
+      "findings": [
+        "Стол, диван, холодильник, мебель гостиной и кровать имеют читаемые опоры; внутри сохраняются проходы.",
+        "Дом мэра имеет опирающуюся на стены крышу, видимый вход и правдоподобную связь с подъездом; точные размеры и детали фасада предложены художником.",
+        "Чёрная книга на столе не утверждается вместе с комнатой: её финальный эталон закрепляется через P01."
+      ],
+      "action": "retain_new_unapproved_candidate",
+      "mystical_exceptions": [],
+      "checked": true,
+      "check_method": "full_image_visual_inspection; replacement visually rechecked if present",
+      "source_sha256": "c94634ad24ee73775c1d2bb4d905ddeb93845c01df205ec1b76f81886e50b4a8",
+      "current_review_image": "review/assets/locations_additional/LA04.png",
+      "author_approved": false,
+      "new_author_approval": false,
+      "current_review_sha256": "c94634ad24ee73775c1d2bb4d905ddeb93845c01df205ec1b76f81886e50b4a8",
+      "review_status": "candidate_awaiting_author_review"
+    }
+  ],
+  "replacement_candidates": [
+    {
+      "id": "L07",
+      "old_image": "review/assets/locations/L07_vyacheslav_case.png",
+      "new_image": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "old_sha256": "8caae94b5cb235f8b60bcb77493cceef84b8a0bbef97698bb5f211ff4cdf6169",
+      "new_sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc",
+      "status": "candidate_awaiting_author_review",
+      "author_approved": false
+    },
+    {
+      "id": "L09",
+      "old_image": "review/assets/locations/L09_north_village.png",
+      "new_image": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "old_sha256": "4a46ae6c8a1f17cbdffb72a83a5201956214e3f76c32aff112d26b864ee2a1d3",
+      "new_sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1",
+      "status": "candidate_awaiting_author_review",
+      "author_approved": false
+    }
+  ],
+  "generation_log": "review/location_physics_corrections_a_generation.json",
+  "qa": {
+    "all_16_present_and_checked": true,
+    "unique_ids": true,
+    "approved_bar_hash_unchanged": true,
+    "original_versions_retained": true,
+    "replacement_versions_exist": true,
+    "side_effect_approvals": 0,
+    "shared_registry_manifest_progress_modified": false
+  }
+}

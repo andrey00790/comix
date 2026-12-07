@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "review_mode": "adaptive_batches",
+  "format_status": "author_approved",
+  "batch_id": "INK-B02",
+  "batch_size": 5,
+  "review_ids": [
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "names": [
+    "Леший",
+    "Домовой / дедушка-соседушка",
+    "Сестра-перевёртыш",
+    "Официантка бара",
+    "Бармен"
+  ],
+  "status": "completed_with_C12_alternative_approved",
+  "shown_review_ids": [
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "approved_new_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "author_approved": false,
+  "batching_policy": {
+    "mode": "adaptive_batches",
+    "default_cards": 5,
+    "characters": 5,
+    "locations": 3,
+    "props": 5,
+    "consecutive_comic_pages": 3,
+    "cover_concepts": 1,
+    "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+    "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+    "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+    "chosen_by": "assistant_workflow_choice_author_requested",
+    "initial_batch_at_policy_choice": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ]
+  },
+  "scope": "C08–C11 exact displayed ink_v01 cards approved. C12 approved separately as second option ink_v02_mystic, not as the ink_v01 shown in the historical B02 PDF. All five character decisions complete.",
+  "on_confirm": "Record only the exact C12 option and hash explicitly selected by the author. Preserve the unselected option in history and all existing approvals.",
+  "on_changes": "Revise only the named C12 option; do not revoke approved C08–C11 or start another E/L batch before the C12 choice.",
+  "entries": [
+    {
+      "review_id": "C08",
+      "registry_id": "char_leshy",
+      "name": "Леший",
+      "file": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee",
+      "preview": "exports/batches/INK_B02/C08.png",
+      "prompt_files": [
+        "prompts/style_tests/C08_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/C08_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C08_leshy.png",
+      "base_sha256": "86591b28549a51dbe0e06ce5086792423a27419aabc7d898c9495b95b609ff00",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B02_C08_C11_APPROVED",
+        "batch_id": "INK-B02",
+        "accepted_scope": [
+          "C08: exact displayed final ink_v01 character sheet in INK-B02"
+        ],
+        "limitations": [
+          "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+          "No approval of later states, other E/L/P/K assets or complete comic pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+        "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+        "attached_copy_matches": true
+      },
+      "approval_decision_id": "INK_B02_C08_C11_APPROVED"
+    },
+    {
+      "review_id": "C09",
+      "registry_id": "char_house_spirit",
+      "name": "Домовой / дедушка-соседушка",
+      "file": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232",
+      "preview": "exports/batches/INK_B02/C09.png",
+      "prompt_files": [
+        "prompts/style_tests/C09_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/C09_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C09_house_spirit.png",
+      "base_sha256": "69430a779ced65afa7d0b075578aa3ba49f8f192515a9bd99967348c2c195b4c",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B02_C08_C11_APPROVED",
+        "batch_id": "INK-B02",
+        "accepted_scope": [
+          "C09: exact displayed final ink_v01 character sheet in INK-B02"
+        ],
+        "limitations": [
+          "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+          "No approval of later states, other E/L/P/K assets or complete comic pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+        "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+        "attached_copy_matches": true
+      },
+      "approval_decision_id": "INK_B02_C08_C11_APPROVED"
+    },
+    {
+      "review_id": "C10",
+      "registry_id": "char_shapeshifter_sister",
+      "name": "Сестра-перевёртыш",
+      "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8",
+      "preview": "exports/batches/INK_B02/C10.png",
+      "prompt_files": [
+        "prompts/style_tests/C10_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/C10_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C10_shapeshifter_sister.png",
+      "base_sha256": "89e95f601447ad9f13f77b9c99f089a017bb4c0714dedf84607f57dd36ec578c",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B02_C08_C11_APPROVED",
+        "batch_id": "INK-B02",
+        "accepted_scope": [
+          "C10: exact displayed final ink_v01 character sheet in INK-B02"
+        ],
+        "limitations": [
+          "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+          "No approval of later states, other E/L/P/K assets or complete comic pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+        "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+        "attached_copy_matches": true
+      },
+      "approval_decision_id": "INK_B02_C08_C11_APPROVED"
+    },
+    {
+      "review_id": "C11",
+      "registry_id": "char_waitress",
+      "name": "Официантка бара",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1",
+      "preview": "exports/batches/INK_B02/C11.png",
+      "prompt_files": [
+        "prompts/style_tests/C11_xfiles_ink_v01.txt",
+        "prompts/style_tests/C11_xfiles_ink_v01_edit.txt"
+      ],
+      "qa": "qa/style_tests/C11_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C11_waitress.png",
+      "base_sha256": "1c7c8e07cad2cc5457fcb4f2ce7832602896ba0d1318f4a2b860315c85e433df",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B02_C08_C11_APPROVED",
+        "batch_id": "INK-B02",
+        "accepted_scope": [
+          "C11: exact displayed final ink_v01 character sheet in INK-B02"
+        ],
+        "limitations": [
+          "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+          "No approval of later states, other E/L/P/K assets or complete comic pages."
+        ],
+        "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+        "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+        "attached_copy_matches": true
+      },
+      "approval_decision_id": "INK_B02_C08_C11_APPROVED"
+    },
+    {
+      "review_id": "C12",
+      "registry_id": "char_bartender",
+      "name": "Бармен",
+      "file": "review/assets/style_tests/C12_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "f3daee870426910697e766666c22e3344f4579feab05c786a39a999dafb80928",
+      "preview": "exports/batches/INK_B02/C12.png",
+      "prompt_files": [
+        "prompts/style_tests/C12_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/C12_xfiles_v01.json",
+      "status": "superseded_by_selected_alternative",
+      "author_approved": false,
+      "base_design_approved": true,
+      "base_file": "review/assets/characters/C12_bartender.png",
+      "base_sha256": "75839c233b668c9019c93a204907bc62a65c635e24a85bd9e35d1ec8527cf9f6",
+      "retained_for_comparison": true,
+      "rejected": false,
+      "final_choice_pending": true,
+      "choice_manifest": "review/ACTIVE_C12_CHOICE.json",
+      "request_decision_id": "C12_MYSTIC_ALTERNATIVE_REQUESTED",
+      "selected_alternative": {
+        "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+        "version": "xfiles_ink_v02_mystic",
+        "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+        "author_approved": true,
+        "approval_record": {
+          "date": "2026-12-06",
+          "author_message_quote": "согласована вторая версия",
+          "decision_id": "C12_INK_V02_MYSTIC_APPROVED",
+          "review_id": "C12",
+          "accepted_scope": [
+            "Exact second option B: C12 ink_v02_mystic shown in chat"
+          ],
+          "limitations": [
+            "Only the shown bartender option; does not approve additional characters, locations, props, later forms or pages."
+          ],
+          "choice_manifest": "review/ACTIVE_C12_CHOICE.json"
+        }
+      }
+    }
+  ],
+  "previous_batch": "review/batches/INK-B01.json",
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+  "next_review_phase": "C12_comparison_choice_before_next_batch",
+  "pdf_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+  "pdf_pages": 5,
+  "partially_author_approved": true,
+  "approved_in_batch_ids": [
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+  ],
+  "pending_review_ids": [],
+  "new_render_approvals": 11,
+  "approval_decision_id": "INK_B02_C08_C11_APPROVED",
+  "author_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+  "approval_evidence": {
+    "file": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+    "sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_filename": "Nezakryty_Schet_Review_Batch_02.pdf",
+    "attached_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_copy_matches": true,
+    "approved_review_ids": [
+      "C08",
+      "C09",
+      "C10",
+      "C11"
+    ],
+    "excluded_review_ids": [
+      "C12"
+    ]
+  },
+  "choice_manifest": "review/ACTIVE_C12_CHOICE.json",
+  "next_action": {
+    "description": "Proceed with additional cast INK-B03; C12 choice is complete."
+  },
+  "batch_completed": true,
+  "selected_alternative_review_ids": [
+    "C12"
+  ],
+  "approved_displayed_review_ids": [
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+  ]
+}

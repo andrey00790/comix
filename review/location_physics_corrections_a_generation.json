@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "updated_date": "2026-12-06",
+  "status": "complete_candidates_awaiting_author_review",
+  "new_author_approvals": 0,
+  "approved_bar_modified": false,
+  "replacement_candidates": [
+    {
+      "id": "L07",
+      "old_image": "review/assets/locations/L07_vyacheslav_case.png",
+      "new_image": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "old_sha256": "8caae94b5cb235f8b60bcb77493cceef84b8a0bbef97698bb5f211ff4cdf6169",
+      "new_sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc",
+      "status": "candidate_awaiting_author_review",
+      "author_approved": false
+    },
+    {
+      "id": "L09",
+      "old_image": "review/assets/locations/L09_north_village.png",
+      "new_image": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "old_sha256": "4a46ae6c8a1f17cbdffb72a83a5201956214e3f76c32aff112d26b864ee2a1d3",
+      "new_sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1",
+      "status": "candidate_awaiting_author_review",
+      "author_approved": false
+    }
+  ],
+  "generations": [
+    {
+      "asset_id": "L07",
+      "attempt": 1,
+      "source_image": "review/assets/locations/L07_vyacheslav_case.png",
+      "prompt": "Use case: precise-object-edit. Исправь только НИЖНИЙ ПРАВЫЙ кадр данного листа 2×3, остальные ПЯТЬ кадров сохрани без изменений. Это старый особняк и запущенная детская площадка из романа «Незакрытый счёт». Нужно исправить две конкретные вещи: (1) у горки со стороны подъёма НЕ ДОЛЖНО БЫТЬ НИ ОДНОЙ СТУПЕНЬКИ или поперечной перекладины для ног — лестничные ступени утрачены, сохрани верхнюю площадку, скат, вертикальные стойки, правдоподобные опоры конструкции; не рисуй лестницу заново. (2) Сиденье качели удерживается только ОДНОЙ ЦЕПЬЮ: одна сторона прикреплена к верхней перекладине, другая сторона сиденья заметно опущена под действием тяжести; со второй стороны допустим короткий свободно висящий обрывок, который НЕ соединяет сиденье с перекладиной. Конструкция ржавая и физически правдоподобная, никакой левитации. Сохранить особняк, забор, трубы, землю, масштаб, ракурс, освещение, стиль и границы ячеек. Не добавлять людей, текста, огня или новые здания. Это локальная поправка существующего неутверждённого кандидата.",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-cfc6021a-2e6f-4717-a833-454bd9ecd4e0.png",
+      "archive_path": "qa/location_audit/corrections/L07_attempt_01_rejected.png",
+      "selected": false,
+      "output_file": "qa/location_audit/corrections/L07_attempt_01_rejected.png",
+      "sha256": "54024c71ec82116dfc2dda665c3063bb427cf5f849175c8f7a2fa98c81b47125",
+      "tool": "built_in_image_gen",
+      "generated_date": "2026-12-06",
+      "author_approved": false,
+      "status": "qa_intermediate_not_for_author_review",
+      "visual_qa": {
+        "inspected": true,
+        "notes": "Отклонён: лестничные перекладины и неясная цепь сохранились."
+      }
+    },
+    {
+      "asset_id": "L07",
+      "attempt": 2,
+      "source_image": "qa/location_audit/corrections/L07_attempt_01_rejected.png",
+      "prompt": "Use case: precise-object-edit. В данном листе сохрани пять первых ячеек и весь основной рисунок. Исправь только детскую площадку в НИЖНЕЙ ПРАВОЙ ячейке. Удали ЦЕЛИКОМ наклонную лестничную решётку, которая стоит ПОЗАДИ спуска горки справа: на её месте должен быть ПУСТОЙ ПРОСВЕТ с видимой землёй и стеной дома. Сохрани сам металлический скат, маленькую верхнюю площадку, верхние ручки и только ДВЕ отдельные вертикальные несущие стойки под площадкой. Между вертикальными стойками пустота, горизонтальных ступеней нет совсем. Качеля справа сломана: оставь единственную длинную ПРАВУЮ цепь от верхней балки к ПРАВОМУ концу деревянной доски. Доска под собственным весом свисает почти ВЕРТИКАЛЬНО от правого конца вниз. Левой длинной цепи нет; от верхней балки слева висит только короткий оборванный кусок длиной с ладонь, далеко выше доски, без соприкосновения с ней. Так доска не висит горизонтально на одной точке вопреки тяжести. Сохранить особняк, ржавый забор, трубы, освещение, перспективу, фактуру кисти, все границы листа. Не менять другие кадры. Никаких новых предметов, людей, надписей.",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a1f866da-6af0-4dd3-81ca-413a41ce3a80.png",
+      "archive_path": "qa/location_audit/corrections/L07_attempt_02_rejected.png",
+      "selected": false,
+      "output_file": "qa/location_audit/corrections/L07_attempt_02_rejected.png",
+      "sha256": "0b8860284373274a5d54c39a3491864ffee8cf8bc4ea070ba13695609a673e3b",
+      "tool": "built_in_image_gen",
+      "generated_date": "2026-12-06",
+      "author_approved": false,
+      "status": "qa_intermediate_not_for_author_review",
+      "visual_qa": {
+        "inspected": true,
+        "notes": "Отклонён как финальный: одна цепь и вертикальное сиденье исправлены, но у горки остались ступени."
+      }
+    },
+    {
+      "asset_id": "L07",
+      "attempt": 3,
+      "source_image": "qa/location_audit/corrections/L07_attempt_02_rejected.png",
+      "prompt": "Use case: precise-object-edit. Это уже почти готовое изображение 1024×1536. Исправь только совсем маленький объект в нижнем правом кадре: ПЯТЬ ГОРИЗОНТАЛЬНЫХ ПОПЕРЕЧИН на ржавой наклонной конструкции, которая находится непосредственно за горкой, справа от её ската. Область примерно x=870–900, y=1285–1370 на данном листе. ЗАМЕНИ ЭТИ ПЯТЬ ГОРИЗОНТАЛЬНЫХ ПЕРЕКЛАДИН видимым за ними фоном (стеной и травой). Оставь только две отдельные тонкие боковые металлические стойки, они поддерживают верхнюю площадку. Между стойками сплошной пустой просвет, без ступенек, поперечных прутьев, полос и сетки. Всё другое оставь без изменений, включая верхние ручки горки, её площадку и скат, уже правильно свисающее вертикально сиденье качелей на одной цепи, дом и остальные пять кадров. Не рисуй новые горки или лестницы. Не добавляй текст, отметки области, рамки или стрелки. Стиль и детализация исходника сохранены.",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-7d6abe95-bef0-4b44-9826-de6ad5ae8cc0.png",
+      "archive_path": "qa/location_audit/corrections/L07_attempt_03_rejected.png",
+      "selected": false,
+      "output_file": "qa/location_audit/corrections/L07_attempt_03_rejected.png",
+      "sha256": "cc9b4f67ba6349932a5453f11e019dd96cc83e369bbb8c6d3b3d60455b261b6f",
+      "tool": "built_in_image_gen",
+      "generated_date": "2026-12-06",
+      "author_approved": false,
+      "status": "qa_intermediate_not_for_author_review",
+      "visual_qa": {
+        "inspected": true,
+        "notes": "Отклонён: на увеличении видны четыре перекладины; качель исправна по требуемому состоянию."
+      }
+    },
+    {
+      "asset_id": "L07",
+      "attempt": 4,
+      "source_image": "qa/location_audit/L07_detail_inspection.png",
+      "prompt": "Use case: precise-object-edit. Удали ЧЕТЫРЕ тонкие ржаво-оранжевые горизонтальные перекладины между двумя задними вертикальными стойками горки. Между этими стойками должно остаться просто ПУСТОЕ ПРОСТРАНСТВО с серой стеной на фоне. Это сломанная горка, подняться на неё нельзя: у неё нет ни одной ступени. Вертикальные опоры, верхняя площадка, ограждения площадки, гладкий скат, стены, земля, качеля справа на одной цепи должны остаться. Не возвращать лестничные перекладины, не добавлять ступеньки, подписи или маркировку. Не менять художественный стиль или цветовую гамму.",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-aaaeedd2-e44a-433b-9f8d-256b2aadc1f5.png",
+      "archive_path": "qa/location_audit/corrections/L07_playground_corrected_detail.png",
+      "selected": false,
+      "used_as_reference_for_final": true,
+      "output_file": "qa/location_audit/corrections/L07_playground_corrected_detail.png",
+      "sha256": "045e19ff2fe1d9372b6c5360a46c72f5df44e8bba9a8c8d59b8aef1d916c03e6",
+      "tool": "built_in_image_gen",
+      "generated_date": "2026-12-06",
+      "author_approved": false,
+      "status": "qa_intermediate_not_for_author_review",
+      "visual_qa": {
+        "inspected": true,
+        "notes": "Корректный крупный план: ступеней нет, опоры и одноцепная качель сохранены. Использован для финального полного листа."
+      }
+    },
+    {
+      "asset_id": "L07",
+      "attempt": 5,
+      "source_images": [
+        "review/assets/locations/L07_vyacheslav_case.png",
+        "qa/location_audit/corrections/L07_playground_corrected_detail.png"
+      ],
+      "prompt": "Use case: compositing. Первое изображение — ОСНОВНОЙ ЛИСТ 2×3, его формат, все пять первых кадров и их детализацию сохранить. Второе изображение — исправленный КРУПНЫЙ ПЛАН детской площадки. В ПЕРВОМ изображении обнови ТОЛЬКО небольшую детскую площадку в НИЖНЕМ ПРАВОМ кадре, чтобы горка и качеля точно соответствовали второму изображению. У горки остались скат, верхняя площадка, ручки и две отдельные вертикальные опоры; между задними опорами ПУСТО, ступеней и лестничных перекладин НЕТ. Качеля справа имеет одну длинную правую цепь и висящую на ней почти вертикальную деревянную доску; вторая цепь коротко оборвана наверху и не соединена с доской. Перенести именно эту правильную механику со второго референса в прежний масштаб маленькой площадки, сохранив дом, забор, трубы и остальную композицию нижнего правого кадра ПЕРВОГО изображения. Не вставлять рамку крупного плана, не делать коллаж-наклейку и не заменять весь кадр крупным планом. Сохранить чёткую исходную фактуру всех шести картинок первого листа. Не добавлять людей, новые предметы, текст или стрелки.",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d0dd1883-a076-4ae0-8720-ccffb2d3ab12.png",
+      "archive_path": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "selected": true,
+      "output_file": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc",
+      "tool": "built_in_image_gen",
+      "generated_date": "2026-12-06",
+      "author_approved": false,
+      "status": "candidate_awaiting_author_review",
+      "visual_qa": {
+        "inspected": true,
+        "notes": "Просмотрен весь финальный лист: нижняя правая площадка без ступеней, сиденье отвисает почти вертикально на одной цепи, дом и остальные пять сцен сохранены по составу."
+      }
+    },
+    {
+      "asset_id": "L09",
+      "attempt": 1,
+      "source_image": "review/assets/locations/L09_north_village.png",
+      "prompt": "Use case: precise-object-edit. Сохрани этот лист 2×2, всю архитектуру, перспективу, свет, мебель и ТРИ первые ячейки абсолютно без изменений. Только в НИЖНЕЙ ПРАВОЙ ячейке с раскладушкой поправь предмет на маленьком столе: видимую плоскую коричневую книгу полностью заверни в простую старую ткань и обвяжи тонкой бечёвкой. Должен быть один плоский закрытый книжный свёрток на месте этой книги, с правдоподобной опорой на столе. Округлый дорожный узел слева, ножки стола, табурет, кровать и полки сохрани. Не показывай коричневый переплёт и не придумывай новый рисунок на обложке: в этой сцене книга по тексту берестяная, но её эталон утверждается отдельно. Никаких людей, свечения, текста и логотипов. Сохрани текущий кинематографичный живописный графический роман. Это одна предметная правка, не изменение дизайна комнаты.",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-decd8bbf-ef0e-46d6-b21f-79f8eac80267.png",
+      "archive_path": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "selected": true,
+      "output_file": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1",
+      "tool": "built_in_image_gen",
+      "generated_date": "2026-12-06",
+      "author_approved": false,
+      "status": "candidate_awaiting_author_review",
+      "visual_qa": {
+        "inspected": true,
+        "notes": "Просмотрен: на столе плоский книжный свёрток в ткани, коричневого переплёта не видно; мебель, крупный дорожный узел и первые три ячейки сохранены по составу."
+      }
+    }
+  ]
+}

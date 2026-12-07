@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P05",
+  "id": "P05",
+  "source_board_id": "P05",
+  "registry_id": "P05",
+  "name": "Шесть ножей — клинки, рукояти и ножны",
+  "category": "objects",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+  "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9876b4d4-1962-4804-b7e7-1c2fc3c66bbe.png",
+  "prompt_file": "prompts/style_tests/P05_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/P05_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "b5650e10dd3d9d21412327961cae9639f7a18d94665cec4f446333638382f22e",
+  "prompt_hashes": {
+    "prompts/style_tests/P05_xfiles_ink_v01.txt": "b5650e10dd3d9d21412327961cae9639f7a18d94665cec4f446333638382f22e"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/objects/P05_blades_v03.png",
+  "source_region": "whole board",
+  "source_board_sha256": "5eddb555104760dd77fcd0062518ffff3285c4552cfa877fb6325dead2754191",
+  "source_prompt_file": "prompts/assets/objects/P05_blades_v03.txt",
+  "source_prompt_sha256": "fcf894303004fc817b8cf400e4a3574823c92b17959484f20d43cf4da13b47ac",
+  "legacy_prompt_locator": "prompts/assets/objects/P05_blades_v03.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/objects/P05_blades_v03.png",
+      "sha256": "5eddb555104760dd77fcd0062518ffff3285c4552cfa877fb6325dead2754191",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    19,
+    26,
+    88,
+    130,
+    148,
+    180
+  ],
+  "source_pdf_pages_read": [
+    19,
+    26,
+    88,
+    130,
+    148,
+    180
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Туристический нож, старый ритуальный нож Семёна с потемневшим лезвием.",
+    "Служебный нож: тяжёлый, матовый почти чёрный клинок, потёртая рукоять, защитные символы.",
+    "Короткий нож с матовым серебряным лезвием.",
+    "Костяной нож Лады.",
+    "Короткий кривой обереговый нож Лешего, тёмный как обугленный корень."
+  ],
+  "design_proposals": [
+    "Контуры рукоятей/ножен и детали символов предложены художником, это не технические спецификации.",
+    "По уточнению задания сохранена актуальная открытая выкладка v03: ножи рядом с пустыми ножнами. Она не демонстрирует техники использования.",
+    "Раскладка имеет шесть отдельных ячеек без внутренних рамок, как исправленный исходный лист."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Верх слева: туристический нож целиком и чёрные пустые ножны.",
+    "Верх справа: старый ритуальный нож Семёна и коричневые пустые ножны.",
+    "Середина слева: почти чёрный служебный клинок с защитными знаками, деревянная рукоять и чёрные ножны.",
+    "Середина справа: короткий серебряный клинок с металлической рукоятью и серые ножны.",
+    "Низ слева: костяной нож Лады и светлые ножны.",
+    "Низ справа: короткий кривой тёмный нож Лешего и соответствующие кривые ножны."
+  ],
+  "actual_panel_count": 6,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Ровно шесть целых ножей и шесть пустых ножен, все клинки видны отдельно.",
+      "Клинки, рукояти и переходные детали стыкуются без разрывов; нет лишних частей и чужих рук.",
+      "Длина и профиль шести ножен зрительно достаточны для соответствующих клинков.",
+      "На видимой плоскости служебного клинка есть два небольших неязыковых защитных знака; они не ограничены рукоятью.",
+      "Материалы различаются: сталь, тёмный служебный клинок, матовое серебро, кость, корневидная тёмная форма."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, читаемых логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9876b4d4-1962-4804-b7e7-1c2fc3c66bbe.png",
+      "prompt_file": "prompts/style_tests/P05_xfiles_ink_v01.txt",
+      "prompt_sha256": "b5650e10dd3d9d21412327961cae9639f7a18d94665cec4f446333638382f22e",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Это художественная карточка предметов, не размерный чертёж и не схема изготовления.",
+    "Изображена одна сторона каждого ножа; защитные знаки на обратной стороне служебного клинка здесь не показаны."
+  ],
+  "resolved_registry_id": "prop_p05",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

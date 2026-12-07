@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "batch_id": "INK-B01",
+  "status": "author_approved",
+  "author_approved": true,
+  "review_ids": [
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "new_render_approved_ids": [
+    "C01",
+    "C02"
+  ],
+  "existing_approved_master_hashes_verified": 21,
+  "pdf_pages": 5,
+  "pdf_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3",
+  "visual_review": "Five full cards inspected. No visible blocking anatomy, garment, support or identity defect found. This is a visual review, not a proof of absence of all drawing errors.",
+  "independent_review": "ID/name mapping and embedded artwork checked by second reviewer; PDF-embedded artwork matches the source PNG pixels.",
+  "review_notes": [
+    {
+      "id": "C06",
+      "severity": "author_choice",
+      "note": "Кожа Вячеслава в новой тушевой версии теплее прежнего серовато-бледного образа. Показать автору; не считать автоматически согласованной."
+    }
+  ],
+  "source_edits": "No changes to novel, cover or source design images.",
+  "final_codex_package_ready": false,
+  "status_at_visual_review": "ready_for_author_review",
+  "author_approval_after_review": {
+    "quote": "утверждаю все, дальше",
+    "decision_id": "INK_B01_C03_C07_APPROVED",
+    "scope": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ],
+    "record": "review/batches/INK-B01.json"
+  }
+}

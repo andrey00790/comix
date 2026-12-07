@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "id": "P07",
+      "output": "review/assets/objects/P07.png",
+      "prompt_file": "prompts/assets/objects/P07.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2ffa973b-c533-4335-872f-4e57d4406882.png",
+      "sha256": "04a9bd7e32624c020a4e9d705ea3020edd4e0df1ab6ca478388110ec7b4f1fa2",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Генерация выполнена точным prompt_ru из root_assets.json; утверждённый бар передан как стилевой референс. Лист визуально просмотрен; кандидат, не утверждён автором.",
+        "Чёрт с копытами/длинными руками, низкая тварь, чёрное небо без лица бога и белый дым присутствуют. Фон первого кадра заимствует бар: это концепт внешности, НЕ каноническая сцена появления черта в баре. Для сюжетной иллюстрации фон заменить местом соответствующего эпизода. Анатомия безымянной твари является предложением."
+      ]
+    },
+    {
+      "id": "P08",
+      "output": "review/assets/objects/P08.png",
+      "prompt_file": "prompts/assets/objects/P08.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fbe1d6cb-57f2-45ae-9d41-241b24d51111.png",
+      "sha256": "b9cc20bd45e5de40993e18de53a4ee4caf3a97e7d4eb78dd5126c72c83714b63",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Генерация выполнена точным prompt_ru из root_assets.json; утверждённый бар передан как стилевой референс. Лист визуально просмотрен; кандидат, не утверждён автором.",
+        "Наполненный и пустой цилиндрические бокалы различимы; чаша-череп и пустой чек присутствуют; отдельная подача настойки показана на стойке. Даты/суммы/текст отсутствуют. Материал и пропорции чаши остаются предложением."
+      ]
+    },
+    {
+      "id": "L01b",
+      "output": "review/assets/locations/L01b.png",
+      "prompt_file": "prompts/assets/locations/L01b.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-21d2b803-0893-43c6-ac07-db4d81447484.png",
+      "sha256": "6cac8db1b282cb604bd19b6c05b9ee2e70300f2a9c6a93fe8b18b7c48e77018c",
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Создан точным prompt_ru из root_assets.json с утверждённым bar_v03. Лист визуально просмотрен.",
+        "В верхней паре кадры сохраняют основные ориентиры: под оленем сначала стена, затем закрытая дверь; наружных окон и картин нет. Внутренний туалет — предложенный дизайн, зеркало не является картиной.",
+        "Нижний правый кадр даёт ещё один общий вид с края стойки, но не полноценный обратный ракурс: исходная стена с оленем по-прежнему видна. Для точной пространственной схемы нужен отдельный план; архитектурная основа автора не переутверждается.",
+        "Новый лист на просмотре; утверждение bar_v03 не означает автоматического утверждения предложенного туалета и этих ракурсов."
+      ]
+    }
+  ],
+  "summary": {
+    "requested_boards": 3,
+    "generated_boards": 3,
+    "base_generations": 3,
+    "local_edits": 0,
+    "author_approved_by_this_log": 0
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "id": "L16",
+  "review_id": "L16",
+  "registry_id": "L16",
+  "name": "Дом бабки Лады и вход в Навь",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+  "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+  "image_sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+  "source_image_sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+  "historical_source_qa": "qa/style_tests/L16_xfiles_v01.json",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6a775b16-8054-4b0c-b392-e34a297b62f7.png",
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompts/style_tests/L16_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L16_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_sha256": "48dd3d79bd03c6d41fc6bce45b26f3b40424883f90fbef6a2593be9a5afe49c6",
+  "prompt_hashes": {
+    "prompts/style_tests/L16_xfiles_ink_v02_style_locked.txt": "48dd3d79bd03c6d41fc6bce45b26f3b40424883f90fbef6a2593be9a5afe49c6"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "role": "exact structural edit target"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style only; content/palette not transferred"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style only; content/palette not transferred"
+    }
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    8,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+  ],
+  "book_evidence": [
+    "PDF 147: потемневший деревянный дом в низине у леса, провисшая крыша, резные наличники с облезлой краской; ведро, колун и дрова у крыльца.",
+    "PDF 147: на косяке вырезаны дуги, кресты и ломаные линии; внутри стол со склянками, солью, иглой и нитями, старая печь, железный треножник с котелком, меловой круг.",
+    "PDF 148–149: травы, чёрный воск, сухая глина, костяной нож, три колышка; три чёрные свечи треугольником, дым тянется к окну/лесу.",
+    "PDF 150,153: вход между двумя близкими старыми деревьями на кромке леса; рябь между стволами как на воде. Дом ниже среди деревьев.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Низкий бабушкин дом у леса, крыльцо, колода, колун, поленница и ведро."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Комната до рейда: печь, тренога с котлом, стол с предметами, круг и три чёрные свечи."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Зарубки на дверном косяке и открытая деревянная дверь."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Пара близко растущих деревьев с зыбью воздуха; дом виден в низине позади."
+    }
+  ],
+  "design_proposals": [
+    "Точная геометрия дома, расположение печи/стола и конкретная композиция вырезанных знаков — дизайн-кандидат.",
+    "Показано спокойное ритуальное состояние до прихода Отдела; состояние со стрельбой и разбитым окном потребуется для соответствующей сцены.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "limitations": [
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Показан спокойный этап перед облавой. Разбитое окно и разрушения после прихода Виталия в этот паспорт не включены.",
+    "Конкретные формы предметов, рисунок зарубок, план дома и точное расстояние до двух деревьев являются предложениями дизайна.",
+    "Новая версия ожидает авторского просмотра.",
+    "Стилевое редактирование не является утверждением будущих сюжетных кадров или инженерным обмером."
+  ],
+  "revision_note": "Единая отделка по согласованным L01 и пилоту: крупные чёрные тени, плоские локальные цвета, экономный штрих; композиция и предметы сохранены.",
+  "author_override": "Все материалы должны соответствовать ранее согласованной манере барных страниц, Артёма и официантки.",
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "/root/b10_creature",
+    "blocking_issues": [],
+    "whole_output_reviewed": true,
+    "style_comparison": "Контур стал сильнее, фактура укрупнена, тени объединены. Сравнено с реальными L01 и пилотом 001, прикреплёнными к генерации.",
+    "checks": [
+      "Четыре вида до облавы сохранены, окно целое; дом, интерьер, косяк и пара деревьев.",
+      "В круге ровно три чёрные свечи, на столе три колышка; котёл поддержан треногой.",
+      "Рисунок зарубок сохранён без новых пентаграмм, проход остаётся между двумя деревьями.",
+      "Кора, мох и трава обобщены; направленный свет и весеннее состояние сохранены."
+    ],
+    "text": "Не добавлены подписи, логотипы или реплики."
+  }
+}

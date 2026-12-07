@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "kind": "chapter_source_pack",
+  "created_at": "2026-12-07T09:56:20+00:00",
+  "chapter_id": "CH01",
+  "source": {
+    "file": "source/book.pdf",
+    "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "bytes": 1751042
+  },
+  "physical_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "excerpt_pdf_sha256": "186a9979dc5ee5166b9a8bed31ac4ff002d05783670cf777f63c23e5babc13f5",
+  "page_mapping": [
+    {
+      "excerpt_page": 1,
+      "source_physical_page": 3
+    },
+    {
+      "excerpt_page": 2,
+      "source_physical_page": 4
+    },
+    {
+      "excerpt_page": 3,
+      "source_physical_page": 5
+    },
+    {
+      "excerpt_page": 4,
+      "source_physical_page": 6
+    },
+    {
+      "excerpt_page": 5,
+      "source_physical_page": 7
+    },
+    {
+      "excerpt_page": 6,
+      "source_physical_page": 8
+    }
+  ],
+  "context_links": [
+    {
+      "file": "AGENTS.md",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/AGENTS.md",
+      "sha256": "c7dcef6e1fb85a0e923756512304866ab1979e00d7fa9bfb2539af1b3789ad05",
+      "bytes": 26028
+    },
+    {
+      "file": "bible/STYLE_LOCK.md",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/bible/STYLE_LOCK.md",
+      "sha256": "78075aa645e053eb4c32fb03f5f7ba4c7f4f792aca1b569ef02e09b3d5892476",
+      "bytes": 7048
+    },
+    {
+      "file": "bible/SCENE_CONTEXT_RULES.md",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/bible/SCENE_CONTEXT_RULES.md",
+      "sha256": "c099920141df257c260443e454fbf972566172bf0e55184dbd5d410939111e2f",
+      "bytes": 4833
+    },
+    {
+      "file": "bible/PROFESSIONAL_COMIC_FINISH.md",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/bible/PROFESSIONAL_COMIC_FINISH.md",
+      "sha256": "eec2f100473ee1a72520fbaed250bddbdf147866c6341faff17a91e44d42baa5",
+      "bytes": 6528
+    },
+    {
+      "file": "bible/author_decisions.json",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/bible/author_decisions.json",
+      "sha256": "91f15b026b4328faf1ab7a2691514ecb32dfd23ab05385b95c69f035496b206c",
+      "bytes": 78453
+    },
+    {
+      "file": "review/INK_RESTYLE_MANIFEST.json",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/INK_RESTYLE_MANIFEST.json",
+      "sha256": "2a35fa623cc488f0d6f5491c0350a34c1e62a70584a38326913449cc3f25220d",
+      "bytes": 245729
+    },
+    {
+      "file": "review/CURRENT_REFERENCE_REVIEW.json",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/CURRENT_REFERENCE_REVIEW.json",
+      "sha256": "7f171e5936b2e3ffe16f60145b5da7dbaef2abf7a5c0c3abb6b08b6dcf29eaf0",
+      "bytes": 366229
+    },
+    {
+      "file": "review/ACTIVE_REVIEW_BATCH.json",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/ACTIVE_REVIEW_BATCH.json",
+      "sha256": "bbdd32912a3f02d202367affaca45610e3694ffca0e96bf4096d427524265b63",
+      "bytes": 287576
+    },
+    {
+      "file": "review/approval_2026_12_07_B10.json",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/approval_2026_12_07_B10.json",
+      "sha256": "66204f55f97d04290f0debe06210d13b2833ba2e6c9ebd8a9d952307bdb5b1d6",
+      "bytes": 20461
+    },
+    {
+      "file": "bible/asset_registry.json",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/bible/asset_registry.json",
+      "sha256": "c1d2e1ee5509270a200dbbae451e86ff681f5d181be9fac8b88207b4bd0de7a5",
+      "bytes": 677246
+    },
+    {
+      "file": "review/OPEN_STORY_DECISIONS.md",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/OPEN_STORY_DECISIONS.md",
+      "sha256": "83ff441a56bbd33eb48a54f97fd8703e31e7d8429cb1d957ae13d29f1d963863",
+      "bytes": 15222
+    }
+  ],
+  "candidate_references": [
+    {
+      "review_id": "C01",
+      "registry_id": "char_artem",
+      "name": "Артём",
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "version": "xfiles_ink_v02_stars",
+      "source_pdf_ranges": [
+        [
+          3,
+          8
+        ],
+        [
+          51,
+          53
+        ],
+        [
+          188,
+          191
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "C02",
+      "registry_id": "char_max",
+      "name": "Максим Лебедев / Макс",
+      "file": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+      "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8",
+      "version": "xfiles_ink_v01",
+      "source_pdf_ranges": [
+        [
+          5,
+          5
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          85,
+          86
+        ],
+        [
+          151,
+          153
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "C11",
+      "registry_id": "char_waitress",
+      "name": "Официантка бара",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "version": "xfiles_ink_v04_no_tail_celestial",
+      "source_pdf_ranges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "C12",
+      "registry_id": "char_bartender",
+      "name": "Бармен",
+      "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+      "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+      "version": "xfiles_ink_v02_mystic",
+      "source_pdf_ranges": [
+        [
+          7,
+          7
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          189,
+          190
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "G04",
+      "registry_id": "review_g04",
+      "name": "Бар, кафе Отдела, сельская и городская массовка",
+      "file": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "version": "xfiles_ink_v03_young_bar_no_tails",
+      "source_pdf_ranges": [
+        [
+          4,
+          4
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          121,
+          121
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "L01",
+      "registry_id": "loc_bar",
+      "name": "Мистический бар — новая тушевая версия",
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "version": "xfiles_ink_v01",
+      "source_pdf_ranges": [
+        [
+          3,
+          8
+        ],
+        [
+          167,
+          168
+        ],
+        [
+          189,
+          190
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "L02",
+      "registry_id": "loc_zaton_sk",
+      "name": "Затонск и выходной переулок",
+      "file": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+      "version": "xfiles_ink_v02_style_locked",
+      "source_pdf_ranges": [
+        [
+          8,
+          12
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          134,
+          137
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    },
+    {
+      "review_id": "L19",
+      "registry_id": "loc_tower",
+      "name": "Водонапорная башня: ориентир, видение и штурм",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+      "version": "xfiles_ink_v03_style_locked",
+      "source_pdf_ranges": [
+        [
+          8,
+          8
+        ],
+        [
+          164,
+          166
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          179,
+          187
+        ]
+      ],
+      "selection_status": "candidate_only_not_scene_cast"
+    }
+  ],
+  "candidate_limitations": "Пересечение справочных диапазонов — подсказка, не полный состав главы и не совместное присутствие в сцене.",
+  "script_generated": false,
+  "approval_state_modified": false
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L07",
+  "id": "L07",
+  "registry_id": "L07",
+  "stable_audit_id": "L07",
+  "name": "Места дела Вячеслава",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01_spring_fix",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+  "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "prompt_file": "prompts/style_tests/L07_xfiles_ink_v01_spring_fix.txt",
+  "prompt_files": [
+    "prompts/style_tests/L07_xfiles_ink_v01.txt",
+    "prompts/style_tests/L07_xfiles_ink_v01_spring_fix.txt"
+  ],
+  "prompt_sha256": "2f7a9c77792eb81a7e137b5cb2178a52eda8227d1e251942b1618d5ac33db5f6",
+  "prompt_hashes": {
+    "prompts/style_tests/L07_xfiles_ink_v01.txt": "bf549861571eeeb26ca44072cb6b76aee7a6f6130d792a35598c1e2f1e49d235",
+    "prompts/style_tests/L07_xfiles_ink_v01_spring_fix.txt": "2f7a9c77792eb81a7e137b5cb2178a52eda8227d1e251942b1618d5ac33db5f6"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c1368626-6550-4100-b6e7-f8cca925926d.png",
+  "source_board": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc",
+  "source_design_prompt": "prompts/assets/locations/L07_vyacheslav_case.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    },
+    {
+      "file": "review/assets/style_tests/drafts/L07_xfiles_ink_v01_autumn_draft.png",
+      "sha256": "30bb20dc5dcd4fc0940e875a4a43fa2edae2de297f5aeadc1cba6075943287d9",
+      "role": "Exact first ink candidate used as sole reference for local season correction; geometry and panels preserved",
+      "author_approved": false
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    8,
+    38,
+    39,
+    40,
+    42,
+    43,
+    46,
+    48,
+    50,
+    51
+  ],
+  "source_pdf_pages_read": [
+    8,
+    38,
+    39,
+    40,
+    42,
+    43,
+    46,
+    48,
+    50,
+    51
+  ],
+  "book_evidence": [
+    "PDF 38-39: Чистая однокомнатная квартира жертвы на третьем этаже: нет борьбы, телевизор и пищевые коробки, на столе пластиковый контейнер с суши.",
+    "PDF 40, 42-43: Суши-бар во дворах одинаковых многоэтажек; ночная засада у кирпичной стены, асфальт. Рядом в районе дореволюционный особняк с кованым забором.",
+    "PDF 46: Офис застройщика на первом этаже нового стеклянного дома; витрина, картонная семья, камеры над козырьком. После удара герои приходят в себя в неизвестном сыром бетонном подвале с одной потолочной лампой и металлическими стульями.",
+    "PDF 50-51: У особняка перекопанный двор с заменой труб, ржавый забор; рядом горка без ступенек и качели с одной цепью, нависающие многоэтажки.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Шесть раздельных панелей отделяют подлокации: квартира, суши-бар, ночной двор, офис, подвал, особняк.",
+    "Суши-бар — отдельное небольшое современное помещение у двора; не помещать его внутрь особняка.",
+    "Для презентации локаций тела жертв и персонажи опущены; следы среды сохранены.",
+    "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "actual_views": [
+    "Верх слева: квартира жертвы без тела.",
+    "Верх по центру: суши-бар днём.",
+    "Верх справа: ночной проход у суши-бара.",
+    "Низ слева: офис застройщика.",
+    "Низ по центру: неизвестный бетонный подвал.",
+    "Низ справа: особняк, перекопанный двор и сломанная площадка."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual comparison of full first ink candidate and built-in image_gen seasonal edit. PNG copied unchanged; no retouching or resizing.",
+    "checks": [
+      "Все шесть исходных сред сохранены в новой сетке 3×2; подвал и офис не соединены вымышленным маршрутом.",
+      "Суши-бар днём и ночью узнаётся по окнам и навесу; кирпичная стена ограничивает ночной проход.",
+      "В витрине офиса плоские рекламные картонные силуэты семьи без лиц, не живые люди.",
+      "В подвале одна лампа, два металлических стула, цепи лежат на полу; нет тел, крови и действия.",
+      "У горки отсутствуют горизонтальные ступени подъёма; сиденье качелей свисает почти вертикально с единственной удерживающей цепи, оборванный конец лежит у земли.",
+      "Трубы и столбы опираются на землю; без читаемых вывесок и букв.",
+      "После адресной правки наружные растения получили молодую приглушённую серо-зелёную листву; яркая жёлтая осенняя россыпь убрана, сохранён немногочисленный старый бурый опад.",
+      "Все шесть ячеек сверены с первым PNG: квартира и подвал, камеры, мебель, вывески без букв, фасады и освещение сохранены.",
+      "Горка остаётся гладкой без поперечных ступенек; сиденье сломанных качелей почти вертикальное, одна цепь держит, конец второй на земле.",
+      "Семейные фигуры в офисной витрине остаются плоскими рекламными силуэтами, без добавления живых людей или сюжетных действий."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "superseded_seasonal_cue_autumn",
+      "file": "review/assets/style_tests/drafts/L07_xfiles_ink_v01_autumn_draft.png",
+      "sha256": "30bb20dc5dcd4fc0940e875a4a43fa2edae2de297f5aeadc1cba6075943287d9",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2860359f-2870-43c7-a46c-9064b88c8615.png",
+      "prompt_file": "prompts/style_tests/L07_xfiles_ink_v01.txt",
+      "prompt_sha256": "bf549861571eeeb26ca44072cb6b76aee7a6f6130d792a35598c1e2f1e49d235",
+      "author_approved": false,
+      "rejection_reason": "Жёлтая листва и свежий осенний листопад противоречат весеннему началу на физической PDF8."
+    },
+    {
+      "attempt": 2,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+      "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c1368626-6550-4100-b6e7-f8cca925926d.png",
+      "prompt_file": "prompts/style_tests/L07_xfiles_ink_v01_spring_fix.txt",
+      "prompt_sha256": "2f7a9c77792eb81a7e137b5cb2178a52eda8227d1e251942b1618d5ac33db5f6",
+      "reference_inputs": [
+        {
+          "file": "review/assets/style_tests/drafts/L07_xfiles_ink_v01_autumn_draft.png",
+          "sha256": "30bb20dc5dcd4fc0940e875a4a43fa2edae2de297f5aeadc1cba6075943287d9"
+        }
+      ],
+      "author_approved": false,
+      "reason": "Local spring-season continuity repair only"
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Географическая связь офиса застройщика и подвала не установлена и не изображена."
+  ],
+  "source_design_prompt_sha256": "b20578093e20d0f24f0a22efd0c1cac8fb1822f2628a114989c4f873f7373853",
+  "resolved_registry_id": "loc_criminal_basement",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,33 @@
+{
+  "review_id": "C02",
+  "output_image": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+  "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "prompt_file": "prompts/style_tests/C02_xfiles_ink_v01.txt",
+  "source_image": "review/assets/characters/C02_max.png",
+  "style_reference": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+  "generated_source": "/workspace/scratch/89b0d549f118/generated_images/exec-579f449b-a0dc-48ee-99d4-499ea77ea382.png",
+  "tool": "built_in_image_gen",
+  "author_approved": true,
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано дальше",
+    "accepted_scope": [
+      "C02: displayed new ink-comic rendering of Max, ordinary base appearance"
+    ],
+    "limitations": [
+      "Only C02; not Nav state, later dream transparency, other characters, places or objects."
+    ]
+  },
+  "visual_checks": [
+    "Сохранены пять ракурсов одного Макса, вытянутое лицо, волнистые каштановые волосы, лёгкая щетина и родинка.",
+    "Оливковая тканевая куртка, серый свитер, тёмные брюки и ботинки сохранены.",
+    "Обобщённая тушевая рисовка согласуется с C01; лица и телосложение двух героев различимы.",
+    "Нет оружия, татуировок, призрачности и поздних ран; тело сухощавое, но не истощённое.",
+    "Анатомия кистей, опора стоп и конструкция одежды просмотрены."
+  ],
+  "canon_note": "Рост в Нави не увеличивать: PDF151 говорит о высоком худом силуэте, не о росте относительно прежней внешности."
+}

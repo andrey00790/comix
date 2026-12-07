@@ -1,0 +1,66 @@
+{
+  "id": "C06_xfiles_ink_v01",
+  "character": "Вячеслав",
+  "date": "2026-12-06",
+  "status": "generated_for_author_review",
+  "author_approved": true,
+  "source_author_approved": true,
+  "source_image": "review/assets/characters/C06_vyacheslav.png",
+  "output": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-1ac70ef4-b0a1-4f1a-a1ba-905687784cbc.png",
+  "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+  "pixels": {
+    "width": 1536,
+    "height": 1024
+  },
+  "mode": "RGB",
+  "transparent_background": false,
+  "refs": [
+    {
+      "path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/characters/C06_vyacheslav.png",
+      "relative_path": "review/assets/characters/C06_vyacheslav.png",
+      "sha256": "6525a8f503e662337371e71ab1abcd24ab6f9eb5401a342de486344fd99321da"
+    },
+    {
+      "path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "relative_path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C06_xfiles_ink_v01.txt",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC LOCKS — C06, VYACHESLAV:\nThis is the same already-approved Vyacheslav from Image 1, an original Russian urban supernatural courier. Preserve his exceptionally tall, very thin long-limbed silhouette, narrow shoulders and long thin neck. Preserve the exact pale angular face, hollow cheeks, sharp cheekbones, long narrow nose and chin, black short slightly untidy hair, dark hood and fully black contemporary civilian clothes. His eyes remain almost black and deeply shadowed, WITHOUT visible white sclera as in the target; no glow, no coloured iris effect and no extra supernatural transformation. Do not make him muscular, broad-faced or broad-shouldered. Do not replace his delicate elongated face with Artyom's face or buzz cut.\n\nPreserve the accepted hooded sweatshirt under the worn straight-front black outer jacket, black trousers, black practical lace-up boots, and the same ordinary black courier shoulder bag hanging at his side on the existing diagonal strap. Keep the target jacket's construction, with no switch to Artyom's asymmetric leather biker jacket. No new buckles, jewellery, emblems, lettering or military/FBI equipment.\n\nMaintain exactly the target sheet composition: large three-quarter head-and-shoulders portrait at upper left, large right-facing profile at upper middle, full-length standing figure on the right, and two smaller distinct expression studies along the lower left and lower middle. Preserve their current acting: reserved watchfulness, downward uneasy focus and the slight restrained ironic smile, not one repeated fixed expression. All five views belong to the same person. Do not insert Artyom's hand diagram or a back view. Keep full figure feet, hands and courier bag entirely inside the sheet.\n\nThe base-version hands remain ordinary HUMAN hands with five natural fingers, the same accepted resting positions and connected anatomy. No blades, claws, elongated shadow weapons, extra powers, injuries or tattoos. Do not borrow the five wrist stars from Image 2. No vampire costume, fangs, wings, ceremonial robe or tower setting. Plain light desaturated neutral-grey opaque background, without text, decorative framing or texture.\n\nThe ONLY requested change is to render this accepted identity and sheet as the clearly drawn coloured ink medium of Image 2: economical tapering contours, bold coherent black shadow shapes, mostly flat cool-neutral local colour planes and very selective hatching. Keep Vyacheslav visibly paler and thinner than Artyom. No photographic skin pores, painterly canvas texture, random grain, glossy leather-plastic sheen or airbrushed gradients. Complete landscape sheet, 3:2, preferably 1536x1024.\n",
+  "prompt_sha256": "024b79c8c0461b6e3a4977a67d927c8f27851b9ae62fed268b096fc98963f9ba",
+  "visual_qa": {
+    "reviewed": true,
+    "view_count": 5,
+    "checks": [
+      "Сохранены два больших портрета, полная фигура справа и два нижних этюда выражений.",
+      "Вячеслав остаётся высоким и очень худым, с длинной шеей, узким острым лицом и чёрными волосами; лицо и телосложение Артёма не перенесены.",
+      "Глаза очень тёмные, без ярких белков и свечения; капюшон и полностью чёрная гражданская одежда сохранены.",
+      "Сумка на диагональном ремне остаётся обычной курьерской сумкой; фигура, руки и ботинки помещаются в лист.",
+      "Руки человеческие, без клинков, когтей, оружия, татуировок или новых способностей.",
+      "Все виды выполнены тушевой линией, крупными чёрными пятнами и преимущественно плоскими цветами; фотографическая фактура убрана.",
+      "Нет текста, подписей, логотипов, американских/FBI атрибутов или декоративных рам."
+    ],
+    "notes": [
+      "За счёт экономных тушевых теней скулы и складки одежды читаются резче. Это перевод принятого образа в новую манеру; окончательное сходство и выразительность оценивает автор."
+    ],
+    "blocking_errors_observed": false,
+    "original_inputs_unchanged": true,
+    "shared_registry_modified": false
+  },
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "утверждаю все, дальше",
+    "decision_id": "INK_B01_C03_C07_APPROVED",
+    "batch_id": "INK-B01",
+    "accepted_scope": [
+      "C06: exact displayed ink_v01 character sheet in the five-card batch"
+    ],
+    "limitations": [
+      "Only the displayed C03–C07 files; not later states, C08–C12, locations, props, cover or complete pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_01.pdf",
+    "approval_document_sha256": "43ca4cb497e555810b8dde3182fd7d95b3e1d73d52585972cfc2aa75362cf7d3"
+  }
+}

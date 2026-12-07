@@ -1,0 +1,862 @@
+{
+  "schema_version": "1.0",
+  "project": "Незакрытый счёт — Comic",
+  "version": "0.2.0-style-test",
+  "status": "script_draft",
+  "author_script_approval": false,
+  "pilot_art_status": "three_page_style_test_awaiting_author_review",
+  "date": "2026-12-05",
+  "source": {
+    "file": "source/book.pdf",
+    "extracted_chapter": "source/chapter_01.txt",
+    "pdf_pages": [
+      3,
+      4,
+      5
+    ],
+    "ends_before": "поход в туалет, письмо, имя героя, зеркало и дальнейшее раскрытие меток"
+  },
+  "author_decisions_file": "bible/author_decisions.json",
+  "decision_precedence": [
+    "XFILES_COMIC_INK_RUSSIAN_WORLD",
+    "ARTEM_V04_ACCEPTED_VETERAN",
+    "ARTEM_REFINEMENT_02",
+    "BAR_NO_PAINTINGS",
+    "STYLE_CONFIRMED",
+    "BAR_BASE",
+    "KEEP_STYLE"
+  ],
+  "author_overrides": [
+    {
+      "decision_id": "ARTEM_REFINEMENT_02",
+      "applies": "полностью без бороды/усов/щетины; умеренно атлетичное тело; актуальная интерпретация внешности важнее более раннего тяжёлого или бородатого варианта"
+    },
+    {
+      "decision_id": "ARTEM_V04_ACCEPTED_VETERAN",
+      "applies": "сохранить лицо/телосложение принятого направления v04; добавить только собранную осанку, экономные движения, внимательный взгляд"
+    },
+    {
+      "decision_id": "BAR_NO_PAINTINGS",
+      "applies": "убрать все картины и рамы, хотя они есть в тексте романа; сохранить остальную архитектуру и атмосферу"
+    },
+    {
+      "decision_id": "XFILES_COMIC_INK_RUSSIAN_WORLD",
+      "applies": "Только способ рисования; лицо, телосложение, костюм, среда, события и реплики сохранены."
+    }
+  ],
+  "current_visual_direction": {
+    "style": "Рисованный мистический детектив по ориентиру внутренних страниц комиксов The X-Files: уверенная тушь, крупные тени, обобщённый реализм, локальный сдержанный цвет; российский мир и принятые личности сохраняются.",
+    "hero": "Узнаваемое лицо автора по актуальному эталону; короткий buzzcut; полностью гладко выбритое лицо без усов, бороды и щетины; умеренно атлетичное тело с собранным силуэтом, не массивное и не истощённое. Гражданская косуха и простая тёмная футболка. Осанка, экономные движения и внимательный взгляд бывшего военного, без униформы, нашивок, звания, оружия и новых шрамов.",
+    "environment": "Архитектура актуального эталона: изогнутые деревянные своды, антресоль, тёплые подвесные фонари с настоящим пламенем, деревянная стойка, мебель и каменный пол. Непрерывные стены и панели с приглушёнными красными участками. НИКАКИХ картин и рам. Нет видимых окон наружу и наружной двери. Голова оленя сохраняется как в эталоне; под ней глухая стена. Внутренние проходы не превращать в выход."
+  },
+  "references": {
+    "character": "references/artem_v05_veteran.png",
+    "environment": "references/bar_v03_no_paintings.png",
+    "author_likeness": "source/author_face.png",
+    "original_bar_inspiration": "source/author_bar_reference.png",
+    "style": "review/assets/style_tests/C01_xfiles_ink_v01.png"
+  },
+  "reference_policy": "Перед генерацией проверить существование и актуальность v05/v03. Если мастер ещё не доступен, не подменять его старым бородатым героем, исходником с окнами или баром с картинами. Авторское утверждение направления не означает утверждение ещё не созданных страниц.",
+  "screen_geography": {
+    "status": "draft_layout_proposal",
+    "table": "TABLE_ARTEM_01: один и тот же тяжёлый стол в ближней части зала; положение привязать к актуальному эталону и затем не менять.",
+    "screen_axis": "В диалоговых кадрах герой слева, официантка справа. Камера остаётся на одной стороне линии герой—официантка. Смена крупности не меняет стороны.",
+    "waitress_route": "Подходит справа со стороны стойки, стоит у правого края стола; при уходе направляется обратно вправо в глубину.",
+    "background_anchor": "Стойка и опорная деревянная арка сохраняют взаимное положение из эталона. При первом широком кадре закрепить стол относительно стойки; не придумывать новую планировку для следующей страницы.",
+    "prop": "GLASS_BERRY_01: один прозрачный низкий цилиндрический бокал без ножки; форму сохранить. При подаче — тёмный ягодный напиток, после выпивания — пуст. Бокал расположен со стороны анатомически правой руки героя.",
+    "hands": "Для питья используется анатомически правая рука. Оба рукава опущены; левое запястье и татуировки скрыты. Правая рука без татуировок. На костяшках допустимы только книжные небольшие следы засохшей крови.",
+    "waitress_design": "Сохранить утверждённые лицо и волосы C11; взрослая женщина, чёрный топ, красная юбка, сапоги, костюмные рожки и хвост. В пилоте татуировка ещё скрыта. Новая тушевая версия сцены пока не утверждена."
+  },
+  "dialogue_policy": "Все видимые реплики — дословные слова книги либо непрерывные фрагменты. source_page — номер физической PDF-страницы. Издательские переносы и пробелы нормализованы; отдельное изменение завершающего знака указано явно. Полиграфический текст отдельно от арта.",
+  "disclosure_locks": [
+    "Герой ещё не знает своего имени; имя ARTEM/Артём допустимо только в рабочих метаданных.",
+    "Письмо, ключи, зеркало и предметы из карманов не показывать.",
+    "Татуировки закрыты рукавами; не раскрывать их раньше авторского эпизода.",
+    "Не показывать наружную дверь или окна, не объяснять долг, не давать реплик бармена.",
+    "Не показывать счёт, чашу-череп, деньги и оплату: пока счёт только попросили."
+  ],
+  "omissions": [
+    {
+      "source_page": 3,
+      "items": [
+        "упоминание анальгетика, не услышанное героем полностью",
+        "отдельный момент принюхивания к напитку",
+        "развёрнутый перечень запахов и ощущений"
+      ],
+      "reason": "Сжаты в атмосферу и жесты, без новых реплик."
+    },
+    {
+      "source_page": 4,
+      "dialogue_exact": [
+        "Почему?",
+        "Мне почём знать. Что-нибудь ещё? Кухня закрывается через полчаса. Потом — только безалкогольные напитки. А из них у нас одна вода."
+      ],
+      "reason": "Разговор о кухне и воде целиком опущен для короткого пилота; переход от шутки к просьбе о счёте — явное редакционное сокращение."
+    },
+    {
+      "source_page": 5,
+      "dialogue_exact": [
+        "Нет, хватит."
+      ],
+      "reason": "Начало реплики опущено вместе с предложением заказать ещё; «Можно рассчитаться?» сохранено дословно."
+    }
+  ],
+  "pages": [
+    {
+      "id": "P001",
+      "title": "Пробуждение",
+      "source": {
+        "file": "source/book.pdf",
+        "pages": [
+          3
+        ],
+        "scope": "только начало главы 1"
+      },
+      "status": "script_draft",
+      "art_status": "generated_awaiting_author_review",
+      "author_approval": false,
+      "layout": {
+        "type": "grid_2x2",
+        "panel_count": 4,
+        "reading_order": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "orientation": "portrait",
+        "frame_style": "единые тонкие границы и ровные светлые промежутки",
+        "text_layer": "separate_editable"
+      },
+      "references": {
+        "character": "references/artem_v05_veteran.png",
+        "environment": "references/bar_v03_no_paintings.png",
+        "author_likeness": "source/author_face.png",
+        "original_bar_inspiration": "source/author_bar_reference.png"
+      },
+      "continuity_before": {
+        "location": "mystic_bar/table_artem_01",
+        "hero_position": "seated",
+        "name_known_to_hero": false,
+        "memory": "autobiographical_amnesia_not_yet_fully_realized",
+        "pain": "severe",
+        "eyes": "closed",
+        "outfit": "same_civilian_biker_jacket_and_dark_tshirt",
+        "face": "clean_shaven_buzzcut_author_likeness",
+        "wrist_marks": {
+          "side": "anatomical_left",
+          "count": 5,
+          "visible": false
+        },
+        "letter": "unseen_in_pocket",
+        "exit_visible": false,
+        "exterior_windows_visible": false,
+        "paintings_or_frames_present": false,
+        "bill_requested": false,
+        "bill_delivered": false,
+        "payment_made": false,
+        "glass": {
+          "id": "GLASS_BERRY_01",
+          "state": "not_yet_delivered",
+          "position": "offscreen"
+        },
+        "waitress_position": "approaching_from_screen_right"
+      },
+      "panels": [
+        {
+          "id": "P001-01",
+          "position": "top_left",
+          "source_pages": [
+            3
+          ],
+          "shot": "Крупный план, слегка сверху, лицо и верх косухи.",
+          "main_action": "Герой сидит, сжавшись от боли, с закрытыми глазами; правая рука у виска.",
+          "emotion": "Физическая боль и сдержанная попытка собраться; не театральный крик.",
+          "continuity": {
+            "eyes": "closed",
+            "glass": "not_visible",
+            "left_wrist": "covered"
+          },
+          "dialogue": [],
+          "captions": [
+            {
+              "id": "P001-01-C1",
+              "kind": "caption",
+              "speaker": "narrator",
+              "text": "Глубокий вдох. Медленный выдох.",
+              "source_page": 3,
+              "source_excerpt": "Глубокий вдох. Медленный выдох.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Небольшой прямоугольный caption сверху слева; не перекрывать глаза и пальцы."
+            }
+          ],
+          "text_reading_order": [
+            "P001-01-C1"
+          ],
+          "negative_space_for_lettering": "Спокойный тёмный участок сверху слева.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P001-02",
+          "position": "top_right",
+          "source_pages": [
+            3
+          ],
+          "shot": "Средний парный план с той же стороны оси.",
+          "main_action": "Официантка останавливается у правого края стола и обращается к герою; он слегка поворачивает голову к голосу, ещё не открывая глаз.",
+          "emotion": "У официантки сдержанная бытовая усмешка; герой морщится от боли.",
+          "continuity": {
+            "hero_screen_side": "left",
+            "waitress_screen_side": "right",
+            "glass": "not_yet_on_table",
+            "left_wrist": "covered"
+          },
+          "dialogue": [
+            {
+              "id": "P001-02-S1",
+              "kind": "speech",
+              "speaker": "waitress",
+              "text": "Пожалуй, хватит на сегодня?",
+              "source_page": 3,
+              "source_excerpt": "Пожалуй, хватит на сегодня?",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Бабл сверху справа, хвост к официантке."
+            }
+          ],
+          "captions": [],
+          "text_reading_order": [
+            "P001-02-S1"
+          ],
+          "negative_space_for_lettering": "Место сверху справа над плечом официантки.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P001-03",
+          "position": "bottom_left",
+          "source_pages": [
+            3
+          ],
+          "shot": "Предметный крупный план края стола, руки официантки и правой кисти героя; часть косухи остаётся в кадре.",
+          "main_action": "Официантка ставит один цилиндрический бокал с тёмным ягодным напитком перед правой рукой героя.",
+          "emotion": "Спокойная уверенность в жесте официантки.",
+          "continuity": {
+            "glass": "filled_on_table",
+            "glass_count_hero_table": 1,
+            "left_wrist": "out_of_frame_covered",
+            "waitress_enters_from": "screen_right"
+          },
+          "dialogue": [
+            {
+              "id": "P001-03-S1",
+              "kind": "speech",
+              "speaker": "waitress",
+              "text": "Выпей. Полегчает.",
+              "source_page": 3,
+              "source_excerpt": "Выпей. Полегчает.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Бабл сверху справа с хвостом за правый край к говорящей официантке, не к руке героя."
+            }
+          ],
+          "captions": [],
+          "text_reading_order": [
+            "P001-03-S1"
+          ],
+          "negative_space_for_lettering": "Тёмный фон сверху справа; бокал и край стола не перекрывать.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P001-04",
+          "position": "bottom_right",
+          "source_pages": [
+            3
+          ],
+          "shot": "Средний крупный план героя в три четверти с той же стороны оси.",
+          "main_action": "Герой анатомически правой рукой подносит тот же бокал к губам и допивает напиток; глаза ещё закрыты. Реплика официантки читается первой, как короткое заверение непосредственно перед глотком.",
+          "emotion": "Решимость сквозь боль; облегчение пока не показывать.",
+          "continuity": {
+            "glass": "being_emptied_in_right_hand",
+            "glass_at_panel_end": "empty",
+            "waitress": "at_screen_right_edge_or_offscreen_right",
+            "left_wrist": "covered"
+          },
+          "dialogue": [
+            {
+              "id": "P001-04-S1",
+              "kind": "speech",
+              "speaker": "waitress",
+              "text": "Да не отравлено, пей.",
+              "source_page": 3,
+              "source_excerpt": "Да не отравлено, пей",
+              "quotation_type": "contiguous_excerpt",
+              "normalization": "Слова дословные; авторская запятая перед атрибуцией заменена точкой в самостоятельной реплике.",
+              "lettering_hint": "Бабл сверху справа; хвост к правому краю, где остаётся официантка."
+            }
+          ],
+          "captions": [],
+          "text_reading_order": [
+            "P001-04-S1"
+          ],
+          "negative_space_for_lettering": "Место сверху справа; лицо, рука и бокал остаются открытыми.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        }
+      ],
+      "continuity_after": {
+        "location": "mystic_bar/table_artem_01",
+        "hero_position": "seated",
+        "name_known_to_hero": false,
+        "memory": "autobiographical_amnesia_not_yet_fully_realized",
+        "pain": "beginning_to_recede_after_drink",
+        "eyes": "closed",
+        "outfit": "same_civilian_biker_jacket_and_dark_tshirt",
+        "face": "clean_shaven_buzzcut_author_likeness",
+        "wrist_marks": {
+          "side": "anatomical_left",
+          "count": 5,
+          "visible": false
+        },
+        "letter": "unseen_in_pocket",
+        "exit_visible": false,
+        "exterior_windows_visible": false,
+        "paintings_or_frames_present": false,
+        "bill_requested": false,
+        "bill_delivered": false,
+        "payment_made": false,
+        "glass": {
+          "id": "GLASS_BERRY_01",
+          "state": "empty",
+          "position": "hero_anatomical_right_hand"
+        },
+        "waitress_position": "screen_right_beside_table"
+      }
+    },
+    {
+      "id": "P002",
+      "title": "Бар без выхода",
+      "source": {
+        "file": "source/book.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "scope": "только начало главы 1"
+      },
+      "status": "script_draft",
+      "art_status": "generated_awaiting_author_review",
+      "author_approval": false,
+      "layout": {
+        "type": "grid_2x2",
+        "panel_count": 4,
+        "reading_order": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "orientation": "portrait",
+        "frame_style": "единые тонкие границы и ровные светлые промежутки",
+        "text_layer": "separate_editable"
+      },
+      "references": {
+        "character": "references/artem_v05_veteran.png",
+        "environment": "references/bar_v03_no_paintings.png",
+        "author_likeness": "source/author_face.png",
+        "original_bar_inspiration": "source/author_bar_reference.png"
+      },
+      "continuity_before": {
+        "location": "mystic_bar/table_artem_01",
+        "hero_position": "seated",
+        "name_known_to_hero": false,
+        "memory": "autobiographical_amnesia_not_yet_fully_realized",
+        "pain": "beginning_to_recede_after_drink",
+        "eyes": "closed",
+        "outfit": "same_civilian_biker_jacket_and_dark_tshirt",
+        "face": "clean_shaven_buzzcut_author_likeness",
+        "wrist_marks": {
+          "side": "anatomical_left",
+          "count": 5,
+          "visible": false
+        },
+        "letter": "unseen_in_pocket",
+        "exit_visible": false,
+        "exterior_windows_visible": false,
+        "paintings_or_frames_present": false,
+        "bill_requested": false,
+        "bill_delivered": false,
+        "payment_made": false,
+        "glass": {
+          "id": "GLASS_BERRY_01",
+          "state": "empty",
+          "position": "hero_anatomical_right_hand"
+        },
+        "waitress_position": "screen_right_beside_table"
+      },
+      "panels": [
+        {
+          "id": "P002-01",
+          "position": "top_left",
+          "source_pages": [
+            3
+          ],
+          "shot": "Крупный план лица в том же свете; внизу допускается край стола.",
+          "main_action": "После короткого промежутка времени герой осторожно открывает глаза.",
+          "emotion": "Боль ушла, на смену ей приходит внимательная настороженность.",
+          "continuity": {
+            "eyes": "opening",
+            "pain": "absent",
+            "glass": "empty_on_table_near_right_hand",
+            "transition": "Между страницами герой опустил пустой бокал на стол; это монтажный пропуск бытового движения, не новый сюжетный эпизод.",
+            "left_wrist": "covered"
+          },
+          "dialogue": [],
+          "captions": [
+            {
+              "id": "P002-01-C1",
+              "kind": "caption",
+              "speaker": "narrator",
+              "text": "Боли больше не было.",
+              "source_page": 3,
+              "source_excerpt": "Боли больше не было.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Короткий caption сверху слева, отдельно от лица."
+            }
+          ],
+          "text_reading_order": [
+            "P002-01-C1"
+          ],
+          "negative_space_for_lettering": "Узкая тихая зона сверху слева.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P002-02",
+          "position": "top_right",
+          "source_pages": [
+            3,
+            4
+          ],
+          "shot": "Общий план из-за правого плеча героя в сторону зала; герой — небольшой силуэт слева на переднем плане.",
+          "main_action": "Открывается пространство того же бара: спокойные посетители, свободные проходы, антресоль и стойка из эталона.",
+          "emotion": "Повседневное спокойствие зала на фоне настороженности героя.",
+          "continuity": {
+            "room": "BAR_V03_NO_PAINTINGS",
+            "patrons": "Около сорока по источнику; показать заполненный обычными взрослыми людьми зал, не добиваться буквального пересчёта каждого силуэта.",
+            "lights": "flame_lanterns_candles_torches_only",
+            "glass": "empty_on_same_table",
+            "doors_or_windows_to_exterior": "none",
+            "paintings_or_frames": "none"
+          },
+          "dialogue": [],
+          "captions": [
+            {
+              "id": "P002-02-C1",
+              "kind": "caption",
+              "speaker": "narrator",
+              "text": "До стойки — шесть шагов.",
+              "source_page": 4,
+              "source_excerpt": "До стойки — шесть шагов.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы, неразрывные пробелы и невидимые форматные символы; сохранены слова и пунктуация.",
+              "lettering_hint": "Короткий caption сверху слева на спокойном участке свода; сохранить читаемость географии."
+            }
+          ],
+          "text_reading_order": [
+            "P002-02-C1"
+          ],
+          "negative_space_for_lettering": "Спокойная зона сверху слева; главный приоритет — понятная география.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P002-03",
+          "position": "bottom_left",
+          "source_pages": [
+            3,
+            4
+          ],
+          "shot": "Субъективный взгляд героя вдоль ближней стены и существующих деревянных опор.",
+          "main_action": "Взгляд ищет выход и упирается в непрерывные стены: никаких окон наружу, дверной створки, щели света или нового прохода.",
+          "emotion": "Тихая тревога от неправильности обычного помещения.",
+          "continuity": {
+            "exit_visible": false,
+            "exterior_windows_visible": false,
+            "wall_state": "continuous_panelling_muted_red_wall_no_frames",
+            "deer_head": "Если попадает в кадр, под ней глухая стена.",
+            "no_effects": "Не рисовать исчезающую дверь, портал или магическое свечение."
+          },
+          "dialogue": [],
+          "captions": [
+            {
+              "id": "P002-03-C1",
+              "kind": "caption",
+              "speaker": "narrator",
+              "text": "Ни двери наружу, ни окон, ни щели.",
+              "source_page": 3,
+              "source_excerpt": "Ни двери наружу, ни окон, ни щели",
+              "quotation_type": "contiguous_excerpt",
+              "normalization": "Непрерывный фрагмент авторской фразы до тире; в конце самостоятельной подписи добавлена точка, новых слов нет.",
+              "lettering_hint": "Caption сверху слева; сам участок стены должен оставаться видимым."
+            }
+          ],
+          "text_reading_order": [
+            "P002-03-C1"
+          ],
+          "negative_space_for_lettering": "Спокойная зона сверху слева, не закрывающая все стены.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P002-04",
+          "position": "bottom_right",
+          "source_pages": [
+            4
+          ],
+          "shot": "Средний крупный план: лицо героя слева; справа в глубине — ближайшие руки посетителей и свободный проход к стойке.",
+          "main_action": "Герой автоматически оценивает людей и свободные проходы, сам удивляясь привычке, происхождения которой не помнит.",
+          "emotion": "Собранный профессиональный взгляд и едва заметное недоумение; не агрессивная поза.",
+          "continuity": {
+            "hero_screen_side": "left",
+            "glass": "empty_on_same_table",
+            "left_wrist": "covered",
+            "memory": "skills_present_personal_history_unavailable",
+            "no_hud": true,
+            "waitress": "не входит повторно крупной фигурой до P003-01; может быть за правым краем"
+          },
+          "dialogue": [],
+          "captions": [
+            {
+              "id": "P002-04-C1",
+              "kind": "caption",
+              "speaker": "narrator",
+              "text": "Что за человек так думает?",
+              "source_page": 4,
+              "source_excerpt": "Что за человек так думает?",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены неразрывные пробелы; полная авторская фраза без изменения слов и знака вопроса.",
+              "lettering_hint": "Короткий caption сверху слева; не перекрывать лицо."
+            }
+          ],
+          "text_reading_order": [
+            "P002-04-C1"
+          ],
+          "negative_space_for_lettering": "Верхняя зона на спокойном тёмном фоне, без важных лиц и рук.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        }
+      ],
+      "continuity_after": {
+        "location": "mystic_bar/table_artem_01",
+        "hero_position": "seated",
+        "name_known_to_hero": false,
+        "memory": "notices_loss_of_name_and_origin_of_professional_habits",
+        "pain": "absent",
+        "eyes": "open_alert",
+        "outfit": "same_civilian_biker_jacket_and_dark_tshirt",
+        "face": "clean_shaven_buzzcut_author_likeness",
+        "wrist_marks": {
+          "side": "anatomical_left",
+          "count": 5,
+          "visible": false
+        },
+        "letter": "unseen_in_pocket",
+        "exit_visible": false,
+        "exterior_windows_visible": false,
+        "paintings_or_frames_present": false,
+        "bill_requested": false,
+        "bill_delivered": false,
+        "payment_made": false,
+        "glass": {
+          "id": "GLASS_BERRY_01",
+          "state": "empty",
+          "position": "same_table_near_hero_right_hand"
+        },
+        "waitress_position": "just_outside_screen_right_reapproaching"
+      }
+    },
+    {
+      "id": "P003",
+      "title": "Пустота",
+      "source": {
+        "file": "source/book.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "scope": "только начало главы 1"
+      },
+      "status": "script_draft",
+      "art_status": "generated_awaiting_author_review",
+      "author_approval": false,
+      "layout": {
+        "type": "grid_2x2",
+        "panel_count": 4,
+        "reading_order": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "orientation": "portrait",
+        "frame_style": "единые тонкие границы и ровные светлые промежутки",
+        "text_layer": "separate_editable"
+      },
+      "references": {
+        "character": "references/artem_v05_veteran.png",
+        "environment": "references/bar_v03_no_paintings.png",
+        "author_likeness": "source/author_face.png",
+        "original_bar_inspiration": "source/author_bar_reference.png"
+      },
+      "continuity_before": {
+        "location": "mystic_bar/table_artem_01",
+        "hero_position": "seated",
+        "name_known_to_hero": false,
+        "memory": "notices_loss_of_name_and_origin_of_professional_habits",
+        "pain": "absent",
+        "eyes": "open_alert",
+        "outfit": "same_civilian_biker_jacket_and_dark_tshirt",
+        "face": "clean_shaven_buzzcut_author_likeness",
+        "wrist_marks": {
+          "side": "anatomical_left",
+          "count": 5,
+          "visible": false
+        },
+        "letter": "unseen_in_pocket",
+        "exit_visible": false,
+        "exterior_windows_visible": false,
+        "paintings_or_frames_present": false,
+        "bill_requested": false,
+        "bill_delivered": false,
+        "payment_made": false,
+        "glass": {
+          "id": "GLASS_BERRY_01",
+          "state": "empty",
+          "position": "same_table_near_hero_right_hand"
+        },
+        "waitress_position": "just_outside_screen_right_reapproaching"
+      },
+      "panels": [
+        {
+          "id": "P003-01",
+          "position": "top_left",
+          "source_pages": [
+            4
+          ],
+          "shot": "Средний парный план, прежняя ось: герой слева, официантка справа.",
+          "main_action": "Официантка наклоняется к герою; от неожиданного голоса он вздрагивает и задевает локтем край стола.",
+          "emotion": "Её будничная улыбка и краткая вздрагивающая реакция героя.",
+          "continuity": {
+            "glass": "empty_upright_on_table",
+            "no_new_injury": true,
+            "left_wrist": "covered"
+          },
+          "dialogue": [
+            {
+              "id": "P003-01-S1",
+              "kind": "speech",
+              "speaker": "waitress",
+              "text": "Ну как, отпустило?",
+              "source_page": 4,
+              "source_excerpt": "Ну как, отпустило?",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Бабл сверху справа, хвост к официантке."
+            }
+          ],
+          "captions": [],
+          "text_reading_order": [
+            "P003-01-S1"
+          ],
+          "negative_space_for_lettering": "Тихая зона над официанткой; лицо и локоть не закрывать.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P003-02",
+          "position": "top_right",
+          "source_pages": [
+            4
+          ],
+          "shot": "Парный средний крупный план без смены сторон; герой ближе к камере слева, официантка справа.",
+          "main_action": "Герой благодарит, и официантка отвечает сухой шуткой о баре.",
+          "emotion": "У героя усталая признательность; у неё спокойная ирония.",
+          "continuity": {
+            "hero_screen_side": "left",
+            "waitress_screen_side": "right",
+            "glass": "empty_on_same_table",
+            "left_wrist": "covered"
+          },
+          "dialogue": [
+            {
+              "id": "P003-02-S1",
+              "kind": "speech",
+              "speaker": "artem",
+              "text": "Спасибо. Думал, на тот свет отправлюсь.",
+              "source_page": 4,
+              "source_excerpt": "Спасибо. Думал, на тот свет отправлюсь.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Первый бабл сверху слева, хвост к герою."
+            },
+            {
+              "id": "P003-02-S2",
+              "kind": "speech",
+              "speaker": "waitress",
+              "text": "Тогда вы выбрали не тот бар.",
+              "source_page": 4,
+              "source_excerpt": "Тогда вы выбрали не тот бар.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Второй бабл ниже/правее первого, хвост к официантке; однозначный порядок чтения."
+            }
+          ],
+          "captions": [],
+          "text_reading_order": [
+            "P003-02-S1",
+            "P003-02-S2"
+          ],
+          "negative_space_for_lettering": "Два раздельных участка сверху; не перекрывать лица.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P003-03",
+          "position": "bottom_left",
+          "source_pages": [
+            5
+          ],
+          "shot": "Средний план того же стола; официантка ещё справа, готовится отойти.",
+          "main_action": "Герой просит счёт. Официантка отвечает и только затем начинает разворачиваться для ухода.",
+          "emotion": "Вежливый автоматизм официантки; герой пытается завершить разговор.",
+          "continuity": {
+            "bill_requested": true,
+            "bill_delivered": false,
+            "payment_made": false,
+            "glass": "empty_on_same_table",
+            "no_receipt_or_skull_bowl_yet": true,
+            "left_wrist": "covered"
+          },
+          "dialogue": [
+            {
+              "id": "P003-03-S1",
+              "kind": "speech",
+              "speaker": "artem",
+              "text": "Можно рассчитаться?",
+              "source_page": 5,
+              "source_excerpt": "Можно рассчитаться?",
+              "quotation_type": "contiguous_excerpt",
+              "normalization": "Непрерывная вторая фраза реплики; начало «Нет, хватит.» опущено вместе с разговором о кухне.",
+              "lettering_hint": "Первый бабл сверху слева к герою."
+            },
+            {
+              "id": "P003-03-S2",
+              "kind": "speech",
+              "speaker": "waitress",
+              "text": "Конечно. Надеюсь, вы хорошо провели время.",
+              "source_page": 5,
+              "source_excerpt": "Конечно. Надеюсь, вы хорошо провели время.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Второй бабл справа к официантке; её ответ читается после просьбы."
+            }
+          ],
+          "captions": [],
+          "text_reading_order": [
+            "P003-03-S1",
+            "P003-03-S2"
+          ],
+          "negative_space_for_lettering": "Два компактных бабла в верхней части; стол и бокал остаются видимы.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        },
+        {
+          "id": "P003-04",
+          "position": "bottom_right",
+          "source_pages": [
+            5
+          ],
+          "shot": "Крупный план одинокого героя за тем же столом; глубина зала смягчена, без смены локации.",
+          "main_action": "После ухода официантки герой понимает масштаб пустоты в памяти.",
+          "emotion": "Холодное осознание амнезии и собранная растерянность; не слёзы и не истерика.",
+          "continuity": {
+            "waitress": "ушла вправо в глубину, вне кадра",
+            "memory": "autobiographical_amnesia_fully_realized",
+            "name_known_to_hero": false,
+            "glass": "empty_on_same_table",
+            "letter": "unseen_in_pocket",
+            "left_wrist": "covered",
+            "bill_delivered": false
+          },
+          "dialogue": [],
+          "captions": [
+            {
+              "id": "P003-04-C1",
+              "kind": "caption",
+              "speaker": "narrator",
+              "text": "Не помнил ничего: ни имени, ни лиц, ни прошлого.",
+              "source_page": 5,
+              "source_excerpt": "Не помнил ничего: ни имени, ни лиц, ни прошлого.",
+              "quotation_type": "verbatim",
+              "normalization": "Удалены издательские переносы и неразрывные пробелы; вводное тире реплики не включено.",
+              "lettering_hint": "Один caption в верхней либо нижней тихой зоне; взгляд героя не закрывать."
+            }
+          ],
+          "text_reading_order": [
+            "P003-04-C1"
+          ],
+          "negative_space_for_lettering": "Спокойная зона над или под лицом; без декоративных эффектов памяти.",
+          "image_text": "none; все реплики и captions добавляются отдельно",
+          "art_status": "generated_awaiting_author_review",
+          "author_approval": false
+        }
+      ],
+      "continuity_after": {
+        "location": "mystic_bar/table_artem_01",
+        "hero_position": "seated",
+        "name_known_to_hero": false,
+        "memory": "autobiographical_amnesia_fully_realized",
+        "pain": "absent",
+        "eyes": "open_alert",
+        "outfit": "same_civilian_biker_jacket_and_dark_tshirt",
+        "face": "clean_shaven_buzzcut_author_likeness",
+        "wrist_marks": {
+          "side": "anatomical_left",
+          "count": 5,
+          "visible": false
+        },
+        "letter": "unseen_in_pocket",
+        "exit_visible": false,
+        "exterior_windows_visible": false,
+        "paintings_or_frames_present": false,
+        "bill_requested": true,
+        "bill_delivered": false,
+        "payment_made": false,
+        "glass": {
+          "id": "GLASS_BERRY_01",
+          "state": "empty",
+          "position": "same_table_near_hero_right_hand"
+        },
+        "waitress_position": "left_scene_to_screen_right_depth"
+      }
+    }
+  ],
+  "continuation_note": "Следующее событие по книге: попытка успокоиться, проверка головы, осознание слова «амнезия», поход в туалет. Оно не рисуется в этом трёхстраничном пилоте.",
+  "base_script": "storyboards/pilot_script.json"
+}

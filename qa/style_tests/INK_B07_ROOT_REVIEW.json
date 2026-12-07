@@ -1,0 +1,166 @@
+{
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "author_approved": false,
+  "entries": {
+    "E06-C": {
+      "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; сумка поддержана двумя ручками, обе стопы и согласованный костюм видны.",
+      "blocking_issues": []
+    },
+    "E07-A": {
+      "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Четыре вида; матовые чёрные глаза согласованы, руки и опора видны. Никаких ритуальных действий.",
+      "blocking_issues": []
+    },
+    "E09-A": {
+      "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; телефон удерживается кистью, другая рука в кармане; отдельная обычная официантка.",
+      "blocking_issues": []
+    },
+    "E09-B": {
+      "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Четыре вида; подростковая внешность, наклон с опорой ладоней на колени, обе стопы целы.",
+      "blocking_issues": []
+    },
+    "E10-B": {
+      "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+      "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; две неброские отметины, без крови. Полный халат, тапочки, отдельная рука у шеи.",
+      "blocking_issues": []
+    },
+    "E10-C": {
+      "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+      "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; самостоятельный молодой образ без сцены гибели, пропорции и руки читаются.",
+      "blocking_issues": []
+    },
+    "E10-D": {
+      "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+      "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; ручка удерживается кистью, в портрете виден естественный жест. Без оружия.",
+      "blocking_issues": []
+    },
+    "E12-A": {
+      "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+      "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Четыре вида; полная сидящая фигура поддержана креслом, руки на подлокотниках, ноги на полу.",
+      "blocking_issues": []
+    },
+    "E12-B": {
+      "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+      "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; короткие волосы постоянны, сумка на ремне, опора обеих стоп, читаемые кисти.",
+      "blocking_issues": []
+    },
+    "E12-C": {
+      "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+      "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; обычный человек в нейтральной форме, нет мистических деталей, обе кисти и ступни читаются.",
+      "blocking_issues": []
+    },
+    "E12-D": {
+      "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+      "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Четыре вида; безымянный человек под пледом, полная сидящая фигура поддержана креслом, руки на коленях.",
+      "blocking_issues": []
+    },
+    "E09-C": {
+      "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+      "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; сигарета держится пальцами, куртка и джинсы постоянны, обе стопы и кисти целы. Профессия не устанавливается изображением.",
+      "blocking_issues": []
+    },
+    "E09-D": {
+      "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+      "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; один стакан поддерживается двумя кистями, повязка вокруг предплечья. Бинт и одежда не сливаются.",
+      "blocking_issues": []
+    },
+    "E10-A": {
+      "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; сцепленные руки читаются, часы на запястье, опора обеих ног, постоянная рубашка.",
+      "blocking_issues": []
+    },
+    "E13-A": {
+      "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+      "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; отдельное лицо таксиста, руки естественно опущены, обе стопы целы, складки куртки и брюк согласованы.",
+      "blocking_issues": []
+    },
+    "E13-B": {
+      "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+      "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Три лежащих вида; без крови и ран. Голова на подушке, тело на поверхности, обе руки и ноги разделены; это эталон погибшего, не добавленная живая сцена.",
+      "blocking_issues": []
+    },
+    "E13-C": {
+      "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+      "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Три вида матери: два портрета и полная сидящая фигура. Ткань в кистях, тело на стуле, стопы на полу. Лицо ясное и является предложением дизайна; книжная страница 29 допускает узнаваемую мать, а мистический сдвиг лица остаётся отдельной сценой.",
+      "blocking_issues": []
+    },
+    "E11-A": {
+      "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+      "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; платок и пальто сохраняются, сумка висит за ручки в кисти. В поясном виде ладонь и пальцы читаются; стопы имеют опору.",
+      "blocking_issues": []
+    },
+    "E11-B": {
+      "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+      "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; ручка удерживается пальцами, в этюде письма бумага лежит на поверхности, другая ладонь опирается на неё. Часы слева. Относительный невысокий рост требуется сохранить в будущих сценах.",
+      "blocking_issues": []
+    },
+    "E11-C": {
+      "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+      "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; очень большие очки на переносице с дужками за уши. Пожилой сухощавый образ отличается от Дениса, руки и стопы читаются.",
+      "blocking_issues": []
+    },
+    "E11-D": {
+      "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+      "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+      "status": "visually_checked_for_author_presentation",
+      "root_observation": "Пять видов; нейтральная служебная одежда, отдельное лицо, обе кисти и ступни читаются. Телефон не изображён, реквизит звонка остаётся для сцены.",
+      "blocking_issues": []
+    }
+  },
+  "contents_preview": {
+    "file": "exports/batches/INK_B07/CONTENTS.png",
+    "sha256": "cfe97aaff0bfb12966b49f426bf46bd1ffd6e10ff93132dbfc3140c13b3b3945",
+    "pdf_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "status": "visually_checked_for_author_presentation",
+    "notes": [
+      "Все 21 имя и номер видны в двух колонках, подписи и сводка не перекрываются.",
+      "Показаны 32 принятых из 53, 21 кандидат и условный итог 53 из 53 после будущего утверждения.",
+      "21 ссылка оглавления и 21 обратная ссылка проверены по ссылкам Dest на объекты страниц PDF."
+    ],
+    "blocking_issues": []
+  }
+}

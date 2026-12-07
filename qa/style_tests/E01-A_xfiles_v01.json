@@ -1,0 +1,108 @@
+{
+  "review_id": "E01-A",
+  "registry_id": "char_alexey",
+  "character": "Алексей Карпов",
+  "batch": "INK-B03",
+  "use_case": "style-transfer with single-character sheet expansion",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2c18f524-f2bd-4a00-ab19-cb9666c90751.png",
+  "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E01.png",
+      "role": "approved_identity_board_selected_person_only",
+      "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "source_region": {
+        "description": "LEFT THIRD: exhausted seated man; do not copy central woman/reflection or right driver",
+        "normalized_bbox_approx": [
+          0,
+          0,
+          0.3333333333,
+          1
+        ],
+        "board_pixels": [
+          1774,
+          887
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E01-A_xfiles_ink_v01.txt",
+  "prompt_sha256": "e483da45958a38016769d47b08ab9a46a43a64f99f7a3fd56f6ec38099eb076d",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a SOURCE IDENTITY BOARD containing several different people in columns. SELECT ONLY the one person identified below from the specified source column. Preserve that approved person's exact face, apparent age, haircut, facial hair, visible clothes and individual physical character. Do not copy any other person, reflection, object or the source board layout. This task expands that one approved person into a NEW SEPARATE five-view character sheet; the new layout and standing pose are explicitly requested. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected person from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create exactly FIVE views of the selected person on ONE separate landscape 3:2 sheet, requested size 1536 by 1024 pixels: large three-quarter head-and-shoulders portrait upper left, a strict side profile in the upper middle, a full standing figure on the right, and two smaller distinct facial-expression studies at lower left and lower middle. Use clear space between views. All views show the SAME person with identical features and costume. The full standing figure and both hands and feet must be uncut. This new layout replaces the grouped source composition. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the selected person's inherited costume and facial character, not the style-reference man's body or clothes. New lower-body details not visible in the selected source region are restrained design proposals, not new facts claimed from the novel.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nSELECTED IDENTITY — E01-A, ALEXEY KARPOV (АЛЕКСЕЙ КАРПОВ):\nUse ONLY THE MAN IN THE LEFT THIRD OF IMAGE 1. He is the tired man with short, slightly disordered light-brown/dark-blond hair, a long worn face, heavy tired eyelids, hollow cheeks, narrow lips, straight nose and very faint uneven stubble. Preserve this specific face and apparent age around forty; do not make a new handsome generic hero and do not borrow Artyom's face or strong soldier physique. Ignore the woman/reflection in the central panel and the moustached driver in the right panel completely.\nAlexey is exhausted, ill and depleted but human and conscious. Keep his gaunt fatigued facial volumes and lowered, rounded tired shoulders, correcting the old image's warm overall lighting into sickly pale natural skin with cooler muted shadow planes. Do not make him grey like a corpse, undead, scarred, wounded or muscular. Preserve the dark charcoal-brown plain cotton button shirt from the source with its collar, single chest pocket and sleeves rolled to below the elbows. Keep large working hands, short nails and restrained callus indications at the knuckles. His anatomical LEFT hand is looser and less strong than his right, due to exhaustion; show subtle relaxed fingers and lower tone, NOT a new injury, brace, disability, extra joints or motion marks.\nFull figure is a new simple standing view with slight weary forward slump, feet supported on the floor, no chair or bed, no dramatic action. Hands naturally hang near the sides, fully visible, slightly forward enough for their attachment and fingers to be readable. Continue the already visible simple dark work trousers to the ankles and add ordinary worn dark work shoes as restrained NEW DESIGN PROPOSALS for unseen portions, not military boots. No decorative gear, emblems, jewellery, tattoos, scars, weapons, jacket or objects. The two small expressions are wary exhausted attention and quiet deeply drained resignation, without a theatrical grin or a new story event. Preserve one consistent Alexey throughout all five views.\n",
+  "source_pdf_ranges": [
+    [
+      12,
+      12
+    ],
+    [
+      16,
+      33
+    ]
+  ],
+  "source_pdf_pages_checked": [
+    16,
+    21
+  ],
+  "canon_notes": [
+    "PDF16: усталый, болезненно бледный; руки крупные, короткие ногти, мозоли на костяшках. Левая слабее и пальцы подрагивают от усталости.",
+    "PDF21: осунувшееся лицо, сухие губы, пот и лихорадка относятся к следующему более тяжёлому эпизоду; на этой базовой карточке нет лежащего бессознательного состояния."
+  ],
+  "design_proposals": [
+    "Возраст около сорока, короткие русые волосы, конкретное лицо и тёмная хлопковая рубашка — ранее принятый дизайн из левой ячейки E01.",
+    "Новые профиль/выражения/полная стоящая фигура — расширение прежнего принятого образа, требуют просмотра этой карточки.",
+    "Продолжение простых тёмных рабочих брюк ниже видимой исходной области и обычные тёмные рабочие полуботинки — новые сдержанные предложения, не описание из романа."
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source board selected region and ink reference with generated result; invoked view_image on copied output. PNG size/mode/hash checked.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "single_correct_character_only": true,
+      "exactly_five_views_new_layout": true,
+      "drawn_ink_flat_muted_colour": true,
+      "recognizable_left_source_identity": true,
+      "exhausted_gaunt_not_soldier_or_artem": true,
+      "shirt_and_visible_trouser_design_preserved": true,
+      "left_hand_relaxed_without_new_injury": true,
+      "hands_connected_no_extra_digits_observed": true,
+      "full_shoes_grounded": true,
+      "no_new_weapons_tattoos_props_symbols_text": true
+    },
+    "notes": [
+      "Истощение читается по впалым щекам, тяжёлым векам, тонкой фигуре и опущенным плечам; кожа светлее тёплого живописного исходника, без мертвенного серого.",
+      "Пальцы спокойные и связные, левая кисть свободнее; статичный лист не доказывает дрожь и не добавляет для неё графических знаков.",
+      "Нет формы, атлетической позы, амулета или чужих лиц из исходного группового листа. Новая версия пока не утверждена."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "алену блондинкой сделай а остальное - согласовано",
+    "decision_id": "INK_B03_FOUR_CARDS_APPROVED_ALYONA_HAIR_REVISION",
+    "review_id": "E01-A",
+    "accepted_scope": [
+      "Точный показанный отдельный тушевой лист E01-A ink_v01; внешность, одежда, ракурсы и показанные детали."
+    ],
+    "limitations": [
+      "Алёна E02-B исключена из этого утверждения: для неё запрошен блонд. Другие карточки, локации, реквизит и страницы не утверждены этим сообщением."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+    "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+  },
+  "new_design_proposals_status": "Показанные на точном листе детали приняты автором; происхождение как художественного предложения сохраняется."
+}

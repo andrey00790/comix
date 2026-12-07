@@ -1,0 +1,130 @@
+{
+  "book_evidence": [
+    "PDF 179: широкое плоское поле, редкие бетонные блоки, старые траншеи; в центре примерно в четверти километра чёрная узкая башня с вертикальными окнами и багровым светом.",
+    "PDF 177, 180–182: отвлекающая группа движется слева, штурмовая — по центру; слева бетонная кромка и вода в траншее, после сдвоенного взрыва траншея проседает и открывается проход.",
+    "PDF 183: знаки на железе двери светятся тускло-зелёным; при взломе узор лопается, створка уходит внутрь.",
+    "PDF 183–184: за дверью винтовая лестница уходит вверх в красноватый сумрак.",
+    "Безоконная чёрная башня с огромной красной луной относится к видению PDF 164–165, а не к физическому полю PDF 179."
+  ],
+  "design_proposals": [
+    "Точная форма кирпичной башни развивается из неутверждённого L19; силуэт, пропорции, число окон и детали кладки остаются дизайном.",
+    "Раскладка блоков, траншеи, центрального прохода и точка наблюдения — постановка, а не измеренный план; стороны движения сохранены.",
+    "Форма железной створки, клёпки, петли и графика печати — предложения. Книга не задаёт пентаграмму или иной точный известный знак.",
+    "Материал ступеней и металлические перила уточняются в дизайне; канон требует винтового подъёма, а не ритуального зала на первом этаже.",
+    "Показ повреждённой траншеи без людей — отдельная средовая карточка, не новая сцена с дополнительными жертвами."
+  ],
+  "actual_views": [
+    "Поле и физическая башня от лесной кромки",
+    "Левый фланг с бетонными блоками и траншеей",
+    "Закрытая железная дверь со слабым зелёным узором",
+    "Та же дверь открыта внутрь, видны плоская площадка и начало винтовой лестницы"
+  ],
+  "source_pdf_pages": [
+    170,
+    175,
+    177,
+    179,
+    180,
+    181,
+    182,
+    183
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "LA10",
+  "review_id": "LA10",
+  "registry_id": "loc_la10",
+  "name": "Башня: поле, левый фланг и железная дверь",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+  "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+  "image_sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+  "source_image_sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+    "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/LA10_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/LA10_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/LA10_style_locked.txt": "f1b6bcc7ccbbe8247b611b463514a7b6d2dfbb39bb4802da95d7cf123ef6d555"
+  },
+  "prompt_sha256": "f1b6bcc7ccbbe8247b611b463514a7b6d2dfbb39bb4802da95d7cf123ef6d555",
+  "historical_source_qa": "qa/style_tests/LA10_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/LA10_style_qa.json",
+    "sha256": "538899027cf03b9f31fbcbc198d89cee33ecdadde81bbc7aa7fddba3aa50e362"
+  },
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Точная архитектурная планировка, высота ярусов, размеры лестниц и графика ритуала остаются кандидатами, а не техническим чертежом.",
+    "Ранний городской вид и позднее поле не образуют доказанную единую карту. Допустимо обсуждать городскую сторону и прилегающий пустырь; точный переход книгой не дан.",
+    "Три книги и ритуальный узор здесь условны: при производстве страниц использовать будущие утверждённые мастера соответствующего реквизита.",
+    "Красная луна и гладкая безоконная поверхность относятся только к видению, не к физической сцене штурма."
+  ],
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Четыре вида физической кирпичной башни сохранены; есть вертикальные окна, багровый внутренний свет, поле, левый фланг с мокрой траншеей и бетонными блоками. Красной луны нет. Железная дверь в закрытом виде с прежним абстрактным зелёным знаком; в открытом — створка уходит внутрь, перед винтовым подъёмом остаётся плоская площадка. Растительность редкая молодая приглушённая зелень/почки, без свежего осеннего опада. Кирпич, земля, блики и трава обобщены.",
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота: увереннее контур, крупнее связанные тени и цветовые плоскости, меньше мелкой фактуры и мягкого рендера. Планировка, состав кадров и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

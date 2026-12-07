@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-07",
+  "batch": "INK-B10",
+  "author_messages": [
+    "на 11 странице у барменш все еще есть хвосты демонические - убери\n\nв баре оставь более современных и молодых людей на 11 странице более старые\n\nрационально наполняй персонажами и предметами локации в зависимости от контекста\n\n59 страница у официантки так же есть хвост\n\n64 страница правый верхний монстр физически неправильный - нога отдельно от тела нарисована - ошибка",
+    "и кажется что часть картинок не совсем под стиль комикса ?\n\nориентир - то что мы согласовали где сцена в баре и c01, c11 артем официантка и т д",
+    "все должно быть в одном стиле комикса что мы ранее согласовали"
+  ],
+  "page_mapping": [
+    {
+      "id": "G04",
+      "previous_pdf_page": 11,
+      "B09_pdf_page": 14
+    },
+    {
+      "id": "P02",
+      "previous_pdf_page": 59,
+      "B09_pdf_page": 62
+    },
+    {
+      "id": "P07",
+      "previous_pdf_page": 64,
+      "B09_pdf_page": 67
+    }
+  ],
+  "approval_effect": "No new approvals given. Keep existing accepted designs; exact new visual revisions await author review. Prior B09 candidates remain pending. P07 current old master is reopened for the named defect.",
+  "source_pdf": "Nezakryty_Schet_Review_Compact.pdf",
+  "source_pdf_sha256": "add6a85de8e859188d16413a48b9c3314fa1ad3ac36439dc60fab8af5df8804d",
+  "style_anchor_paths": [
+    "pages/raw/xfiles/page_001_xfiles_v01.png",
+    "pages/raw/xfiles/page_002_xfiles_v01.png",
+    "pages/raw/xfiles/page_003_xfiles_v01.png",
+    "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+    "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+    "review/assets/style_tests/L01_xfiles_ink_v01.png"
+  ],
+  "status": "delivered_awaiting_author_review",
+  "latest_round_changed_ids": [
+    "G04",
+    "E07-B",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "L11",
+    "L12",
+    "L14",
+    "L15",
+    "L16",
+    "L18",
+    "L19",
+    "L20",
+    "L21",
+    "LA01",
+    "LA02",
+    "LA03",
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA08",
+    "LA09",
+    "LA10",
+    "LA11",
+    "P01",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P09"
+  ],
+  "progress_summary": {
+    "prior_individual_designs_approved": 53,
+    "b08_original_sheets": 63,
+    "b08_original_versions_approved": 59,
+    "current_reference_sheets_total": 116,
+    "current_reference_sheets_approved": 73,
+    "current_revisions_pending": 43,
+    "artwork_audited": 116,
+    "pilot_pages_audited": 3,
+    "latest_round_updated_sheets": 38,
+    "latest_round_unchanged_pending": 5
+  },
+  "delivery_record": "review/INK_B10_DELIVERY.json"
+}

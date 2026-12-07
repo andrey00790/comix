@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "remaining_cast_b",
+  "review_type": "final_pdf_layout_visual_review",
+  "date": "2026-12-06",
+  "batch_id": "INK-B07",
+  "author_approved": false,
+  "pdf": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+  "pdf_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+  "pdf_page_count": 22,
+  "scope": "Визуальная проверка финальных страниц по PNG-превью; заголовки, описания, подписи, подвал, обрезка, наложения и соответствие имени изображению. Авторское утверждение не выполнялось.",
+  "pages": [
+    {
+      "id": "E10-B",
+      "pdf_page": 9,
+      "title": "Укушенный клиент в халате",
+      "preview": "exports/batches/INK_B07/E10-B.png",
+      "preview_sha256": "97563fe1ec23f6e061be9bf3764cca854a5976ddcf0e0890e8569f838e15fea6",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    },
+    {
+      "id": "E10-C",
+      "pdf_page": 10,
+      "title": "Прежний стажёр Антона",
+      "preview": "exports/batches/INK_B07/E10-C.png",
+      "preview_sha256": "230d85e9840f4599f11f6ec3d6ad621c5e6637ff35cb7c050e978be1df0a8b47",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    },
+    {
+      "id": "E10-D",
+      "pdf_page": 11,
+      "title": "Дежурный маленького участка",
+      "preview": "exports/batches/INK_B07/E10-D.png",
+      "preview_sha256": "6e52260cf4ba21e1dcc2fbbf59a7bbf61ac414399c4f01981fd522b595d819c0",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    },
+    {
+      "id": "E11-A",
+      "pdf_page": 12,
+      "title": "Хозяйка коровы Зорьки",
+      "preview": "exports/batches/INK_B07/E11-A.png",
+      "preview_sha256": "23ded9eaf58d9ed583a095c34c06caab6970cc1fbfffd478f85e9b79fd82625d",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    },
+    {
+      "id": "E11-B",
+      "pdf_page": 13,
+      "title": "Начальник маленького участка",
+      "preview": "exports/batches/INK_B07/E11-B.png",
+      "preview_sha256": "6df03cfed31a6889d5fee073913f073e398d52c9f9a9bb6307c4bcb76e8c83f7",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    },
+    {
+      "id": "E11-C",
+      "pdf_page": 14,
+      "title": "Заведующий архивом Отдела",
+      "preview": "exports/batches/INK_B07/E11-C.png",
+      "preview_sha256": "c91f239a7b23e277a64cee21ca497c3fb62a8f8a1e410fe914e5791d66c0e7e8",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    },
+    {
+      "id": "E11-D",
+      "pdf_page": 15,
+      "title": "Секретарь Виталия",
+      "preview": "exports/batches/INK_B07/E11-D.png",
+      "preview_sha256": "bd438415ef075c866832c3f0bb84b392755a243ace08b8a5e0b043a1a521e7b5",
+      "visually_reviewed": true,
+      "author_approved": false,
+      "findings": {
+        "title": "Читается целиком; ID и имя совпадают с изображением.",
+        "description": "Читается; находится выше изображения без наложений.",
+        "image": "Все пять видов и ростовая фигура помещаются; обрезки при вёрстке нет.",
+        "source_note": "Страницы первоисточника и оговорка о предложении дизайна читаются.",
+        "footer": "Название проекта, INK-B07, ID и номер страницы читаются; не обрезаны.",
+        "overlap": "Не обнаружено.",
+        "blocking_issues": []
+      }
+    }
+  ],
+  "blocking_issues": [],
+  "result": "pass"
+}

@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-07",
+  "style_refs": [
+    "review/assets/style_tests/L01_xfiles_ink_v01.png",
+    "pages/raw/xfiles/page_001_xfiles_v01.png"
+  ],
+  "entries": [
+    {
+      "id": "L14",
+      "source": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "source_sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "source_qa": "qa/style_tests/L14_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/L14_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "8ad7624eabe0f6f657d7e0cd1b54d4dd462afc3c1dba411a9c68e0e8c860468a",
+      "output": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "L15",
+      "source": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "source_sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "source_qa": "qa/style_tests/L15_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/L15_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "92ff1a7e155568be5acd717ae6327ad1219cacd571dc6561e03d2b09e828296e",
+      "output": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "L16",
+      "source": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "source_sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "source_qa": "qa/style_tests/L16_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/L16_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "48dd3d79bd03c6d41fc6bce45b26f3b40424883f90fbef6a2593be9a5afe49c6",
+      "output": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "L18",
+      "source": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "source_sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "source_qa": "qa/style_tests/L18_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/L18_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "739b019b4a6ff4757030f4272b1458da8c4714d10fc245aba6f68484185c3e4a",
+      "output": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "L19",
+      "source": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "source_sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "source_qa": "qa/style_tests/L19_revision_2026_12_07.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "prompt": "prompts/style_tests/L19_xfiles_ink_v03_style_locked.txt",
+      "prompt_sha256": "336b617f9ab541d28d201d914ab6057ffd97172ca89e7a57f69a6cc895d5ba40",
+      "output": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png"
+    },
+    {
+      "id": "L20",
+      "source": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "source_sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "source_qa": "qa/style_tests/L20_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/L20_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "69c5bcfdf49e224e30b0b9185939243cb23e2a94bfe74c4514e6ace7bbcf0fc0",
+      "output": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "L21",
+      "source": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "source_sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "source_qa": "qa/style_tests/L21_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/L21_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "14a326e301bd27b9b7d2b623586f29d289985d3b4ae400da70cfd536911385eb",
+      "output": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "LA01",
+      "source": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "source_sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "source_qa": "qa/style_tests/LA01_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/LA01_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "0381a09a380f7a0b7f4fe4c3d42cf21af382b217624dde327a694a16007d2e99",
+      "output": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "context_correction": {
+        "kind": "exterior_season",
+        "book_pdf_page": 8,
+        "reason": "Spring is explicit for present-day Zatonsk; existing sushi-bar view suggested autumn foliage and leaf fall."
+      }
+    },
+    {
+      "id": "LA02",
+      "source": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "source_sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "source_qa": "qa/style_tests/LA02_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/LA02_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "e91eae53f1906a40abbcab35f4b26f05548a9415ea6645b41f7a31b7fa316911",
+      "output": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png"
+    },
+    {
+      "id": "LA03",
+      "source": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+      "source_sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "source_qa": "qa/style_tests/LA03_xfiles_v01.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "prompt": "prompts/style_tests/LA03_xfiles_ink_v02_style_locked.txt",
+      "prompt_sha256": "017e1a889db53be902bf060f3a14a80079af8b30eb6a3677bb4dca601d32a863",
+      "output": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png"
+    }
+  ]
+}

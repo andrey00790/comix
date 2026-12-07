@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-06",
+  "status": "new_candidates_not_approved",
+  "entries": [
+    {
+      "id": "P01",
+      "image": "review/assets/objects/P01_symbol_consistency_v02.png",
+      "qa_notes": [
+        "На всех книгах показан один предложенный знак из трёх отдельных треугольников, совпадающий с P02. Это дизайнерская унификация; наличие того же знака на третьей книге — предложение, а не утверждение источника.",
+        "Проверены сгибы, толщина, тени на опоре и два оборота бечёвки. Кандидат не утверждён."
+      ],
+      "prompt_file": "prompts/assets/objects/P01_symbol_consistency_v02.txt"
+    },
+    {
+      "id": "P09",
+      "image": "review/assets/objects/P09_trunk_physics_v03.png",
+      "qa_notes": [
+        "Исправлен багажник: обычная геометрия автомобиля и компактно закреплённые предметы; исправлена вместимость микроавтобуса — семь мест."
+      ],
+      "prompt_file": "prompts/assets/objects/P09_trunk_physics_v03.txt"
+    },
+    {
+      "id": "L19",
+      "input": "review/assets/locations/L19_water_tower_physics_v02.png",
+      "image": "review/assets/locations/L19_water_tower_physics_v03.png",
+      "image_sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+      "qa_notes": [
+        "v03: закрытая дверь в нижнем левом кадре заменена на цельную матовую железную; деревянные доски убраны. Каменный свод в нижнем правом кадре сохранён. Другие состояния башни и три условные книги сохранены по смыслу. Новый вариант просмотрен и остаётся на согласовании."
+      ],
+      "prompt_file": "prompts/assets/physics/L19_iron_door_v03.txt",
+      "source_pdf_pages": [
+        183,
+        187
+      ],
+      "author_approved": false
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "review_id": "V04",
+  "id": "V04",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [
+    "variant_alexey_ages",
+    "variant_olga_school"
+  ],
+  "name": "Возрастные варианты памяти Алексея и Ольги",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+  "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c51d7b8e-928e-483a-96a8-21293ae5a4c5.png",
+  "prompt_file": "prompts/style_tests/V04_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/V04_xfiles_ink_v01.txt",
+    "prompts/style_tests/V04_xfiles_ink_v01_age_correction.txt"
+  ],
+  "prompt_sha256": "f9af615d268f31c7a5132173920073cf8d7a205f4f6452c0f857d7a192a94111",
+  "prompt_hashes": {
+    "prompts/style_tests/V04_xfiles_ink_v01.txt": "f9af615d268f31c7a5132173920073cf8d7a205f4f6452c0f857d7a192a94111",
+    "prompts/style_tests/V04_xfiles_ink_v01_age_correction.txt": "ae00c36ba4c1a91cc3b45c79ac75927f8bbc0e250d0d6bda25f13e16e2a8834f"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [],
+  "source_board_id": "state_control_memory_ages",
+  "source_board": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+  "source_region": "new age/state control sheet based on two exact masters",
+  "source_board_sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+      "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+      "author_approved": true,
+      "approved_master_id": "E01-A",
+      "role": "EXACT accepted Alexey facial identity to de-age",
+      "region": "new age/state control sheet based on two exact masters"
+    },
+    {
+      "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+      "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878",
+      "author_approved": true,
+      "approved_master_id": "E01-B",
+      "role": "EXACT accepted Olga human face to de-age; do not copy mirror's old face",
+      "region": null
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    29,
+    30
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        29
+      ],
+      "fact": "Воспоминания Алексея: маленький худой ребёнок в лихорадке, семнадцатилетие и выпускной, около двадцати пяти лет после утраты; Ольга на выпускном с белым бантом."
+    },
+    {
+      "pages": [
+        30
+      ],
+      "fact": "У взрослой иллюзорной Ольги нет тени; глаза бледные и пустые. Внешность остаётся узнаваемой, не новый персонаж."
+    }
+  ],
+  "design_proposals": [
+    "Точный возраст детского вида около восьми лет — предложение.",
+    "Варианты школьной одежды, общий фон и табурет как контроль обычной падающей тени — техническое предложение.",
+    "Пять исследований объединены свободной компоновкой, не являются одним совместным эпизодом."
+  ],
+  "actual_views": [
+    {
+      "position": "upper_left",
+      "description": "Тот же Алексей ребёнком в полосатой пижамной рубашке."
+    },
+    {
+      "position": "upper_middle",
+      "description": "Алексей примерно в семнадцать лет, светлая рубашка."
+    },
+    {
+      "position": "upper_right",
+      "description": "Алексей примерно в двадцать пять лет; после исправления убраны избыточные возрастные складки."
+    },
+    {
+      "position": "lower_left",
+      "description": "Школьная Ольга с одним белым бантом; белый воротник и фартук — предложение костюма."
+    },
+    {
+      "position": "center_right",
+      "description": "Взрослая Ольга в сером цветочном платье стоит без падающей тени; справа табурет с обычной тенью."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Сохранена лицевая линия точных мастеров E01-A и E01-B; детский, юношеский и взрослый Алексей не обозначены разными людьми.",
+      "Верхний правый портрет исправлен после выявленного излишне возрастного лица; возрастные переходы читаются без седины и бороды.",
+      "У Ольги две опорные ноги и ступни, руки связаны с телом; табурет стоит на ножках, тень падает вправо при освещении слева.",
+      "Отсутствие тени у взрослой Ольги — намеренная книжная аномалия; контрольная тень табурета присутствует.",
+      "Пять фактических исследований пересчитаны; нет зеркала, старухи, матери или добавленного лица."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/V04_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-4cd5b346-405c-4d44-8d2b-2d831f32ec83.png",
+      "status": "technical_draft_25yo_portrait_reads_too_old",
+      "sha256": "00dc9e553c9b5a8fc88a2463e27dc23bd950d2be43ae129ce4c33d61d121ffb5",
+      "prompt_sha256": "f9af615d268f31c7a5132173920073cf8d7a205f4f6452c0f857d7a192a94111",
+      "selected": false,
+      "author_approved": false
+    },
+    {
+      "attempt": 2,
+      "prompt_file": "prompts/style_tests/V04_xfiles_ink_v01_age_correction.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c51d7b8e-928e-483a-96a8-21293ae5a4c5.png",
+      "status": "selected_review_candidate_corrected",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "prompt_sha256": "ae00c36ba4c1a91cc3b45c79ac75927f8bbc0e250d0d6bda25f13e16e2a8834f",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Промпт запрашивал верхний ряд из трёх и нижний из двух, результат использует свободный монтаж: взрослая Ольга между верхними портретами и нижней границей.",
+    "Школьная одежда и детский возраст требуют авторского принятия как интерпретация.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "state_control_memory_ages",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

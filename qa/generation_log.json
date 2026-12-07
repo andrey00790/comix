@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "tool_mode": "built_in_image_generation",
+  "api_key_used": false,
+  "external_paid_service_used": false,
+  "model_id": "not_exposed_by_tool; do_not_infer_from_research",
+  "generation_calls": 12,
+  "events": [
+    {
+      "id": "G001",
+      "kind": "reference",
+      "output": "references/rejected/artem_v01.png",
+      "prompt": "prompts/01_artem_reference.txt",
+      "status": "rejected_by_author",
+      "note": "Invented face and lean build rejected; wrist initially wrong anatomical side.",
+      "sha256": "42c4d47fad7f6e3dc629356c5f98d033af97184988965e0eac446afcf9b38006"
+    },
+    {
+      "id": "G002",
+      "kind": "local_edit",
+      "output": "references/rejected/artem_v02.png",
+      "prompt": "prompts/01b_artem_left_hand_fix.txt",
+      "status": "superseded",
+      "note": "Left-hand inset corrected; face later rejected.",
+      "sha256": "98dc430fef83074e2f68b8aa89bc01339217f019bf6eaaa1df01ed22567d89d9"
+    },
+    {
+      "id": "G003",
+      "kind": "reference",
+      "output": "references/bar_v01.png",
+      "prompt": "prompts/02_bar_reference.txt",
+      "status": "limited_role",
+      "note": "Use only waitress face/hair/outfit; old room and two chest stars forbidden.",
+      "sha256": "1e528eb446d9890efcf4a3e100051bda3720aceb8cd3dab77538c8db9efaf996"
+    },
+    {
+      "id": "G004",
+      "kind": "identity_edit",
+      "output": "references/rejected/artem_v03_author.png",
+      "prompt": "prompts/01c_artem_author_likeness.txt",
+      "status": "rejected_by_author",
+      "note": "User-photo likeness with beard and bulky build; user asked clean shave and slimmer athletic body.",
+      "sha256": "4d5b799cae30d14b26003d0dcd4eefa504e7945e0ab9f4fea9d9a8510e1e8274"
+    },
+    {
+      "id": "G005",
+      "kind": "reference_edit",
+      "output": "references/bar_v02_author.png",
+      "prompt": "prompts/02b_bar_author_reference.txt",
+      "status": "superseded",
+      "note": "User selected uploaded architecture; later requested removal of every painting.",
+      "sha256": "c6cf4af2c7b6a1a3a31422006e9667802b97e304fb8bef15906c3cd1c361bae9"
+    },
+    {
+      "id": "G006",
+      "kind": "identity_edit",
+      "output": "references/artem_v04_clean.png",
+      "prompt": "prompts/01d_artem_clean_shaven_athletic.txt",
+      "status": "likeness_direction_accepted",
+      "note": "Author said appearance is good and requested slight veteran bearing.",
+      "sha256": "1fe3c02fcce17267f07116268f445f80a2d85a229a72675cd91673a846691efa"
+    },
+    {
+      "id": "G007",
+      "kind": "local_edit",
+      "output": "references/artem_v05_veteran.png",
+      "prompt": "prompts/01e_artem_veteran_bearing.txt",
+      "status": "current_candidate",
+      "note": "Subtle veteran bearing; same accepted face/clothes/build.",
+      "sha256": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2"
+    },
+    {
+      "id": "G008",
+      "kind": "local_edit",
+      "output": "references/bar_v03_no_paintings.png",
+      "prompt": "prompts/02c_bar_remove_paintings.txt",
+      "status": "current_candidate",
+      "note": "Removed all paintings/frames on explicit user request.",
+      "sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50"
+    },
+    {
+      "id": "G009",
+      "kind": "page_art",
+      "output": "pages/raw/page_001.png",
+      "prompt": "prompts/page_001_art.txt",
+      "status": "generated_for_review",
+      "note": "Four panels, pain -> drink consumed.",
+      "sha256": "7eff6bf91ec2b6f74cc36ae630ae5629b6124ea995a3864a315f9e780d4346db"
+    },
+    {
+      "id": "G010",
+      "kind": "page_art",
+      "output": "pages/raw/page_002.png",
+      "prompt": "prompts/page_002_art.txt",
+      "status": "generated_for_review",
+      "note": "Four panels, relief and scan of room.",
+      "sha256": "bbded29f611382fcca365fe0d42d81b0d70eda6e7e601e679af3f115dedb2bfc"
+    },
+    {
+      "id": "G011",
+      "kind": "page_art",
+      "output": "pages/raw/page_003_v01_rejected_glass.png",
+      "prompt": "prompts/page_003_art.txt",
+      "status": "rejected_continuity",
+      "note": "Drink reappeared in two top panels after being consumed.",
+      "sha256": "91b641d55d7b1e542b4832336cf97d43b632c1e0e31ea1ebfbe56cfccb9942ce"
+    },
+    {
+      "id": "G012",
+      "kind": "local_edit",
+      "output": "pages/raw/page_003.png",
+      "prompt": "prompts/page_003_fix_empty_glass.txt",
+      "status": "generated_for_review",
+      "note": "Both top glasses corrected to empty.",
+      "sha256": "611918c9112ceb48cd38b536572d8a49a51604ba456bfef52b949eeac175ce13"
+    }
+  ]
+}

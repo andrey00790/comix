@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "id": "P07",
+  "scope": "Conditional season review requested by root after LA04 spring correction; no new generation unless a definite conflict is visible.",
+  "image": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+  "image_sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+  "compared_with": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+  "compared_with_sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+  "verdict": "no_definite_seasonal_conflict",
+  "observation": "В верхнем левом фрагменте P07 крупные золотые ветви принадлежат интерьерным вазам и остаются такими же в исправленном LA04. Снаружи через стекло видны приглушённые серые/оливковые и тёплые пятна под комнатными отражениями, но нет свежего жёлтого опада или однозначно осенней кроны. Это слабее явного конфликта прежнего наружного вида коттеджа LA04.",
+  "recommendation": "Оставить текущий P07 v03 без дополнительной генерации. Для будущих кадров этой гостиной использовать LA04 v03 весеннюю среду; тёплые интерьерные отражения и декоративные ветви не перекрашивать.",
+  "image_modified": false,
+  "root_manifest_modified": false,
+  "upper_right_creature_untouched": true
+}

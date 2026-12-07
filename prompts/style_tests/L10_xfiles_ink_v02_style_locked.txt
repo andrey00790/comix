@@ -1,0 +1,23 @@
+Use case: style-transfer.
+Asset type: reference environment sheet for the Russian supernatural detective comic «Незакрытый счёт».
+Input roles: Image 1 is the ONLY EDIT TARGET and the sole source of this location, composition, objects and lighting. Image 2 (approved L01 bar interior) and Image 3 (approved bar pilot page 001) are DRAWING-STYLE references only. Use their actual ink drawing method, not their content. Do not transfer people, bar furniture, horns, lanterns or general orange illumination from them.
+
+PRIMARY REQUEST
+Re-illustrate image 1 in the same confident ink-comic language as the style references. Change ONLY the drawing treatment. Preserve all source panel count, positions, proportions, viewpoints, architectural topology, significant objects, time of day and narrative states. This is the same accepted design drawn more graphically, not a new location.
+Use strong purposeful silhouette contours with variable weight, broad connected black or dark shadow masses, a few clearly separated hard-edged colour planes and economical directional hatching. Substantially simplify excess grass strands, brick/wood/stucco microtexture, fabric grain, tiny chips and photographic reflections. Build volume from drawing and designed shadow shapes rather than a soft painted or 3D surface with outlines laid on top. Retain enough structural lines to read doors, stairs, handrails, supports and objects correctly. Distant forms must be calmer than foreground forms.
+Keep the original muted LOCAL colours and each panel's own real light direction and day/night/weather state. The warm bar reference does not impose an orange filter on a daytime street, forest, bathroom or institution. Simplify reflections and light shafts into graphic shapes rather than blurry bloom or noisy glossy speckles.
+
+SPECIFIC INVARIANTS
+Exactly FOUR panels in the same 2-by-2 arrangement. Preserve disappearing forest path, smaller bound stump, huge central old stump with gnarled roots and red ribbon NETWORK tied to surrounding trees, and the SAME central knot AFTER the bindings have been cut. Keep the distinct before/after state and the underlying tree/root positions. Retain existing red ribbon routes, including the thick ribbon through the roots, and current simple bark notches; invent no new alphabet or pentagram. Do not add a visible Leshy or other creature. Graphic simplification of foliage must not erase the narrative bindings.
+
+PANEL IDENTITIES FROM THE CURRENT SOURCE SHEET
+- Верх слева: исчезающая лесная тропа.
+- Верх справа: малый перевязанный пень.
+- Низ слева: центральный пень и сеть красных лент.
+- Низ справа: тот же центральный узел после освобождения.
+
+AUTHORISED CONTEXT CORRECTION — SEASON
+The story is set in spring (book physical page 8), and the forest approach on page 88 has young birches and grass. In the outdoor birch foliage, replace the distinctly yellow/golden autumn-leaf reading with sparse muted spring green leaves/buds. Do not make a lush summer forest. Keep the existing tree geometry, dark conifers, moss, roots and cold grey daylight. Old dark damp leaf litter and needles on the ground may remain; do not introduce a fresh golden leaf-fall carpet. The supernatural binding network, existing marks and all before/after differences remain exactly the scene focus.
+
+FINISH
+Keep spaces physically coherent: object support, functional stairs and doors, attached railings, realistic furniture scale, open routes where the source has them. Keep significant counts and before/after differences. Do not add people, monsters, furniture, vehicles, symbols, inscriptions, speech balloons, labels, logos or watermarks. Existing authorised paintings outside the mystical bar stay in their source locations; do not apply the bar's painting-removal instruction to every room. No decorative devil tails and no new pentagram shapes. Preserve blank or unreadable existing lettering rather than inventing text. Opaque background.

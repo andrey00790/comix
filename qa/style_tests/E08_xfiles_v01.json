@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E08",
+  "id": "E08",
+  "audit_id": "group_developer_thugs",
+  "stable_audit_id": "group_developer_thugs",
+  "registry_id": "group_developer_thugs",
+  "name": "Трое бандитов застройщика",
+  "batch_id": "INK-B08",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+  "sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/E08_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E08_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "fbbcb0e5c2386a4947366211d3bb7cb34fa0fe90d4212c35170ee179ba5c444c",
+  "prompt_hashes": {
+    "prompts/style_tests/E08_xfiles_ink_v01.txt": "fbbcb0e5c2386a4947366211d3bb7cb34fa0fe90d4212c35170ee179ba5c444c"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-59fc430f-83a9-463b-80d4-9855f5a73c07.png",
+  "source_board": "review/assets/extra_characters/E08.png",
+  "source_region": "весь лист: слева лысый, в центре молодой, справа третий",
+  "source_board_sha256": "f77c7d08b193b025b74aa72eab623c1ab8d97eca5cfa2a8dae935ee505e95980",
+  "source_design_prompt": "prompts/assets/extra_characters/E08.md",
+  "source_design_prompt_sha256": "a3e4076f0563e79cd942d7079d8d7d10c239c2d8525236b033490195d9a42297",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E08.png",
+      "region": "all three men",
+      "sha256": "f77c7d08b193b025b74aa72eab623c1ab8d97eca5cfa2a8dae935ee505e95980",
+      "author_approved": false,
+      "role": "identity and clothing candidate for all three men; knife removed for neutral identity sheet"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "drawing medium and muted flat colors only; no face/body/tattoo/costume transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    46,
+    47,
+    48,
+    49,
+    55
+  ],
+  "source_pdf_pages_read": [
+    46,
+    47,
+    48,
+    49,
+    55
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 46: перед героями стоят трое крупных крепких мужчин в кожаных куртках и берцах; лысый имеет мясистое лицо и массивную цепь.",
+    "PDF 46: второй мужчина молодой и нервный. Подробный портрет третьего в этом эпизоде не дан.",
+    "PDF 47: оружие и инструменты появляются последовательно внутри сцены; этот нейтральный эталон внешности их не изображает.",
+    "PDF 48–49: позднейшие повреждения и смерть относятся к состояниям сюжетной сцены, не к этому эталону.",
+    "PDF 55: трое названы убийцами из строительного бизнеса; связь с людьми Громова этим не установлена."
+  ],
+  "design_proposals": [
+    "Конкретные самостоятельные лица, примерный возраст, причёски и комплекция перенесены из ранее неутверждённой E08; книга задаёт только перечисленные общие признаки.",
+    "Чёрная футболка и одна цепь у лысого, тёмное худи и оливково-коричневые брюки карго у молодого, вязаный свитер и короткие русые волосы у третьего — детали предложенного исходного дизайна.",
+    "Шесть нарисованных видов — три портрета и три полные фигуры; третий мужчина показан с опущенными руками вместо скрещённых, у молодого убран нож. Все руки пустые.",
+    "Формы новых портретов, нейтральные позы, плоские приглушённые цвета и тушевая интерпретация являются кандидатами для согласования автора."
+  ],
+  "actual_views": [
+    "Верхний левый: крупный портрет лысого мужчины с цепью.",
+    "Верхний центральный: крупный портрет молодого нервного мужчины в худи.",
+    "Верхний правый: крупный портрет третьего мужчины в вязаном свитере.",
+    "Нижний левый: полный рост лысого мужчины, обе руки пустые.",
+    "Нижний центральный: полный рост молодого мужчины, обе руки пустые.",
+    "Нижний правый: полный рост третьего мужчины, обе руки пустые."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of the full generated image and both source references; dimensions, mode and hashes read from the saved PNG without image modification.",
+    "checks": [
+      "Ровно трое взрослых мужчин; каждый повторён в портрете и полной фигуре, причёска, лицо, ворот и нижний слой одежды совпадают внутри пары.",
+      "Лысый широкий и тяжёлый, молодой угловатый с короткой тёмной чёлкой, третий с продолговатым лицом и короткими русыми волосами; лица Артёма не перенесены.",
+      "У каждой полной фигуры по две руки и две ноги; видимые кисти и естественное перекрытие пальцев правдоподобны, дополнительные конечности отсутствуют.",
+      "Все шесть берцев полностью видны, стоят на общей опорной линии с контактной тенью; ноги поддерживают вес тела.",
+      "Единственная цепь у лысого проходит вокруг шеи и провисает одной петлёй поверх футболки; нет раздвоенных цепей или висящих в воздухе участков.",
+      "Молодой мужчина без ножа. Все шесть кистей полных фигур пустые; оружия, травм, крови и угрожающих жестов нет.",
+      "Кожаные куртки, свитер, худи и брюки сохраняют читаемые конструкцию и слои; тушь и приглушённые заливки соответствуют текущему стилевому ориентиру.",
+      "PNG 1536×1024, RGB, непрозрачный серый фон; исходный сгенерированный файл скопирован без ретуши, изменения размера или перекодирования."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+      "sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-59fc430f-83a9-463b-80d4-9855f5a73c07.png",
+      "prompt_file": "prompts/style_tests/E08_xfiles_ink_v01.txt",
+      "prompt_sha256": "fbbcb0e5c2386a4947366211d3bb7cb34fa0fe90d4212c35170ee179ba5c444c",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый лист E08 и его исходная доска не утверждены автором; ожидается решение по точному показанному PNG/PDF.",
+    "Это один групповой эталон внешности трёх бандитов застройщика. Он не переименовывает их, не приписывает к людям Громова и не меняет счётчик уже утверждённых индивидуальных карточек.",
+    "Портреты, одежда и пустые руки не утверждают автоматически постановку сцены, оружие, хват, ранения или сверхъестественные события; эти элементы требуют отдельной сюжетной проверки."
+  ],
+  "resolved_registry_id": "group_developer_thugs",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

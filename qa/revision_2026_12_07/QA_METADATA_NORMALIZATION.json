@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "count": 10,
+  "pdf_display_fields_unchanged": true,
+  "files": [
+    {
+      "id": "E07-B",
+      "qa": "qa/style_tests/E07-B_revision_2026_12_07.json",
+      "sha256": "89f787c611bc4271f4aca39e6c18d78613ab38f79d2f60704946875d584c3c0a",
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "version": "xfiles_ink_v02_light",
+      "author_approved": false
+    },
+    {
+      "id": "E08",
+      "qa": "qa/style_tests/E08_revision_2026_12_07.json",
+      "sha256": "96a18ce29ed3cddce1baf48706f4c61108c02e0632c857f8ff476c4c77e914e1",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "version": "xfiles_ink_v02_hostile",
+      "author_approved": false
+    },
+    {
+      "id": "C01",
+      "qa": "qa/style_tests/C01_revision_2026_12_07.json",
+      "sha256": "9a6f14034f6e40d3bb31fca3e9fdcee9bf434809a198f3cec83283024a8fd0e4",
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "version": "xfiles_ink_v02_stars",
+      "author_approved": false
+    },
+    {
+      "id": "C11",
+      "qa": "qa/style_tests/C11_revision_2026_12_07.json",
+      "sha256": "2fa524554e43130aa4ced767f92c992b9e47728747d4ac04809f977c6bc11be3",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "version": "xfiles_ink_v04_no_tail_celestial",
+      "author_approved": false
+    },
+    {
+      "id": "G04",
+      "qa": "qa/style_tests/G04_revision_2026_12_07.json",
+      "sha256": "681bf88a885ed4c86d70c86b6663a7e611d534d33832492d62b176c50860d394",
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "version": "xfiles_ink_v02_no_tail",
+      "author_approved": false
+    },
+    {
+      "id": "P02",
+      "qa": "qa/style_tests/P02_revision_2026_12_07.json",
+      "sha256": "8e60e8ad538a9a121d58e15005f07c12d0f5935af67f930eaca1caf380467371",
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "version": "xfiles_ink_v02_celestial",
+      "author_approved": false
+    },
+    {
+      "id": "L19",
+      "qa": "qa/style_tests/L19_revision_2026_12_07.json",
+      "sha256": "60636c7f2d9b6bad59521d997bfcd2277e796d47257766ee9427a40f608a0ae8",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "version": "xfiles_ink_v02_radial_sign",
+      "author_approved": false
+    },
+    {
+      "id": "LA11",
+      "qa": "qa/style_tests/LA11_revision_2026_12_07.json",
+      "sha256": "54b6a05cf9c79a0c4315ef008472d54e9db1f1d5c81d1e3f821fc81b3dd863b0",
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "version": "xfiles_ink_v02_radial_sign",
+      "author_approved": false
+    },
+    {
+      "id": "P09",
+      "qa": "qa/style_tests/P09_revision_2026_12_07.json",
+      "sha256": "bed5ebdde2abf593d11132bfe6e7aaf772ceecaa739a1d8d63c1f0ac74f37086",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "version": "xfiles_ink_v03_sedan_trunk",
+      "author_approved": false
+    },
+    {
+      "id": "B01-D",
+      "qa": "qa/style_tests/B01-D_revision_2026_12_07.json",
+      "sha256": "fdbadfd90572368a4418a6131f8a6c37aa07300f797d241fbeda9a5a53564052",
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "version": "xfiles_ink_v02_hands",
+      "author_approved": false
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA09",
+  "id": "LA09",
+  "source_board_id": "LA09",
+  "registry_id": "LA09",
+  "name": "Отдел: сейф, первый этаж и путь уцелевших",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+  "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2cf8fc3a-504e-450b-94b5-39eab8012197.png",
+  "prompt_file": "prompts/style_tests/LA09_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA09_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "9849b65975775f3abc0955ca0d28a57f734b8346350f8c68ab14619215f91c28",
+  "prompt_hashes": {
+    "prompts/style_tests/LA09_xfiles_ink_v01.txt": "9849b65975775f3abc0955ca0d28a57f734b8346350f8c68ab14619215f91c28"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA09.png",
+  "source_region": "whole board",
+  "source_board_sha256": "816cc17311c9c77af9e23521406c2ad51e3acfd657cf6e4e4929b1314a17490e",
+  "source_prompt_file": "prompts/assets/locations_additional/LA09.md",
+  "source_prompt_sha256": "5f66e17fb6090c5bf5d7d0b8f6dfea70d8b2d858bf4704e3a0c0b2925031417f",
+  "legacy_prompt_locator": "prompts/assets/locations_additional/LA09.md",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA09.png",
+      "sha256": "816cc17311c9c77af9e23521406c2ad51e3acfd657cf6e4e4929b1314a17490e",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    },
+    {
+      "file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "role": "Continuity of distant forest refuge and river only; not a new geography map.",
+      "author_approved": false
+    }
+  ],
+  "source_pdf_pages": [
+    36,
+    81,
+    169,
+    170,
+    171,
+    172
+  ],
+  "source_pdf_pages_read": [
+    36,
+    81,
+    169,
+    170,
+    171,
+    172
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 81: книгу вносят в опись и запирают в сейфе Отдела; PDF 172: Виталий позже забирает первую книгу из сейфа. Точный этаж сейфа и его соседство с архивом не установлены.",
+    "PDF 36: Отдел напоминает советский НИИ, вход с вахтой; PDF 172: во время нападения нечисть лезет из вентиляции, первый этаж удерживают около десяти минут, затем уцелевшие уходят.",
+    "PDF 169: после больницы Артёма вместе с медсестрой вывозит Антон; Леший скрывает путь к избе.",
+    "PDF 170–172: к убежищу ведёт тропа от старой переправы; рядом тихая река и лесная дорога."
+  ],
+  "design_proposals": [
+    "Комната приёма вещдоков, стол, шкафы, форма сейфа и свёрток для книги — предложенная предметная постановка; сейф не закреплён за архивом.",
+    "План первого этажа, точная геометрия коридора, расположение вентиляции, дверей и проходной — художественное предложение. До/после должны показывать один ракурс.",
+    "Вырванные решётки, погасшие лампы, бумаги и мелкие обломки — предложенные следы названного нападения; книга не описывает план повреждений.",
+    "Остатки низкого деревянного настила у реки — минимальное предложение для старой переправы; конструкция переправы в книге не дана.",
+    "Все изображения без людей; выбор превращать рассказ Антона в зрительный флешбэк остаётся вопросом адаптации для утверждения автора."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Верх слева: стол приёма вещдоков с одним свёртком размером с книгу, бланком и открытым сейфом.",
+    "Верх справа: первый этаж Отдела — пост, турникет, коридор и лестница.",
+    "Низ слева: тот же коридор после вторжения, снятые решётки, повреждённое стекло и перевёрнутый стул.",
+    "Низ справа: речной берег, низкий деревянный причал и тропа к дальнему убежищу L18."
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Сейф стоит на полу, открытая дверь соединена петлями с корпусом; полки и предметы имеют опору.",
+      "Пост, турникет, двери, лестничный марш и ряд стульев повторяются в двух коридорных ракурсах.",
+      "Повреждения локальны: выбиты решётки вентиляции и стекло, погасла часть ламп; свободный путь к лестнице читается.",
+      "Свёрток один, бланк без читаемого текста; жертв, нечисти и крови нет.",
+      "Причал низкий, доски поддерживаются сваями; береговая тропа и дом не сливаются с водой."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, читаемых логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+      "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2cf8fc3a-504e-450b-94b5-39eab8012197.png",
+      "prompt_file": "prompts/style_tests/LA09_xfiles_ink_v01.txt",
+      "prompt_sha256": "9849b65975775f3abc0955ca0d28a57f734b8346350f8c68ab14619215f91c28",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "До/после — согласованные варианты одного помещения, но перспектива второго немного приближена; точная геометрическая схема здания не утверждена.",
+    "Речной причал и положение домика — предложенная постановка старой переправы, не установленный картографический план.",
+    "Комната приёма вещдоков не получает выдуманный этаж и положение относительно архива."
+  ],
+  "resolved_registry_id": "loc_la09",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,24 @@
+Use case: style-transfer.
+Asset type: reference environment sheet for the Russian supernatural detective comic «Незакрытый счёт».
+Input roles: Image 1 is the ONLY EDIT TARGET and the sole source of this location, composition, objects and lighting. Image 2 (approved L01 bar interior) and Image 3 (approved bar pilot page 001) are DRAWING-STYLE references only. Use their actual ink drawing method, not their content. Do not transfer people, bar furniture, horns, lanterns or general orange illumination from them.
+
+PRIMARY REQUEST
+Re-illustrate image 1 in the same confident ink-comic language as the style references. Change ONLY the drawing treatment. Preserve all source panel count, positions, proportions, viewpoints, architectural topology, significant objects, time of day and narrative states. This is the same accepted design drawn more graphically, not a new location.
+Use strong purposeful silhouette contours with variable weight, broad connected black or dark shadow masses, a few clearly separated hard-edged colour planes and economical directional hatching. Substantially simplify excess grass strands, brick/wood/stucco microtexture, fabric grain, tiny chips and photographic reflections. Build volume from drawing and designed shadow shapes rather than a soft painted or 3D surface with outlines laid on top. Retain enough structural lines to read doors, stairs, handrails, supports and objects correctly. Distant forms must be calmer than foreground forms.
+Keep the original muted LOCAL colours and each panel's own real light direction and day/night/weather state. The warm bar reference does not impose an orange filter on a daytime street, forest, bathroom or institution. Simplify reflections and light shafts into graphic shapes rather than blurry bloom or noisy glossy speckles.
+
+SPECIFIC INVARIANTS
+Exactly FIVE panels in the existing layout: three upper and two lower, with the same proportions. Preserve the NINE-storey house being emptied, boarded windows and container with discarded furnishings; stair landing with camera/window/geranium; Kostya sparse room with mattress, kettle, laptop displaying an EMPTY stairwell; Zoya inhabited kitchen BEFORE departure with yellow lampshade, curtains, plants and bread/milk behind the short shelf curtain; SAME kitchen AFTER departure, empty of those furnishings and with NO yellow lampshade, with a small ash pot on the remaining old cast-iron cooking stove. Do not replace the stove with a masonry fireplace or oven. Preserve chronological states and existing architecture.
+
+PANEL IDENTITIES FROM THE CURRENT SOURCE SHEET
+- верхний левый: Девятиэтажный расселяемый дом, заколоченные окна, контейнер с выброшенными вещами.
+- верхний средний: Межэтажная площадка, камера, окно, герань.
+- верхний правый: Комната Кости: матрас, чайник, ноутбук с пустой лестницей.
+- нижний левый: Кухня Зои до переезда: жёлтый абажур, растения, занавески; хлеб и молоко на полке за короткой шторкой.
+- нижний правый: Та же кухня после переезда: нет абажура и обстановки; горшочек с золой на оставшейся старой плите.
+
+AUTHORISED CONTEXT CORRECTION — SEASON
+The ongoing story is set in spring (book physical page 8); chapter 8 follows the prior river case on the next day (page 106). Remove the obvious fresh golden autumn leaf carpet around the house. Keep the same trees and rain, with mostly bare early-spring branches and sparse small muted green buds rather than yellow autumn foliage; a little OLD dark wet litter is plausible. This is a narrow seasonal consistency correction, not a lush summer makeover. Keep all indoor plants, geranium, windows, weather, lighting and narrative objects unchanged.
+
+FINISH
+Keep spaces physically coherent: object support, functional stairs and doors, attached railings, realistic furniture scale, open routes where the source has them. Keep significant counts and before/after differences. Do not add people, monsters, furniture, vehicles, symbols, inscriptions, speech balloons, labels, logos or watermarks. Existing authorised paintings outside the mystical bar stay in their source locations; do not apply the bar's painting-removal instruction to every room. No decorative devil tails and no new pentagram shapes. Preserve blank or unreadable existing lettering rather than inventing text. Opaque background.

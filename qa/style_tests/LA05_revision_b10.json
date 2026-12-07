@@ -1,0 +1,127 @@
+{
+  "book_evidence": [
+    "PDF 118,119,121,124,125:  — Полицейский участок Малинска светлый, тесный, с входом, дежурной стойкой и коридорами; эпизод одинаковых лиц разыгрывается в этих проходах.",
+    "PDF 119,120,122,123:  — Записи просматриваются в тёмном кабинете на ноутбуке, используется флешка; курящий следователь, переполненная пепельница и остывший кофе связаны со служебной средой.",
+    "PDF 120,122:  — Алиби Димы связано с посещением бани; проверяют записи ресепшена и камеры у входа.",
+    "PDF 133:  — В местной больнице Малинска Антону зашивают бок, Артём ждёт в коридоре с бумажным кофейным стаканом."
+  ],
+  "design_proposals": [
+    "Точные планы комнат, стеклянная входная дверь, мебель, отделка и положение окон — постановочные предложения.",
+    "Ресепшен бани конкретизирует краткий монтаж проверки алиби; подробный интерьер книги не задан.",
+    "Тёмный кабинет просмотра отделён от светлой допросной старого L13, а больница относится к Малинску."
+  ],
+  "actual_views": [
+    "Вход и дежурный коридор участка Малинска",
+    "Тёмный кабинет просмотра банковской записи",
+    "Ресепшен бани для проверки алиби",
+    "Больничный коридор Малинска"
+  ],
+  "source_pdf_pages": [
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    133
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "LA05",
+  "review_id": "LA05",
+  "registry_id": "loc_la05",
+  "name": "Малинск: расследование и больница",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+  "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+  "image_sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+  "source_image_sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+    "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/LA05_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/LA05_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/LA05_style_locked.txt": "5c352dff9540752609b8022d903b4bff9b77299c1b0ef573f98883f105daee4e"
+  },
+  "prompt_sha256": "5c352dff9540752609b8022d903b4bff9b77299c1b0ef573f98883f105daee4e",
+  "historical_source_qa": "qa/style_tests/LA05_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/LA05_style_qa.json",
+    "sha256": "ff916722ffe914f4a42e76fb67846c2a4e02dcb9bd612b2459299fc8db4ed9e4"
+  },
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Сцена бани является постановочной конкретизацией краткой проверки алиби, не подробным планом из романа.",
+    "Экран показывает нейтральную среду; конкретное действие на видеозаписи и тайм-коды должны быть подготовлены в сценарии и наборном слое.",
+    "Точные интерьеры и масштаб остаются предложениями, без утверждения дополнительных сюжетных событий."
+  ],
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Четыре отдельные среды и направления проходов сохранены. Светлый участок, отдельный тёмный кабинет с ноутбуком/USB/кофе/пепельницей, ресепшен бани и больничный коридор. На экранах нейтральные пустые помещения без новых событий и лиц. Мебель, дверные проёмы, радиатор и опоры сохранены. Мелкий износ и блики упрощены в графичные формы.",
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота: увереннее контур, крупнее связанные тени и цветовые плоскости, меньше мелкой фактуры и мягкого рендера. Планировка, состав кадров и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

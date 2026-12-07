@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+  "sha256": "5d5c3510323916d8096b59a31645cb1432ee93c616183322f6f64f5bbbd8aef7",
+  "pages": 211,
+  "visual_cards": 79,
+  "preserved_approved_registry_records": 21,
+  "approved_card_banners": 16,
+  "pending_card_banners": 63,
+  "inventories": {
+    "R": {
+      "total": 133,
+      "unique": 133
+    },
+    "F": {
+      "total": 126,
+      "unique": 126
+    }
+  },
+  "text_bounds_violations": [],
+  "invalid_links": [],
+  "errors": [],
+  "result": "pass",
+  "rendered_changed_sections": [
+    "chapters",
+    "PUB04",
+    "E07",
+    "L12",
+    "L19",
+    "P09",
+    "space_issues",
+    "codex"
+  ],
+  "baseline_review": "review/FINAL_PDF_QA.json",
+  "note": "Точечная проверка окончательной сборки после замечаний независимого полного аудита. Литературный и весь визуальный аудит не повторяются."
+}

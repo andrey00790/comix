@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA06",
+  "id": "LA06",
+  "source_board_id": "LA06",
+  "registry_id": "LA06",
+  "name": "Сны Артёма: зал, круг, тепло и пустой мир",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+  "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-988244fe-6c19-4fe4-a8e8-b8cb0dedad7b.png",
+  "prompt_file": "prompts/style_tests/LA06_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA06_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "fc9db9bed4c34b5827d2ba99890c8e5b3fd4f6a2a2724ed90399592843b30743",
+  "prompt_hashes": {
+    "prompts/style_tests/LA06_xfiles_ink_v01.txt": "fc9db9bed4c34b5827d2ba99890c8e5b3fd4f6a2a2724ed90399592843b30743"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA06.png",
+  "source_region": "whole board",
+  "source_board_sha256": "aed393ef7b6d7b4ef0154669d5a6e9f51724dc7cddbb30231ed3416259703370",
+  "source_prompt_file": "prompts/assets/locations_additional/LA06_v02.txt",
+  "source_prompt_sha256": "0a8bbc27e9ace839d0abef87523d59da5af362c575504fdfd1ad3f8735389ee3",
+  "legacy_prompt_locator": "prompts/assets/locations_additional/LA06_v02.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA06.png",
+      "sha256": "aed393ef7b6d7b4ef0154669d5a6e9f51724dc7cddbb30231ed3416259703370",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    13,
+    61,
+    62,
+    93,
+    96,
+    97,
+    98,
+    136,
+    137,
+    167,
+    168
+  ],
+  "source_pdf_pages_read": [
+    13,
+    61,
+    62,
+    93,
+    96,
+    97,
+    98,
+    136,
+    137,
+    167,
+    168
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 61,62:  — Во сне пустой бетонный зал, холодный каменный пол, слабый огонь и каменный стол со старой книгой; потолка нет, над залом абсолютно чёрное небо.",
+    "PDF 96,97,98:  — Пустошь: чёрная растрескавшаяся земля, искривлённые деревья, трава движется сама по себе; круг старых камней со мхом и чёрными потёками. Внутри три книги, одна открыта и две закрыты.",
+    "PDF 13,61,93,96,136:  — Тёплое воспоминание остаётся фрагментарным: жёлтый свет/окно, домашние звуки, кружка и звон ложки. Лица и окончательная география не раскрываются.",
+    "PDF 168:  — Лихорадочное видение показывает пустые улицы, ржавеющие машины, дома с разбитыми окнами, пыльные детские площадки, мёртвые реки и исчезновение городов. Это видение, не установленный финал."
+  ],
+  "design_proposals": [
+    "Размещение книги и огня, высота стен зала, размер и порядок камней — визуальная постановка.",
+    "Четыре среды не объединяются в одну географию и не раскрывают лица из тёплой памяти.",
+    "Объединение стадий исчезновения города в одном широком кадре — монтажное визуальное предложение."
+  ],
+  "coverage_audit_ids": [
+    "variant_igor_dream"
+  ],
+  "actual_views": [
+    "Верх слева: бетонный зал без потолка под чёрным небом; на каменном столе одна закрытая книга и огонь слева от неё.",
+    "Верх справа: каменный круг в пустоши, внутри одна открытая и две закрытые книги.",
+    "Низ слева: тёплый фрагмент окна, стола, чашки и ложки без лиц.",
+    "Низ справа: пустой распадающийся город с ржавыми автомобилями, площадкой и дальней рекой."
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Все четыре среды разделены и не выданы за единую географию.",
+      "В первом кадре открытое чёрное небо без звёзд; огонь стоит непосредственно на столе, не на полу.",
+      "В круге ровно три книги, одна открыта и две закрыты, все лежат на опоре.",
+      "Чашка и ложка опираются на стол; автомобили касаются земли; дома, фонарь и качели имеют опоры.",
+      "Лиц и людей нет; тёплая память остаётся неполной, пустой город — видением."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, читаемых логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+      "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-988244fe-6c19-4fe4-a8e8-b8cb0dedad7b.png",
+      "prompt_file": "prompts/style_tests/LA06_xfiles_ink_v01.txt",
+      "prompt_sha256": "fc9db9bed4c34b5827d2ba99890c8e5b3fd4f6a2a2724ed90399592843b30743",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Форма свечеподобного огня на столе — сверхъестественное явление сна, не техническая схема горелки.",
+    "Конкретная книга в сновидении и три книги здесь — композиционные болванки до отдельного согласования реквизита.",
+    "Городское исчезновение показано одним монтажным ракурсом; это не подтверждение такого финала книги."
+  ],
+  "resolved_registry_id": "loc_la06",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

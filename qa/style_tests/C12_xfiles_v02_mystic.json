@@ -1,0 +1,52 @@
+{
+  "review_id": "C12",
+  "character": "Бармен",
+  "version": "xfiles_ink_v02_mystic",
+  "role": "optional_alternative_for_author_choice",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d8175fd0-573f-4984-ab45-fc352c92bb12.png",
+  "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/style_tests/C12_xfiles_ink_v01.png",
+      "role": "edit_target_previous_ink_candidate_preserved_as_selectable_option",
+      "sha256": "f3daee870426910697e766666c22e3344f4579feab05c786a39a999dafb80928"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/C12_xfiles_ink_v02_mystic.txt",
+  "prompt_sha256": "7825b3b5ebd6efca5d98f015420add7464d9899d3447d2fa62be49a653f77b8f",
+  "prompt": "Use case: identity-preserve / precise-character-expression edit.\nAsset: an ALTERNATIVE character model sheet for the Russian supernatural detective comic «Незакрытый счёт». This is a new option for author comparison, not a replacement of the original.\n\nImage 1 is the exact edit target. Keep the same recognizable bartender, the same middle-aged facial proportions, nose, jaw, hairline, wavy hair, short salt-and-pepper beard and moustache, body, clothes, objects, poses and five-view layout. Preserve the existing hand-drawn colored-ink comic treatment, tapered black contours, restrained hatching, broad shadow shapes and muted mostly flat colors. Landscape 3:2, opaque neutral grey background.\n\nChange ONLY the emotional character of his face, with restrained facial aging detail and a very subtle eye treatment. He should seem quietly wise, patient and observant, as though he has listened to countless people and understands more than he says. Relax the hard furrow between the eyebrows, slightly soften the upper eyelids, give him gentle crow's-feet and a very small knowing closed-mouth half-smile. Preserve distinct but understated expressions in the portrait studies, not the identical grin repeated everywhere. Add a little soft silver to his existing grey temples; keep the same apparent middle-age range and same person.\n\nThe mystical hint is small and ambiguous: unusually still, deep eyes, with a thin muted honey-amber inner reflection in otherwise smoky brown-grey irises, and tiny subdued catchlights. Both eyes follow the same design, naturally shaded and readable. The effect should become noticeable only on a second look, never bright glowing eyes, blank pupils, colored beams or a supernatural special effect. The look should combine humane wisdom with a sense that his true age or nature cannot quite be guessed. His identity, mythology and powers remain undisclosed.\n\nLOCK unchanged: grey shirt with rolled sleeves, brown waistcoat, dark tied waist apron, trousers, shoes, exact silhouette and body proportions; one clear EMPTY drinking glass and pale cloth in the same hands; coherent rim and base, natural finger grips, cloth hanging down with gravity; same full-body figure on the right and four portrait views on the left, same scale and unclipped framing. Do not shift arms, hands, props or feet. Keep the hand/cloth/glass interaction physically unchanged.\n\nNo new jewellery, amulets, symbols, tattoos, scars, weapons, costume pieces, aura, smoke, candles, background scenery, extra people or props. No wizard stereotype, fantasy robes, long white beard, demonic traits or sinister grin. No change toward photography or glossy 3D. No text, labels, captions, logos, balloons, frames or watermark. Return the entire sheet.\n",
+  "author_approved": true,
+  "review_status": "author_approved",
+  "author_intent": "First show a wiser and subtly mystical alternative; original version may still be selected.",
+  "visual_checks": [
+    "Тот же узнаваемый бармен, пять ракурсов, костюм и композиция сохранены.",
+    "Взгляд и межбровная складка смягчены, лёгкая закрытая улыбка, седины у висков немного больше.",
+    "Намёк на мистику очень тонкий: спокойные глаза и небольшой тёплый отблеск; нет яркого свечения, пустых зрачков и новых символов.",
+    "Стакан пустой и удерживается рукой, другая рука держит свисающую ткань; опора ног и кисти сохранены.",
+    "Не добавлены амулеты, дым, аура, новые предметы, биография или раскрытие природы бармена."
+  ],
+  "limitations": [
+    "Approved visual appearance only; no new claim about the bartender’s undisclosed nature or powers."
+  ],
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласована вторая версия",
+    "decision_id": "C12_INK_V02_MYSTIC_APPROVED",
+    "review_id": "C12",
+    "accepted_scope": [
+      "Exact second option B: C12 ink_v02_mystic shown in chat"
+    ],
+    "limitations": [
+      "Only the shown bartender option; does not approve additional characters, locations, props, later forms or pages."
+    ],
+    "choice_manifest": "review/ACTIVE_C12_CHOICE.json"
+  }
+}

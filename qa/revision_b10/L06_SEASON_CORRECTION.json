@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "id": "L06",
+  "recorded_before_generation": true,
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "physical_page": 8,
+  "exact_extracted_phrase": "Стояло весеннее утро.",
+  "readable_phrase": "Стояло весеннее утро.",
+  "related_hotel_scene_pages": [
+    37,
+    81,
+    82
+  ],
+  "finding": "Current L06 shows yellow foliage and fresh yellow leaf fall beyond hotel/cafe windows, inconsistent with the spring Zatonsk continuity established on PDF8 and retained in L02. Rain and grey/evening light themselves are consistent.",
+  "correction": "Outside only: sparse young muted grey-green leaves/buds; remove fresh yellow leaf fall. Preserve branches, rain, existing weather and all room/cafe/courtyard geometry. No lush summer forest. Indoor vase/houseplants unchanged.",
+  "authorization": "Latest author context-consistency requirement; parent explicitly confirmed this targeted correction.",
+  "original_image": "review/assets/style_tests/L06_xfiles_ink_v01.png"
+}

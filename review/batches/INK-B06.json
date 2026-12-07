@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "review_mode": "adaptive_batches",
+  "format_status": "author_approved",
+  "batch_id": "INK-B06",
+  "batch_size": 5,
+  "review_ids": [
+    "E05-A",
+    "E05-B",
+    "E05-C",
+    "E06-A",
+    "E06-B"
+  ],
+  "names": [
+    "Елена Воронцова",
+    "Брат-перевёртыш",
+    "Настя",
+    "Кольцов",
+    "Денис"
+  ],
+  "status": "completed_author_approved",
+  "shown_review_ids": [
+    "E05-A",
+    "E05-B",
+    "E05-C",
+    "E06-A",
+    "E06-B"
+  ],
+  "approved_new_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B",
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W",
+    "E03-C",
+    "E04-A",
+    "E04-B",
+    "E04-C",
+    "E04-D",
+    "E05-A",
+    "E05-B",
+    "E05-C",
+    "E06-A",
+    "E06-B"
+  ],
+  "approved_batch_review_ids": [
+    "E05-A",
+    "E05-B",
+    "E05-C",
+    "E06-A",
+    "E06-B"
+  ],
+  "pending_review_ids": [],
+  "author_approved": true,
+  "batching_policy": {
+    "mode": "adaptive_batches",
+    "default_cards": 5,
+    "characters": 5,
+    "locations": 3,
+    "props": 5,
+    "consecutive_comic_pages": 3,
+    "cover_concepts": 1,
+    "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+    "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+    "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+    "chosen_by": "assistant_workflow_choice_author_requested",
+    "initial_batch_at_policy_choice": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ]
+  },
+  "scope": "Пять точных финальных листов INK-B06 приняты; далее все21 оставшихся индивидуальных ролей одним PDF.",
+  "entries": [
+    {
+      "review_id": "E05-A",
+      "registry_id": "char_elena",
+      "name": "Елена Воронцова",
+      "source_board_id": "E05",
+      "source_region": "слева",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "base_sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+      "prompt_files": [
+        "prompts/style_tests/E05-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E05-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet. Earlier group-board source is an unapproved proposal.",
+      "preview": "exports/batches/INK_B06/E05-A.png",
+      "shown_views": "5 видов: портрет 3/4 со сцепленными руками, профиль, два выражения, полный рост.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано \nдавай дальше",
+        "author_message_id": null,
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "review_id": "E05-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E05-A ink_v01 из PDF INK-B06: внешность, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+        "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+        "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E05-B",
+      "registry_id": "char_shapeshifter_brother",
+      "name": "Брат-перевёртыш",
+      "source_board_id": "E05",
+      "source_region": "в центре",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "base_sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "prompt_files": [
+        "prompts/style_tests/E05-B_xfiles_ink_v01.txt",
+        "prompts/style_tests/E05-B_xfiles_ink_v01_anatomy_correction.txt",
+        "prompts/style_tests/E05-B_xfiles_ink_v01_joint_correction.txt"
+      ],
+      "qa": "qa/style_tests/E05-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet. Earlier group-board source is an unapproved proposal.",
+      "technical_drafts": [
+        "review/assets/style_tests/drafts/E05-B_xfiles_ink_v01_draft01.png",
+        "review/assets/style_tests/drafts/E05-B_xfiles_ink_v01_draft02.png"
+      ],
+      "preview": "exports/batches/INK_B06/E05-B.png",
+      "shown_views": "4 вида: портрет 3/4, профиль, крупный этюд руки, полный рост. Итог после двух технических исправлений кисти и сустава.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано \nдавай дальше",
+        "author_message_id": null,
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "review_id": "E05-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E05-B ink_v01 из PDF INK-B06: внешность, одежда и показанные виды.",
+          "Именно финальная исправленная схема: пять пальцев и один дополнительный сустав предплечья; человеческие личины не входят в этот лист."
+        ],
+        "limitations": [
+          "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+        "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+        "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E05-C",
+      "registry_id": "char_nastya",
+      "name": "Настя",
+      "source_board_id": "E05",
+      "source_region": "справа",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "base_sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+      "prompt_files": [
+        "prompts/style_tests/E05-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E05-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet. Earlier group-board source is an unapproved proposal.",
+      "preview": "exports/batches/INK_B06/E05-C.png",
+      "shown_views": "5 видов: улыбающийся портрет 3/4, профиль, два выражения, полный рост.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано \nдавай дальше",
+        "author_message_id": null,
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "review_id": "E05-C",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E05-C ink_v01 из PDF INK-B06: внешность, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+        "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+        "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E06-A",
+      "registry_id": "char_koltsov",
+      "name": "Кольцов",
+      "source_board_id": "E06",
+      "source_region": "слева",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E06.png",
+      "base_sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb",
+      "prompt_files": [
+        "prompts/style_tests/E06-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E06-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet. Earlier group-board source is an unapproved proposal.",
+      "preview": "exports/batches/INK_B06/E06-A.png",
+      "shown_views": "4 вида: портрет 3/4, профиль, фронтальный портрет, полный рост с пустыми руками.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано \nдавай дальше",
+        "author_message_id": null,
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "review_id": "E06-A",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E06-A ink_v01 из PDF INK-B06: внешность, одежда и показанные виды.",
+          "Показанный нейтральный Кольцов с пустыми руками; дробовик не разработан этим листом."
+        ],
+        "limitations": [
+          "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+        "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+        "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E06-B",
+      "registry_id": "char_denis",
+      "name": "Денис",
+      "source_board_id": "E06",
+      "source_region": "в центре",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E06.png",
+      "base_sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+      "prompt_files": [
+        "prompts/style_tests/E06-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E06-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink sheet. Earlier group-board source is an unapproved proposal.",
+      "preview": "exports/batches/INK_B06/E06-B.png",
+      "shown_views": "5 видов: портрет 3/4, профиль, два выражения, полный рост с тетрадью, листом и рацией.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано \nдавай дальше",
+        "author_message_id": null,
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "review_id": "E06-B",
+        "accepted_scope": [
+          "Точный финальный тушевой лист E06-B ink_v01 из PDF INK-B06: внешность, одежда и показанные виды."
+        ],
+        "limitations": [
+          "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+        "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+        "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+      }
+    }
+  ],
+  "previous_batch": "review/batches/INK-B05.json",
+  "on_confirm": "Completed; no repeat approval needed.",
+  "on_changes": "Only explicitly requested changes can alter accepted masters.",
+  "next_review_phase": "continue_remaining_additional_cast_creatures_states_then_locations",
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+  "progress_reference": "review/APPROVAL_PROGRESS.json",
+  "pdf_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+  "pdf_pages": 5,
+  "pdf_role": "Exact five displayed ink sheets, all explicitly approved.",
+  "generation_calls": 8,
+  "successful_generations": 7,
+  "current_review_ids": [],
+  "completed_date": "2026-12-06",
+  "latest_author_quote": "согласовано \nдавай дальше",
+  "next_batch_id": "INK-B07"
+}

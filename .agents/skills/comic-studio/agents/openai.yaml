@@ -1,0 +1,14 @@
+interface:
+  display_name: Студия комикса
+  short_description: Ведёт книгу от сценария до подготовки издания
+  default_prompt: Используй $comic-studio, чтобы продолжить проект комикса с текущего
+    состояния.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

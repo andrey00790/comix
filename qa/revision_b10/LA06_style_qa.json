@@ -1,0 +1,101 @@
+{
+  "source_pdf_pages": [
+    13,
+    61,
+    62,
+    93,
+    96,
+    97,
+    98,
+    136,
+    137,
+    167,
+    168
+  ],
+  "book_evidence": [
+    "PDF 61,62:  — Во сне пустой бетонный зал, холодный каменный пол, слабый огонь и каменный стол со старой книгой; потолка нет, над залом абсолютно чёрное небо.",
+    "PDF 96,97,98:  — Пустошь: чёрная растрескавшаяся земля, искривлённые деревья, трава движется сама по себе; круг старых камней со мхом и чёрными потёками. Внутри три книги, одна открыта и две закрыты.",
+    "PDF 13,61,93,96,136:  — Тёплое воспоминание остаётся фрагментарным: жёлтый свет/окно, домашние звуки, кружка и звон ложки. Лица и окончательная география не раскрываются.",
+    "PDF 168:  — Лихорадочное видение показывает пустые улицы, ржавеющие машины, дома с разбитыми окнами, пыльные детские площадки, мёртвые реки и исчезновение городов. Это видение, не установленный финал."
+  ],
+  "design_proposals": [
+    "Размещение книги и огня, высота стен зала, размер и порядок камней — визуальная постановка.",
+    "Четыре среды не объединяются в одну географию и не раскрывают лица из тёплой памяти.",
+    "Объединение стадий исчезновения города в одном широком кадре — монтажное визуальное предложение."
+  ],
+  "actual_views": [
+    "Верх слева: бетонный зал без потолка под чёрным небом; на каменном столе одна закрытая книга и огонь слева от неё.",
+    "Верх справа: каменный круг в пустоши, внутри одна открытая и две закрытые книги.",
+    "Низ слева: тёплый фрагмент окна, стола, чашки и ложки без лиц.",
+    "Низ справа: пустой распадающийся город с ржавыми автомобилями, площадкой и дальней рекой."
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Форма свечеподобного огня на столе — сверхъестественное явление сна, не техническая схема горелки.",
+    "Конкретная книга в сновидении и три книги здесь — композиционные болванки до отдельного согласования реквизита.",
+    "Городское исчезновение показано одним монтажным ракурсом; это не подтверждение такого финала книги."
+  ],
+  "date": "2026-12-07",
+  "id": "LA06",
+  "review_id": "LA06",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+  "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "source_image": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+  "source_image_sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+  "source_qa": "qa/style_tests/LA06_xfiles_v01.json",
+  "source_qa_sha256": "2fc39853b4f9a5c7672ad07a9dddac0aee6bd99ebf854af2aeba9a725205059e",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "prompt_file": "prompts/revision_b10/LA06_style_locked.txt",
+  "prompt_sha256": "f911d9bfb7e2f9746efb58c921dc1ccb747011eec39261acff06cf04caa498fd",
+  "generation_tool": "built_in_image_gen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "generation_output": "/workspace/scratch/89b0d549f118/generated_images/exec-89975baa-4b22-424d-9d29-b753ca9ed11a.png",
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "style_calibration": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота: увереннее контур, крупнее связанные тени и цветовые плоскости, меньше мелкой фактуры и мягкого рендера. Планировка, состав кадров и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Четыре среды не объединены. Слева вверху зал без потолка под чёрным небом, одна закрытая книга и огонь слева от неё. Справа вверху в круге ровно три книги: одна открыта, две закрыты. В тёплой памяти только окно, кружка и ложка без лиц. Пустой город сохранён как видение: две видимые машины, площадка и дальняя река, без людей. Трава, бетон и ржавчина обобщены, важные силуэты сохранены.",
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "author_review_required": true,
+  "preservation_note": "Semantic content and design preserved after full visual review; no claim of pixel-exact preservation during generative style editing."
+}

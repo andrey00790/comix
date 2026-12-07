@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E05-B",
+  "registry_id": "char_shapeshifter_brother",
+  "name": "Брат-перевёртыш",
+  "batch_id": "INK-B06",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "image": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+  "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 3,
+  "successful_generations": 3,
+  "prompt_files": [
+    "prompts/style_tests/E05-B_xfiles_ink_v01.txt",
+    "prompts/style_tests/E05-B_xfiles_ink_v01_anatomy_correction.txt",
+    "prompts/style_tests/E05-B_xfiles_ink_v01_joint_correction.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/E05-B_xfiles_ink_v01.txt": "1b4d3b273a325dff80e0e0400d91642d8bd9b6ff0058f9a01ef89ebdb71113a0",
+    "prompts/style_tests/E05-B_xfiles_ink_v01_anatomy_correction.txt": "d19cad6fd2c42e78757a026fd9764678eeb6959cb2890f0d83a2a48c0a7a5f8c",
+    "prompts/style_tests/E05-B_xfiles_ink_v01_joint_correction.txt": "07448a9da849aec857dd8c825ee91e10d35e98ed2dd9daa3086e14f3a0498875"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-769447cc-318a-4a1e-8f64-f8ed0ab415ed.png",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages_read": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "region": "central brother only",
+      "author_approved": false
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no likeness transfer"
+    }
+  ],
+  "book_evidence": [
+    {
+      "pages": [
+        125,
+        128,
+        129
+      ],
+      "fact": "После утраты лесного дома брат теряет исходный облик и застревает в заимствованных личинах; изображение не объявляется восстановленным первоначальным лицом."
+    },
+    {
+      "pages": [
+        131,
+        132
+      ],
+      "fact": "В проявлении и после гибели описаны худое бледное почти прозрачное тело, провалившиеся глазницы, просвечивающие кости, длинные руки с лишними суставами и пустое незлое лицо."
+    },
+    {
+      "pages": [
+        127,
+        128,
+        132
+      ],
+      "fact": "Отдельно движущаяся/запаздывающая тень описана у сестры. Этот признак брату не перенесён."
+    }
+  ],
+  "design_proposals": [
+    "Точная вытянутая форма безволосой головы, степень обезличивания и нейтральная стоящая поза развивают исходный неутверждённый кандидат E05.",
+    "Тёмная серая драпировка и минимально показанные ступни — предложенное покрытие тела для эталона.",
+    "Книга не задаёт точное число пальцев или дополнительных суставов. Для повторяемости предложены пять пальцев на кисти и один дополнительный сустав каждого предплечья. Это художественная схема, не добавленный факт текста."
+  ],
+  "actual_views": [
+    "Слева сверху — крупный портрет в3/4",
+    "Верхняя середина — профиль",
+    "Снизу слева — отдельный крупный этюд руки",
+    "Справа — полный рост"
+  ],
+  "visual_qa": {
+    "reviewed_by_root": true,
+    "original_issues_independently_reviewed": true,
+    "identity": "Сохраняются узкая безволосая голова, впалые глазницы, пустое лицо и истощённое тело исходного кандидата.",
+    "hands": "В итоговой крупной кисти и обеих ростовых кистях различимы большой палец и четыре длинных пальца. Кисти соединены со своими запястьями.",
+    "joints": "В итоговом крупном этюде основной локоть, один дополнительный сустав и запястье. Такая же схема ясно читается на обеих ростовых руках. Это намеренная нечеловеческая анатомия.",
+    "body": "В ростовом виде два плеча, две руки и две ступни; опора читается. Отдельная нижняя рука является этюдом, не третьей конечностью фигуры.",
+    "style": "Тушевой контур, крупные чёрные тени, избирательная штриховка и плоские серые тона.",
+    "content": "Нет заимствованных человеческих лиц, отдельной тени, оружия, натуралистических ран или нового сюжетного действия.",
+    "blocking_issues": []
+  },
+  "limitations": [
+    "Все исходные и новые варианты брата ещё не утверждены автором. Только финальный кандидат предназначен для INK-B06; два технических черновика не выбирать.",
+    "Пять человеческих личин и отдельное сценическое состояние после гибели требуют дальнейшего согласования; их нет на текущем нейтральном листе."
+  ],
+  "generation_history": [
+    {
+      "attempt": 1,
+      "file": "review/assets/style_tests/drafts/E05-B_xfiles_ink_v01_draft01.png",
+      "sha256": "4ba67af86bec3134794e5597bf521d91b95bddff532d9be4ff4e26746d870b48",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-4166bdac-1820-4d16-9708-cd9f49e1eb8c.png",
+      "prompt_file": "prompts/style_tests/E05-B_xfiles_ink_v01.txt",
+      "status": "superseded_technical_draft",
+      "note": "Крупная кисть показывала4 пальца; дополнительные суставы в ростовом виде не были достаточно определены.",
+      "author_approved": false
+    },
+    {
+      "attempt": 2,
+      "file": "review/assets/style_tests/drafts/E05-B_xfiles_ink_v01_draft02.png",
+      "sha256": "dcbc89d594d45db0894bed2656fa96db7e818c0cce47af66ab4d5d44dad4175a",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6e4cec90-b689-404d-a94f-09e996777176.png",
+      "prompt_file": "prompts/style_tests/E05-B_xfiles_ink_v01_anatomy_correction.txt",
+      "status": "superseded_technical_draft",
+      "note": "Все кисти стали пятипалыми; в крупной руке возник второй дополнительный сустав. Он не согласовывался с ростовым видом.",
+      "author_approved": false
+    },
+    {
+      "attempt": 3,
+      "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-769447cc-318a-4a1e-8f64-f8ed0ab415ed.png",
+      "prompt_file": "prompts/style_tests/E05-B_xfiles_ink_v01_joint_correction.txt",
+      "status": "selected_review_candidate",
+      "note": "Удалено лишнее промежуточное сочленение в крупной руке; во всех видах один дополнительный сустав предплечья и пять пальцев.",
+      "author_approved": false
+    }
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдавай дальше",
+    "author_message_id": null,
+    "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+    "review_id": "E05-B",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E05-B ink_v01 из PDF INK-B06: внешность, одежда и показанные виды.",
+      "Именно финальная исправленная схема: пять пальцев и один дополнительный сустав предплечья; человеческие личины не входят в этот лист."
+    ],
+    "limitations": [
+      "Приняты только пять финальных листов INK-B06. Технические черновики, новые личины, состояния, локации и будущие страницы не получают автоматического утверждения."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_06.pdf",
+    "review_document_sha256": "4adec9d7b309dddc7e15ec633aa6e2737856cf18c8711cc16f3aaddb99ce5ed8",
+    "attached_library_file_id": "libfile_fde3_f-09ca48495e9c8191832002253f2c3a82_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Утверждён финальный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохраняются."
+}

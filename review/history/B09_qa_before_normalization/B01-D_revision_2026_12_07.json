@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B01-D",
+  "id": "B01-D",
+  "registry_id": null,
+  "audit_id": "navii",
+  "audit_ids": [
+    "navii"
+  ],
+  "name": "Навьи — прозрачные образы у башни",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+  "image": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+  "output_path": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+  "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-66a76425-5c0e-475f-99d5-e9a8db42e69c.png",
+  "prompt_file": "prompts/style_tests/B01-D_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt"
+  ],
+  "prompt_sha256": "906f32e6b8acf5fa257436f810a592fb8b3b16bfc0f2517ab0d415ba96d86b21",
+  "prompt_hashes": {
+    "prompts/style_tests/B01-D_xfiles_ink_v01.txt": "906f32e6b8acf5fa257436f810a592fb8b3b16bfc0f2517ab0d415ba96d86b21",
+    "prompts/assets/bestiary/B01_v02.txt": "e5a0f5953055de55eddcee08184d7287149d99e80b9de20cad16774a528fbce8"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/bestiary/B01_v02.txt"
+  ],
+  "source_board_id": "B01",
+  "source_board": "review/assets/bestiary/B01.png",
+  "source_region": "bottom right",
+  "source_board_sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+  "reference_inputs": [
+    {
+      "file": "review/assets/bestiary/B01.png",
+      "sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "bottom right"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    165,
+    181,
+    182
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF165: тонкие почти прозрачные навьи плавают в воздухе, с провалами вместо лиц.",
+    "PDF181: силуэты поднимаются из чёрной воды. PDF182 отдельно упоминает глаз и горло в бою."
+  ],
+  "design_proposals": [
+    "Контур тела, волокна, степень прозрачности и серо-голубой тон — художественная визуализация.",
+    "Два масштаба — не индивидуальные имена и не фиксированное число навий."
+  ],
+  "actual_views": [
+    "Крупный вид навьи с двумя раскрытыми пятипалыми кистями",
+    "Уменьшённый полный силуэт с согласованными кистями"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Reviewed by the responsible visual auditor and root; exact reports in qa/revision_2026_12_07/."
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/B01-D_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-66a76425-5c0e-475f-99d5-e9a8db42e69c.png",
+      "sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+      "prompt_sha256": "906f32e6b8acf5fa257436f810a592fb8b3b16bfc0f2517ab0d415ba96d86b21",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Ближний этюд следует описанию165. Он не запрещает сценические детали глаза/горла, прямо названные182.",
+    "Низ ближнего этюда обрезан как крупный план; полный вариант дан справа.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "navii",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json",
+  "source_image": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+  "source_image_sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+  "author_override": "Техническая и художественная чистка по поручению автора; сюжет и согласованный дизайн сохраняются.",
+  "revision_note": "Исправлены раскрытые кисти навьи: четыре длинных пальца и отдельный большой палец. Безликость, прозрачность и два вида сохранены."
+}

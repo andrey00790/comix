@@ -1,0 +1,144 @@
+{
+  "review_id": "E03-A",
+  "registry_id": "char_north_shopkeeper",
+  "character": "Хозяйка северного магазина",
+  "batch": "INK-B04",
+  "use_case": "style-transfer and expansion of an unapproved candidate identity",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-0ae0cded-90f0-46f1-bfea-8423cefcadd9.png",
+  "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E03.png",
+      "role": "UNAPPROVED candidate board; selected top-left woman only",
+      "sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "author_approved": false,
+      "source_region": {
+        "description": "TOP LEFT: middle-aged dark-haired woman in brown sweater and green apron holding ordinary mug. Ignore son, old Water Spirit and policeman in other panels.",
+        "normalized_bbox_approx": [
+          0,
+          0,
+          0.5,
+          0.5
+        ],
+        "board_pixels": [
+          1536,
+          1024
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E03-A_xfiles_ink_v01.txt",
+  "prompt_sha256": "71ad91e1e1084868b9d9a39611610b72c30508f58fb5bd431e7777ef80c25638",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a FOUR-PANEL SOURCE CANDIDATE BOARD, not an author-approved identity. SELECT ONLY THE TOP-LEFT WOMAN, the northern village shopkeeper. Keep her specific face, apparent age, dark hairstyle and visible outfit as a continuing DESIGN PROPOSAL. This task expands that one candidate into a NEW separate five-view sheet; do not copy the other three panels, their characters or the board layout. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected top-left woman from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create exactly FIVE views of this one woman on ONE landscape 3:2 sheet, requested size 1536 by 1024 pixels: a large three-quarter head-and-shoulders portrait upper left, a strict side profile in the upper middle, a full standing figure on the right, and two smaller distinct facial-expression studies at lower left and lower middle. Use clear space between views. All views show the SAME woman, same age, face, hair and outfit. Full standing figure, hands and feet must remain uncut. This new layout replaces the grouped source composition. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the selected woman's proposed costume and distinctive facial character, not Artyom's masculine face, haircut, body or clothes. Do not copy the male characters in the other panels. Unseen lower-body details added below are modest design proposals, not book facts or pre-approved designs.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER — E03-A, UNNAMED NORTHERN VILLAGE SHOPKEEPER (ХОЗЯЙКА СЕВЕРНОГО МАГАЗИНА), registry char_north_shopkeeper:\nUse ONLY THE TOP-LEFT WOMAN in Image 1. She is about forty-five, with a tired human face and dark hair. Keep this specific mature long oval/angular face, naturally strong nose, heavy tired eyelids, defined cheek planes, restrained brow and slightly tense mouth; she is a distinct ordinary working woman, not a young glamorous heroine, not a crone, and not a generic replacement for any other woman. Preserve her loosely gathered dark hair in the irregular low bun with the same loose strands. Hair and face are the selected candidate, not the Artyom style reference. Natural human eyes, no glow.\nKeep the existing warm brown knitted sweater and simple muted dark olive-green shop apron with bib, neck strap and small functional strap buckle. Preserve collar shape, sleeve construction and plausible cloth weight. Draw knit via just a few purposeful lines and shadow shapes, never photographic stitch noise. The green apron continues plainly towards the knees; simple straight dark charcoal trousers and ordinary worn flat dark work shoes underneath are NEW modest design proposals for areas not visible in the board. No jewellery, hat, invented rank, uniform, ritual symbols or decorative badges.\nHer normal indoor shop identity is shown. Do not mix in the forest-trip old jacket, rubber boots or wicker basket; those belong to a different known scene. Do not reveal or dramatize her later ritual involvement. No witchcraft, runes, ribbons, candles, forest doubles, floating objects, supernatural eyes, villainous smile, injuries or plot tableau. No son, no spirit, no old policeman and no additional people.\nFull body: simple balanced standing pose, slightly weary shoulders, both feet planted with a subtle contact shadow, neither stiff military posture nor theatrical action. Preserve the source's ordinary cream enamel mug with dark rim, but show it ONLY in the full-body view at waist/low chest height, upright. The right hand grips its continuous handle with a readable opening; the other hand gently supports the bottom. Fingers attach naturally to palms, thumb positions are legible, hands do not penetrate the enamel, and the mug does not float. Keep the mug cylindrical with consistent oval rim and no strange melting geometry. Contents need not be visible; no steam, printed label, emblem or magic. No extra held objects.\nThe other four views are face/shoulder studies without hands or extra mugs. Expressions: guarded attentive listening, and quiet weariness with a slight softening of the eyes. Avoid a smile or pose that implies a specific later reunion or confession. Keep her exact distinctive face consistent through front/three-quarter/profile views, recognizably about forty-five. Neutral opaque light grey background. Clear hand-drawn black ink contours, broad spot-black shadow shapes, flat muted brown/olive/grey local colours and selective hatching; no photographic rendering or airbrushed volumes. This is a new candidate for review, not an approved master.\n",
+  "source_pdf_ranges": [
+    [
+      87,
+      95
+    ]
+  ],
+  "source_pdf_pages_read": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "book_evidence": [
+    {
+      "pages": [
+        87
+      ],
+      "fact": "За прилавком бывшего магазина женщина около45 лет; уставшее лицо, тёмные волосы. Ставит кружку и наливает чай."
+    },
+    {
+      "pages": [
+        88,
+        89
+      ],
+      "fact": "Мать пропавшего сына; утром ведёт Артёма в лес в старой куртке, резиновых сапогах, с плетёной корзиной. Этот отдельный костюм не смешан с базовой интерьерной карточкой."
+    },
+    {
+      "pages": [
+        91
+      ],
+      "fact": "Знакомый женский облик появляется и исчезает в мороке; это не подтверждает личных магических способностей хозяйки и не является вторым героем."
+    },
+    {
+      "pages": [
+        95
+      ],
+      "fact": "Обнимает вернувшегося сына, позднее на кухне крутит чашку; участие в ритуале раскрывается разговором. На эталонной карточке не показаны ритуал, признание или новая сцена."
+    }
+  ],
+  "audit_context": [
+    "qa/character_audit/part2.json: shopkeeper, separate indoor/forest costume; false forest appearance is a mirage.",
+    "qa/character_audit/part3.json: shopkeeper_reference140 is the same existing woman, not a second ritualist."
+  ],
+  "design_proposals": [
+    "Конкретные черты лица, небрежный пучок, коричневая кофта и зелёный фартук перенесены из ранее созданного НЕутверждённого кандидата E03. Эти детали остаются предложением, а не уже принятым мастер-образом.",
+    "Новые профиль/выражения/полная фигура — расширение прежнего кандидата.",
+    "Нижняя длина простого фартука, прямые тёмные брюки и тёмная рабочая обувь — новые нейтральные предложения для невидимых ранее областей.",
+    "Форма кремовой эмалированной кружки с тёмным ободком и поддержка второй рукой — сохранение/уточнение бытового реквизита кандидата; материал и точная геометрия кружки не заданы книгой."
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source board selected region and ink reference with generated result; invoked view_image on copied output. PNG size/mode/hash checked.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "single_correct_woman_only": true,
+      "exactly_five_views_new_layout": true,
+      "drawn_ink_flat_muted_colour": true,
+      "recognizable_top_left_candidate_face": true,
+      "mature_around45_dark_hair_tired_human_eyes": true,
+      "brown_sweater_green_apron_and_bun_preserved": true,
+      "same_face_across_views_no_other_character_copied": true,
+      "hands_connected_and_mug_supported": true,
+      "mug_upright_coherent_cylinder_rim_handle": true,
+      "full_shoes_grounded": true,
+      "no_new_magic_ritual_symbols_plot_or_extra_person": true,
+      "no_text": true
+    },
+    "notes": [
+      "Кружка одна, в ростовом виде: правая рука держит за ручку, вторая поддерживает снизу; видимого прохождения пальцев сквозь стенку или зависания нет.",
+      "Хозяйка остаётся обычной взрослой женщиной, без ведьминских атрибутов и раннего раскрытия.",
+      "Ступни полностью в кадре с опорными тенями, локальные цвета и фактура ткани читаются графично. Новая карточка и исходный образ не объявлены утверждёнными."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано",
+    "author_message_id": null,
+    "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+    "review_id": "E03-A",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E03-A ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+    ],
+    "limitations": [
+      "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+    "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+    "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется."
+}

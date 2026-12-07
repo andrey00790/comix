@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA11",
+  "id": "LA11",
+  "source_board_id": "LA11",
+  "registry_id": "LA11",
+  "name": "Башня: лестница, галерея, зал и прерванный ритуал",
+  "category": "locations",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+  "image": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+  "output_path": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+  "sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fdef295f-79be-4ea7-823c-e361a31db9aa.png",
+  "prompt_file": "prompts/style_tests/LA11_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA11_xfiles_ink_v02_radial_sign.txt"
+  ],
+  "prompt_sha256": "be12f36e3265f94ed2a472a05c2d8a221753cba1ae2c645d8eb6b1b41b216268",
+  "prompt_hashes": {
+    "prompts/style_tests/LA11_xfiles_ink_v01.txt": "be12f36e3265f94ed2a472a05c2d8a221753cba1ae2c645d8eb6b1b41b216268",
+    "prompts/style_tests/LA11_xfiles_ink_v01_correction_01.txt": "f6ca4c654533b12190f3f56061c102dda8fd87bd738591d0ac1903d2a83b7988"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA11.png",
+  "source_region": "whole board",
+  "source_board_sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+  "source_prompt_file": "prompts/assets/locations_additional/LA11.md",
+  "source_prompt_sha256": "47159fafdd0772c4a6dae75cc3fbbabc8a2f881c9e3b07dd826c6045f7704063",
+  "legacy_prompt_locator": "prompts/assets/locations_additional/LA11.md",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA11.png",
+      "sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    },
+    {
+      "file": "review/assets/locations/L19_water_tower_physics_v03.png",
+      "sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+      "role": "shared architecture/geometry continuity only",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/locations_additional/LA10_physics_v02.png",
+      "sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+      "role": "shared architecture/geometry continuity only",
+      "author_approved": false
+    }
+  ],
+  "source_pdf_pages": [
+    151,
+    178,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "source_pdf_pages_read": [
+    151,
+    178,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 183–184: винтовая лестница поднимается в красноватый сумрак, затем зал открывается сразу — без двери и порога.",
+    "PDF 178: выше ритуального зала есть вентиляционная галерея с наружным техническим люком. PDF 185: Вячеслав спрыгивает с тёмного карниза над залом.",
+    "PDF 184: на каменном полу багровый круг, в вершинах треугольника три книги — чёрная, светлая берестяная, третья тёмная.",
+    "PDF 187: круг рвётся в трёх местах, чёрную книгу отбрасывает к стене, белая переворачивается и загорается, третья ломается надвое.",
+    "PDF 187: потолок каменный, с трещинами, через которые сочится серый свет. Башня не описана как полностью обрушившаяся.",
+    "PDF 151: переплёт третьей книги почти чёрный, с вишнёвыми жилами на сгибах; этот признак подтверждён отдельно от описания зала."
+  ],
+  "design_proposals": [
+    "Геометрия лестницы, перил, технической галереи и карниза, конструкция люка — постановочное предложение для согласованного маршрута.",
+    "Точные размеры зала, положение лестницы относительно круга и графика ритуала предложены; это не рабочий архитектурный чертёж.",
+    "Каменный потолок исправляет ошибочную деревянную конструкцию прежнего неутверждённого L19.",
+    "Книги на листе — условные виды до утверждения P01; ритуальная графика относится к P02. Перед выпуском страниц обложки приводятся к принятым предметным мастерам.",
+    "Положение обломков, следы белого света и ракурс после ритуала предложены в рамках описанных последствий; персонажи и их тела не добавлены.",
+    "Отказ от лишнего верхнего участка лестницы исправляет нарушение непрерывности прохода в первом тушевом результате.",
+    "Фрагменты третьей книги уменьшены до двух узких половин одного исходного тома; точный рисунок обложки по-прежнему условен."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Последний поворот винтовой лестницы с выходом заподлицо в верхний зал",
+    "Техническая вентиляционная галерея над залом и наружный люк",
+    "Ритуальный зал с тремя книгами до срыва",
+    "Тот же зал после срыва: погасший круг, две половины третьей книги, треснувший каменный потолок"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Reviewed by the responsible visual auditor and root; exact reports in qa/revision_2026_12_07/."
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": false,
+      "status": "rejected_for_specific_physics_issue",
+      "file": "review/assets/style_tests/drafts/LA11_xfiles_ink_v01_attempt01.png",
+      "sha256": "d5681dbd05fa5717f4af4405091c5f025f9722ae2d88d69d7536aaf21c596ab5",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a4dc8d6c-92e8-4115-8b45-99f2159c9714.png",
+      "prompt_file": "prompts/style_tests/LA11_xfiles_ink_v01.txt",
+      "prompt_sha256": "be12f36e3265f94ed2a472a05c2d8a221753cba1ae2c645d8eb6b1b41b216268",
+      "issues": [
+        "Лестница проходила выше уровня пола зала вместо завершения заподлицо.",
+        "Две части третьей книги читались как два целых одинаковых тома."
+      ],
+      "author_approved": false
+    },
+    {
+      "attempt": 2,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+      "sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fdef295f-79be-4ea7-823c-e361a31db9aa.png",
+      "prompt_file": "prompts/style_tests/LA11_xfiles_ink_v01_correction_01.txt",
+      "prompt_sha256": "f6ca4c654533b12190f3f56061c102dda8fd87bd738591d0ac1903d2a83b7988",
+      "edit_input_file": "review/assets/style_tests/drafts/LA11_xfiles_ink_v01_attempt01.png",
+      "edit_input_sha256": "d5681dbd05fa5717f4af4405091c5f025f9722ae2d88d69d7536aaf21c596ab5",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Геометрия башни остаётся художественным предложением; масштаб лестницы, карниза и галереи сохранять при будущих сценах.",
+    "Три книги и графика ритуала здесь условны, не подменяют отдельные будущие мастера P01/P02.",
+    "Расположение городского вида башни и поля не сведено в точную географическую карту.",
+    "Новый лист показывает окружение без персонажей; сценическая постановка боя ещё не утверждена."
+  ],
+  "selected_prompt_file": "prompts/style_tests/LA11_xfiles_ink_v01_correction_01.txt",
+  "resolved_registry_id": "loc_la11",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json",
+  "editorial_text_revision": {
+    "date": "2026-12-07",
+    "reviewer": "root",
+    "image_unchanged": true,
+    "reason": "Уточнение читательского пояснения по итоговой проверке PDF; не изменение промпта, рисунка или статуса автора."
+  },
+  "source_image": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+  "source_image_sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+  "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+  "revision_note": "Удалены звёздные сети с третьей книги. Разлом показывает две части одной книги с рваными краями; планировка и круги сохранены."
+}

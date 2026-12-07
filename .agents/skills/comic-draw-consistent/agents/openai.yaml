@@ -1,0 +1,13 @@
+interface:
+  display_name: Единая рисовка
+  short_description: Создаёт арт по утверждённым образам и стилю
+  default_prompt: Используй $comic-draw-consistent для следующей панели комикса.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

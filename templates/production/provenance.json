@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "kind": "comic_material_provenance",
+  "stage": "not_generated",
+  "material_id": null,
+  "version": null,
+  "chapter_id": null,
+  "scene_id": null,
+  "panel_id": null,
+  "source_book": {
+    "file": "source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_pdf_pages": []
+  },
+  "inputs": [],
+  "references": [],
+  "context_files": [],
+  "prompt": {
+    "file": null,
+    "sha256": null
+  },
+  "generation": {
+    "tool": null,
+    "model_if_reported": null,
+    "generated_at": null,
+    "generation_call_id_if_reported": null
+  },
+  "outputs": [],
+  "qa": {
+    "status": "not_checked",
+    "report": null
+  },
+  "approval": {
+    "status": "not_requested",
+    "record": null
+  },
+  "disclosure_note": "Рисовка должна быть профессионально отделана; не заявлять ложное человеческое происхождение ИИ-изображений."
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E13-D",
+  "id": "E13-D",
+  "registry_id": "ginger_cat",
+  "audit_id": "ginger_cat",
+  "name": "Рыжий дворовый кот",
+  "batch_id": "INK-B08",
+  "batch_id_provisional": true,
+  "date": "2026-12-06",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "image": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+  "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+  "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-21e5463f-5ba0-4c7f-9e7d-6f2f537fe29a.png",
+  "prompt_file": "prompts/style_tests/E13-D_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E13-D_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "81ad34adbe4ab5edb66e6a08c077c02925e1019244e509e15072db58ce63abc9",
+  "prompt_hashes": {
+    "prompts/style_tests/E13-D_xfiles_ink_v01.txt": "81ad34adbe4ab5edb66e6a08c077c02925e1019244e509e15072db58ce63abc9",
+    "prompts/assets/extra_characters/E13.txt": "06b225d2474b06fe38703e554102bc81090de7bd807b2a6fdcb1512b99e8dcb3",
+    "prompts/style_tests/C01_xfiles_ink_v01.txt": "8c7a52972e46862e771cbb22de6cc344d93b13315dea8113545e6d8e020c1e0b"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/extra_characters/E13.txt"
+  ],
+  "source_style_prompt_file": "prompts/style_tests/C01_xfiles_ink_v01.txt",
+  "source_board": "review/assets/extra_characters/E13.png",
+  "source_board_id": "E13",
+  "source_region": "bottom right / низ справа",
+  "source_board_sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E13.png",
+      "sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "source_board": "E13",
+      "region": "bottom right / низ справа",
+      "author_approved": false,
+      "role": "limited design region only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    108,
+    109,
+    112
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_audit_refs": [
+    "2:ginger_cat"
+  ],
+  "book_evidence": [
+    "PDF 108: Зоя различает угощение для домового и отдельную еду коту на улице; кот не назван домовым.",
+    "PDF 109: кот рыжий, драный, с порванным ухом. Он обнюхивает ботинок Артёма и садится рядом, будто на пост.",
+    "PDF 112: кот идёт за Артёмом, трётся о банку, провожает до машины и остаётся у бордюра. Магические способности не установлены."
+  ],
+  "design_proposals": [
+    "Устойчивое анатомически левое порванное ухо продолжает исходный E13: в фас это ухо справа для зрителя. Сторону уха книга не определяет.",
+    "Точная форма надрыва, рисунок полос, жёлто-оливковые глаза, светлая морда, размер и пропорции тела — конкретизация старого неутверждённого рисунка.",
+    "Три естественных этюда показывают одну внешность; отдельная сцена, порода, кличка или особая магическая роль не добавлены."
+  ],
+  "actual_views": [
+    "Крупный фронтальный этюд головы с обоими ушами",
+    "Полная сидящая фигура в лёгком повороте",
+    "Полная стоящая фигура с четырьмя видимыми лапами"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Ровно три вида одного обычного рыжего кота; других животных, людей и сущностей нет.",
+      "Во всех видах надорвано анатомически левое ухо, справа для зрителя при почти фронтальном положении головы. Другое ухо целое; сторона не зеркалится.",
+      "Цвет глаз, полосатая рыжая шерсть, светлая морда, пропорции и форма надрыва согласованы между видами.",
+      "В стоящем виде четыре отдельные лапы с естественными суставами и опорой на поверхность. Пятая лапа или оторванная конечность не обнаружены.",
+      "В сидящем виде передние лапы опираются на землю, задние сложены и частично скрыты телом и хвостом; непоказанная анатомия не заявляется как полностью проверенная.",
+      "У каждого полного вида один связанный с телом хвост. Контактные тени соответствуют лапам; зависания над землёй нет.",
+      "Глаза обычные, без свечения; отсутствуют магические знаки, ошейник, знакомые домового и новые ранения."
+    ],
+    "style": "Чёткая тушь, крупные чёрные тени и приглушённые плоские локальные цвета. Фотографическая фактура исходного образа заменена выбранной рисовкой.",
+    "text": "Подписей, логотипов, баблов и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "selected": true,
+      "author_approved": false,
+      "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-21e5463f-5ba0-4c7f-9e7d-6f2f537fe29a.png",
+      "prompt_file": "prompts/style_tests/E13-D_xfiles_ink_v01.txt",
+      "prompt_sha256": "81ad34adbe4ab5edb66e6a08c077c02925e1019244e509e15072db58ce63abc9"
+    }
+  ],
+  "limitations": [
+    "Лист является кандидатом и ещё не утверждён автором.",
+    "Анатомическая сторона надрыва и рисунок шерсти — предложения непрерывности изображения, а не подробности, явно названные в книге.",
+    "Сидячая поза частично закрывает задние лапы. Для движущихся сцен проверка опоры и суставов всё равно проводится на каждой странице.",
+    "Лист не утверждает кота фамильяром, домовым или магическим существом и не добавляет породу или кличку."
+  ],
+  "resolved_registry_id": "ginger_cat",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

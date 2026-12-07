@@ -1,0 +1,123 @@
+{
+  "book_evidence": [
+    "PDF 75: черти появляются в гостиной дома Громова; названы паркет, стол и коридор. Они низкие, сгорбленные, с кожей как обугленная древесина, длинными руками, жёлтыми глазами и копытами.",
+    "PDF 180: у бетонных блоков возле башни нападает низкая длинная тварь с конечностями, которые складываются не туда.",
+    "PDF 62: чёрное небо и давление воспринимаются как присутствие безымянной древней угрозы; цельное тело и лицо не описаны.",
+    "PDF 78: белый дым от разбитого пузырька задерживает чертей во дворе, после чего они исчезают.",
+    "PDF 165: среди караула у башни есть маленькие жилистые черти с копытцами; гул ощущается как давление через границу."
+  ],
+  "design_proposals": [
+    "Точная четырёхконечная конструкция низкой твари — визуальная адаптация; книга определяет низкий длинный силуэт и необычные изгибы, но не полный скелет.",
+    "Верхний левый вид — этюд отдельного чёрта на канонически подходящем фоне гостиной Громова, не полная раскадровка боя.",
+    "Нижние два изображения остаются условными этюдами явлений; их архитектура не подменяет конкретные локации сцен романа."
+  ],
+  "actual_views": [
+    "Верх слева: сгорбленный чёрт с длинными руками, жёлтыми глазами и копытами в современной гостиной Громова — паркет, панорамное остекление, стол, диван и коридор.",
+    "Верх справа: низкая длинная безымянная тварь возле бетонных блоков; четыре конечности непрерывно связаны с корпусом.",
+    "Низ слева: чёрное небо и давление границы над пустой архитектурой.",
+    "Низ справа: белый защитный дым, задерживающий тёмный силуэт нечисти."
+  ],
+  "source_pdf_pages": [
+    62,
+    75,
+    78,
+    165,
+    180
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "P07",
+  "review_id": "P07",
+  "registry_id": "prop_p07",
+  "name": "Нечисть и проявления границы",
+  "category": "prop",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v03_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+  "image": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+  "output_path": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+  "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+  "image_sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/P07_xfiles_ink_v02_connected_anatomy.png",
+  "source_image_sha256": "080a3c70f17b8a5af6509c7744fe8a9e9e46378354c74dbf7b723fdd7fe75220",
+  "source_version_was_author_approved": false,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+    "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/P07_v03_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/P07_v03_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/P07_v03_style_locked.txt": "72149bc9182a2b799489266241eed4c5a081875194efe3770559d60b4316795e"
+  },
+  "prompt_sha256": "72149bc9182a2b799489266241eed4c5a081875194efe3770559d60b4316795e",
+  "historical_source_qa": "qa/style_tests/P07_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/P07_style_qa.json",
+    "sha256": "0170e10af9e01dcbc2404b57c5818ef95a8f9a9f1f3d90ede35cb8bcebcace6d"
+  },
+  "limitations": [
+    "Новая версия ожидает авторского просмотра.",
+    "Нижние этюды композиционно и содержательно сохранены, но не заявляются пиксельно идентичными после генеративного редактирования.",
+    "Для сюжетной страницы нужны полный состав действующих лиц, последовательность действий и точная локация соответствующего эпизода; этот лист — справочник существ и эффектов."
+  ],
+  "visual_qa": {
+    "reviewed_by": "root",
+    "viewed_final_image": true,
+    "blocking_issues": [],
+    "notes": [
+      "У верхней правой твари четыре связные конечности: передние от плечевого пояса, задние от таза, все опираются на землю; отдельная нога не возвращена. Верхний левый чёрт остаётся в гостиной Громова, не в баре. Сохранены четыре панели, белый дым и чёрное небо. Трава, отражения и стены обобщены до графичных масс пилота."
+    ]
+  },
+  "style_qa": {
+    "anchors": [
+      "pilot001",
+      "C01"
+    ],
+    "criterion": "bible/STYLE_LOCK.md",
+    "result": "matches_unified_ink_direction_after_edit"
+  },
+  "revision_note": "Исправлена связность четырёх конечностей верхней правой твари. Чёрт перенесён из бара в гостиную Громова по книге. Все четыре этюда приведены к графичной туши, теням и цветовым плоскостям пилота.",
+  "author_override": "Единая рисовка всего комикса по барным страницам, C01 и C11; содержание и принятую конструкцию сохранять.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/P07_xfiles_ink_v02_connected_anatomy.png",
+      "sha256": "080a3c70f17b8a5af6509c7744fe8a9e9e46378354c74dbf7b723fdd7fe75220",
+      "role": "edit_target"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "accepted_style_reference_only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "role": "accepted_style_reference_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

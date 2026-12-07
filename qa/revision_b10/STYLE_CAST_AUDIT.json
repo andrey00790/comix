@@ -1,0 +1,571 @@
+{
+  "date": "2026-12-07",
+  "reviewer_task": "/root/b10_tail_context_audit",
+  "scope": "All 53 individual-character master sheets: 12 core plus 41 additional; not groups, other creatures, states, props or locations.",
+  "author_request_received_via_parent": "Compare rendering to the accepted bar pilot, Artyom and waitress; identify genuine departures from comic style rather than differences of subject/lighting.",
+  "method": {
+    "all_53_reviewed_on_contact_sheets": true,
+    "contact_sheets": [
+      {
+        "file": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+        "sha256": "9f2be938785064eb7951ca0d1467684ed69c61ce359b3e1786c209a0bbb1957d"
+      },
+      {
+        "file": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+        "sha256": "fb8710622b85ec439271f4043f63845349ec660f7914850660b399d24658b5df"
+      },
+      {
+        "file": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+        "sha256": "31660f5ef474ed04a5be9fd19fa5ca34e5029cd30bb0634bae059e62a4490dec"
+      },
+      {
+        "file": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+        "sha256": "71bdbac0cd84541d4314dc83150ab8f09a757715c2ffc0483ec328079be82348"
+      },
+      {
+        "file": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+        "sha256": "99820e154b854eb832b58166131ba17b54b3c1fbd178c027b8c09879b2b1ba5d"
+      },
+      {
+        "file": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+        "sha256": "10e40bda00bd8174db7fe7b403d128d22d2afab8845581f87347d86d1343e91e"
+      }
+    ],
+    "anchors_reviewed_full_size": [
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "pages/raw/xfiles/page_003_xfiles_v01.png"
+    ],
+    "suspected_material_or_value_differences_rechecked_full_size": [
+      "E03-W",
+      "E05-B",
+      "E13-B"
+    ],
+    "additional_full_size_view_from_tail_audit": [
+      "C11",
+      "E09-A"
+    ],
+    "automated_style_score_used": false
+  },
+  "criteria": [
+    "Contours and internal drawing remain deliberate and readable at normal sheet scale.",
+    "Form is organized by grouped black shadows, angular shadow planes and selective line hatching.",
+    "Colour is a restrained local-colour layer; photographic/painterly soft volume is not the dominant construction.",
+    "Faces, clothing and hair remain graphically simplified rather than uniformly over-rendered.",
+    "Different age, skin state, material, lighting, silhouette, subject or background is not sufficient evidence of a style defect."
+  ],
+  "anchors": [
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74"
+    },
+    {
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e"
+    },
+    {
+      "file": "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "sha256": "ed87bd5c7e0688f0c55d28597d8bf6fed68dd9e4fce73b7227743d34e98336d1"
+    },
+    {
+      "file": "pages/raw/xfiles/page_003_xfiles_v01.png",
+      "sha256": "cd67b6e8d30e5cd001ec373af32f85eec87d84987de9fe9194f1c60d2a99f1b7"
+    }
+  ],
+  "counts": {
+    "total": 53,
+    "compatible": 53,
+    "concrete_outlier": 0,
+    "uncertain": 0
+  },
+  "conclusion": "No defensible concrete style outlier found in this 53-sheet character subset. The current character masters form a consistent ink-comic family relative to the selected anchors. This does not certify every image in the wider project or resolve subjective art-direction preference.",
+  "entries": [
+    {
+      "id": "C01",
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Style anchor. Firm contour, large black clothing shadows, selective angular skin planes; restrained texture.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C02",
+      "file": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+      "sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C03",
+      "file": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+      "sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C04",
+      "file": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+      "sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C05",
+      "file": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+      "sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Beard and weathered face use denser line work but the body/clothes retain the same large black shape language.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C06",
+      "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+      "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C07",
+      "file": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+      "sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C08",
+      "file": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+      "sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Bark, root hair and beard legitimately add line density; the face and costume remain explicitly inked, not painterly or photographic.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C09",
+      "file": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+      "sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_01.jpg",
+      "classification": "compatible",
+      "reason": "Aged face, flyaway beard and coarse worn clothing use finer lines without losing the same contour/black-shadow system.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C10",
+      "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+      "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C11",
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Style anchor. Clear contours around hair and figure; clustered black shapes rather than airbrushed modelling, controlled skin highlights.",
+      "necessary_correction": null
+    },
+    {
+      "id": "C12",
+      "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+      "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Fine facial and beard hatching are compatible with the anchor rendering; no new style direction is needed.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E01-A",
+      "file": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+      "sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E01-B",
+      "file": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+      "sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E01-C",
+      "file": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+      "sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E02-A",
+      "file": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+      "sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E02-B",
+      "file": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+      "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Apron wear and knit texture describe material. Silhouette and face are still simplified ink/shadow planes consistent with anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E02-C",
+      "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+      "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_02.jpg",
+      "classification": "compatible",
+      "reason": "Softer child facial proportions and a brighter expression are subject differences. Outline/black shadows/local-colour treatment remain compatible.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E02-D",
+      "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+      "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E03-A",
+      "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+      "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E03-B",
+      "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+      "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E03-W",
+      "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Full-size recheck: detailed root/bark skin, algae, beard and water are drawn with hard ink shapes, grouped shadows and hatched planes. Density and dark wet setting differ, but this is not a switch to painterly/3D style.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E03-C",
+      "file": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+      "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E04-A",
+      "file": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+      "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E04-B",
+      "file": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+      "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E04-C",
+      "file": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+      "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E04-D",
+      "file": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+      "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_03.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E05-A",
+      "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+      "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E05-B",
+      "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Full-size recheck: pale faceless skin is lightly modelled with visible ink contours and short directional hatching; rag folds carry large black shadows. Its lighter value and unusual joints are character-specific, not a style error.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E05-C",
+      "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+      "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Blond hair strands, child face and knit cardigan have lighter values and finer line work, with consistent external outlines and dark fold accents.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E06-A",
+      "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+      "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E06-B",
+      "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+      "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E06-C",
+      "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E07-A",
+      "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Pale vampire values and reduced skin contrast preserve angular ink construction and deep black coat folds; not a separate rendering style.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E09-A",
+      "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Inspected at full scale during tail audit. Clear line, purposeful hair/clothing shadows and restrained skin planes match the anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E09-B",
+      "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_04.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E09-C",
+      "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+      "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E09-D",
+      "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+      "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E10-A",
+      "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E10-B",
+      "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+      "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Robe grain is a material cue; silhouette, facial planes and fold shadows remain comic ink rather than an overall painterly rendering.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E10-C",
+      "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+      "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E10-D",
+      "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+      "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E11-A",
+      "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+      "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Fine facial wrinkles and scarf print relate to age/costume; they do not erase the underlying bold contour and black shadow masses.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E11-B",
+      "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+      "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E11-C",
+      "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+      "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_05.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E11-D",
+      "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+      "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E12-A",
+      "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+      "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E12-B",
+      "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+      "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E12-C",
+      "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+      "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E12-D",
+      "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+      "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Blanket check and illness shading introduce local texture; face/clothes/pose retain the shared ink construction.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E13-A",
+      "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+      "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Distinct dark contours, grouped black shadows, directional hatching and muted local colours are visibly consistent with the C01/C11 and bar-pilot anchors.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E13-B",
+      "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+      "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Full-size recheck: reclining face uses flat angular skin tones and visible hatch strokes; folds and hair form solid dark groups. Quiet/pale death-state lighting is not an inconsistent medium.",
+      "necessary_correction": null
+    },
+    {
+      "id": "E13-C",
+      "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+      "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "contact": "qa/revision_b10/style_cast_contacts/contact_06.jpg",
+      "classification": "compatible",
+      "reason": "Soft domestic pose and patterned garments are character/context choices; face, hair and fold drawing stay in the same comic line system.",
+      "necessary_correction": null
+    }
+  ],
+  "production_note": "E03-W, C08/C09 and some knit/worn garments have naturally denser line work. When placing them in very small story panels, simplify detail to the panel scale using the anchor treatment, without changing the approved face, silhouette or design. No standalone master redraw is necessary on the evidence of this comparison.",
+  "author_approvals_changed": false,
+  "art_changed": false,
+  "shared_manifests_changed": false
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "review_id": "V01",
+  "id": "V01",
+  "registry_id": null,
+  "audit_id": "variant_shapeshifter_brother",
+  "audit_ids": [
+    "variant_shapeshifter_brother"
+  ],
+  "name": "Брат-перевёртыш — проявление и тело после смерти",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+  "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b37755cb-6aea-4477-8b5b-67f0a874b4fd.png",
+  "prompt_file": "prompts/style_tests/V01_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/V01_xfiles_ink_v01.txt",
+    "prompts/style_tests/V01_xfiles_ink_v01_joint_correction.txt"
+  ],
+  "prompt_sha256": "503b50cbce0f4af83fcc2069a96670c3b23229251a92fa80333d3038d3ef9e7f",
+  "prompt_hashes": {
+    "prompts/style_tests/V01_xfiles_ink_v01.txt": "503b50cbce0f4af83fcc2069a96670c3b23229251a92fa80333d3038d3ef9e7f",
+    "prompts/style_tests/V01_xfiles_ink_v01_joint_correction.txt": "f9a82517184cb3597cc6317e4aa8ee8a61d76fb916a5ba2b11c6da88f53344de",
+    "prompts/assets/variants/V01.txt": "d69ec43bfc12d3f04e6a0a37d414573cc0038acc20a701c686bcbf4c0ff1b27e"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/variants/V01.txt"
+  ],
+  "source_board_id": "V01",
+  "source_board": "review/assets/variants/V01.png",
+  "source_region": "whole board, three state studies",
+  "source_board_sha256": "db642a1f43379c5e3709a28db788dcb1cd577f2950cb3466dc461d8f80d4d94a",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "author_approved": true,
+      "approved_master_id": "E05-B",
+      "role": "EXACT approved brother identity, five digits and one additional forearm joint; immutable identity reference",
+      "region": "whole board, three state studies"
+    },
+    {
+      "file": "review/assets/variants/V01.png",
+      "sha256": "db642a1f43379c5e3709a28db788dcb1cd577f2950cb3466dc461d8f80d4d94a",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "historical composition/state reference only; approved ink anatomy overrides",
+      "region": null
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    125,
+    128,
+    129,
+    131,
+    132
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 131:  — После попадания серебра на миг появляется худое бледное существо с провалившимися глазницами.",
+    "PDF 132:  — Тело после смерти тонкое, почти прозрачное; кости просвечивают сквозь кожу; руки длинные с лишними суставами; лицо пустое, незлое.",
+    "PDF 125,128,129:  — Первоначальный облик после утраты лесного дома потерян. Изображённые состояния нельзя автоматически считать восстановленным здоровым лесным обликом."
+  ],
+  "design_proposals": [
+    "Точное строение вытянутой гладкой головы и степень обезличивания наследуются от центральной фигуры E05 и являются предложением рисунка.",
+    "Число и конфигурация дополнительных суставов, нейтральная поза, серая драпировка и фон не заданы книгой.",
+    "Прозрачность показана сдержанно, через целую кожу и просвечивающие кости, без ранения."
+  ],
+  "actual_views": [
+    "Живое проявление, крупный портрет",
+    "Тело после смерти на опоре",
+    "Деталь руки: локоть → дополнительный сустав → запястье → 5 пальцев"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Исправленный крупный план содержит один дополнительный сустав между обычным локтем и запястьем, как принятый E05-B; лишний круглый узел удалён.",
+      "Видны5 пальцев крупной кисти, не6. В лежащем теле обе руки сохраняют связное дополнительное сочленение.",
+      "Лицо лежащего тела приведено к принятой гладкой вытянутой форме; новое отверстие рта устранено.",
+      "Целая кожа и мягкий рельеф костей без вскрытия, крови или раны; тело и конечности опираются на поверхность.",
+      "Живой портрет сохранён; C10 и человеческих личин на листе нет."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/V01_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ef2f85e5-516a-4e54-9b00-8c5ec768c0c9.png",
+      "status": "technical_draft_joint_count_and_dead_face_drift",
+      "sha256": "c99c4efcf5db08f881b398ebfec4cb1ac0a2db862c004a81ca2d022b96dbe937",
+      "prompt_sha256": "503b50cbce0f4af83fcc2069a96670c3b23229251a92fa80333d3038d3ef9e7f",
+      "selected": false,
+      "author_approved": false
+    },
+    {
+      "attempt": 2,
+      "prompt_file": "prompts/style_tests/V01_xfiles_ink_v01_joint_correction.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b37755cb-6aea-4477-8b5b-67f0a874b4fd.png",
+      "status": "selected_review_candidate_corrected_joint",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "prompt_sha256": "f9a82517184cb3597cc6317e4aa8ee8a61d76fb916a5ba2b11c6da88f53344de",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Изображены состояния131–132, а не восстановленный первоначальный лесной облик.",
+    "Прозрачность и рисунок костей сдержанно стилизованы; это не медицинский анатомический чертёж.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_v01",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L10",
+  "id": "L10",
+  "registry_id": "L10",
+  "stable_audit_id": "L10",
+  "name": "Лес Лешего",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+  "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L10_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L10_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "66f6e6ce8346a19eabbc794f4e770e59920f8b2536645fbb24aca9715f78cb01",
+  "prompt_hashes": {
+    "prompts/style_tests/L10_xfiles_ink_v01.txt": "66f6e6ce8346a19eabbc794f4e770e59920f8b2536645fbb24aca9715f78cb01"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-61a68d12-d3e3-4f7b-91cb-efe0d37d419b.png",
+  "source_board": "review/assets/locations/L10_leshy_forest.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "3fd15a6196ba8ae58fb46d70c37273017a1d86aec4dcc202235d24f3f1d9495a",
+  "source_design_prompt": "prompts/assets/locations/L10_leshy_forest.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L10_leshy_forest.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "3fd15a6196ba8ae58fb46d70c37273017a1d86aec4dcc202235d24f3f1d9495a"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "source_pdf_pages_read": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "book_evidence": [
+    "PDF 88-90: Сначала молодые берёзы и трава, далее плотные ели, старые стволы, перекрученные корни и тёмный мох. Тропы исчезают. Пни перевязаны выцветшими красными лентами, на коре вырезаны знаки.",
+    "PDF 91-92: В глубине огромный старый центральный пень с узловатыми корнями; много красных лент тянутся к соседним деревьям и обратно сетью. Последняя толстая лента проходит через корни.",
+    "PDF 90, 92, 94: После разрезания пут возвращаются ветер, движение ветвей, птицы и тропа; у корней под мхом скрыта книга."
+  ],
+  "design_proposals": [
+    "Четыре вида дают вход, малый узел пут, центральный узел до разрезания и тот же узел после.",
+    "Условные резные геометрические зарубки без читаемой письменности; точные магические символы ещё не утверждены.",
+    "Без фигуры Лешего: согласовывается среда, а его карточка создаётся отдельно.",
+    "Геометрические зарубки условны, не закрепляют магический алфавит; точный рисунок должен быть согласован с реквизитом."
+  ],
+  "actual_views": [
+    "Верх слева: исчезающая лесная тропа.",
+    "Верх справа: малый перевязанный пень.",
+    "Низ слева: центральный пень и сеть красных лент.",
+    "Низ справа: тот же центральный узел после освобождения."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Четыре вида; нижняя пара сохраняет пень, узловатые корни и деревья по сторонам.",
+      "До освобождения ленты тканевые и крепятся к стволам, после освобождения натянутая сеть разорвана, концы падают на мох и свисают с креплений.",
+      "Вернувшиеся птицы только в последнем виде; книги, Лешего и людей не добавлено.",
+      "Корни связаны с деревьями/землёй, нет лазерных лент, зелёного свечения и летающих обломков."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+      "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-61a68d12-d3e3-4f7b-91cb-efe0d37d419b.png",
+      "prompt_file": "prompts/style_tests/L10_xfiles_ink_v01.txt",
+      "prompt_sha256": "66f6e6ce8346a19eabbc794f4e770e59920f8b2536645fbb24aca9715f78cb01",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Пень и путы — средовой эталон, а не утверждение всех кадров разрезания и взаимодействия Лешего с персонажем."
+  ],
+  "source_design_prompt_sha256": "29cb48d329ba3d6f052a8cf4771b900fa410e61f182f300c463e1fb74f43ea3c",
+  "resolved_registry_id": "loc_leshy_forest",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

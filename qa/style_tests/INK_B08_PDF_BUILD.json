@@ -1,0 +1,2463 @@
+{
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "author_approved": false,
+  "visual_sheets": 63,
+  "pages": 104,
+  "pdf": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+  "pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+  "bytes": 203608496,
+  "input_hashes": {
+    "review/assets/style_tests/E07-B_xfiles_ink_v01.png": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+    "review/assets/style_tests/E13-D_xfiles_ink_v01.png": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+    "review/assets/style_tests/E08_xfiles_ink_v01.png": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+    "review/assets/style_tests/G01_xfiles_ink_v01.png": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+    "review/assets/style_tests/G02_xfiles_ink_v01.png": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+    "review/assets/style_tests/G03_xfiles_ink_v01.png": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+    "review/assets/style_tests/G04_xfiles_ink_v01.png": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+    "review/assets/style_tests/B01-A_xfiles_ink_v01.png": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+    "review/assets/style_tests/B01-B_xfiles_ink_v01.png": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+    "review/assets/style_tests/B01-C_xfiles_ink_v01.png": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+    "review/assets/style_tests/B01-D_xfiles_ink_v01.png": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+    "review/assets/style_tests/B02_xfiles_ink_v01.png": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+    "review/assets/style_tests/B03_xfiles_ink_v01.png": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+    "review/assets/style_tests/V01_xfiles_ink_v01.png": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+    "review/assets/style_tests/V02_xfiles_ink_v01.png": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+    "review/assets/style_tests/V04_xfiles_ink_v01.png": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+    "review/assets/style_tests/V05_xfiles_ink_v01.png": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+    "review/assets/style_tests/V06_xfiles_ink_v01.png": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+    "review/assets/style_tests/V07_xfiles_ink_v01.png": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+    "review/assets/style_tests/L01_xfiles_ink_v01.png": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+    "review/assets/style_tests/L01_plan_xfiles_ink_v01.png": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+    "review/assets/style_tests/L01b_xfiles_ink_v01.png": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+    "review/assets/style_tests/L02_xfiles_ink_v01.png": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+    "review/assets/style_tests/L03_xfiles_ink_v01.png": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+    "review/assets/style_tests/L04_xfiles_ink_v01.png": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+    "review/assets/style_tests/L05_xfiles_ink_v01.png": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+    "review/assets/style_tests/L06_xfiles_ink_v01.png": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+    "review/assets/style_tests/L07_xfiles_ink_v01.png": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+    "review/assets/style_tests/L08_xfiles_ink_v01.png": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+    "review/assets/style_tests/L09_xfiles_ink_v01.png": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+    "review/assets/style_tests/L10_xfiles_ink_v01.png": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+    "review/assets/style_tests/L11_xfiles_ink_v01.png": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+    "review/assets/style_tests/L12_xfiles_ink_v01.png": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+    "review/assets/style_tests/L13_xfiles_ink_v01.png": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+    "review/assets/style_tests/L14_xfiles_ink_v01.png": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+    "review/assets/style_tests/L15_xfiles_ink_v01.png": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+    "review/assets/style_tests/L16_xfiles_ink_v01.png": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+    "review/assets/style_tests/L17_xfiles_ink_v01.png": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+    "review/assets/style_tests/L18_xfiles_ink_v01.png": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+    "review/assets/style_tests/L19_xfiles_ink_v01.png": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+    "review/assets/style_tests/L20_xfiles_ink_v01.png": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+    "review/assets/style_tests/L21_xfiles_ink_v01.png": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+    "review/assets/style_tests/LA01_xfiles_ink_v01.png": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+    "review/assets/style_tests/LA02_xfiles_ink_v01.png": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+    "review/assets/style_tests/LA03_xfiles_ink_v01.png": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+    "review/assets/style_tests/LA04_xfiles_ink_v01.png": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+    "review/assets/style_tests/LA05_xfiles_ink_v01.png": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+    "review/assets/style_tests/LA06_xfiles_ink_v01.png": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+    "review/assets/style_tests/LA07_xfiles_ink_v01.png": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+    "review/assets/style_tests/LA08_xfiles_ink_v01.png": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+    "review/assets/style_tests/LA09_xfiles_ink_v01.png": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+    "review/assets/style_tests/LA10_xfiles_ink_v01.png": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+    "review/assets/style_tests/LA11_xfiles_ink_v01.png": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+    "review/assets/style_tests/P01_xfiles_ink_v01.png": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+    "review/assets/style_tests/P02_xfiles_ink_v01.png": "07b0207297f32287fd51a3847562fcef3f030c60bc0353d9c028aa584498b0fe",
+    "review/assets/style_tests/P03_xfiles_ink_v01.png": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+    "review/assets/style_tests/P04_xfiles_ink_v01.png": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+    "review/assets/style_tests/P05_xfiles_ink_v01.png": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+    "review/assets/style_tests/P06_xfiles_ink_v01.png": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+    "review/assets/style_tests/P07_xfiles_ink_v01.png": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+    "review/assets/style_tests/P08_xfiles_ink_v01.png": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+    "review/assets/style_tests/P09_xfiles_ink_v01.png": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+    "review/assets/style_tests/K01_xfiles_ink_v01.png": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827"
+  },
+  "layout": [
+    {
+      "review_id": "E07-B",
+      "page": 5,
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+      "sha256": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "E13-D",
+      "page": 6,
+      "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "E08",
+      "page": 7,
+      "file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+      "sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G01",
+      "page": 8,
+      "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G02",
+      "page": 9,
+      "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G03",
+      "page": 10,
+      "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G04",
+      "page": 11,
+      "file": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+      "sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B01-A",
+      "page": 12,
+      "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B01-B",
+      "page": 13,
+      "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B01-C",
+      "page": 14,
+      "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "B01-D",
+      "page": 15,
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+      "sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "B02",
+      "page": 16,
+      "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B03",
+      "page": 17,
+      "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V01",
+      "page": 18,
+      "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V02",
+      "page": 19,
+      "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "V04",
+      "page": 20,
+      "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V05",
+      "page": 21,
+      "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+      "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V06",
+      "page": 22,
+      "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V07",
+      "page": 23,
+      "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+      "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L01",
+      "page": 24,
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L01_plan",
+      "page": 25,
+      "file": "review/assets/style_tests/L01_plan_xfiles_ink_v01.png",
+      "sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+      "image_rect_bottom_pt": [
+        131.3976377952756,
+        54.0,
+        579.0944881889765,
+        463.27559055118115
+      ],
+      "source_size": [
+        1600,
+        1280
+      ],
+      "vector_pdf": "review/assets/style_tests/L01_plan_xfiles_ink_v01.pdf",
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L01b",
+      "page": 26,
+      "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+      "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L02",
+      "page": 27,
+      "file": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+      "sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L03",
+      "page": 28,
+      "file": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+      "sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L04",
+      "page": 29,
+      "file": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+      "sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L05",
+      "page": 30,
+      "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+      "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L06",
+      "page": 31,
+      "file": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+      "sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L07",
+      "page": 32,
+      "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+      "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L08",
+      "page": 33,
+      "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+      "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L09",
+      "page": 34,
+      "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+      "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L10",
+      "page": 35,
+      "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+      "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L11",
+      "page": 36,
+      "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+      "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L12",
+      "page": 37,
+      "file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+      "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L13",
+      "page": 38,
+      "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+      "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L14",
+      "page": 39,
+      "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L15",
+      "page": 40,
+      "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L16",
+      "page": 41,
+      "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L17",
+      "page": 42,
+      "file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+      "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L18",
+      "page": 43,
+      "file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L19",
+      "page": 44,
+      "file": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+      "sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L20",
+      "page": 45,
+      "file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L21",
+      "page": 46,
+      "file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA01",
+      "page": 47,
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA02",
+      "page": 48,
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA03",
+      "page": 49,
+      "file": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+      "sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA04",
+      "page": 50,
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+      "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA05",
+      "page": 51,
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+      "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA06",
+      "page": 52,
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+      "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA07",
+      "page": 53,
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+      "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA08",
+      "page": 54,
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+      "sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA09",
+      "page": 55,
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+      "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA10",
+      "page": 56,
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+      "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA11",
+      "page": 57,
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+      "sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "P01",
+      "page": 58,
+      "file": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+      "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P02",
+      "page": 59,
+      "file": "review/assets/style_tests/P02_xfiles_ink_v01.png",
+      "sha256": "07b0207297f32287fd51a3847562fcef3f030c60bc0353d9c028aa584498b0fe",
+      "image_rect_bottom_pt": [
+        131.3976377952756,
+        54.0,
+        579.0944881889765,
+        463.27559055118115
+      ],
+      "source_size": [
+        1800,
+        1440
+      ],
+      "vector_pdf": "review/assets/style_tests/P02_xfiles_ink_v01.pdf",
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P03",
+      "page": 60,
+      "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+      "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+      "image_rect_bottom_pt": [
+        165.57480314960628,
+        126.0,
+        256.85039370078744,
+        385.27559055118115
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P04",
+      "page": 61,
+      "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "image_rect_bottom_pt": [
+        165.57480314960628,
+        126.0,
+        256.85039370078744,
+        385.27559055118115
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P05",
+      "page": 62,
+      "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P06",
+      "page": 63,
+      "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+      "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+      "image_rect_bottom_pt": [
+        117.95372215287111,
+        126.0,
+        352.0925556942578,
+        385.27559055118115
+      ],
+      "source_size": [
+        1199,
+        1312
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P07",
+      "page": 64,
+      "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+      "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P08",
+      "page": 65,
+      "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P09",
+      "page": 66,
+      "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+      "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+      "image_rect_bottom_pt": [
+        117.95372215287111,
+        126.0,
+        352.0925556942578,
+        385.27559055118115
+      ],
+      "source_size": [
+        1199,
+        1312
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "K01",
+      "page": 67,
+      "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+      "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+      "image_rect_bottom_pt": [
+        165.57480314960628,
+        126.0,
+        256.85039370078744,
+        385.27559055118115
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "vector_pdf": null,
+      "has_notes_continuation": false
+    }
+  ],
+  "pixel_checks": [
+    {
+      "id": "E07-B",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "E13-D",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "E08",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "G01",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "G02",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "G03",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "G04",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "B01-A",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "B01-B",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "B01-C",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "B01-D",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "B02",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "B03",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "V01",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "V02",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "V04",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "V05",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "V06",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "V07",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L01",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L01_plan",
+      "vector_pdf_placed": true
+    },
+    {
+      "id": "L01b",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L02",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L03",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L04",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L05",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L06",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L07",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L08",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L09",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L10",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L11",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L12",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L13",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L14",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L15",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L16",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L17",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L18",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L19",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L20",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "L21",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA01",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA02",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA03",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA04",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA05",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA06",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA07",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA08",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA09",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA10",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "LA11",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P01",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P02",
+      "vector_pdf_placed": true
+    },
+    {
+      "id": "P03",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P04",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P05",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P06",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P07",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P08",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "P09",
+      "original_rgb_pixels_preserved": true
+    },
+    {
+      "id": "K01",
+      "original_rgb_pixels_preserved": true
+    }
+  ],
+  "qa_checks": [
+    {
+      "review_id": "E07-B",
+      "sha256": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+      "source_qa": "qa/style_tests/E07-B_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "E13-D",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "source_qa": "qa/style_tests/E13-D_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "E08",
+      "sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+      "source_qa": "qa/style_tests/E08_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "G01",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "source_qa": "qa/style_tests/G01_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "G02",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "source_qa": "qa/style_tests/G02_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "G03",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "source_qa": "qa/style_tests/G03_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "G04",
+      "sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+      "source_qa": "qa/style_tests/G04_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "B01-A",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "source_qa": "qa/style_tests/B01-A_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "B01-B",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "source_qa": "qa/style_tests/B01-B_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "B01-C",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "source_qa": "qa/style_tests/B01-C_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "B01-D",
+      "sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+      "source_qa": "qa/style_tests/B01-D_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "B02",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "source_qa": "qa/style_tests/B02_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "B03",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "source_qa": "qa/style_tests/B03_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "V01",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "source_qa": "qa/style_tests/V01_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "V02",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "source_qa": "qa/style_tests/V02_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "V04",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "source_qa": "qa/style_tests/V04_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "V05",
+      "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+      "source_qa": "qa/style_tests/V05_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "V06",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "source_qa": "qa/style_tests/V06_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "V07",
+      "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+      "source_qa": "qa/style_tests/V07_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L01",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "source_qa": "qa/style_tests/L01_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L01_plan",
+      "sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+      "source_qa": "qa/style_tests/L01_plan_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L01b",
+      "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "source_qa": "qa/style_tests/L01b_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L02",
+      "sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+      "source_qa": "qa/style_tests/L02_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L03",
+      "sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+      "source_qa": "qa/style_tests/L03_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L04",
+      "sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+      "source_qa": "qa/style_tests/L04_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L05",
+      "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "source_qa": "qa/style_tests/L05_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L06",
+      "sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+      "source_qa": "qa/style_tests/L06_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L07",
+      "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "source_qa": "qa/style_tests/L07_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L08",
+      "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "source_qa": "qa/style_tests/L08_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L09",
+      "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "source_qa": "qa/style_tests/L09_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L10",
+      "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "source_qa": "qa/style_tests/L10_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L11",
+      "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+      "source_qa": "qa/style_tests/L11_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L12",
+      "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+      "source_qa": "qa/style_tests/L12_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L13",
+      "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+      "source_qa": "qa/style_tests/L13_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L14",
+      "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "source_qa": "qa/style_tests/L14_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L15",
+      "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "source_qa": "qa/style_tests/L15_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L16",
+      "sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "source_qa": "qa/style_tests/L16_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L17",
+      "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+      "source_qa": "qa/style_tests/L17_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L18",
+      "sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "source_qa": "qa/style_tests/L18_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L19",
+      "sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+      "source_qa": "qa/style_tests/L19_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L20",
+      "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "source_qa": "qa/style_tests/L20_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "L21",
+      "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "source_qa": "qa/style_tests/L21_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA01",
+      "sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "source_qa": "qa/style_tests/LA01_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA02",
+      "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "source_qa": "qa/style_tests/LA02_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA03",
+      "sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "source_qa": "qa/style_tests/LA03_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA04",
+      "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "source_qa": "qa/style_tests/LA04_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA05",
+      "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+      "source_qa": "qa/style_tests/LA05_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA06",
+      "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+      "source_qa": "qa/style_tests/LA06_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA07",
+      "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+      "source_qa": "qa/style_tests/LA07_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA08",
+      "sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+      "source_qa": "qa/style_tests/LA08_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA09",
+      "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+      "source_qa": "qa/style_tests/LA09_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA10",
+      "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+      "source_qa": "qa/style_tests/LA10_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "LA11",
+      "sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+      "source_qa": "qa/style_tests/LA11_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P01",
+      "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+      "source_qa": "qa/style_tests/P01_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P02",
+      "sha256": "07b0207297f32287fd51a3847562fcef3f030c60bc0353d9c028aa584498b0fe",
+      "source_qa": "qa/style_tests/P02_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P03",
+      "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+      "source_qa": "qa/style_tests/P03_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P04",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "source_qa": "qa/style_tests/P04_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P05",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "source_qa": "qa/style_tests/P05_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P06",
+      "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+      "source_qa": "qa/style_tests/P06_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P07",
+      "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+      "source_qa": "qa/style_tests/P07_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P08",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "source_qa": "qa/style_tests/P08_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "P09",
+      "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+      "source_qa": "qa/style_tests/P09_xfiles_v01.json",
+      "agent_visual_review": true
+    },
+    {
+      "review_id": "K01",
+      "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+      "source_qa": "qa/style_tests/K01_xfiles_v01.json",
+      "agent_visual_review": true
+    }
+  ],
+  "toc": [
+    [
+      1,
+      "Незакрытый счёт",
+      1
+    ],
+    [
+      1,
+      "Содержание · листы 1–22",
+      2
+    ],
+    [
+      1,
+      "Содержание · листы 23–44",
+      3
+    ],
+    [
+      1,
+      "Содержание · листы 45–63",
+      4
+    ],
+    [
+      1,
+      "E07-B · Женщина и ребёнок в эпилоге",
+      5
+    ],
+    [
+      1,
+      "E13-D · Рыжий дворовый кот",
+      6
+    ],
+    [
+      1,
+      "E08 · Трое бандитов застройщика",
+      7
+    ],
+    [
+      1,
+      "G01 · Свидетели и выжившие",
+      8
+    ],
+    [
+      1,
+      "G02 · Группы Отдела, люди Семёна и медицинские типажи",
+      9
+    ],
+    [
+      1,
+      "G03 · Полиция, свидетели алиби и гражданские Малинска",
+      10
+    ],
+    [
+      1,
+      "G04 · Бар, кафе Отдела, сельская и городская массовка",
+      11
+    ],
+    [
+      1,
+      "B01-A · Русалка из прежнего дела Антона",
+      12
+    ],
+    [
+      1,
+      "B01-B · Волчья тварь с человеческими глазами",
+      13
+    ],
+    [
+      1,
+      "B01-C · Упыри: худой и широкий типы",
+      14
+    ],
+    [
+      1,
+      "B01-D · Навьи: прозрачные фигуры без лиц",
+      15
+    ],
+    [
+      1,
+      "B02 · Неопределённый тёмный силуэт и корнеподобная рука",
+      16
+    ],
+    [
+      1,
+      "B03 · Неназванная тварь на длинных локтях",
+      17
+    ],
+    [
+      1,
+      "V01 · Брат-перевёртыш — проявление и тело после смерти",
+      18
+    ],
+    [
+      1,
+      "V02 · Сестра-перевёртыш — маски и поведение тени",
+      19
+    ],
+    [
+      1,
+      "V04 · Возрастные варианты памяти Алексея и Ольги",
+      20
+    ],
+    [
+      1,
+      "V05 · Субъективные состояния Макса и Игоря",
+      21
+    ],
+    [
+      1,
+      "V06 · Вячеслав: пальцы-клинки и уход в тень",
+      22
+    ],
+    [
+      1,
+      "V07 · Хозяйка северного магазина: лесная одежда",
+      23
+    ],
+    [
+      1,
+      "L01 · Мистический бар — новая тушевая версия",
+      24
+    ],
+    [
+      1,
+      "L01_plan · Постановочная схема бара",
+      25
+    ],
+    [
+      1,
+      "L01b · Бар — дополнительные ракурсы и состояния",
+      26
+    ],
+    [
+      1,
+      "L02 · Затонск и выходной переулок",
+      27
+    ],
+    [
+      1,
+      "L03 · Квартира-кабинет Макса",
+      28
+    ],
+    [
+      1,
+      "L04 · Лихоборы",
+      29
+    ],
+    [
+      1,
+      "L05 · Отдел",
+      30
+    ],
+    [
+      1,
+      "L06 · Отель Артёма в Затонске",
+      31
+    ],
+    [
+      1,
+      "L07 · Места дела Вячеслава",
+      32
+    ],
+    [
+      1,
+      "L08 · Безымянный городок дела Игоря и Алёны",
+      33
+    ],
+    [
+      1,
+      "L09 · Северная деревня и магазин",
+      34
+    ],
+    [
+      1,
+      "L10 · Лес Лешего",
+      35
+    ],
+    [
+      1,
+      "L11 · Затон у старой мельницы",
+      36
+    ],
+    [
+      1,
+      "L12 · Дом под снос на Парковой",
+      37
+    ],
+    [
+      1,
+      "L13 · Малинск: банк, магазин, участок и гостиница",
+      38
+    ],
+    [
+      1,
+      "L14 · Стройка «Сосновый берег»",
+      39
+    ],
+    [
+      1,
+      "L15 · Городская квартира Лады на Витебской линии",
+      40
+    ],
+    [
+      1,
+      "L16 · Дом бабки Лады и вход в Навь",
+      41
+    ],
+    [
+      1,
+      "L17 · Навь",
+      42
+    ],
+    [
+      1,
+      "L18 · Лесная изба-убежище и река",
+      43
+    ],
+    [
+      1,
+      "L19 · Водонапорная башня: ориентир, видение и штурм",
+      44
+    ],
+    [
+      1,
+      "L20 · Дорога и дом эпилога",
+      45
+    ],
+    [
+      1,
+      "L21 · Сны и прошлое: наблюдение и коридор выстрела",
+      46
+    ],
+    [
+      1,
+      "LA01 · Затонск: три разных кафе и больница",
+      47
+    ],
+    [
+      1,
+      "LA02 · Лихоборы: гостевой домик, дом Семёна и дорога",
+      48
+    ],
+    [
+      1,
+      "LA03 · Чужая память: четыре среды Алексея",
+      49
+    ],
+    [
+      1,
+      "LA04 · Дело Игоря и Алёны: недостающие пространства",
+      50
+    ],
+    [
+      1,
+      "LA05 · Малинск: расследование и больница",
+      51
+    ],
+    [
+      1,
+      "LA06 · Сны Артёма: зал, круг, тепло и пустой мир",
+      52
+    ],
+    [
+      1,
+      "LA07 · Квартира Макса: дополнительные ракурсы",
+      53
+    ],
+    [
+      1,
+      "LA08 · У дома Лады: засада, побег и лесовозный карман",
+      54
+    ],
+    [
+      1,
+      "LA09 · Отдел: сейф, первый этаж и путь уцелевших",
+      55
+    ],
+    [
+      1,
+      "LA10 · Башня: поле, левый фланг и железная дверь",
+      56
+    ],
+    [
+      1,
+      "LA11 · Башня: лестница, галерея, зал и прерванный ритуал",
+      57
+    ],
+    [
+      1,
+      "P01 · Три книги",
+      58
+    ],
+    [
+      1,
+      "P02 · Метки и ритуальные знаки",
+      59
+    ],
+    [
+      1,
+      "P03 · Письмо, ключи и бумажные следы",
+      60
+    ],
+    [
+      1,
+      "P04 · Домовой и ритуальные предметы",
+      61
+    ],
+    [
+      1,
+      "P05 · Шесть ножей — клинки, рукояти и ножны",
+      62
+    ],
+    [
+      1,
+      "P06 · Транспорт",
+      63
+    ],
+    [
+      1,
+      "P07 · Нечисть и проявления границы",
+      64
+    ],
+    [
+      1,
+      "P08 · Предметы бара и счёт",
+      65
+    ],
+    [
+      1,
+      "P09 · Поздний транспорт и повторяющиеся салоны",
+      66
+    ],
+    [
+      1,
+      "K01 · Лицевая обложка — концепт 01",
+      67
+    ],
+    [
+      1,
+      "Дополнительные пояснения к листам",
+      68
+    ],
+    [
+      1,
+      "E07-B · Женщина и ребёнок в эпилоге",
+      68
+    ],
+    [
+      1,
+      "E13-D · Рыжий дворовый кот",
+      68
+    ],
+    [
+      1,
+      "E08 · Трое бандитов застройщика",
+      68
+    ],
+    [
+      1,
+      "G01 · Свидетели и выжившие",
+      68
+    ],
+    [
+      1,
+      "G02 · Группы Отдела, люди Семёна и медицинские типажи",
+      68
+    ],
+    [
+      1,
+      "G03 · Полиция, свидетели алиби и гражданские Малинска",
+      69
+    ],
+    [
+      1,
+      "G04 · Бар, кафе Отдела, сельская и городская массовка",
+      70
+    ],
+    [
+      1,
+      "B01-A · Русалка из прежнего дела Антона",
+      70
+    ],
+    [
+      1,
+      "B01-B · Волчья тварь с человеческими глазами",
+      70
+    ],
+    [
+      1,
+      "B02 · Неопределённый тёмный силуэт и корнеподобная рука",
+      71
+    ],
+    [
+      1,
+      "V02 · Сестра-перевёртыш — маски и поведение тени",
+      71
+    ],
+    [
+      1,
+      "L02 · Затонск и выходной переулок",
+      71
+    ],
+    [
+      1,
+      "L03 · Квартира-кабинет Макса",
+      71
+    ],
+    [
+      1,
+      "L04 · Лихоборы",
+      72
+    ],
+    [
+      1,
+      "L05 · Отдел",
+      72
+    ],
+    [
+      1,
+      "L06 · Отель Артёма в Затонске",
+      72
+    ],
+    [
+      1,
+      "L07 · Места дела Вячеслава",
+      72
+    ],
+    [
+      1,
+      "L08 · Безымянный городок дела Игоря и Алёны",
+      73
+    ],
+    [
+      1,
+      "L09 · Северная деревня и магазин",
+      73
+    ],
+    [
+      1,
+      "L10 · Лес Лешего",
+      73
+    ],
+    [
+      1,
+      "L11 · Затон у старой мельницы",
+      73
+    ],
+    [
+      1,
+      "L12 · Дом под снос на Парковой",
+      74
+    ],
+    [
+      1,
+      "L13 · Малинск: банк, магазин, участок и гостиница",
+      74
+    ],
+    [
+      1,
+      "L14 · Стройка «Сосновый берег»",
+      74
+    ],
+    [
+      1,
+      "L15 · Городская квартира Лады на Витебской линии",
+      74
+    ],
+    [
+      1,
+      "L16 · Дом бабки Лады и вход в Навь",
+      74
+    ],
+    [
+      1,
+      "L17 · Навь",
+      75
+    ],
+    [
+      1,
+      "L19 · Водонапорная башня: ориентир, видение и штурм",
+      75
+    ],
+    [
+      1,
+      "L21 · Сны и прошлое: наблюдение и коридор выстрела",
+      75
+    ],
+    [
+      1,
+      "LA05 · Малинск: расследование и больница",
+      75
+    ],
+    [
+      1,
+      "LA06 · Сны Артёма: зал, круг, тепло и пустой мир",
+      76
+    ],
+    [
+      1,
+      "LA07 · Квартира Макса: дополнительные ракурсы",
+      76
+    ],
+    [
+      1,
+      "LA08 · У дома Лады: засада, побег и лесовозный карман",
+      76
+    ],
+    [
+      1,
+      "LA09 · Отдел: сейф, первый этаж и путь уцелевших",
+      76
+    ],
+    [
+      1,
+      "LA10 · Башня: поле, левый фланг и железная дверь",
+      77
+    ],
+    [
+      1,
+      "LA11 · Башня: лестница, галерея, зал и прерванный ритуал",
+      77
+    ],
+    [
+      1,
+      "P09 · Поздний транспорт и повторяющиеся салоны",
+      78
+    ],
+    [
+      1,
+      "Уже утверждено: 53 индивидуальных мастера",
+      79
+    ],
+    [
+      1,
+      "V03 · пять чужих лиц одного перевёртыша",
+      81
+    ],
+    [
+      1,
+      "Счёт на левом запястье",
+      82
+    ],
+    [
+      1,
+      "Непрерывность предметов, ран и костюма",
+      83
+    ],
+    [
+      1,
+      "16 сценических вставок",
+      85
+    ],
+    [
+      1,
+      "25 групповых тем: охват и ограничения",
+      87
+    ],
+    [
+      1,
+      "32 роли и образа из упоминаний",
+      90
+    ],
+    [
+      1,
+      "Редакционные решения D01–D16",
+      93
+    ],
+    [
+      1,
+      "T01 · реплики, внутренний голос и звуки",
+      98
+    ],
+    [
+      1,
+      "K01-T · текстовая подача комикса",
+      99
+    ],
+    [
+      1,
+      "Полный синопсис · со спойлерами",
+      100
+    ],
+    [
+      1,
+      "После согласования — проект для Codex",
+      104
+    ]
+  ],
+  "rendered_preview_dir": "exports/batches/INK_B08",
+  "all_pages_rendered": true,
+  "visual_layout_review": "passed",
+  "source_book_unchanged": true,
+  "all53_approved_individual_masters_unchanged": true,
+  "final_text_correction": {
+    "date": "2026-12-07",
+    "previous_pdf_sha256": "ed15b894e96f3a6fafd3869d83b1347e6c8706ea489a3d94ce027f4ad8d0dfa3",
+    "pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+    "page": 88,
+    "from": "E06-C-C",
+    "to": "E06-C",
+    "content_stream_xref": 571,
+    "changed_page_content_streams": [
+      88
+    ],
+    "all_resource_dictionaries_unchanged": true,
+    "all_other_page_contents_unchanged": true,
+    "artwork_streams_unchanged": true,
+    "source_fix": "scripts/build_b08_review_content.py: idempotent current E06-C reference",
+    "rerendered_page_png_sha256": "0a6f8fc747898f584b1c07dda065e19cbe2fcd27354ee4b0989da60031698507",
+    "author_approved": false
+  },
+  "render_reuse": {
+    "newly_rendered_pages": [
+      88
+    ],
+    "unchanged_pages_reused": 103,
+    "basis": "unchanged page content streams and resource dictionaries"
+  },
+  "visual_review_report": "qa/style_tests/INK_B08_PDF_VISUAL_REVIEW.json"
+}

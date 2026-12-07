@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA04",
+  "id": "LA04",
+  "source_board_id": "LA04",
+  "registry_id": "LA04",
+  "name": "Дело Игоря и Алёны: недостающие пространства",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+  "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-00e4b82d-a5e5-43a6-9a56-52e5a53f732e.png",
+  "prompt_file": "prompts/style_tests/LA04_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA04_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "8f70d830e5b689447e16bd2454829f16d9d750954fd006a4dcbfa7f20d5f882f",
+  "prompt_hashes": {
+    "prompts/style_tests/LA04_xfiles_ink_v01.txt": "8f70d830e5b689447e16bd2454829f16d9d750954fd006a4dcbfa7f20d5f882f"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA04.png",
+  "source_region": "whole board",
+  "source_board_sha256": "c94634ad24ee73775c1d2bb4d905ddeb93845c01df205ec1b76f81886e50b4a8",
+  "source_prompt_file": null,
+  "source_prompt_sha256": null,
+  "legacy_prompt_locator": "review/complete_manifest.json#entries/LA04/prompt_ru",
+  "legacy_prompt_sha256": "6391dd4a186b6fa09740f2ebcf7f756a59279a8b02fe717b7eabb2552190dadd",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA04.png",
+      "sha256": "c94634ad24ee73775c1d2bb4d905ddeb93845c01df205ec1b76f81886e50b4a8",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    74,
+    75,
+    76,
+    77
+  ],
+  "source_pdf_pages_read": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    74,
+    75,
+    76,
+    77
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 65–68: просторный кабинет начальника в конце здания, шкафы, диванчик, холодильник, стол у окна и дорогая ручка.",
+    "PDF 68–69: большой коттедж мэра в стиле средневекового замка, высокий забор, патрульная машина и лента.",
+    "PDF 74–76: новый двухэтажный дом Громова с панорамными окнами, гостиная, паркет, стол, коридор и мелкий чёрный пепел.",
+    "PDF 76–77: спальня Алёны, толстая старая книга в чёрной обложке на столе; дочь в дальней комнате за запертой дверью."
+  ],
+  "design_proposals": [
+    "Точные планы четырёх мест, мебель, расположение проходов, фасад коттеджа и внешние украшения книги продолжают исторический кандидат; это не дословные книжные подробности."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Кабинет районного начальника полиции",
+    "Современный коттедж мэра с башнеобразными углами и ограждённым входом",
+    "Гостиная Громова до боя",
+    "Спальня Алёны со столом, чёрной книгой и коридором к закрытой детской"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Четыре разные локации сохранены; людей, ребёнка, тел или новых демонов нет.",
+      "Шкафы, стол, диван и холодильник кабинета стоят на полу; ручка и бумаги лежат на столе.",
+      "Коттедж намеренно стилизован под замок, как в книге; машина опирается на колёса, лента закреплена у ворот, ступени ведут к входу.",
+      "В гостиной стол ещё цел, проход к коридору открыт, немного пепла на полу; едва заметное колебание воздуха не скрывает геометрию.",
+      "В спальне ровно одна закрытая чёрная книга на столе; дальняя детская дверь закрыта, проход имеет непрерывный пол."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+      "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-00e4b82d-a5e5-43a6-9a56-52e5a53f732e.png",
+      "prompt_file": "prompts/style_tests/LA04_xfiles_ink_v01.txt",
+      "prompt_sha256": "8f70d830e5b689447e16bd2454829f16d9d750954fd006a4dcbfa7f20d5f882f",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Стилизованный коттедж мэра не является водонапорной башней.",
+    "Гостиная показана до разрушения стола; боевое состояние и лица участников отдельные.",
+    "Лист не раскрывает детскую комнату или лицо ребёнка."
+  ],
+  "resolved_registry_id": "loc_la04",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

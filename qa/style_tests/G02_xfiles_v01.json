@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "review_id": "G02",
+  "id": "G02",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [
+    "group_department_staff",
+    "semyon_five",
+    "group_medics"
+  ],
+  "name": "Группы Отдела, люди Семёна и медики",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+  "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-50ec246c-9cae-4d6c-b6ef-c382a7c45497.png",
+  "prompt_file": "prompts/style_tests/G02_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/G02_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "d1fee2151939e66e31b5d23ece399d87b1407d7b4b7e9e1686af2ac23bce3b8b",
+  "prompt_hashes": {
+    "prompts/style_tests/G02_xfiles_ink_v01.txt": "d1fee2151939e66e31b5d23ece399d87b1407d7b4b7e9e1686af2ac23bce3b8b",
+    "prompts/assets/groups/G02_v02.txt": "d0c016faa55a3d3151a6b37a5b95974fefeadb5603565f8eefed38a00afa349a"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/groups/G02_v02.txt"
+  ],
+  "source_board_id": "G02",
+  "source_board": "review/assets/groups/G02.png",
+  "source_region": "whole board, four separate cells",
+  "source_board_sha256": "32c0dfca782b7e736ebe82db0e43d57a26ebebdcadf2ccb3faec906cf2839dfd",
+  "reference_inputs": [
+    {
+      "file": "review/assets/groups/G02.png",
+      "sha256": "32c0dfca782b7e736ebe82db0e43d57a26ebebdcadf2ccb3faec906cf2839dfd",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board, four separate cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    36,
+    37,
+    80,
+    83,
+    133,
+    153,
+    154,
+    155,
+    169,
+    172,
+    174,
+    178,
+    181,
+    182
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 153,154,155:  — У дома Лады двое оперативников Отдела в бронежилетах, с автоматами; один поднимает оружие, второй обходит Антона. Звания и портреты не названы.",
+    "PDF 36,37:  — Две девушки слушают рассказ раненого оперативника.",
+    "PDF 83:  — Сотрудница чуть не задевает Артёма дверью, рассыпает бумаги, собирает и убегает. Тождество с одной из прежних слушательниц не установлено.",
+    "PDF 172,174,178:  — Семён привёз пятерых своих: крепкие, немолодые и молчаливые мужчины, часть с охотничьими ружьями, часть с найденным снаряжением. Сам Семён сверх этой пятёрки.",
+    "PDF 181,182:  — Люди Семёна действуют на фланге; часть выносит раненого, ведётся огонь, открывается проход. Личные имена пяти мужчин не даны.",
+    "PDF 80,133,169:  — В разных эпизодах работают скорая и больница. Обычные медицинские работники здесь не отождествляются с медсестрой Отдела E06 и не объявляются одними людьми во всех городах."
+  ],
+  "design_proposals": [
+    "Лица, стрижки и точные элементы бронежилетов/служебной одежды двоих оперативников — дизайн без присвоения званий.",
+    "Для двух слушательниц и сотрудницы с бумагами предложены три различимые внешности; доказанного в тексте тождества или различия последней с прежней парой нет.",
+    "Внешность и распределение охотничьего оружия среди пяти людей Семёна предлагаются; индивидуальные биографии и имена не добавляются.",
+    "Два медицинских типажа выбраны ради практической работы со сценами. Их число, пол и конкретный костюм — художественный вариант, не новый установленный постоянный состав.",
+    "В окончательном варианте медработники около50лет: мужчина со светлыми редеющими волосами и прямоугольными очками, женщина с короткой светлой седеющей стрижкой. Это предложения дизайна общих типажей."
+  ],
+  "actual_views": [
+    "Верх слева: 2 вооружённых оперативника",
+    "Верх справа: 3 сотрудницы",
+    "Низ слева: 5 людей Семёна",
+    "Низ справа: 2 медицинских типажа"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Число лиц 2/3/5/2, всего12; пятёрка Семёна имеет пять отдельных голов, сам Семён отсутствует.",
+      "Два автомата имеют связные приклады/ствольные коробки/магазины; ремни и кисти обеспечивают видимую опору.",
+      "Папка бумаг удерживается руками, ручка медицинской сумки захвачена связанной кистью.",
+      "Лица медиков отличаются от оперативников и не заменяют принятую медсестру; скрытые под кадрированием ноги не заявлены проверенными."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/G02_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-50ec246c-9cae-4d6c-b6ef-c382a7c45497.png",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "prompt_sha256": "d1fee2151939e66e31b5d23ece399d87b1407d7b4b7e9e1686af2ac23bce3b8b",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Оружие частично кадрировано на поясном этюде; это не технический чертёж оружия, боевые хваты проверяются в конкретных панелях.",
+    "Два медика — обобщённые типажи для разных мест, не одна постоянная медицинская пара.",
+    "Две слушательницы и сотрудница с бумагами показаны раздельно как дизайн; текст не устанавливает тождество последней с прежней парой.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_g02",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

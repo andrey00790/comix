@@ -1,0 +1,5462 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "type": "independent_pre_export_integration_snapshot",
+  "source_files_sha256": {
+    "review/complete_manifest.json": "1e648f707be23c9ced1d2de6063704f885346446cbb8dbfd315ff0c3759f210c",
+    "review/COMPLETE_CAST_COVERAGE.json": "041b93c8fdc3e962cfcc5a0e2be1f253a03beb3f9674b1bea58ec7ede97314cd",
+    "review/LOCATION_COVERAGE_AUDIT.json": "8eb5ed2fa3bddda2d957b1d98ee257e377d7d28af5deae20f8768a3ffde59a0e",
+    "bible/asset_registry.json": "4f19324533021878dd3127f312653d87620a923d17ba7a97782732230023468e",
+    "review/catalogue_manifest.json": "5c4683b94fb294f5b55e84f740a4ed7b8f12fa0ad27aedd36f12c981f85e8142",
+    "review/V03_mask_map.json": "e7e9d96ce3f01d3b2a3f23917b65c322098cf83b0f548d8ce142602195d30b24"
+  },
+  "source_book_sha256_verified": true,
+  "summary": {
+    "image_cards": 79,
+    "all_image_prompt_log_paths_valid": true,
+    "all_image_hashes_match": true,
+    "approved_registry_records": 21,
+    "approved_image_cards": 16,
+    "new_image_cards_unapproved": 27,
+    "new_author_approvals": 0,
+    "cast_rows": 133,
+    "cast_rows_with_unresolved_references": 0,
+    "V03_is_valid_text_reference": true,
+    "locations_rows": 126,
+    "location_rows_with_explicit_LA_links": 39,
+    "location_rows_with_recommended_LA_links": 40,
+    "location_rows_with_unresolved_references": 0,
+    "remaining_scene_or_conditional_sketch_entries": 16,
+    "all_scene_states_rendered": false
+  },
+  "overall_result": "image_integrity_and_approval_boundary_pass; metadata_followups_listed",
+  "findings": [
+    {
+      "id": "IR01",
+      "severity": "medium",
+      "status": "needs_text_correction",
+      "files": [
+        "review/CAST_COVERAGE_AUDIT.json",
+        "review/COMPLETE_CAST_COVERAGE.json"
+      ],
+      "target": "Ольга: школьная память и искажение иллюзии; COMPLETE_CAST_COVERAGE row index90",
+      "finding": "Примечание ошибочно говорит «E01 не утверждён», хотя взрослые образы E01 уже приняты.",
+      "recommended_text": "Сохранять лицевую связь с утверждённым E01. Школьное состояние и белый бант отдельно не отрисованы и не утверждены."
+    },
+    {
+      "id": "IR02",
+      "severity": "medium",
+      "status": "needs_text_correction",
+      "files": [
+        "review/new_locations_generation_c.json",
+        "review/complete_manifest.json"
+      ],
+      "target": "LA11 visual_qa / qa_notes",
+      "finding": "Одной ссылкой P02 ошибочно объединены книги и ритуальный знак.",
+      "recommended_text": "Книги остаются условными до утверждения P01, ритуальный знак — до утверждения P02; при сборке комикса использовать соответствующие утверждённые эталоны."
+    },
+    {
+      "id": "IR03",
+      "severity": "medium_for_handoff",
+      "status": "needs_sync_or_explicit_archival_label",
+      "files": [
+        "bible/asset_registry.json",
+        "review/catalogue_manifest.json"
+      ],
+      "finding": "Старые общие файлы сохраняют прежние пути ряда кандидатов, тогда как complete_manifest уже использует исправленные версии.",
+      "required_action": "Для финального PDF использовать complete_manifest. До передачи Codex синхронизировать текущие неутверждённые кандидаты либо явно изолировать исторические манифесты. Не изменять утверждённые мастера."
+    },
+    {
+      "id": "IR04",
+      "severity": "low_metadata",
+      "status": "needs_current_mapping_in_export",
+      "files": [
+        "review/LOCATION_COVERAGE_AUDIT.json",
+        "review/NEW_LOCATION_PROMPTS.json"
+      ],
+      "finding": "Исходный аудит отражает состояние до генерации: связи с LA живут в required_action, proposed_LA_assets ещё имеют prompt_ready; исправления L07/L09 описаны последующим followup, а не заменой исходного снимка.",
+      "required_action": "При выводе PDF/пакета использовать актуальную карту из location_checks и complete_manifest; сохранить исходную диагностику как историческую. Не объявлять все состояния готовыми."
+    },
+    {
+      "id": "IR05",
+      "severity": "info",
+      "status": "valid_text_reference_exception",
+      "files": [
+        "review/V03_mask_map.json",
+        "prompts/assets/variants/V03_mask_map.md"
+      ],
+      "finding": "V03 — существующая текстовая карта, а не пропущенное 80-е изображение. Пять масок относятся к одному брату. Все пять ссылок и хешей корректны.",
+      "required_action": "Включить V03 отдельным текстовым разделом и явно отличить его от 79 карточек изображений."
+    },
+    {
+      "id": "IR06",
+      "severity": "low_scope_clarity",
+      "status": "explicit_limitation_needed",
+      "files": [
+        "review/COMPLETE_CAST_COVERAGE.json"
+      ],
+      "target": "Горожане: дворник, пассажиры, водители, подростки, женщина с собакой, бабка с пакетом; row index76",
+      "finding": "G04 даёт общие типажи, но не отдельные изображения каждого перечисленного городского подтипа: в нём нет самостоятельной женщины с собакой, всей группы пассажиров и прочих отдельных лиц.",
+      "recommended_text": "G04 — общие опорные типажи массовки; перечисленные подтипы не все отрисованы отдельно. Конкретный состав, лица и предметы вводятся в раскадровке по книге."
+    },
+    {
+      "id": "IR07",
+      "severity": "info",
+      "status": "in_progress_by_other_agent",
+      "files": [
+        "review/assets/locations/L12_parkovaya_house.png"
+      ],
+      "finding": "Локальная правка хлеба и молока в обжитой кухне L12 завершается отдельно. Она не создаёт пустую кухню после отъезда Зои.",
+      "required_action": "После получения правки обновить image/hash в complete_manifest и сохранить подпись «до отъезда». Пустое состояние112 остаётся сценической задачей."
+    },
+    {
+      "id": "IR08",
+      "severity": "low_corrected",
+      "status": "corrected_in_own_audit_only",
+      "files": [
+        "review/PHYSICS_LOCATIONS_AUDIT_A.json",
+        "review/PHYSICS_LOCATIONS_AUDIT_A.md",
+        "qa/location_audit/physics_a_inputs.json"
+      ],
+      "finding": "В утверждённом bar_v03_no_paintings окон нет. Ошибочная аудиторская причинная ссылка холодного света на окна удалена.",
+      "replacement_text": "Фонари подвешены на цепях; тёплый свет соответствует свечам и фонарям. Окон в утверждённом ракурсе нет; источник слабого заполняющего света рисунком не установлен.",
+      "artwork_modified": false
+    }
+  ],
+  "asset_checks": [
+    {
+      "id": "C01",
+      "image": "review/assets/characters/C01_artem.png",
+      "sha256": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C02",
+      "image": "review/assets/characters/C02_max.png",
+      "sha256": "28c2d2252d782b0919357abacd65412da4592068d239540100aadde2d6ff2c5f",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C03",
+      "image": "review/assets/characters/C03_anton_v03_combat.png",
+      "sha256": "ea842b65050b2ee58c0bd5814452910d3e40a0ed6673cb2191b468163f753a71",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C04",
+      "image": "review/assets/characters/C04_vitaly.png",
+      "sha256": "afe2c5cb754c7088e1a2fca2ad33dc9f7432f087e2c5eda403b032fefa553c0a",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C05",
+      "image": "review/assets/characters/C05_semyon.png",
+      "sha256": "bfb10a24e59fa8ffcd888d47e0d2cfced070d77aee033f695307a55c040a8997",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C06",
+      "image": "review/assets/characters/C06_vyacheslav.png",
+      "sha256": "6525a8f503e662337371e71ab1abcd24ab6f9eb5401a342de486344fd99321da",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C07",
+      "image": "review/assets/characters/C07_lada.png",
+      "sha256": "02bd12f84ad1a71318da8e60938f95e7c704c410020d97dcb7edff71d6003136",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C08",
+      "image": "review/assets/characters/C08_leshy.png",
+      "sha256": "86591b28549a51dbe0e06ce5086792423a27419aabc7d898c9495b95b609ff00",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C09",
+      "image": "review/assets/characters/C09_house_spirit.png",
+      "sha256": "69430a779ced65afa7d0b075578aa3ba49f8f192515a9bd99967348c2c195b4c",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C10",
+      "image": "review/assets/characters/C10_shapeshifter_sister.png",
+      "sha256": "89e95f601447ad9f13f77b9c99f089a017bb4c0714dedf84607f57dd36ec578c",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C11",
+      "image": "review/assets/characters/C11_waitress.png",
+      "sha256": "1c7c8e07cad2cc5457fcb4f2ce7832602896ba0d1318f4a2b860315c85e433df",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "C12",
+      "image": "review/assets/characters/C12_bartender.png",
+      "sha256": "75839c233b668c9019c93a204907bc62a65c635e24a85bd9e35d1ec8527cf9f6",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E01",
+      "image": "review/assets/extra_characters/E01.png",
+      "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E02",
+      "image": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E03",
+      "image": "review/assets/extra_characters/E03.png",
+      "sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E03-W",
+      "image": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png",
+      "sha256": "d42c4b23f20d8f54104d69b88b4ef064daf66aca104a23b27efaa48236786004",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E04",
+      "image": "review/assets/extra_characters/E04.png",
+      "sha256": "5a68f0b1bd2ac6a8df1e2d0faa4326f37efd311390eebd8fb44ea345a1f3631c",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E05",
+      "image": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "sha256": "34df4bf11efd2171a7cff93cbf05ae440a4c1caf0aff1878209869f8c6afd3f9",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E06",
+      "image": "review/assets/extra_characters/E06.png",
+      "sha256": "422f251aa15d121ddf1a5733774f3a4b3be350ef05326d48fbc91ae2a47a1eef",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E07",
+      "image": "review/assets/extra_characters/E07.png",
+      "sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L01",
+      "image": "review/assets/locations/L01_bar.png",
+      "sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "author_approved",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L01_plan",
+      "image": "review/assets/locations/L01_plan.png",
+      "sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "candidate_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L01b",
+      "image": "review/assets/locations/L01b.png",
+      "sha256": "6cac8db1b282cb604bd19b6c05b9ee2e70300f2a9c6a93fe8b18b7c48e77018c",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L02",
+      "image": "review/assets/locations/L02_zatonsk.png",
+      "sha256": "eb44fd1ec47442adb0124f75ccecfd35879c2baf8d78c0f2d96a9d01a4c4b3d2",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L03",
+      "image": "review/assets/locations/L03_max_flat.png",
+      "sha256": "93d9d44e7f9d56758321c070a7d867c08032c351c16a271b037576d2cf85ffe5",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L04",
+      "image": "review/assets/locations/L04_likhobory.png",
+      "sha256": "4fb8064f785f339892cbfedba1f716d18494aff0ca33b3516d86eeecd5130a9d",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L05",
+      "image": "review/assets/locations/L05_department.png",
+      "sha256": "f2941aa95a7ffc4cf4223c5b4f50503e54b1bec6857de0b374792dc025babc23",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L06",
+      "image": "review/assets/locations/L06_zaton_hotel.png",
+      "sha256": "cd47270f3013c678942e7bca86c891259febee93012664b65adbe30391982160",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L07",
+      "image": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "sha256": "c688037be39bb66252722dfef33caa4c466cb5ceceb230226febab74aa05c5dc",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L08",
+      "image": "review/assets/locations/L08_igor_alyona_town.png",
+      "sha256": "ac6e72bec3345a5a7f0950c6be9d9ce0c965734a8cc26cded7a5b38ae1bb0ce8",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L09",
+      "image": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L10",
+      "image": "review/assets/locations/L10_leshy_forest.png",
+      "sha256": "3fd15a6196ba8ae58fb46d70c37273017a1d86aec4dcc202235d24f3f1d9495a",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L11",
+      "image": "review/assets/locations/L11_mill_pool.png",
+      "sha256": "ba96c87e5b01c9a801b716044a9b0b50d478370b3e0728442a743f001d48eda4",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L12",
+      "image": "review/assets/locations/L12_parkovaya_house.png",
+      "sha256": "06311a2518b27a2eeecc1b150483289f0ae7a1293c2f507fb74fa8a40b80d67e",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L13",
+      "image": "review/assets/locations/L13_malinsk.png",
+      "sha256": "d7064da986305c3060fc49e3da5ebf61352d7c20ec6db48edc85bb82ea394acb",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L14",
+      "image": "review/assets/locations/L14_sosnovy_bereg.png",
+      "sha256": "9668e991e34b9776eb859bceefd55b52eca5ca3682d5bdfd66a9367957b8c3bc",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L15",
+      "image": "review/assets/locations/L15_lada_flat.png",
+      "sha256": "521e3e37b22806bb5ad81ff567404d1b388c72f1a75c56f694d1e09b00d48cb5",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L16",
+      "image": "review/assets/locations/L16_lada_ritual_house.png",
+      "sha256": "4516a227c2c4842f9d6a33a3b0dc04cb78ff6e54e3769768ff47a9acf780847c",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L17",
+      "image": "review/assets/locations/L17_nav.png",
+      "sha256": "ba300f466515d3ecbd5a96396305e843e073192d843494703d399f48c70a5f15",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L18",
+      "image": "review/assets/locations/L18_refuge_hut.png",
+      "sha256": "159cd4b63fdf77b30f741e96c97fe7f6fdd1d5d0f01b8a1d13dab6efc108a712",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L19",
+      "image": "review/assets/locations/L19_water_tower_physics_v02.png",
+      "sha256": "46fb3eec5cb0b2eb46f00f6ad7c9ebed5e9a6902ef6d31a0b142c7df7ea88d2a",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L20",
+      "image": "review/assets/locations/L20_epilogue_home.png",
+      "sha256": "debffe1e72128b9e884a51d8bc1b6ec721ede581b50d1365a78b21e28c40f10f",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "L21",
+      "image": "review/assets/locations/L21_past_dreams.png",
+      "sha256": "b0fca699eafa7d19d924c41137904889b79427df7277ee345609c3260864b976",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P01",
+      "image": "review/assets/objects/P01_symbol_consistency_v02.png",
+      "sha256": "49ceb475e460acb737ddd5d7b0dbd3ec582f095304a662ef12e546c449febbf5",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P02",
+      "image": "review/assets/objects/P02_symbols.png",
+      "sha256": "5869df88ce8ac28c3660310cf220b4144bb348cf955a0359f10e9a933de6a5ed",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "candidate_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P03",
+      "image": "review/assets/objects/P03.png",
+      "sha256": "cf64919d1fc16cbaf03766100afbb676d84aa416351e08f824cb5f668dbda339",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P04",
+      "image": "review/assets/objects/P04.png",
+      "sha256": "4756aed2f9a8b7fc2a688659fff4a0d3e1f5b7ace43eeaeb4eb52ddd4ea5e94b",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P05",
+      "image": "review/assets/objects/P05_blades_v03.png",
+      "sha256": "5eddb555104760dd77fcd0062518ffff3285c4552cfa877fb6325dead2754191",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P06",
+      "image": "review/assets/objects/P06.png",
+      "sha256": "e47687902088ae684f85b9278b2ef210dad51806fed369444c6bbd063317a255",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P07",
+      "image": "review/assets/objects/P07.png",
+      "sha256": "04a9bd7e32624c020a4e9d705ea3020edd4e0df1ab6ca478388110ec7b4f1fa2",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P08",
+      "image": "review/assets/objects/P08.png",
+      "sha256": "b9cc20bd45e5de40993e18de53a4ee4caf3a97e7d4eb78dd5126c72c83714b63",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_author_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "K01",
+      "image": "review/assets/covers/K01_cover_lettered.png",
+      "sha256": "6c0819cbd05b97222d63fc000b78d5d304c2becc9e18b7d57ff033e2ed9ee84f",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "candidate_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E08",
+      "image": "review/assets/extra_characters/E08.png",
+      "sha256": "f77c7d08b193b025b74aa72eab623c1ab8d97eca5cfa2a8dae935ee505e95980",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E09",
+      "image": "review/assets/extra_characters/E09.png",
+      "sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E10",
+      "image": "review/assets/extra_characters/E10.png",
+      "sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E11",
+      "image": "review/assets/extra_characters/E11.png",
+      "sha256": "88259f0c79bbccb6339bec9b4a2edd9e48911826afa2110a3091d7fc0579340c",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E12",
+      "image": "review/assets/extra_characters/E12.png",
+      "sha256": "d0d4fa6519754389ce0a52b372db47116ec1f2f2433a7226b3521db3c7ebfc8a",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "V01",
+      "image": "review/assets/variants/V01.png",
+      "sha256": "db642a1f43379c5e3709a28db788dcb1cd577f2950cb3466dc461d8f80d4d94a",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "V02",
+      "image": "review/assets/variants/V02.png",
+      "sha256": "51f3c2f051973fde69e8b93eb1e75d157dfe84701b9f8a66d322e85e12ae83f3",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "B01",
+      "image": "review/assets/bestiary/B01.png",
+      "sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "B02",
+      "image": "review/assets/bestiary/B02.png",
+      "sha256": "bc5650abbf272760990a0c14e59fb5c443cfedcc9da0bdfc9a8e8f88f1f9a8ce",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "G01",
+      "image": "review/assets/groups/G01.png",
+      "sha256": "ab359d6b0df141dabb771331f09a602df4731116fa920dcfdd73a8a899832ee3",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "G02",
+      "image": "review/assets/groups/G02.png",
+      "sha256": "32c0dfca782b7e736ebe82db0e43d57a26ebebdcadf2ccb3faec906cf2839dfd",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "G03",
+      "image": "review/assets/groups/G03.png",
+      "sha256": "4a6c9b5c73dbb445a554c2dc0ba4c1b99b188aa169cb0f17cb4dba8c1f80e937",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "G04",
+      "image": "review/assets/groups/G04.png",
+      "sha256": "de98b3c4038fc9a2a480fce7460eea85c292548ddd620097d8a6ea27adec75fa",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA01",
+      "image": "review/assets/locations_additional/LA01.png",
+      "sha256": "12094a06cc81e467fa392f1bba3f1e93bffcf83731bdf4c46607a75790f4e7f3",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA02",
+      "image": "review/assets/locations_additional/LA02.png",
+      "sha256": "1551d6732bef81e6f65e8de48ee940cce48e5a8187e948f2db386cb8b85991b6",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA03",
+      "image": "review/assets/locations_additional/LA03.png",
+      "sha256": "dece2426d0a8b144724454448a55b3b575d1cafa164566ddee3a2713cb532114",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA04",
+      "image": "review/assets/locations_additional/LA04.png",
+      "sha256": "c94634ad24ee73775c1d2bb4d905ddeb93845c01df205ec1b76f81886e50b4a8",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA05",
+      "image": "review/assets/locations_additional/LA05.png",
+      "sha256": "d40200a3c543cc18a85333cb179930e2e62ebe2640e4b8f8823c3b0de0c68024",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA06",
+      "image": "review/assets/locations_additional/LA06.png",
+      "sha256": "aed393ef7b6d7b4ef0154669d5a6e9f51724dc7cddbb30231ed3416259703370",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA07",
+      "image": "review/assets/locations_additional/LA07.png",
+      "sha256": "1dc90348b01787b49b57bdfd2b376fec2deebc24b1df35f653449f65790475e6",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA08",
+      "image": "review/assets/locations_additional/LA08.png",
+      "sha256": "1f113be575212bb822914c264aa9db60274301a417b560690032a7c6a9c277b7",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA09",
+      "image": "review/assets/locations_additional/LA09.png",
+      "sha256": "816cc17311c9c77af9e23521406c2ad51e3acfd657cf6e4e4929b1314a17490e",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA10",
+      "image": "review/assets/locations_additional/LA10_physics_v02.png",
+      "sha256": "7895d062a8f855067d179c49f91b1489caa9de5f3f5b77a710bb5dafefb8fbd9",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "LA11",
+      "image": "review/assets/locations_additional/LA11.png",
+      "sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "E13",
+      "image": "review/assets/extra_characters/E13.png",
+      "sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "B03",
+      "image": "review/assets/bestiary/B03.png",
+      "sha256": "d1ba4e989370f588d64b07f11eb2d5e6f5b3df01f9e96032f0b5ab9b70890982",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    },
+    {
+      "id": "P09",
+      "image": "review/assets/objects/P09_trunk_physics_v03.png",
+      "sha256": "e50a16ee82f4a2e0d2b5b217dfaac0907f218ea9cd68f2e07ac453bc420f5f04",
+      "files_exist": true,
+      "missing_fields": [],
+      "hash_matches_manifest": true,
+      "status": "generated_for_review",
+      "status_respects_approval_boundary": true
+    }
+  ],
+  "approval_checks": [
+    {
+      "registry_id": "char_artem",
+      "review_id": "C01",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_max",
+      "review_id": "C02",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_anton",
+      "review_id": "C03",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_vitaly",
+      "review_id": "C04",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_semyon",
+      "review_id": "C05",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_vyacheslav",
+      "review_id": "C06",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_lada",
+      "review_id": "C07",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_leshy",
+      "review_id": "C08",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_house_spirit",
+      "review_id": "C09",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_waitress",
+      "review_id": "C11",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_bartender",
+      "review_id": "C12",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_shapeshifter_sister",
+      "review_id": "C10",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_alexey",
+      "review_id": "E01",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_olga_fever",
+      "review_id": "E01",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_sergey",
+      "review_id": "E01",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_igor",
+      "review_id": "E02",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_alyona",
+      "review_id": "E02",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_igor_daughter",
+      "review_id": "E02",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_gromov",
+      "review_id": "E02",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "char_water_spirit",
+      "review_id": "E03-W",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    },
+    {
+      "registry_id": "loc_bar",
+      "review_id": "L01",
+      "master_and_current_hashes_valid": true,
+      "complete_manifest_uses_same_approved_image": true
+    }
+  ],
+  "registry_candidate_drift": [
+    {
+      "registry_id": "char_elena",
+      "review_id": "E05",
+      "registry_candidate": "review/assets/extra_characters/E05.png",
+      "complete_manifest_candidate": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "char_shapeshifter_brother",
+      "review_id": "E05",
+      "registry_candidate": "review/assets/extra_characters/E05.png",
+      "complete_manifest_candidate": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "char_nastya",
+      "review_id": "E05",
+      "registry_candidate": "review/assets/extra_characters/E05.png",
+      "complete_manifest_candidate": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "loc_criminal_basement",
+      "review_id": "L07",
+      "registry_candidate": "review/assets/locations/L07_vyacheslav_case.png",
+      "complete_manifest_candidate": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "loc_north_village",
+      "review_id": "L09",
+      "registry_candidate": "review/assets/locations/L09_north_village.png",
+      "complete_manifest_candidate": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "loc_tower",
+      "review_id": "L19",
+      "registry_candidate": "review/assets/locations/L19_water_tower.png",
+      "complete_manifest_candidate": "review/assets/locations/L19_water_tower_physics_v02.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "prop_p01",
+      "review_id": "P01",
+      "registry_candidate": "review/assets/objects/P01.png",
+      "complete_manifest_candidate": "review/assets/objects/P01_symbol_consistency_v02.png",
+      "approval_changed": false
+    },
+    {
+      "registry_id": "prop_p05",
+      "review_id": "P05",
+      "registry_candidate": "review/assets/objects/P05.png",
+      "complete_manifest_candidate": "review/assets/objects/P05_blades_v03.png",
+      "approval_changed": false
+    }
+  ],
+  "legacy_catalogue_candidate_drift": [
+    {
+      "id": "E05",
+      "catalogue_image": "review/assets/extra_characters/E05.png",
+      "complete_image": "review/assets/extra_characters/E05_nastya_canon_v02.png"
+    },
+    {
+      "id": "L07",
+      "catalogue_image": "review/assets/locations/L07_vyacheslav_case.png",
+      "complete_image": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+    },
+    {
+      "id": "L09",
+      "catalogue_image": "review/assets/locations/L09_north_village.png",
+      "complete_image": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+    },
+    {
+      "id": "L19",
+      "catalogue_image": "review/assets/locations/L19_water_tower.png",
+      "complete_image": "review/assets/locations/L19_water_tower_physics_v02.png"
+    },
+    {
+      "id": "P01",
+      "catalogue_image": "review/assets/objects/P01.png",
+      "complete_image": "review/assets/objects/P01_symbol_consistency_v02.png"
+    },
+    {
+      "id": "P05",
+      "catalogue_image": "review/assets/objects/P05.png",
+      "complete_image": "review/assets/objects/P05_blades_v03.png"
+    }
+  ],
+  "V03_reference_checks": [
+    {
+      "id": "V03-M1",
+      "mask": "Сержант",
+      "reference_image": "review/assets/extra_characters/E12.png",
+      "reference_exists": true,
+      "reference_hash_valid": true,
+      "reference_approval": "pending_review"
+    },
+    {
+      "id": "V03-M2",
+      "mask": "Дима",
+      "reference_image": "review/assets/extra_characters/E04.png",
+      "reference_exists": true,
+      "reference_hash_valid": true,
+      "reference_approval": "pending_review"
+    },
+    {
+      "id": "V03-M3",
+      "mask": "Елена Воронцова",
+      "reference_image": "review/assets/extra_characters/E05_nastya_canon_v02.png",
+      "reference_exists": true,
+      "reference_hash_valid": true,
+      "reference_approval": "pending_review"
+    },
+    {
+      "id": "V03-M4",
+      "mask": "Антон",
+      "reference_image": "review/assets/characters/C03_anton_v03_combat.png",
+      "reference_exists": true,
+      "reference_hash_valid": true,
+      "reference_approval": "approved"
+    },
+    {
+      "id": "V03-M5",
+      "mask": "Артём",
+      "reference_image": "review/assets/characters/C01_artem.png",
+      "reference_exists": true,
+      "reference_hash_valid": true,
+      "reference_approval": "approved"
+    }
+  ],
+  "cast_checks": [
+    {
+      "row_index_zero_based": 0,
+      "name": "Артём",
+      "category": "existing_cast",
+      "review_assets": [
+        "C01"
+      ],
+      "resolved_image_cards": [
+        "C01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 1,
+      "name": "Максим Лебедев / Макс",
+      "category": "existing_cast",
+      "review_assets": [
+        "C02"
+      ],
+      "resolved_image_cards": [
+        "C02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 2,
+      "name": "Антон",
+      "category": "existing_cast",
+      "review_assets": [
+        "C03"
+      ],
+      "resolved_image_cards": [
+        "C03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 3,
+      "name": "Виталий Сергеевич",
+      "category": "existing_cast",
+      "review_assets": [
+        "C04"
+      ],
+      "resolved_image_cards": [
+        "C04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 4,
+      "name": "Семён",
+      "category": "existing_cast",
+      "review_assets": [
+        "C05"
+      ],
+      "resolved_image_cards": [
+        "C05"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 5,
+      "name": "Вячеслав",
+      "category": "existing_cast",
+      "review_assets": [
+        "C06"
+      ],
+      "resolved_image_cards": [
+        "C06"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 6,
+      "name": "Лада / Яга",
+      "category": "existing_cast",
+      "review_assets": [
+        "C07"
+      ],
+      "resolved_image_cards": [
+        "C07"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 7,
+      "name": "Леший",
+      "category": "existing_cast",
+      "review_assets": [
+        "C08"
+      ],
+      "resolved_image_cards": [
+        "C08"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 8,
+      "name": "Домовой / дедушка-соседушка",
+      "category": "existing_cast",
+      "review_assets": [
+        "C09"
+      ],
+      "resolved_image_cards": [
+        "C09"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 9,
+      "name": "Официантка бара",
+      "category": "existing_cast",
+      "review_assets": [
+        "C11"
+      ],
+      "resolved_image_cards": [
+        "C11"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 10,
+      "name": "Бармен",
+      "category": "existing_cast",
+      "review_assets": [
+        "C12"
+      ],
+      "resolved_image_cards": [
+        "C12"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 11,
+      "name": "Сестра-перевёртыш",
+      "category": "existing_cast",
+      "review_assets": [
+        "C10"
+      ],
+      "resolved_image_cards": [
+        "C10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 12,
+      "name": "Алексей Карпов",
+      "category": "existing_cast",
+      "review_assets": [
+        "E01"
+      ],
+      "resolved_image_cards": [
+        "E01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 13,
+      "name": "Ольга / лихорадка в её облике",
+      "category": "existing_cast",
+      "review_assets": [
+        "E01"
+      ],
+      "resolved_image_cards": [
+        "E01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 14,
+      "name": "Серёга",
+      "category": "existing_cast",
+      "review_assets": [
+        "E01"
+      ],
+      "resolved_image_cards": [
+        "E01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 15,
+      "name": "Игорь",
+      "category": "existing_cast",
+      "review_assets": [
+        "E02"
+      ],
+      "resolved_image_cards": [
+        "E02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 16,
+      "name": "Алёна",
+      "category": "existing_cast",
+      "review_assets": [
+        "E02"
+      ],
+      "resolved_image_cards": [
+        "E02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 17,
+      "name": "Дочь Игоря и Алёны",
+      "category": "existing_cast",
+      "review_assets": [
+        "E02"
+      ],
+      "resolved_image_cards": [
+        "E02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 18,
+      "name": "Громов",
+      "category": "existing_cast",
+      "review_assets": [
+        "E02"
+      ],
+      "resolved_image_cards": [
+        "E02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 19,
+      "name": "Хозяйка северного магазина",
+      "category": "existing_cast",
+      "review_assets": [
+        "E03"
+      ],
+      "resolved_image_cards": [
+        "E03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 20,
+      "name": "Сын хозяйки магазина",
+      "category": "existing_cast",
+      "review_assets": [
+        "E03"
+      ],
+      "resolved_image_cards": [
+        "E03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 21,
+      "name": "Водяной",
+      "category": "existing_cast",
+      "review_assets": [
+        "E03-W"
+      ],
+      "resolved_image_cards": [
+        "E03-W"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанный мастер утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 22,
+      "name": "Участковый Затона",
+      "category": "existing_cast",
+      "review_assets": [
+        "E03"
+      ],
+      "resolved_image_cards": [
+        "E03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 23,
+      "name": "Костя",
+      "category": "existing_cast",
+      "review_assets": [
+        "E04"
+      ],
+      "resolved_image_cards": [
+        "E04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 24,
+      "name": "Баба Зоя",
+      "category": "existing_cast",
+      "review_assets": [
+        "E04"
+      ],
+      "resolved_image_cards": [
+        "E04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 25,
+      "name": "Дима",
+      "category": "existing_cast",
+      "review_assets": [
+        "E04"
+      ],
+      "resolved_image_cards": [
+        "E04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 26,
+      "name": "Марина",
+      "category": "existing_cast",
+      "review_assets": [
+        "E04"
+      ],
+      "resolved_image_cards": [
+        "E04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 27,
+      "name": "Елена Воронцова",
+      "category": "existing_cast",
+      "review_assets": [
+        "E05"
+      ],
+      "resolved_image_cards": [
+        "E05"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 28,
+      "name": "Брат-перевёртыш",
+      "category": "existing_cast",
+      "review_assets": [
+        "E05"
+      ],
+      "resolved_image_cards": [
+        "E05"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 29,
+      "name": "Настя",
+      "category": "existing_cast",
+      "review_assets": [
+        "E05"
+      ],
+      "resolved_image_cards": [
+        "E05"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 30,
+      "name": "Кольцов",
+      "category": "existing_cast",
+      "review_assets": [
+        "E06"
+      ],
+      "resolved_image_cards": [
+        "E06"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 31,
+      "name": "Денис",
+      "category": "existing_cast",
+      "review_assets": [
+        "E06"
+      ],
+      "resolved_image_cards": [
+        "E06"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 32,
+      "name": "Медсестра Отдела",
+      "category": "existing_cast",
+      "review_assets": [
+        "E06"
+      ],
+      "resolved_image_cards": [
+        "E06"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 33,
+      "name": "Высший вампир",
+      "category": "existing_cast",
+      "review_assets": [
+        "E07"
+      ],
+      "resolved_image_cards": [
+        "E07"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 34,
+      "name": "Женский и детский силуэты эпилога",
+      "category": "existing_cast",
+      "review_assets": [
+        "E07"
+      ],
+      "resolved_image_cards": [
+        "E07"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 35,
+      "name": "Официантка обычного кафе",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E09"
+      ],
+      "resolved_image_cards": [
+        "E09"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 36,
+      "name": "Мальчик-посыльный из Лихоборов",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E09"
+      ],
+      "resolved_image_cards": [
+        "E09"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 37,
+      "name": "Сопровождающий Виталия у BMW",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E09"
+      ],
+      "resolved_image_cards": [
+        "E09"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 38,
+      "name": "Молодой оперативник с перевязанной рукой",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E09"
+      ],
+      "resolved_image_cards": [
+        "E09"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 39,
+      "name": "Менеджер суши-бара",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E10"
+      ],
+      "resolved_image_cards": [
+        "E10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 40,
+      "name": "Укушенный клиент в халате",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E10"
+      ],
+      "resolved_image_cards": [
+        "E10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 41,
+      "name": "Прежний стажёр Антона",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E10"
+      ],
+      "resolved_image_cards": [
+        "E10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 42,
+      "name": "Дежурный маленького участка",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E10"
+      ],
+      "resolved_image_cards": [
+        "E10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 43,
+      "name": "Пожилая хозяйка коровы Зорьки",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E11"
+      ],
+      "resolved_image_cards": [
+        "E11"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 44,
+      "name": "Начальник маленького участка в деле Игоря",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E11"
+      ],
+      "resolved_image_cards": [
+        "E11"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 45,
+      "name": "Пожилой заведующий архивом Отдела",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E11"
+      ],
+      "resolved_image_cards": [
+        "E11"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 46,
+      "name": "Секретарь Виталия",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E11"
+      ],
+      "resolved_image_cards": [
+        "E11"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 47,
+      "name": "Следователь Малинска",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E12"
+      ],
+      "resolved_image_cards": [
+        "E12"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 48,
+      "name": "Дочь бабы Зои",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E12"
+      ],
+      "resolved_image_cards": [
+        "E12"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 49,
+      "name": "Обычный сержант — оригинал скопированного лица",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E12"
+      ],
+      "resolved_image_cards": [
+        "E12"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 50,
+      "name": "Безымянный раненый сотрудник в избе",
+      "category": "individual_gaps",
+      "review_assets": [
+        "E12"
+      ],
+      "resolved_image_cards": [
+        "E12"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 51,
+      "name": "Рыжий дворовый кот с порванным ухом",
+      "category": "animal_gap",
+      "review_assets": [
+        "E13"
+      ],
+      "resolved_image_cards": [
+        "E13"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 52,
+      "name": "Таксист первой поездки",
+      "category": "scene_only_roles",
+      "review_assets": [
+        "E13"
+      ],
+      "resolved_image_cards": [
+        "E13"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 53,
+      "name": "Первая осмотренная жертва земельного дела",
+      "category": "scene_only_roles",
+      "review_assets": [
+        "E13"
+      ],
+      "resolved_image_cards": [
+        "E13"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 54,
+      "name": "Мать Алексея в памяти/иллюзии",
+      "category": "scene_only_roles",
+      "review_assets": [
+        "E13"
+      ],
+      "resolved_image_cards": [
+        "E13"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 55,
+      "name": "Две бабушки-свидетельницы",
+      "category": "groups",
+      "review_assets": [
+        "G01"
+      ],
+      "resolved_image_cards": [
+        "G01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 56,
+      "name": "Трое бандитов застройщика",
+      "category": "groups",
+      "review_assets": [
+        "E08"
+      ],
+      "resolved_image_cards": [
+        "E08"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 57,
+      "name": "Сотрудники, охрана и оперативники Отдела",
+      "category": "groups",
+      "review_assets": [
+        "G02"
+      ],
+      "resolved_image_cards": [
+        "G02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 58,
+      "name": "Трое других спасённых из леса",
+      "category": "groups",
+      "review_assets": [
+        "G01"
+      ],
+      "resolved_image_cards": [
+        "G01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 59,
+      "name": "Пятеро людей Семёна",
+      "category": "groups",
+      "review_assets": [
+        "G02"
+      ],
+      "resolved_image_cards": [
+        "G02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 60,
+      "name": "Свидетели дел Водяного",
+      "category": "groups",
+      "review_assets": [
+        "G01"
+      ],
+      "resolved_image_cards": [
+        "G01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 61,
+      "name": "Друзья Димы и управляющий бани",
+      "category": "groups",
+      "review_assets": [
+        "G03"
+      ],
+      "resolved_image_cards": [
+        "G03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 62,
+      "name": "Соседка и сын Елены",
+      "category": "groups",
+      "review_assets": [
+        "G01"
+      ],
+      "resolved_image_cards": [
+        "G01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 63,
+      "name": "Семеро погибших в банке",
+      "category": "groups",
+      "review_assets": [
+        "G03"
+      ],
+      "resolved_image_cards": [
+        "G03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 64,
+      "name": "Трое погибших в магазине: муж Елены, продавщица, ещё один человек",
+      "category": "groups",
+      "review_assets": [
+        "G03"
+      ],
+      "resolved_image_cards": [
+        "G03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 65,
+      "name": "Четверо недавних жертв Водяного",
+      "category": "groups",
+      "review_assets": [
+        "E03-W"
+      ],
+      "resolved_image_cards": [
+        "E03-W"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Четверо учтены текстом; четыре самостоятельных портрета не созданы. Предлагается досье/морфинг, если D05 не требует полного флешбэка.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 66,
+      "name": "Медики, полиция и собравшиеся у дома Алёны; поздние медики",
+      "category": "groups",
+      "review_assets": [
+        "G02"
+      ],
+      "resolved_image_cards": [
+        "G02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 67,
+      "name": "Полицейские, дежурный и конвоиры Малинска",
+      "category": "groups",
+      "review_assets": [
+        "G03"
+      ],
+      "resolved_image_cards": [
+        "G03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 68,
+      "name": "Полицейский у входа и следственная группа",
+      "category": "groups",
+      "review_assets": [
+        "G03"
+      ],
+      "resolved_image_cards": [
+        "G03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 69,
+      "name": "Двое сотрудников снаружи и посетители маленького участка",
+      "category": "groups",
+      "review_assets": [
+        "G03"
+      ],
+      "resolved_image_cards": [
+        "G03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 70,
+      "name": "Посетители и другие официантки мистического бара",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 71,
+      "name": "Старик с газетой и официантка кафе Отдела",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 72,
+      "name": "Повара суши-бара",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 73,
+      "name": "Ещё трое укушенных клиентов",
+      "category": "groups",
+      "review_assets": [
+        "E10"
+      ],
+      "resolved_image_cards": [
+        "E10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Трое других клиентов учтены отдельно; не копировать лицо первого. Предлагается короткий монтаж по D05; отдельные портреты ещё не созданы.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 74,
+      "name": "Жители Лихоборов и работники магазина",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 75,
+      "name": "Толпа северной деревни",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 76,
+      "name": "Горожане: дворник, пассажиры, водители, подростки, женщина с собакой, бабка с пакетом",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 77,
+      "name": "Рабочие у перекопанного двора",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 78,
+      "name": "Грузчики при переезде Зои",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 79,
+      "name": "Соседи, вызвавшие скорую, и слышимые соседи",
+      "category": "groups",
+      "review_assets": [
+        "G04"
+      ],
+      "resolved_image_cards": [
+        "G04"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 80,
+      "name": "Русалка из прежнего дела Антона",
+      "category": "creature_gaps",
+      "review_assets": [
+        "B01"
+      ],
+      "resolved_image_cards": [
+        "B01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новый видовой кандидат.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 81,
+      "name": "Волчья тварь с человеческими глазами",
+      "category": "creature_gaps",
+      "review_assets": [
+        "B01"
+      ],
+      "resolved_image_cards": [
+        "B01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новая волчья тварь; вид не назван оборотнем.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 82,
+      "name": "Рядовые упыри башни",
+      "category": "creature_gaps",
+      "review_assets": [
+        "B01"
+      ],
+      "resolved_image_cards": [
+        "B01"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Типовой упырь; широкий вариант для боя задаётся сценой, не отдельный именованный персонаж.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 83,
+      "name": "Навьи — неупокоенные души у башни",
+      "category": "creature_gaps",
+      "review_assets": [
+        "B01",
+        "L17"
+      ],
+      "resolved_image_cards": [
+        "B01",
+        "L17"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Ближний вид165; глаз в182 требует сценического уточнения, не запрета глаз у всего вида.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 84,
+      "name": "Высокий неподвижный тёмный силуэт",
+      "category": "manifestation_gap",
+      "review_assets": [
+        "B02"
+      ],
+      "resolved_image_cards": [
+        "B02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Неопределённая фигура и корнеподобная рука; имя не добавлено.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 85,
+      "name": "Черти",
+      "category": "already_covered_types",
+      "review_assets": [
+        "P07"
+      ],
+      "resolved_image_cards": [
+        "P07"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Внешность-кандидат; бар на фоне не является местом эпизода.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 86,
+      "name": "Низкая длинная тварь и вариант на длинных локтях",
+      "category": "states",
+      "review_assets": [
+        "P07",
+        "B03"
+      ],
+      "resolved_image_cards": [
+        "P07",
+        "B03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Два типовых этюда; таксономическое тождество не устанавливается.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 87,
+      "name": "Безымянная древняя угроза",
+      "category": "already_covered_types",
+      "review_assets": [
+        "P07",
+        "B02"
+      ],
+      "resolved_image_cards": [
+        "P07",
+        "B02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Без буквального портрета названного бога.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 88,
+      "name": "Голоса и дальние безликие обитатели Нави",
+      "category": "already_covered_types",
+      "review_assets": [
+        "L17"
+      ],
+      "resolved_image_cards": [
+        "L17"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Голоса оформляются отдельно в тексте.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 89,
+      "name": "Алексей: ребёнок,17 лет,около 25 лет",
+      "category": "states",
+      "review_assets": [
+        "E01",
+        "LA03"
+      ],
+      "resolved_image_cards": [
+        "E01",
+        "LA03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Возрастные лица ребёнка,17лет и25лет отдельно не отрисованы; инструкция по возрастной непрерывности согласуется по D05/D09 перед соответствующими кадрами.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 90,
+      "name": "Ольга: школьная память и искажение иллюзии",
+      "category": "states",
+      "review_assets": [
+        "E01",
+        "LA03"
+      ],
+      "resolved_image_cards": [
+        "E01",
+        "LA03"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Школьный возраст и белый бант — сценический вариант; не переносить взрослый вид буквально.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 91,
+      "name": "Брат-перевёртыш: карта личин и гибель",
+      "category": "states",
+      "review_assets": [
+        "E05",
+        "V01",
+        "V03"
+      ],
+      "resolved_image_cards": [
+        "E05",
+        "V01"
+      ],
+      "resolved_text_cards": [
+        "V03"
+      ],
+      "unresolved_references": [],
+      "review_note": "Пять личин одного брата, не пять новых существ.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 92,
+      "name": "Сестра-перевёртыш: Артём, тёмноволосая девушка, запаздывающая тень",
+      "category": "states",
+      "review_assets": [
+        "C10",
+        "V02"
+      ],
+      "resolved_image_cards": [
+        "C10",
+        "V02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Новые состояния V02 требуют решения; C10 остаётся утверждён.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 93,
+      "name": "Игорь в послераневом бреду",
+      "category": "states",
+      "review_assets": [
+        "E02",
+        "LA06"
+      ],
+      "resolved_image_cards": [
+        "E02",
+        "LA06"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Мокрый, тёмные глазницы с тусклым красным светом167. Отдельная карточка состояния не создана; не меняет принятого Игоря.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 94,
+      "name": "Вячеслав: пальцы-клинки, уход в тень, финальный бой",
+      "category": "states",
+      "review_assets": [
+        "C06"
+      ],
+      "resolved_image_cards": [
+        "C06"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Пальцы-клинки, уход в тень, финальный бой43–48/185–186. Форму движений задаёт отдельная раскадровка.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 95,
+      "name": "Макс: ранний сон, истощение, Навь и прозрачность в бреду",
+      "category": "states",
+      "review_assets": [
+        "C02",
+        "L21",
+        "L17"
+      ],
+      "resolved_image_cards": [
+        "C02",
+        "L21",
+        "L17"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Один Макс; истощение и прозрачность зависят от конкретного сна. Дополнительные состояния согласуются на страницах.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 96,
+      "name": "Леший: связан, освобождён, ранен у башни",
+      "category": "states",
+      "review_assets": [
+        "C08",
+        "L10"
+      ],
+      "resolved_image_cards": [
+        "C08",
+        "L10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Путы, освобождение и раны у башни — разные моменты. Базовое лицо утверждено; постановка позднего боя ещё не утверждена.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 97,
+      "name": "Водяной: бревно, водная форма, чужие лица, сухая ослабленная форма",
+      "category": "states",
+      "review_assets": [
+        "E03-W"
+      ],
+      "resolved_image_cards": [
+        "E03-W"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Показанные состояния уже утверждены; повторно не согласовываются.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 98,
+      "name": "Артём и Антон: накопление ран, меток и ограничения движений",
+      "category": "states",
+      "review_assets": [
+        "C01",
+        "C03",
+        "P02"
+      ],
+      "resolved_image_cards": [
+        "C01",
+        "C03",
+        "P02"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Накопление ран и ограничения руки вести по сценам. Отдельный постоянный дизайн новых шрамов не вводится.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 99,
+      "name": "Домовой: перенос через уголёк и спасение Артёма",
+      "category": "states",
+      "review_assets": [
+        "C09",
+        "P04",
+        "LA07"
+      ],
+      "resolved_image_cards": [
+        "C09",
+        "P04",
+        "LA07"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Уголёк в чайной банке и действие у замка — сценические состояния, не новые существа.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 100,
+      "name": "Хозяйка северного магазина: обычный и лесной костюм, морок",
+      "category": "states",
+      "review_assets": [
+        "E03",
+        "L09",
+        "L10"
+      ],
+      "resolved_image_cards": [
+        "E03",
+        "L09",
+        "L10"
+      ],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Куртка, резиновые сапоги и корзина; морок исчезает по сцене. Отдельный костюмный лист ещё не создан.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 101,
+      "name": "Неназванный напарник в машине наблюдения",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 102,
+      "name": "Человек за дверью в сне",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 103,
+      "name": "Женский смех, детские шаги и тёплая память",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 104,
+      "name": "Мужчина и девушка на фото Серёги",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 105,
+      "name": "Бывшая жена Антона",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 106,
+      "name": "Огненный демон, вдова и маска её мужа",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 107,
+      "name": "Пятеро пропавших парней и девушка-свидетельница",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 108,
+      "name": "Пара из истории о вечной молодости",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 109,
+      "name": "Исполнитель желаний",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 110,
+      "name": "Бабушка Алёны",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 111,
+      "name": "Корова Зорька",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 112,
+      "name": "Две другие жертвы земельного дела",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 113,
+      "name": "Сосед, неизвестный наблюдатель/посетитель квартиры, владельцы животных и старики Отдела",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 114,
+      "name": "Предшествующие погибшие из историй жертв Водяного",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 115,
+      "name": "Умерший мэр городка",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 116,
+      "name": "Люди мэра, изъявшие и уничтожившие бумаги Игоря",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 117,
+      "name": "Ветеринар в деле Алёны",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 118,
+      "name": "Человек из города, давший знаки хозяйке",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 119,
+      "name": "Человек в штатском с выправкой, указавший Диме лес",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 120,
+      "name": "Организатор вырубки из рассказа сестры",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 121,
+      "name": "Риелторша из рассказа Зои",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 122,
+      "name": "Михална",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 123,
+      "name": "Мать Зои",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 124,
+      "name": "Прежняя хозяйка жилья Кости",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 125,
+      "name": "Прежний посетитель домового с железом",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 126,
+      "name": "Дочь Виталия, мать Насти",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 127,
+      "name": "Бабка Лады",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 128,
+      "name": "Рабочий диспетчер Вячеслава",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 129,
+      "name": "Контакт Антона для освобождения Димы",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 130,
+      "name": "Неназванные пришедшие в дом Виталия",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 131,
+      "name": "Остальные вырвавшиеся из Отдела и твари в вентиляции",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    },
+    {
+      "row_index_zero_based": 132,
+      "name": "Лающая собака за стеной",
+      "category": "mentions",
+      "review_assets": [],
+      "resolved_image_cards": [],
+      "resolved_text_cards": [],
+      "unresolved_references": [],
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "all_states_rendered_claimed": false
+    }
+  ],
+  "location_checks": [
+    {
+      "row_index_zero_based": 0,
+      "id": "bar_main",
+      "name": "Мистический бар: основной зал",
+      "original_coverage_before_supplements": "covered",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L01"
+      ],
+      "current_images": {
+        "L01": "review/assets/locations/L01_bar.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 1,
+      "id": "bar_exit",
+      "name": "Бар: стойка и появляющаяся дверь",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L01b",
+        "L01_plan"
+      ],
+      "current_images": {
+        "L01b": "review/assets/locations/L01b.png",
+        "L01_plan": "review/assets/locations/L01_plan.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 2,
+      "id": "bar_toilet",
+      "name": "Внутренний туалет бара",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L01b",
+        "L01_plan"
+      ],
+      "current_images": {
+        "L01b": "review/assets/locations/L01b.png",
+        "L01_plan": "review/assets/locations/L01_plan.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 3,
+      "id": "bar_fever",
+      "name": "Бар в горячечном видении",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L01"
+      ],
+      "current_images": {
+        "L01": "review/assets/locations/L01_bar.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 4,
+      "id": "bar_epilogue",
+      "name": "Пустой тёплый бар эпилога",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L01",
+        "L01b"
+      ],
+      "current_images": {
+        "L01": "review/assets/locations/L01_bar.png",
+        "L01b": "review/assets/locations/L01b.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 5,
+      "id": "exit_alley",
+      "name": "Узкий переулок после выхода",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L02"
+      ],
+      "current_images": {
+        "L02": "review/assets/locations/L02_zatonsk.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 6,
+      "id": "zatonsk_streets",
+      "name": "Затонск: Кольцевая, перекрёстки и дворы",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L02",
+        "L06",
+        "L19"
+      ],
+      "current_images": {
+        "L02": "review/assets/locations/L02_zatonsk.png",
+        "L06": "review/assets/locations/L06_zaton_hotel.png",
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 7,
+      "id": "max_building",
+      "name": "Дом Макса и лестничный подъезд",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA07"
+      ],
+      "recommended_current_review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 8,
+      "id": "max_room",
+      "name": "Прихожая и комната Макса",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L03"
+      ],
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 9,
+      "id": "max_balcony",
+      "name": "Балкон Макса",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA07"
+      ],
+      "recommended_current_review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 10,
+      "id": "max_bathroom",
+      "name": "Ванная Макса",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA07"
+      ],
+      "recommended_current_review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 11,
+      "id": "max_kitchen",
+      "name": "Кухня Макса и тайник",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [
+        "LA07"
+      ],
+      "recommended_current_review_assets": [
+        "L03",
+        "LA07"
+      ],
+      "current_images": {
+        "L03": "review/assets/locations/L03_max_flat.png",
+        "LA07": "review/assets/locations_additional/LA07.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 12,
+      "id": "past_house",
+      "name": "Дом наблюдения и машина в прошлом",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L21"
+      ],
+      "current_images": {
+        "L21": "review/assets/locations/L21_past_dreams.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 13,
+      "id": "past_corridor",
+      "name": "Узкий коридор и дверь с тёплым светом",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L21"
+      ],
+      "current_images": {
+        "L21": "review/assets/locations/L21_past_dreams.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 14,
+      "id": "warm_fragment",
+      "name": "Тёплая память без ясных очертаний",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA06"
+      ],
+      "recommended_current_review_assets": [
+        "LA06"
+      ],
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 15,
+      "id": "neighborhood_cafe",
+      "name": "Обычное кафе и встреча с Сергеем",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA01"
+      ],
+      "recommended_current_review_assets": [
+        "LA01"
+      ],
+      "current_images": {
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 16,
+      "id": "sergey_trip",
+      "name": "Дорога к Лихоборам и машина Сергея",
+      "original_coverage_before_supplements": "transport_package",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "P06"
+      ],
+      "current_images": {
+        "P06": "review/assets/objects/P06.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 17,
+      "id": "offering_stump",
+      "name": "Тропа и пень с требами перед Лихоборами",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA02"
+      ],
+      "recommended_current_review_assets": [
+        "LA02"
+      ],
+      "current_images": {
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 18,
+      "id": "likhobory_village",
+      "name": "Лихоборы: главная улица, дома, колодец",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L04"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 19,
+      "id": "likhobory_shop",
+      "name": "Сельский магазин Лихоборов",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA02"
+      ],
+      "recommended_current_review_assets": [
+        "L04",
+        "LA02"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png",
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 20,
+      "id": "semyon_yard",
+      "name": "Двор Семёна",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L04"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 21,
+      "id": "semyon_summer",
+      "name": "Летний гостевой домик Семёна",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA02"
+      ],
+      "recommended_current_review_assets": [
+        "LA02"
+      ],
+      "current_images": {
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 22,
+      "id": "semyon_main",
+      "name": "Основной дом Семёна: чай с Виталием",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA02"
+      ],
+      "recommended_current_review_assets": [
+        "LA02"
+      ],
+      "current_images": {
+        "LA02": "review/assets/locations_additional/LA02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 23,
+      "id": "alexey_house",
+      "name": "Последний дом Алексея у леса",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L04"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 24,
+      "id": "alexey_ward_first",
+      "name": "Двор Алексея: первая защитная ночь",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L04"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 25,
+      "id": "alexey_ritual",
+      "name": "Двор Алексея: ритуальная ночь",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L04"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 26,
+      "id": "alexey_memories",
+      "name": "Среды памяти Алексея",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA03"
+      ],
+      "recommended_current_review_assets": [
+        "LA03"
+      ],
+      "current_images": {
+        "LA03": "review/assets/locations_additional/LA03.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 27,
+      "id": "likhobory_river",
+      "name": "Солнечный берег Лихоборов",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L04"
+      ],
+      "current_images": {
+        "L04": "review/assets/locations/L04_likhobory.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 28,
+      "id": "department_outside",
+      "name": "Корпус Отдела и стоянка",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L05"
+      ],
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 29,
+      "id": "department_onboarding",
+      "name": "Оформление, фото, отпечатки, медосмотр",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L05"
+      ],
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 30,
+      "id": "department_corridor",
+      "name": "Пятый этаж Отдела и служебный коридор",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L05"
+      ],
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 31,
+      "id": "vitaly_office",
+      "name": "Кабинет Виталия",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L05"
+      ],
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 32,
+      "id": "department_cafe",
+      "name": "Кафе в цоколе Отдела",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA01"
+      ],
+      "recommended_current_review_assets": [
+        "LA01"
+      ],
+      "current_images": {
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 33,
+      "id": "department_archive",
+      "name": "Общий архив в подвале",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L05"
+      ],
+      "current_images": {
+        "L05": "review/assets/locations/L05_department.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 34,
+      "id": "department_safe",
+      "name": "Приём книги, опись и сейф",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA09"
+      ],
+      "recommended_current_review_assets": [
+        "LA09"
+      ],
+      "current_images": {
+        "LA09": "review/assets/locations_additional/LA09.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 35,
+      "id": "department_first_floor",
+      "name": "Первый этаж Отдела во время прорыва",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA09"
+      ],
+      "recommended_current_review_assets": [
+        "LA09"
+      ],
+      "current_images": {
+        "LA09": "review/assets/locations_additional/LA09.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 36,
+      "id": "department_accounts",
+      "name": "Бухгалтерия и закрытые служебные зоны",
+      "original_coverage_before_supplements": "mentioned_only",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "mentioned_only_no_image_required_without_adaptation",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 37,
+      "id": "hotel_zatonsk",
+      "name": "Номер Артёма и ванная",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L06"
+      ],
+      "current_images": {
+        "L06": "review/assets/locations/L06_zaton_hotel.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 38,
+      "id": "hotel_cafe",
+      "name": "Гостиничное кафе и трамвай",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L06"
+      ],
+      "current_images": {
+        "L06": "review/assets/locations/L06_zaton_hotel.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 39,
+      "id": "hotel_view",
+      "name": "Двор из окна отеля",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L06",
+        "L02"
+      ],
+      "current_images": {
+        "L06": "review/assets/locations/L06_zaton_hotel.png",
+        "L02": "review/assets/locations/L02_zatonsk.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 40,
+      "id": "victim_landing",
+      "name": "Подъезд и третий этаж первого потерпевшего",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 41,
+      "id": "victim_flat",
+      "name": "Однокомнатная квартира жертвы",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 42,
+      "id": "sushi_outside",
+      "name": "Суши-бар снаружи",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 43,
+      "id": "sushi_inside",
+      "name": "Рабочая стойка суши-бара",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA01"
+      ],
+      "recommended_current_review_assets": [
+        "L07",
+        "LA01"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png",
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 44,
+      "id": "bitten_doorways",
+      "name": "Двери четырёх живых покусанных клиентов",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 45,
+      "id": "sushi_ambush",
+      "name": "Ночной двор встречи с Вячеславом",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 46,
+      "id": "developer_front",
+      "name": "Вход в офис застройщика",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 47,
+      "id": "captivity_basement",
+      "name": "Неизвестный подвал плена",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 48,
+      "id": "old_mansion",
+      "name": "Старый особняк и разрушенный двор",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L07"
+      ],
+      "current_images": {
+        "L07": "review/assets/locations/L07_vyacheslav_case_v03_physics.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Полный L07 уже исправлен: нет ступеней горки, качель на одной цепи. Прежняя required_action — историческое замечание."
+      ]
+    },
+    {
+      "row_index_zero_based": 49,
+      "id": "anton_car",
+      "name": "Машина Антона: разговоры и арсенал",
+      "original_coverage_before_supplements": "transport_package",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "P06",
+        "P09"
+      ],
+      "current_images": {
+        "P06": "review/assets/objects/P06.png",
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Дополнительный актуальный транспорт/арсенал указан в P09; старый P06 не заменяет этот новый лист."
+      ]
+    },
+    {
+      "row_index_zero_based": 50,
+      "id": "anton_rusalka_memory",
+      "name": "Старое дело Антона: лесной омут и дерево",
+      "original_coverage_before_supplements": "conditional_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 51,
+      "id": "concrete_dream",
+      "name": "Сон: бетонный зал под чёрным небом",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA06"
+      ],
+      "recommended_current_review_assets": [
+        "LA06"
+      ],
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 52,
+      "id": "road_gas_station",
+      "name": "Заправка перед городком Игоря",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 53,
+      "id": "igor_town",
+      "name": "Безымянный городок дела Игоря",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 54,
+      "id": "igor_police_front",
+      "name": "Двухэтажное полицейское отделение",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 55,
+      "id": "igor_police_duty",
+      "name": "Дежурный зал участка городка",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 56,
+      "id": "igor_police_chief",
+      "name": "Кабинет начальника участка",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA04"
+      ],
+      "recommended_current_review_assets": [
+        "LA04"
+      ],
+      "current_images": {
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 57,
+      "id": "mayor_cottage",
+      "name": "Коттедж мэра снаружи",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA04"
+      ],
+      "recommended_current_review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 58,
+      "id": "mayor_office",
+      "name": "Кабинет мэра",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 59,
+      "id": "igor_house_yard",
+      "name": "Дом и двор Игоря и Алёны",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 60,
+      "id": "igor_common_room",
+      "name": "Общая комната и кухня",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 61,
+      "id": "alyona_bedroom",
+      "name": "Спальня Алёны с книгой",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA04"
+      ],
+      "recommended_current_review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 62,
+      "id": "daughter_closed_room",
+      "name": "Дальняя запертая комната дочери",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Закрытая дальняя дверь также видна в нижней правой ячейке LA04; сам интерьер детской не создавался."
+      ]
+    },
+    {
+      "row_index_zero_based": 63,
+      "id": "gromov_front",
+      "name": "Дом Громова у реки",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 64,
+      "id": "gromov_living",
+      "name": "Гостиная Громова: обнаружение и бой",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA04"
+      ],
+      "recommended_current_review_assets": [
+        "L08",
+        "LA04"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "LA04": "review/assets/locations_additional/LA04.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 65,
+      "id": "north_road",
+      "name": "Восьмичасовая дорога на север",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L09",
+        "P06"
+      ],
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+        "P06": "review/assets/objects/P06.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 66,
+      "id": "north_village_shop",
+      "name": "Северная деревня и бывший магазин",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L09"
+      ],
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 67,
+      "id": "north_kitchen",
+      "name": "Кухня хозяйки северного магазина",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L09"
+      ],
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 68,
+      "id": "north_storeroom",
+      "name": "Подсобка с раскладушкой",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L09"
+      ],
+      "current_images": {
+        "L09": "review/assets/locations/L09_north_village_v02_book_wrap.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "В текущем L09 книга уже закрыта тканевым свёртком. Дизайн P01 этим не утверждён."
+      ]
+    },
+    {
+      "row_index_zero_based": 69,
+      "id": "leshy_paths",
+      "name": "Лес Лешего: пути, пни и исчезающие тропы",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L10"
+      ],
+      "current_images": {
+        "L10": "review/assets/locations/L10_leshy_forest.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 70,
+      "id": "leshy_ravine",
+      "name": "Старый овраг, поляна вещей и спасённых",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L10"
+      ],
+      "current_images": {
+        "L10": "review/assets/locations/L10_leshy_forest.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 71,
+      "id": "leshy_central",
+      "name": "Центральный пень и сеть пут",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L10"
+      ],
+      "current_images": {
+        "L10": "review/assets/locations/L10_leshy_forest.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 72,
+      "id": "stone_circle_dream",
+      "name": "Сон: пустошь и каменный круг",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA06"
+      ],
+      "recommended_current_review_assets": [
+        "LA06"
+      ],
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 73,
+      "id": "zaton_pool",
+      "name": "Затон у бывшей мельницы",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L11"
+      ],
+      "current_images": {
+        "L11": "review/assets/locations/L11_mill_pool.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 74,
+      "id": "zaton_inquiries",
+      "name": "Дворы, чужие кухни и кладбище Затона",
+      "original_coverage_before_supplements": "conditional_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 75,
+      "id": "zaton_old_deaths",
+      "name": "Места прежних утоплений из рассказов",
+      "original_coverage_before_supplements": "conditional_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 76,
+      "id": "zaton_dry_boundary",
+      "name": "Сруб, сухой камень и позиция троса",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L11"
+      ],
+      "current_images": {
+        "L11": "review/assets/locations/L11_mill_pool.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 77,
+      "id": "zaton_morning",
+      "name": "Тот же затон утром",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L11"
+      ],
+      "current_images": {
+        "L11": "review/assets/locations/L11_mill_pool.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 78,
+      "id": "zaton_officer_desk",
+      "name": "Стол спящего участкового Затона",
+      "original_coverage_before_supplements": "conditional_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 79,
+      "id": "parkovaya_block",
+      "name": "Девятиэтажка на Парковой и двор",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L12"
+      ],
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 80,
+      "id": "parkovaya_stairs",
+      "name": "Подъезд/камера и площадка4–5",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L12"
+      ],
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 81,
+      "id": "kostya_room",
+      "name": "Комната Кости",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L12"
+      ],
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 82,
+      "id": "zoya_kitchen",
+      "name": "Кухня Зои до отъезда",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L12"
+      ],
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "В момент аудита агент завершает локальную правку L12. Это обжитая кухня до отъезда; нельзя выдавать её за состояние112."
+      ]
+    },
+    {
+      "row_index_zero_based": 83,
+      "id": "zoya_empty",
+      "name": "Пустая кухня Зои и уголёк",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L12"
+      ],
+      "current_images": {
+        "L12": "review/assets/locations/L12_parkovaya_house.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Отдельное пустое состояние после отъезда не создано. Чугунная плита, а не печь; абажур унесён."
+      ]
+    },
+    {
+      "row_index_zero_based": 84,
+      "id": "zaton_hospital",
+      "name": "Больница Затонска",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA01"
+      ],
+      "recommended_current_review_assets": [
+        "LA01"
+      ],
+      "current_images": {
+        "LA01": "review/assets/locations_additional/LA01.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 85,
+      "id": "anton_home",
+      "name": "Подъезд дома Антона",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 86,
+      "id": "malinsk_city",
+      "name": "Малинск: улицы и район банка",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L13",
+        "L14"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png",
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 87,
+      "id": "malinsk_bank",
+      "name": "Банк Малинска",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L13"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 88,
+      "id": "malinsk_police_entry",
+      "name": "Малинск: вход, стойка и коридор участка",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA05"
+      ],
+      "recommended_current_review_assets": [
+        "L13",
+        "LA05"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png",
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 89,
+      "id": "malinsk_video_office",
+      "name": "Малинск: тёмный кабинет просмотра",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA05"
+      ],
+      "recommended_current_review_assets": [
+        "L13",
+        "LA05"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png",
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 90,
+      "id": "malinsk_interrogation",
+      "name": "Малинск: допросная",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L13"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 91,
+      "id": "bath_alibi",
+      "name": "Баня/ресепшен проверки алиби Димы",
+      "original_coverage_before_supplements": "conditional_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA05"
+      ],
+      "recommended_current_review_assets": [
+        "LA05"
+      ],
+      "current_images": {
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 92,
+      "id": "malinsk_hotel",
+      "name": "Гостиница на окраине Малинска",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L13"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 93,
+      "id": "malinsk_shop",
+      "name": "Магазин в новом квартале",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L13"
+      ],
+      "current_images": {
+        "L13": "review/assets/locations/L13_malinsk.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 94,
+      "id": "elena_home",
+      "name": "Квартира Елены, дача и место работы сына",
+      "original_coverage_before_supplements": "mentioned_only",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [],
+      "current_images": {},
+      "unresolved_references": [],
+      "readiness": "mentioned_only_no_image_required_without_adaptation",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 95,
+      "id": "construction_site",
+      "name": "Стройка «Сосновый берег»",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L14"
+      ],
+      "current_images": {
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 96,
+      "id": "construction_stump",
+      "name": "Пень уничтоженного тотема",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L14"
+      ],
+      "current_images": {
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 97,
+      "id": "construction_basement",
+      "name": "Подвал недостроя за вторым краном",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L14"
+      ],
+      "current_images": {
+        "L14": "review/assets/locations/L14_sosnovy_bereg.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 98,
+      "id": "malinsk_hospital",
+      "name": "Больница Малинска",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA05"
+      ],
+      "recommended_current_review_assets": [
+        "LA05"
+      ],
+      "current_images": {
+        "LA05": "review/assets/locations_additional/LA05.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 99,
+      "id": "void_dream",
+      "name": "Сон: дом исчезает в темноте",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L21"
+      ],
+      "current_images": {
+        "L21": "review/assets/locations/L21_past_dreams.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 100,
+      "id": "lada_route",
+      "name": "Железнодорожный мост и Витебская линия",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L02",
+        "L15"
+      ],
+      "current_images": {
+        "L02": "review/assets/locations/L02_zatonsk.png",
+        "L15": "review/assets/locations/L15_lada_flat.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 101,
+      "id": "lada_flat",
+      "name": "Подъезд и порог квартиры Лады",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L15"
+      ],
+      "current_images": {
+        "L15": "review/assets/locations/L15_lada_flat.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 102,
+      "id": "lada_ritual",
+      "name": "Дом бабки Лады и ритуальная комната",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L16"
+      ],
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 103,
+      "id": "tree_threshold",
+      "name": "Два дерева — вход в Навь",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L16",
+        "L17"
+      ],
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "L17": "review/assets/locations/L17_nav.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 104,
+      "id": "nav",
+      "name": "Навь: лес, склон, песок, туман",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L17"
+      ],
+      "current_images": {
+        "L17": "review/assets/locations/L17_nav.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 105,
+      "id": "lada_ambush",
+      "name": "Засада у крыльца дома Лады",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA08"
+      ],
+      "recommended_current_review_assets": [
+        "L16",
+        "P09",
+        "LA08"
+      ],
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Дополнительный актуальный транспорт/арсенал указан в P09; старый P06 не заменяет этот новый лист."
+      ]
+    },
+    {
+      "row_index_zero_based": 106,
+      "id": "lada_window_escape",
+      "name": "Побег через два окна",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA08"
+      ],
+      "recommended_current_review_assets": [
+        "L16",
+        "LA08"
+      ],
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 107,
+      "id": "forest_chase",
+      "name": "Погоня у дома Лады",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA08"
+      ],
+      "recommended_current_review_assets": [
+        "L16",
+        "LA08"
+      ],
+      "current_images": {
+        "L16": "review/assets/locations/L16_lada_ritual_house.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 108,
+      "id": "logging_pocket",
+      "name": "Лесовозный карман с серой Шкодой",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA08"
+      ],
+      "recommended_current_review_assets": [
+        "P09",
+        "LA08"
+      ],
+      "current_images": {
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png",
+        "LA08": "review/assets/locations_additional/LA08.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Дополнительный актуальный транспорт/арсенал указан в P09; старый P06 не заменяет этот новый лист."
+      ]
+    },
+    {
+      "row_index_zero_based": 109,
+      "id": "tower_vision",
+      "name": "Видение почерневшей башни и красной луны",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L19"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 110,
+      "id": "fever_montage",
+      "name": "Горячечные переходы: порог, коридор, лестница Отдела",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L08",
+        "L05",
+        "L01"
+      ],
+      "current_images": {
+        "L08": "review/assets/locations/L08_igor_alyona_town.png",
+        "L05": "review/assets/locations/L05_department.png",
+        "L01": "review/assets/locations/L01_bar.png"
+      },
+      "unresolved_references": [],
+      "readiness": "scene_sketch_not_created",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 111,
+      "id": "empty_world",
+      "name": "Видение уничтожения мира",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA06"
+      ],
+      "recommended_current_review_assets": [
+        "LA06"
+      ],
+      "current_images": {
+        "LA06": "review/assets/locations_additional/LA06.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 112,
+      "id": "refuge_hut",
+      "name": "Лесная изба-убежище: выздоровление",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L18"
+      ],
+      "current_images": {
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 113,
+      "id": "refuge_river",
+      "name": "Река, лавка и костёр у убежища",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L18"
+      ],
+      "current_images": {
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 114,
+      "id": "refuge_council",
+      "name": "Совет в избе и сени со снаряжением",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L18"
+      ],
+      "current_images": {
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 115,
+      "id": "old_crossing",
+      "name": "Старая переправа на пути к убежищу",
+      "original_coverage_before_supplements": "conditional_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA09"
+      ],
+      "recommended_current_review_assets": [
+        "LA09"
+      ],
+      "current_images": {
+        "LA09": "review/assets/locations_additional/LA09.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 116,
+      "id": "convoy",
+      "name": "Пикап, фургон и шестичасовой путь",
+      "original_coverage_before_supplements": "transport_package",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "P09",
+        "L18"
+      ],
+      "current_images": {
+        "P09": "review/assets/objects/P09_trunk_physics_v03.png",
+        "L18": "review/assets/locations/L18_refuge_hut.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": [
+        "Пикап, фургон и салон находятся в P09; P06 оставлен только в историческом исходном аудите."
+      ]
+    },
+    {
+      "row_index_zero_based": 117,
+      "id": "tower_field",
+      "name": "Поле перед башней",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA10"
+      ],
+      "recommended_current_review_assets": [
+        "L19",
+        "LA10"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "LA10": "review/assets/locations_additional/LA10_physics_v02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 118,
+      "id": "tower_left_flank",
+      "name": "Левый фланг, траншея и проход Семёна",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA10"
+      ],
+      "recommended_current_review_assets": [
+        "L19",
+        "LA10"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "LA10": "review/assets/locations_additional/LA10_physics_v02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 119,
+      "id": "tower_door",
+      "name": "Ступени и железная дверь башни",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA10"
+      ],
+      "recommended_current_review_assets": [
+        "L19",
+        "LA10"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "LA10": "review/assets/locations_additional/LA10_physics_v02.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 120,
+      "id": "tower_spiral",
+      "name": "Винтовая лестница",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA11"
+      ],
+      "recommended_current_review_assets": [
+        "L19",
+        "LA11"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 121,
+      "id": "tower_gallery",
+      "name": "Внешний люк и вентиляционная галерея",
+      "original_coverage_before_supplements": "needs_sheet",
+      "explicit_LA_links_from_action": [
+        "LA11"
+      ],
+      "recommended_current_review_assets": [
+        "LA11"
+      ],
+      "current_images": {
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 122,
+      "id": "tower_hall",
+      "name": "Верхний ритуальный зал",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA11"
+      ],
+      "recommended_current_review_assets": [
+        "L19",
+        "LA11"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 123,
+      "id": "tower_aftermath",
+      "name": "Зал после разрыва круга",
+      "original_coverage_before_supplements": "needs_scene_sketch",
+      "explicit_LA_links_from_action": [
+        "LA11"
+      ],
+      "recommended_current_review_assets": [
+        "L19",
+        "LA11"
+      ],
+      "current_images": {
+        "L19": "review/assets/locations/L19_water_tower_physics_v02.png",
+        "LA11": "review/assets/locations_additional/LA11.png"
+      },
+      "unresolved_references": [],
+      "readiness": "new_environment_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 124,
+      "id": "epilogue_path",
+      "name": "Пыльная дорога эпилога",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L20"
+      ],
+      "current_images": {
+        "L20": "review/assets/locations/L20_epilogue_home.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    },
+    {
+      "row_index_zero_based": 125,
+      "id": "epilogue_house",
+      "name": "Дом и неразличимые силуэты",
+      "original_coverage_before_supplements": "grouped_sheet",
+      "explicit_LA_links_from_action": [],
+      "recommended_current_review_assets": [
+        "L20"
+      ],
+      "current_images": {
+        "L20": "review/assets/locations/L20_epilogue_home.png"
+      },
+      "unresolved_references": [],
+      "readiness": "base_or_grouped_candidate_exists",
+      "all_scene_states_rendered": false,
+      "notes": []
+    }
+  ],
+  "remaining_scene_or_conditional_sketch_entries": [
+    {
+      "id": "bar_fever",
+      "name": "Бар в горячечном видении",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Сценическое состояние: факелы гаснут; использовать тот же принятый зал."
+    },
+    {
+      "id": "alexey_ward_first",
+      "name": "Двор Алексея: первая защитная ночь",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Отдельный вариант до появления круга Артёма: соль и мешочки по периметру."
+    },
+    {
+      "id": "department_onboarding",
+      "name": "Оформление, фото, отпечатки, медосмотр",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Монтаж обычных служебных кабинетов без отдельного полного паспорта."
+    },
+    {
+      "id": "victim_landing",
+      "name": "Подъезд и третий этаж первого потерпевшего",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Обычный короткий входной ракурс перед квартирой L07."
+    },
+    {
+      "id": "bitten_doorways",
+      "name": "Двери четырёх живых покусанных клиентов",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Монтаж нескольких бытовых порогов, без четырёх отдельных архитектурных паспортов."
+    },
+    {
+      "id": "anton_rusalka_memory",
+      "name": "Старое дело Антона: лесной омут и дерево",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Если рассказ показывать: отдельный ночной омут, низкий туман, коряга и дерево; без мельницы."
+    },
+    {
+      "id": "road_gas_station",
+      "name": "Заправка перед городком Игоря",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Нейтральный короткий дорожный кадр; отдельный паспорт не нужен."
+    },
+    {
+      "id": "leshy_ravine",
+      "name": "Старый овраг, поляна вещей и спасённых",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Не новый лес; 2–3 монтажных ракурса в существующей среде L10."
+    },
+    {
+      "id": "zaton_inquiries",
+      "name": "Дворы, чужие кухни и кладбище Затона",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Монтаж: одна типовая кухня, двор и ряд надгробий без текста; не отдельные паспорта каждого адреса."
+    },
+    {
+      "id": "zaton_old_deaths",
+      "name": "Места прежних утоплений из рассказов",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Решить: только диалоги или короткие отдельные вспышки канала/пляжа/реки/моста."
+    },
+    {
+      "id": "zaton_officer_desk",
+      "name": "Стол спящего участкового Затона",
+      "kind": "conditional_scene_sketch",
+      "remaining_work": "Если нужен кадр: нейтральный рабочий стол, без придуманного отдельного фасада участка."
+    },
+    {
+      "id": "zoya_empty",
+      "name": "Пустая кухня Зои и уголёк",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Нужен вариант существующего интерьера после выноса вещей: старая плита и горшок с золой."
+    },
+    {
+      "id": "anton_home",
+      "name": "Подъезд дома Антона",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Короткий нейтральный внешний ракурс у машины; новый интерьер не нужен."
+    },
+    {
+      "id": "void_dream",
+      "name": "Сон: дом исчезает в темноте",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Переход дом→пустая тьма; отдельный архитектурный лист не требуется."
+    },
+    {
+      "id": "lada_route",
+      "name": "Железнодорожный мост и Витебская линия",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Дорожный переход под мостом; затем существующий L15."
+    },
+    {
+      "id": "fever_montage",
+      "name": "Горячечные переходы: порог, коридор, лестница Отдела",
+      "kind": "needs_scene_sketch",
+      "remaining_work": "Использовать знакомые среды как субъективный монтаж."
+    }
+  ],
+  "safe_user_facing_claim": "Подготовлен полный реестр книги и 79 иллюстрированных карточек для согласования, плюс текстовая карта личин V03. Базовые образы, окружения и новые варианты сведены в один пакет; сценические состояния и постановка движения, перечисленные отдельно, ещё требуют раскадровки. Новых утверждений без автора нет.",
+  "shared_files_modified_by_this_review": false
+}

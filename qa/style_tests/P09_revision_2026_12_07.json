@@ -1,0 +1,96 @@
+{
+  "book_evidence": [
+    "Две чёрные служебные машины без номеров у дома Лады (153).",
+    "Грязная серая «Шкода» без номеров и карта под козырьком (159).",
+    "Пикап Семёна и фургон Отдела; во фургоне двое впереди и пятеро сзади (178).",
+    "У служебной машины Антона багажник со скрытым отсеком, кодовой панелью и сдвигающейся внутренней стенкой (64,88,129)."
+  ],
+  "design_proposals": [
+    "Точные модели, окраска пикапа/фургона и оформление салона/контейнеров книгой не определены.",
+    "План рассадки показан как предложение, но сохраняет7мест.",
+    "Единый выбор адаптации для P09 и LA08: серая Шкода — хэтчбек, две чёрные служебные машины — седаны. Текст романа типы кузова не уточняет.",
+    "Пустая окраина с грунтом и дальними домами служит условным фоном предметного листа. Она не устанавливает место парковки в сюжете."
+  ],
+  "actual_views": [
+    "Верх слева: грязный серый пятидверный хэтчбек Шкода.",
+    "Верх справа: две чёрные служебные машины с кузовом седан.",
+    "Середина слева: пикап Семёна.",
+    "Середина справа: пассажирский фургон Отдела.",
+    "Низ слева: обычный багажник седана с низким скрытым отсеком, двумя поддержанными кейсами, мешочками, закреплёнными короткими травами и флаконами.",
+    "Низ справа: семь мест в салоне фургона — два передних, два средних, три ближайших к заднему проёму."
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Фактический PNG1199×1312RGB, генератор сохранил вертикальный формат исходника. В PDF размещать с исходным соотношением сторон, без растяжения.",
+    "Число мест сохранено, но ближайшая трёхместная скамья показана лицевой стороной к заднему проёму. Ориентация рядов — предложение, текст определяет лишь двоих впереди и пятерых сзади; при сценах с посадкой согласовать рабочий план проходов и ремней.",
+    "Открытый багажник — художественное изображение хранения, не техническая схема скрытого отсека. Реальное содержимое закрытых кейсов не раскрывается.",
+    "Запертая Шкода и карта под внутренним козырьком остаются нерешённой сценарной деталью. Салон и способ доступа здесь не показаны."
+  ],
+  "source_pdf_pages": [
+    64,
+    88,
+    129,
+    153,
+    159,
+    178,
+    179
+  ],
+  "schema_version": "2.0",
+  "review_id": "P09",
+  "id": "P09",
+  "registry_id": "prop_p09",
+  "name": "Поздний транспорт и повторяющиеся салоны",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "version": "xfiles_ink_v03_sedan_trunk",
+  "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+  "image": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+  "output_path": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+  "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+  "pixels": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "production_method": "built_in_image_gen",
+  "prompt_files": [
+    "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt",
+    "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt"
+  ],
+  "prompt_file": "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt",
+  "prompt_sha256": "025f474f7afdd345660ea06c26044bcad5ffd65115f9956e2fee0de18183a24e",
+  "prompt_hashes": {
+    "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt": "b1fcb00b1ef771160dea615925d1dc20f45bd2414441956b347819a550a4019c",
+    "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt": "025f474f7afdd345660ea06c26044bcad5ffd65115f9956e2fee0de18183a24e"
+  },
+  "author_override": "Техническая и художественная чистка по поручению автора; сюжет и согласованный дизайн сохраняются.",
+  "revision_note": "Упрощены шумные отражения и фактуры. У багажника седана теперь ясно разделены неподвижное заднее стекло и металлическая крышка на петлях. Сохранены шесть видов, содержимое отсека и семь мест салона.",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_image": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+  "source_image_sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+  "historical_source_qa": "review/history/B09_qa_before_normalization/P09_revision_2026_12_07.json",
+  "historical_source_qa_role": "Historical generation and old approval only; not current prompts, output paths or approval.",
+  "current_generation_evidence": "qa/revision_2026_12_07/P09_v03_sedan_trunk_qa.json",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Final selected image inspected by visual auditor and root; source and current files checked by SHA256."
+  },
+  "revision_pipeline": [
+    {
+      "file": "review/assets/style_tests/P09_xfiles_ink_v02_clean_ink.png",
+      "sha256": "50f2168505c3c665b6753c4440a78421394fb205f5986fcbd680bae119660ca3",
+      "change": "Professional ink cleanup; trunk construction remained visually ambiguous."
+    },
+    {
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "change": "Clarified sedan: fixed rear glass and a separate metal trunk lid."
+    }
+  ]
+}

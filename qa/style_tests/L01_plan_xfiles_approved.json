@@ -1,0 +1,49 @@
+{
+  "review_id": "L01_plan",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "author_approved": true,
+  "production_method": "deterministic_vector_diagram",
+  "image": "review/assets/style_tests/L01_plan_xfiles_ink_approved.png",
+  "sha256": "815f8e481cdd344d6bfd2403be9374d16f2d668b3cfbc302aaf8bba872b2b5bc",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "prompt_files": [
+    "prompts/style_tests/L01_plan_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "998f71052deccdb7ddbe6ac619cd2b960c566788a59bd7d0c60143774d8e05f1",
+  "generation_calls": 0,
+  "actual_views": [
+    "Условная постановочная схема без масштаба"
+  ],
+  "vector_source": "review/assets/style_tests/L01_plan_xfiles_ink_approved.svg",
+  "vector_pdf": "review/assets/style_tests/L01_plan_xfiles_ink_approved.pdf",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Source design independently inspected; changed pixels limited to the approval caption."
+  },
+  "resolved_registry_id": "layout_bar",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json",
+  "version": "xfiles_ink_approved_caption",
+  "status_text_refresh": {
+    "source": "review/assets/style_tests/L01_plan_xfiles_ink_v01.png",
+    "source_sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+    "changed_pixel_bbox": [
+      81,
+      1125,
+      1137,
+      1148
+    ],
+    "design_changed": false,
+    "change": "Только подпись статуса: «Для согласования» → «Принято». Геометрия и остальные пиксели неизменны."
+  }
+}

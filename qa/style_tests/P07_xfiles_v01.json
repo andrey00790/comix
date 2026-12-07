@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P07",
+  "id": "P07",
+  "source_board_id": "P07",
+  "registry_id": "P07",
+  "name": "Нечисть и проявления границы",
+  "category": "objects",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+  "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-39c3a0d0-4ebe-4125-965d-60b4374e27a5.png",
+  "prompt_file": "prompts/style_tests/P07_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/P07_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "da661cfed6bda991ef700b97bf2e3b7f4d3621a5d62fae62d1c048a91df43a12",
+  "prompt_hashes": {
+    "prompts/style_tests/P07_xfiles_ink_v01.txt": "da661cfed6bda991ef700b97bf2e3b7f4d3621a5d62fae62d1c048a91df43a12"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/objects/P07.png",
+  "source_region": "whole board",
+  "source_board_sha256": "04a9bd7e32624c020a4e9d705ea3020edd4e0df1ab6ca478388110ec7b4f1fa2",
+  "source_prompt_file": "prompts/assets/objects/P07.md",
+  "source_prompt_sha256": "44383a865f7e829b8b902295922663e9387e9942dfe1e003f882fc9945d31bad",
+  "legacy_prompt_locator": "prompts/assets/objects/P07.md",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/objects/P07.png",
+      "sha256": "04a9bd7e32624c020a4e9d705ea3020edd4e0df1ab6ca478388110ec7b4f1fa2",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    62,
+    75,
+    78,
+    165,
+    180
+  ],
+  "source_pdf_pages_read": [
+    62,
+    75,
+    78,
+    165,
+    180
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Черти низкие, сгорбленные, кожа как обугленная древесина, длинные руки, жёлтые глаза и копыта.",
+    "Встречаются низкие длинные твари с неестественно складывающимися конечностями.",
+    "Безымянная древняя угроза передана чёрным небом/давлением, её имя не названо.",
+    "Гул — давление через границу; защитный белый дым не похож на огонь или молнию."
+  ],
+  "design_proposals": [
+    "Точная анатомия неназванной твари и рисунок искажения пространства — предложение; цельный портрет древнего бога не создаётся."
+  ],
+  "coverage_audit_ids": [
+    "devils",
+    "low_creatures",
+    "unnamed_ancient"
+  ],
+  "actual_views": [
+    "Верх слева: сгорбленный чёрт с длинными руками, жёлтыми глазами и копытами в условном интерьерном окружении.",
+    "Верх справа: низкая длинная безымянная тварь с угловатыми конечностями возле бетонных блоков.",
+    "Низ слева: чёрное небо и давление границы над пустой архитектурой.",
+    "Низ справа: белый защитный дым, задерживающий тёмный силуэт нечисти."
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "У черта две руки и две копытные ноги с непрерывными суставами; видимые копыта опираются на пол.",
+      "Низкая тварь сохранена вытянутой, низкой и угловатой; не заменена волчьей B01-B или двуногим оборотнем.",
+      "Соединения вытянутых конечностей с корпусом читаются; часть точек опоры скрыта травой как в источнике, но не все ноги исчезли в дыме.",
+      "В чёрном небе нет лица, глаз, имени или тела древнего существа.",
+      "Защитный дым белый и низкий; нет молний, огня, экранов и читаемых заклинаний."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, читаемых логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+      "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-39c3a0d0-4ebe-4125-965d-60b4374e27a5.png",
+      "prompt_file": "prompts/style_tests/P07_xfiles_ink_v01.txt",
+      "prompt_sha256": "da661cfed6bda991ef700b97bf2e3b7f4d3621a5d62fae62d1c048a91df43a12",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Фон первого этюда заимствует бар исходного концепта: это не каноническая сцена появления черта в баре; в сюжетных страницах нужен фон соответствующего эпизода.",
+    "Точная четырёхконечная анатомия низкой безымянной твари — предложение. Её неестественные углы допустимы текстом и не означают ошибку человеческой анатомии.",
+    "Архитектура давления границы и двора с дымом — условные среды для проявлений, не утверждённые сюжетные места."
+  ],
+  "resolved_registry_id": "prop_p07",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

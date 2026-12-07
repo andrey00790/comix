@@ -1,0 +1,165 @@
+{
+  "id": "E03-B_XFILES_V01",
+  "review_id": "E03-B",
+  "registry_id": "char_north_son",
+  "name": "Сын хозяйки магазина",
+  "batch_id": "INK-B04",
+  "status": "author_approved",
+  "author_approved": true,
+  "original_identity_approved": false,
+  "source_identity_status": "existing_design_candidate_not_approved",
+  "mode": "built_in_image_gen",
+  "api_used": false,
+  "cli_used": false,
+  "code_art_retouch_used": false,
+  "output_path": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+  "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-cfc323ca-0b64-4562-8f65-878d1ff8a8aa.png",
+  "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+  "size_pixels": [
+    1536,
+    1024
+  ],
+  "pixels": [
+    1536,
+    1024
+  ],
+  "image_mode": "RGB",
+  "opaque_background": true,
+  "aspect_ratio": "3:2",
+  "prompt_file": "prompts/style_tests/E03-B_xfiles_ink_v01.txt",
+  "prompt_sha256": "35b518b34d8b8a01aba46e0c037471fb2b0028280407a0853540441291dca127",
+  "prompt": "Use case: reference-based character extraction, expansion into a model sheet, and ink style transfer. Asset E03-B: the unnamed SON OF THE NORTHERN VILLAGE SHOPKEEPER from the original Russian supernatural detective comic «Незакрытый счёт». Create ONE standalone character design candidate. Output one complete opaque landscape 1536 by 1024 image, aspect ratio 3:2.\n\nREFERENCE ROLES — ESSENTIAL:\nImage 1 is the existing E03 four-person design-candidate board. Use ONLY THE TOP-RIGHT QUADRANT, x=768–1536, y=0–512 of the 1536×1024 board: the ordinary teenage boy with dark tousled wavy hair, a dark pine-green casual jacket over a grey hoodie, faded dark jeans and simple worn dark canvas sneakers. Keep his existing proposed identity and outfit. This candidate has NOT yet been approved by the author; do not treat detailed appearance as a fact from the novel. Do NOT include or borrow features from the woman in the top-left cell, the water spirit in the bottom-left cell, or the older police officer in the bottom-right cell. This selection overrides any instruction to reproduce the whole source-board layout: the new sheet contains five views of THIS BOY ALONE, not four different people.\n\nImage 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Copy its confident hand-drawn line, graphic black shadows, restrained flat colors and clean neutral background. Do NOT copy that adult man's face, age, square adult jaw, muscles, buzz cut, leather biker jacket, costume, wrist-star tattoos, hand inset, or sheet layout. Do not turn the boy into a younger copy of Artyom. He must retain the distinct teenage face and hair of the top-right boy in Image 1.\n\nCANON AND IDENTITY:\nHe is an unnamed adolescent, the village shopkeeper's son, one of the four people rescued from the forest's deceptive enchantment. The book does not specify his exact age or a detailed physical portrait: do not invent a name or assign a numerical age. Show an ordinary adolescent, clearly not a grown man and not a small child. Use the existing candidate's slim natural teenage build, youthful softer narrow face, dark tousled wavy hair, natural brows, ordinary unlit eyes and pale tired complexion. Maintain subtle resemblance to his existing candidate, not an adult hero. He is safe, somewhat tired and watchful, without a theatrical horror expression. No newly invented injuries, bruises, blood, bandages, scars, magic signs, possession, glowing eyes, wet drowning state, weapons, uniform, badge or magical effects. This is a normal character model sheet, not a reconstruction of a dangerous event. He is not the fourteen-year-old messenger from another village and not a different character's son.\n\nCOSTUME AND BODY:\nPreserve the visible candidate clothing: muted pine-green everyday jacket with ordinary front zip, open over a medium-grey pullover hoodie with its hood resting behind his neck and simple drawstrings; faded dark blue-grey straight jeans; worn dark canvas lace-up sneakers with simple pale rubber edges/soles. No logos or printed text. Keep the jacket's silhouette and straightforward casual construction; no military pockets, armor or tactical gear. His arms hang naturally and both empty hands are visible. Realistic adolescent proportions, modest shoulders and ordinary strength, not adult bodybuilder anatomy, not skeletal exaggeration. No jewelry, accessories, tattoos, backpack or new handheld object. The source already shows his whole figure: preserve its footwear type and overall lengths. Any previously unreadable seams, pockets, laces, ear/profile geometry or minor clothing details are low-key design proposals consistent with the source, not claimed novel facts.\n\nNEW SHEET COMPOSITION:\nExactly one person in five separate views, with clear breathing room and no overlap. A large three-quarter head-and-upper-chest portrait at upper left, matching the source boy. A smaller clear side profile toward the upper middle. Two smaller head expression studies below these portraits: one cautiously attentive, one tired with a restrained hint of relief; no exaggerated grimace or broad cartoon smile. A complete standing three-quarter figure on the right, head to both sneakers fully visible, matching the source's ordinary upright posture, shoulders gently relaxed, arms and hands naturally attached and empty, both feet supporting him on a small neutral ground shadow. Keep the SAME face, hairstyle, apparent adolescent age and costume across all five views. No second full-body figure, no disembodied hand inset, no other person. Do not copy the arrangement of the four-cell source board. Leave a small safe margin around the entire sheet, particularly the standing figure's hair, hands and shoes.\n\nAPPROVED GRAPHIC MEDIUM:\nRe-illustrate decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL CONTEMPORARY RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adolescent anatomy and restrained facial acting. Materials are drawn through construction, folds, seams and silhouette, not photographic microtexture. Keep the boy's costume colors, a plain light desaturated neutral-grey background, restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue. The result must look fully hand-drawn in ink, not a painterly portrait with a contour filter.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files. No invented narrative scene, forest, magic, other people, furniture or background setting. Hands have natural connected anatomy; no extra or fused fingers. The full figure is uncut and its two complete shoes have plausible ground contact.\n\nNO TEXT: no captions, labels, titles, letters, ID codes, age numbers, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire standalone sheet of this unnamed adolescent on an opaque grey background, never a crop of the reference board.\n",
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "path": "review/assets/extra_characters/E03.png",
+      "sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "source_pixels": [
+        1536,
+        1024
+      ],
+      "role": "Existing unapproved candidate identity and clothes, top-right teen only",
+      "region": "top_right",
+      "region_pixels_xyxy": [
+        768,
+        0,
+        1536,
+        512
+      ],
+      "region_normalized_xyxy": [
+        0.5,
+        0,
+        1,
+        0.5
+      ],
+      "visual_evidence": "В верхней правой ячейке стоит один подросток: тёмные взъерошенные волосы, хвойная куртка, серый худи, джинсы, тёмные кеды; виден полный рост.",
+      "excluded_regions": [
+        "top_left: хозяйка магазина",
+        "bottom_left: Водяной",
+        "bottom_right: участковый Затона"
+      ]
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "Inking, restrained flat colors and neutral background only; not adult anatomy, identity, hair, clothes, tattoos or layout"
+    }
+  ],
+  "canon_validation": {
+    "primary_source": "source/book.pdf",
+    "primary_pdf_pages_read": [
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "character_evidence_pdf_pages": [
+      91,
+      95
+    ],
+    "registry": "bible/asset_registry.json#char_north_son",
+    "cast_audit": "review/CAST_COVERAGE_AUDIT.json#char_north_son",
+    "cast_audit_source_pages": [
+      88,
+      91,
+      95
+    ],
+    "old_candidate_prompt": "prompts/assets/extra_characters/char_north_son.md",
+    "name_in_book": null,
+    "exact_age_in_book": null,
+    "facts": [
+      "Подросток — один из четверых спасённых из лесного морока: женщина, двое мужчин и подросток (PDF 91).",
+      "У деревни мать узнаёт сына и обнимает его (PDF 95).",
+      "Имя, точный возраст и подробный внешний портрет в проверенном эпизоде не указаны."
+    ],
+    "identity_separation": [
+      "Это не мальчик-посыльный из Лихоборов (PDF 34), для которого в аудите указан другой эпизод и возраст.",
+      "Это не сын Елены из эпизода с алиби."
+    ],
+    "no_numerical_age_assigned": true
+  },
+  "design_proposals": [
+    "Весь конкретный внешний облик: лицо, волосы, телосложение и одежда — существующий кандидат E03, ранее не утверждённый автором.",
+    "Сохранены тёмные волнистые взъерошенные волосы, подростковая фигура, хвойная куртка поверх серого худи, джинсы и тёмные кеды исходной ячейки.",
+    "Новые профиль и два сдержанных выражения, уточнённые черты лица, швы, карманы, молнии и шнурки являются предложениями для новой самостоятельной карточки.",
+    "Старое числовое предложение возраста около пятнадцати лет не переносится в канон и не фиксируется как требование нового промпта."
+  ],
+  "qa": {
+    "visual_review_completed": true,
+    "viewed_generated_result": true,
+    "saved_file_opened_with_view_image": true,
+    "result": "pass_for_author_review",
+    "views": [
+      "large three-quarter portrait upper left",
+      "profile upper middle",
+      "watchful expression lower left",
+      "tired relieved expression lower middle",
+      "complete standing figure right"
+    ],
+    "checks": {
+      "single_correct_top_right_character_only": true,
+      "other_three_board_characters_absent": true,
+      "youthful_face_hair_consistent_across_five_views": true,
+      "ordinary_adolescent_proportions_not_adult_artyom": true,
+      "ink_contours_spot_blacks_flat_muted_colors": true,
+      "pine_jacket_grey_hoodie_jeans_sneakers_preserved": true,
+      "normal_eyes_without_magic": true,
+      "empty_connected_hands_no_obvious_extra_fingers": true,
+      "complete_two_shoes_and_supported_feet": true,
+      "no_new_injury_weapon_tattoo_badge_or_magic": true,
+      "no_text_borders_or_extra_people": true,
+      "full_figure_uncropped": true
+    },
+    "critical_issues": [],
+    "notes": [
+      "Лист содержит пять читаемых видов одного подростка.",
+      "Руки, предплечья и стопы соединены правдоподобно; опора обоих кед видна.",
+      "Стиль соответствует тушевому C01; его взрослое лицо, телосложение, косуха и звёзды не перенесены.",
+      "Проверка внешней преемственности визуальная: исходное лицо было небольшим, новые крупные ракурсы требуют отдельного авторского согласования."
+    ]
+  },
+  "scope_limitations": [
+    "Ни прежний кандидат E03-B, ни новая тушевая карточка ещё не утверждены автором.",
+    "Точная внешность, одежда и новые ракурсы не объявляются буквальными фактами романа.",
+    "Исходный E03 и общие JSON/MD/реестры не изменялись."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано",
+    "author_message_id": null,
+    "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+    "review_id": "E03-B",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E03-B ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+    ],
+    "limitations": [
+      "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+    "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+    "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется."
+}

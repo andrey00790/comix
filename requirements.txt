@@ -1,0 +1,4 @@
+# Only local PDF/SVG lettering and rendering. No AI API dependencies.
+Pillow==13.0.0
+reportlab==4.4.9
+PyMuPDF==1.26.6

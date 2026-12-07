@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-06",
+  "batch_id": "INK-B02",
+  "status": "completed_with_C12_alternative_approved",
+  "author_approved": false,
+  "review_ids": [
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "new_render_approved_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+  ],
+  "visual_review": "All five final new cards viewed by their maker and root. Five views and source identities retained; no visible blocking defects found.",
+  "physics_notes": [
+    {
+      "id": "C08",
+      "note": "Bark skin, attached branch/moss forms and connected bark hands retained."
+    },
+    {
+      "id": "C09",
+      "note": "Long rootlike fingers and extra joints are intentional source-canon traits, not an ordinary-human anatomy target."
+    },
+    {
+      "id": "C11",
+      "note": "Ambiguous under-skirt shadow corrected once; final coverage, hem, hands and feet reviewed. Existing single flame/ice star retained."
+    },
+    {
+      "id": "C12",
+      "note": "Second reviewer independently checked glass rim/walls, hand support and falling cloth; no blocking issue found."
+    }
+  ],
+  "nonblocking_review_notes": [
+    {
+      "id": "C10",
+      "note": "Автор утвердил C10 в показанной плоской палитре.",
+      "note_at_generation": "Flat palette makes hair and skin slightly warmer than the old painted sheet; image remains for author review.",
+      "resolution": "accepted_as_shown_by_author"
+    }
+  ],
+  "source_edits": "No changes to novel, cover or old approved design images.",
+  "final_codex_package_ready": false,
+  "pdf_pages": 5,
+  "pdf_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+  "pdf_qa": "qa/style_tests/INK_B02_pdf_qa.json",
+  "existing_approved_master_hashes_verified": 21,
+  "visual_preview_review": "All five PDF previews independently inspected by the assembler; root also inspected C11 preview. IDs/names/images match; no clipping or overlap. Embedded RGB pixels match source artwork.",
+  "partially_author_approved": true,
+  "approved_in_batch_ids": [
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+  ],
+  "pending_review_ids": [
+    "C12"
+  ],
+  "approval_decision_id": "INK_B02_C08_C11_APPROVED",
+  "author_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+  "approval_evidence": {
+    "file": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+    "sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_filename": "Nezakryty_Schet_Review_Batch_02.pdf",
+    "attached_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_copy_matches": true,
+    "approved_review_ids": [
+      "C08",
+      "C09",
+      "C10",
+      "C11"
+    ],
+    "excluded_review_ids": [
+      "C12"
+    ]
+  },
+  "choice_manifest": "review/ACTIVE_C12_CHOICE.json",
+  "C12_status": "author_requested_alternative_for_comparison",
+  "C12_ink_v01_retained": true,
+  "C12_ink_v01_rejected": false,
+  "C12_selected_alternative": {
+    "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+    "version": "xfiles_ink_v02_mystic",
+    "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b"
+  },
+  "current_new_render_approved_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ]
+}

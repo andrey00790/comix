@@ -1,0 +1,123 @@
+{
+  "book_evidence": [
+    "PDF 8: Весеннее утро; узкий мокрый булыжный переулок между кирпичных стен. После выхода дверь и вывеска исчезли; осталась глухая стена и пожарная лестница.",
+    "PDF 8-9: Кольцевая: потрескавшиеся сталинские пятиэтажки, захламлённые балконы; старая кирпичная водонапорная башня с заколоченными окнами. Аптека, ларёк, мёртвый троллейбус с оборванными проводами.",
+    "PDF 81: Дождливый двор, лавочка, старые качели и детская горка; башня видна над крышами.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Единая кирпичная башня с лаконичной цилиндрической верхней частью; точный силуэт предлагается для дальнейшего закрепления.",
+    "Охристо-серые фасады, серо-зелёные мокрые поверхности; небольшие тёплые окна.",
+    "Лист собирает виды города, а не утверждает расстояния между ними.",
+    "Общий цилиндрический промышленный силуэт башни сверялся с верхней левой ячейкой L19_water_tower_physics_v03; точные пропорции остаются предложением.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "actual_views": [
+    "Верх слева: Кольцевая, мокрые пятиэтажки и башня.",
+    "Верх справа: глухой кирпичный переулок с пожарной лестницей.",
+    "Низ слева: троллейбус на перекрёстке, аптека и ларёк.",
+    "Низ справа: дождливый двор, качели, горка, лавка и башня."
+  ],
+  "source_pdf_pages": [
+    8,
+    9,
+    11,
+    57,
+    58,
+    81,
+    134,
+    137
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "L02",
+  "review_id": "L02",
+  "registry_id": "loc_zaton_sk",
+  "name": "Затонск и выходной переулок",
+  "category": "location",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+  "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+  "image_sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+  "source_image_sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+    "sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/style_tests/L02_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/L02_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/L02_xfiles_ink_v02_style_locked.txt": "0052c283064a58828d7c663a9eda342799ecec1a2b3901ef965931371909574e"
+  },
+  "prompt_sha256": "0052c283064a58828d7c663a9eda342799ecec1a2b3901ef965931371909574e",
+  "historical_source_qa": "qa/style_tests/L02_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/L02_style_qa.json",
+    "sha256": "50858e6a3c1012d5a9fe7479b1cd5894bb5d42f41a61c0774f672deeac096c77"
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Four source views retained; spring young leaves, blind alley/fire escape, stationary broken-wire trolleybus and two courtyard swing seats remain.",
+      "Grey wet conditions and separate evening courtyard practical lights retained; reflections and foliage simplified.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "style_qa": {
+    "criterion": "bible/STYLE_LOCK.md",
+    "actual_references_used": true,
+    "result": "visually_reviewed_against_pilot_and_bar"
+  },
+  "revision_note": "Рисунок приведён к тушевой манере согласованного барного пилота: единый контур, крупные тени, обобщённая фактура и цвет. Содержание и планировка сохранены.",
+  "author_override": "Единая рисовка всех материалов по согласованному барному пилоту, C01 и C11; наполнение каждой сцены по контексту книги.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

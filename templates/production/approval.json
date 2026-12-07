@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "kind": "author_approval_record",
+  "status": "not_recorded",
+  "id": null,
+  "date": null,
+  "author_quote": null,
+  "author_message_id": null,
+  "decision": null,
+  "accepted_scope": null,
+  "shown_document": {
+    "file": null,
+    "sha256": null
+  },
+  "entries": [],
+  "excluded_entries": [],
+  "does_not_approve": [
+    "Непоказанные файлы и будущие версии.",
+    "Будущие сюжетные страницы и полный комикс.",
+    "Публикацию, платежи или отправку издателю без отдельного поручения."
+  ],
+  "recorded_by": null
+}

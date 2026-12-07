@@ -1,0 +1,62 @@
+{
+  "review_id": "P02",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "author_approved": false,
+  "production_method": "deterministic_vector_diagram",
+  "image": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+  "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    6,
+    32,
+    45,
+    98,
+    142,
+    158,
+    165,
+    170,
+    188
+  ],
+  "prompt_files": [
+    "prompts/style_tests/P02_xfiles_ink_v02_celestial.txt"
+  ],
+  "generation_calls": 0,
+  "actual_views": [
+    "Шесть стадий счёта",
+    "Обновлённый C11 без хвоста",
+    "Три части книг",
+    "Знак башни с раздельными лучами"
+  ],
+  "vector_source": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.svg",
+  "vector_pdf": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.pdf",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Reviewed by the responsible visual auditor and root; exact reports in qa/revision_2026_12_07/."
+  },
+  "embedded_reference": {
+    "id": "C11",
+    "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+    "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+    "author_approved": false
+  },
+  "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+  "book_evidence": [
+    "PDF 6/32/45/98/142/188: последовательность числа меток. PDF 170: четыре бледных следа и одна звезда ниже."
+  ],
+  "design_proposals": [
+    "Лучистый световой знак вместо пентаграммы; новые рисунки сверяются с C01 и C11."
+  ],
+  "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+  "source_image": "review/assets/style_tests/P02_xfiles_ink_v01.png",
+  "source_image_sha256": "07b0207297f32287fd51a3847562fcef3f030c60bc0353d9c028aa584498b0fe",
+  "pixels": [
+    1800,
+    1440
+  ],
+  "mode": "RGB",
+  "revision_note": "Обновлена вся схема звёзд и вставка C11. Счёт5→4→3→2→1→0 сохранён; звёздного переплетения больше нет.",
+  "limitations": []
+}

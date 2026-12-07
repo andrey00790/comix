@@ -1,0 +1,94 @@
+{
+  "id": "C11_XFILES_V01",
+  "review_id": "C11",
+  "registry_id": "char_waitress",
+  "name": "Официантка бара",
+  "status": "author_approved",
+  "author_approved": true,
+  "original_identity_approved": true,
+  "mode": "built_in_image_gen",
+  "api_used": false,
+  "cli_used": false,
+  "image_tool_calls": 2,
+  "output_path": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+  "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-e193e0f1-910b-4a01-88ba-2dfe2f16b5bb.png",
+  "sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1",
+  "size_pixels": [
+    1536,
+    1024
+  ],
+  "pixels": [
+    1536,
+    1024
+  ],
+  "image_mode": "RGB",
+  "opaque_background": true,
+  "aspect_ratio": "3:2",
+  "prompt_file": "prompts/style_tests/C11_xfiles_ink_v01.txt",
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is the EDIT TARGET: the exact author-approved identity, body, age, haircut, clothes, props, poses, expression studies and sheet composition to preserve. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate all of Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Preserve all views, placement, relative scale and framing from Image 1; full figures and their hands/feet remain uncut. Keep the same landscape 3:2 aspect ratio and clear space between separate views. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the target sheet's inherited costume and facial character, not the reference man's body or clothes.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER-SPECIFIC INVARIANTS — C11, THE ADULT WAITRESS:\nThe woman in Image 1 is the exact author-approved adult waitress and must remain the same individual. Preserve her facial geometry, naturally full lips and asymmetric subtle knowing smile, nose shape, brows, cheekbones, jaw, eye shape and gaze in each view. Keep her existing natural adult feminine build and proportions exactly, neither more muscular nor thinner nor exaggerated. Preserve long dark wavy hair, including the particular face-framing strands and the way the curls fall over her shoulders. Redraw it with organized ink shapes rather than a new haircut. Her original Russian/Slavic supernatural-bar identity stays; she is not a character from any other franchise.\n\nKeep the identical costume and coverage from Image 1: the black sleeveless top and EXACT existing neckline, short muted red/burgundy pleated skirt, existing black belt/buckle, tall black boots with the same construction, small decorative red horns on a headband, the red pointed COSTUME tail where it is already visible next to the full-body figure, the existing simple hoop earrings and the existing plain dark wrist cuff. These are inherited details, not new accessories. No deeper neckline, shortened skirt, added exposure or altered body proportions. No new jewellery, wings, biological demonic features, weapons or props.\n\nExactly ONE existing five-point star tattoo on the upper chest, flanked by the SAME red/orange flame and muted icy-blue motif already present in Image 1. Preserve its size, location, orientation and visibility in each source view, without changing neckline or moving hair to expose more. The source's profile portrait does not suddenly reveal a new chest design. Do not duplicate the central star, do not introduce a second star, wrist stars, pentagrams, extra runes, franchise symbols, new tattoos or glowing magical effects. This reference card already shows the single accepted chest design; scene-specific concealment in the earlier pilot is a separate state and must not redesign this sheet.\n\nMatch the full original landscape3:2 sheet layout exactly: large three-quarter head-and-upper-body view on the left, right-facing upper-centre profile, two smaller subtly different expression views below, and a complete full-body view on the right. Keep all five views at their original relative scales and positions, the body weight and relaxed standing pose, naturally connected arms and hands, plausible fingers, both boots fully inside the image and a stable contact shadow beneath her feet. The mouth and expression should vary only as on the target, not adopt Artyom's stern look.\n\nImage 2 contributes ONLY confident tapered black pen/brush lines, coherent spot blacks, mostly flat local colours, selective purposeful hatching and the light desaturated neutral-grey opaque background. It does NOT supply identity, body, clothes, hand insert, tattoos, hairstyle or sheet arrangement. Keep subdued red skirt and horns, black clothes/hair and natural skin colours, with cool neutral shadow planes rather than a global orange wash. No photographic skin texture, painterly canvas texture, random grain, lettering, labels, borders or watermarks. Return the complete1536x1024 model sheet or exact3:2 equivalent.",
+  "reference_inputs": [
+    {
+      "path": "review/assets/characters/C11_waitress.png",
+      "role": "author_approved_edit_target; identity, body, clothes, five views and existing single chest tattoo",
+      "sha256": "1c7c8e07cad2cc5457fcb4f2ce7832602896ba0d1318f4a2b860315c85e433df"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "inking and flat-colour medium reference ONLY",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "iterations": [
+    {
+      "file": "review/rejected/C11_xfiles_ink_v01_skirt_shadow.png",
+      "source_generated_file": "/workspace/scratch/89b0d549f118/generated_images/exec-f3655b44-6cd3-4865-a50d-a8b03dea7c98.png",
+      "sha256": "bbacac57cead550c3d94e0509febeb3b330c5b4532011ae25ccb3e82382fb25b",
+      "reason": "Ambiguous black triangle beneath centre-front skirt hem read as unintended undergarment exposure; retained for iteration history, not final."
+    }
+  ],
+  "edit_prompt_file": "prompts/style_tests/C11_xfiles_ink_v01_edit.txt",
+  "edit_prompt": "Use case: precise-object-edit. Make one small wardrobe-continuity correction to this otherwise finished adult character sheet. Change ONLY the red pleated skirt in the FULL-BODY FIGURE at the far right. The dark triangular patch below the centre-front skirt hem currently reads as an accidental exposure of an undergarment. Remove that ambiguous black triangle by restoring a continuous naturally hanging RED/BURGUNDY PLEATED FRONT HEM, at the same upper-thigh length as the existing side hems. The skirt must fully cover the pelvis in this normal standing pose. No visible underwear and no new skin exposure. The skirt remains the same ordinary short pleated skirt, same belt, colour, folds, material and overall silhouette; do not make a new costume. Keep only a physically plausible narrow occlusion shadow immediately under the corrected hem. Preserve BOTH thighs, leg proportions, stance and boots.\n\nEverything else is LOCKED AND MUST REMAIN UNCHANGED: all five views, every face and expression, hair, headband and costume horns, exact single chest-star/flame/ice design, necklines, top, jewellery, wrist cuff, tail, hands, body proportions, all panel-free layout positions, neutral grey background, tapered ink line style, flat colours, lighting, texture and1536x1024 canvas. Do not repaint or beautify faces, do not change the body, do not add words or new elements. This is solely a small clothing-coverage and shadow correction in the single full-body view.",
+  "edit_input": "review/rejected/C11_xfiles_ink_v01_skirt_shadow.png",
+  "source_pdf_pages": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "qa": {
+    "visual_inspection_completed": true,
+    "final_after_correction_inspected": true,
+    "identity": "Same adult woman: individual nose/lips/eyes/cheekbones, long dark wavy hair, familiar restrained knowing expressions preserved across all five views; no Artyom identity transfer.",
+    "body_and_costume": "Natural adult body proportions, black top with inherited neckline, muted red pleated skirt, belt, tall black boots, existing earrings and wrist cuff preserved. Small red horns are on a costume headband; the inherited pointed costume tail remains.",
+    "tattoo": "Exactly one existing central five-point star with flame on one side and ice on the other in the source-visible front views. No second star or wrist marks; no extra exposure introduced. Profile does not reveal a new chest design.",
+    "physical_support": "Full-body standing pose has supported feet/contact shadow, connected arms and plausible hands, no visibly disconnected accessories. Both boots and hands remain inside the canvas.",
+    "correction": "The one targeted edit restored a continuous pleated front hem and removed the accidental exposed black triangle. The remaining narrow dark line under the skirt reads as ordinary occlusion shadow; no visible undergarment.",
+    "composition": "All five original views retained: large left3/4, upper-centre profile, two lower expressions, full body at right. Landscape3:2; no crop.",
+    "style": "Clear tapered black contours and broad ink shadows, flat controlled skin/black/burgundy colours with restrained hatching; opaque neutral-grey background.",
+    "world_and_text": "No added franchise imagery, FBI/US markers, new story symbols, text, captions, logos, frames or watermark.",
+    "open_notes": []
+  },
+  "scope_limitations": [
+    "This exact final ink_v01 rendering was explicitly approved in partial INK-B02 approval; future derivatives and states are not automatically approved.",
+    "Chest tattoo is visible on the accepted base model sheet; concealment in the earlier pilot remains a separate scene-specific state.",
+    "No original PNG, common registry or Library item modified."
+  ],
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "а можем бармена мудрым и мистическим сделать ? Чтобы намек на мистику был ? покажи мне сюда вначале, может и старый образ оставим остальные - согласовано",
+    "author_message_id": null,
+    "decision_id": "INK_B02_C08_C11_APPROVED",
+    "batch_id": "INK-B02",
+    "accepted_scope": [
+      "C11: exact displayed final ink_v01 character sheet in INK-B02"
+    ],
+    "limitations": [
+      "Only C08–C11 are approved by this message. C12 remains a comparison choice; ink_v01 is neither approved nor rejected.",
+      "No approval of later states, other E/L/P/K assets or complete comic pages."
+    ],
+    "approval_document": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+    "approval_document_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+    "attached_copy_matches": true
+  },
+  "approval_sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1"
+}

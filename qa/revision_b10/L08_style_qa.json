@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-07",
+  "id": "L08",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+  "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d2348758-793f-49b5-b02a-c0a76adc5580.png",
+  "prompt_file": "prompts/style_tests/L08_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "7656f6fe3fa89779525c2145bd8326c2d6139d309367f5f99f832631a39b003e",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+    "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    8,
+    63,
+    64,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75,
+    76,
+    77,
+    79,
+    80,
+    81
+  ],
+  "actual_views": [
+    "Верх слева: участок и площадь городка.",
+    "Верх по центру: дежурная часть.",
+    "Верх справа: двор Игоря и Алёны.",
+    "Низ слева: интерьер семейного дома и закрытая детская дверь.",
+    "Низ по центру: кабинет мэра.",
+    "Низ справа: дом Громова и два внедорожника."
+  ],
+  "book_evidence": [
+    "PDF 63-64: Маленький город: магазины, автовокзал, рынок, в центре трёхэтажки, далее деревенские дома. Участок двухэтажный, штукатурка потрескалась; внутри линолеум, люминесцентные лампы, дежурное окно, скамьи, два выхода.",
+    "PDF 68-69: Дом мэра близ центра — большой коттедж в стиле средневекового замка с высоким забором. Внутри картины, шкафы с безделушками, позолоченные ручки; кабинет, бумаги и мелкий тёмный пепел.",
+    "PDF 70-71, 76-77: Дом семьи у леса: старый деревянный, покосившаяся ограда; пустые ящики, ржавый велосипед и перевёрнутая тележка во дворе. Внутри чисто. Есть общая комната, кухня, спальня со столом и чёрной книгой; дальняя детская дверь заперта.",
+    "PDF 74-75: Дом Громова новый, двухэтажный, панорамные окна, два дорогих внедорожника; в гостиной паркет, стол и мелкий чёрный пепел.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Шесть панелей: участок с контекстом городка; дежурка; семейный двор; семейный интерьер; кабинет мэра; дом Громова.",
+    "Кабинет мэра смотрит на фрагмент высокого забора, подчёркивая коттеджную роскошь; точная планировка предложена.",
+    "Дом семьи: вид общей комнаты и короткого коридора с закрытой дальней дверью; точная планировка не утверждена.",
+    "Шесть исходных кадров перенесены из сетки 2×3 в 3×2 с сохранением порядка чтения.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "specific_invariants": "Exactly SIX panels in the same 3-columns-by-2-rows arrangement. Preserve the TWO-storey police station and surrounding small town; duty room with benches/window and access routes; Igor and Alyona wooden house yard with empty boxes, rusty bicycle and overturned cart; clean family interior with the distant child door CLOSED; mayor office with its existing furniture, pictures, papers and dark ash; Gromov TWO-storey house with panoramic windows and exactly TWO parked SUVs. These are distinct places, do not mix objects or architectural styles between them. Preserve spring muted young greenery. No new people.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Six-panel 3×2 sequence retained; police station/duty room/family yard/family room/mayor office/Gromov home remain distinct.",
+      "Family courtyard clutter and closed child room preserved; two SUVs remain parked at Gromov home.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false
+}

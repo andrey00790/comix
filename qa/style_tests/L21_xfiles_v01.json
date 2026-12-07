@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L21",
+  "id": "L21",
+  "source_board_id": "L21",
+  "registry_id": "L21",
+  "name": "Сны и прошлое: наблюдение и коридор выстрела",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+  "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9fb0039b-66e5-4a71-a584-aaa5a54d59fa.png",
+  "prompt_file": "prompts/style_tests/L21_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L21_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "4fe7649dbf5d6919822bbaac6d559366255b342c9cac0c572d5d719842f1c082",
+  "prompt_hashes": {
+    "prompts/style_tests/L21_xfiles_ink_v01.txt": "4fe7649dbf5d6919822bbaac6d559366255b342c9cac0c572d5d719842f1c082"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations/L21_past_dreams.png",
+  "source_region": "whole board",
+  "source_board_sha256": "b0fca699eafa7d19d924c41137904889b79427df7277ee345609c3260864b976",
+  "source_prompt_file": "prompts/assets/locations/L21_past_dreams.md",
+  "source_prompt_sha256": "bc277470e25d507b92d30abbbca7579d1e38af44b2a14375076b0e6db22414f1",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L21_past_dreams.png",
+      "sha256": "b0fca699eafa7d19d924c41137904889b79427df7277ee345609c3260864b976",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    9,
+    10,
+    13,
+    51,
+    52,
+    136,
+    137
+  ],
+  "source_pdf_pages_read": [
+    9,
+    10,
+    13,
+    51,
+    52,
+    136,
+    137
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 9–10: длительное ночное наблюдение из машины; тяжёлый воздух, кофе, конденсат на лобовом стекле. Напротив дом без горящих окон; фонарь освещает мокрый забор и жестяной ящик, за шторой второго этажа неясный силуэт.",
+    "PDF 51–52: отдельный фрагмент сна о коридоре, пороге и полосе света под дверью; дверь открывается, тёплый свет, в глубине неразличимый человек поднимает руку.",
+    "Дом наблюдения и коридор явно связаны фразами о том же доме/коридоре (PDF13,51,136). Адрес и личности за дверью не раскрыты.",
+    "PDF 13 («Тот же дом… внутри») и 136 прямо связывают дом наблюдения с коридором; старый source_prompt_file содержит отменённую оговорку о недоказанной связи."
+  ],
+  "design_proposals": [
+    "Модель машины, архитектура фасада, ширина коридора и мебель за дверью неизвестны; предлагаются нейтральные реалистичные формы. Верхняя и нижняя пары — разные фрагменты воспоминания об одном доме; точная планировка в книге не дана.",
+    "В новом промпте исправлена связь дома и коридора по первичному PDF; точная планировка при этом не устанавливается.",
+    "Освещение окна снижено, поскольку PDF 9 сообщает, что в доме не горело ни одно окно."
+  ],
+  "coverage_audit_ids": [
+    "variant_max"
+  ],
+  "actual_views": [
+    "Пустой салон машины наблюдения с кофе и запотевшим стеклом",
+    "Фасад того же дома, мокрый забор, фонарь и почтовый ящик",
+    "Узкий коридор с закрытой дверью и полосой света",
+    "Тот же коридор с открытой дверью и неразличимой тенью в глубине"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Четыре исходные ячейки сохранены; в салоне нет героев, кофе опирается на подстаканники.",
+      "Яркое верхнее окно прежнего изображения приглушено до отражённого фонарного света; тень за занавеской остаётся неопределённой.",
+      "Закрытая и открытая дверь сохраняют левую навеску, коробку, нижний порог и камеру; створка не сливается со стеной.",
+      "В дальней комнате только размытый силуэт с поднятой рукой, лицо не раскрыто; оружие и выстрел не добавлены.",
+      "Вазочка стоит на столе, коврик лежит на полу, перспектива тесного коридора согласована."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9fb0039b-66e5-4a71-a584-aaa5a54d59fa.png",
+      "prompt_file": "prompts/style_tests/L21_xfiles_ink_v01.txt",
+      "prompt_sha256": "4fe7649dbf5d6919822bbaac6d559366255b342c9cac0c572d5d719842f1c082",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Нельзя установить адрес, план дома или личности за шторой/дверью по этим фрагментам.",
+    "Нельзя по листу устанавливать адрес, точную планировку или личности скрытых людей.",
+    "Нижняя пара — фрагмент памяти внутри того же дома; это не подтверждает геометрический обмер здания."
+  ],
+  "resolved_registry_id": "loc_artem_past",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

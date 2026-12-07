@@ -1,0 +1,30 @@
+{
+  "book": {
+    "original_name": "Незакрытый счёт.pdf",
+    "path": "source/book.pdf",
+    "pages": 194,
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19"
+  },
+  "cover": {
+    "original_name": "Незакрытый счёт.psd",
+    "path": "source/cover.psd",
+    "sha256": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8"
+  },
+  "chapter_1": {
+    "pdf_pages": [
+      3,
+      8
+    ],
+    "status": "extracted_for_pilot"
+  },
+  "author_face": {
+    "path": "source/author_face.png",
+    "role": "user-provided identity reference; latest decisions remove facial hair",
+    "sha256": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e"
+  },
+  "author_bar": {
+    "path": "source/author_bar_reference.png",
+    "role": "user-selected architectural reference; adapted to no paintings/no windows",
+    "sha256": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c"
+  }
+}

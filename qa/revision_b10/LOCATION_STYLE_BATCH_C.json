@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-07",
+  "batch": "LOCATION_STYLE_BATCH_C",
+  "status": "completed_awaiting_author_review",
+  "reviewer": "/root/b10_bar_crowd",
+  "count": 8,
+  "items": [
+    {
+      "id": "LA04",
+      "version": "xfiles_ink_v03_style_locked_spring",
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+      "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA04_style_locked_spring.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA04_style_qa.json"
+    },
+    {
+      "id": "LA05",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+      "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA05_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA05_style_qa.json"
+    },
+    {
+      "id": "LA06",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+      "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA06_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA06_style_qa.json"
+    },
+    {
+      "id": "LA07",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+      "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA07_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA07_style_qa.json"
+    },
+    {
+      "id": "LA08",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+      "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA08_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA08_style_qa.json"
+    },
+    {
+      "id": "LA09",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+      "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA09_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA09_style_qa.json"
+    },
+    {
+      "id": "LA10",
+      "version": "xfiles_ink_v02_style_locked",
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+      "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA10_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA10_style_qa.json"
+    },
+    {
+      "id": "LA11",
+      "version": "xfiles_ink_v03_style_locked",
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+      "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_b10/LA11_style_locked.txt",
+      "status": "qa_checked_awaiting_author_review",
+      "author_approved": false,
+      "qa": "qa/revision_b10/LA11_style_qa.json"
+    }
+  ],
+  "all_eight_native_sources_viewed_before_editing": true,
+  "all_eight_outputs_visually_reviewed": true,
+  "style_references": [
+    "review/assets/style_tests/L01_xfiles_ink_v01.png",
+    "pages/raw/xfiles/page_001_xfiles_v01.png"
+  ],
+  "calibration": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "important_checks": [
+    "LA04 final v03 includes spring correction with PDF8/75 support; previous v02 PNG and QA retained as history.",
+    "LA06 one closed book in hall; one open plus two closed in stone circle.",
+    "LA07 empty mirror and wrapped stash; wooden/tile split retained.",
+    "LA08 two black sedans, grey five-door hatchback, two distinct windows and three candles; sparse spring foliage.",
+    "LA09 before/after corridor retains structural plan, one wrapped package on evidence table, no bodies.",
+    "LA10 physical tower windows, no giant red moon, flat landing then spiral stairs, inward opening iron door, young sparse greenery.",
+    "LA11 two narrow broken halves of one third book, three ruptures in circle, stone ceiling, no star-web on covers."
+  ],
+  "conditional_P07_season_review": "qa/revision_b10/P07_season_context_check.json",
+  "common_manifests_approvals_or_pdfs_modified": false,
+  "image_editing_by_code": false,
+  "new_author_approvals": 0
+}

@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-07",
+  "timezone": "Europe/Moscow",
+  "project": "Незакрытый счёт",
+  "scope": "Ridero и Яндекс Книги: цветной постраничный комикс, публикация и монетизация",
+  "status": "official_public_research_complete_partner_TZ_required",
+  "method": {
+    "search_engine": "system1_search_query",
+    "primary_official_sources_only": true,
+    "live_pages_opened": true,
+    "private_contracts_examined": false,
+    "messages_sent": false,
+    "files_uploaded_to_publishers": false,
+    "accounts_created": false,
+    "payments_made": false,
+    "automatic_acceptance_promised": false
+  },
+  "sources": [
+    {
+      "id": "R01",
+      "title": "Ridero: собственный электронный PDF",
+      "url": "https://ridero.ru/faq/elektronnaya-kniga-v-formate-pdf/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn749733718view0",
+      "editorial_updated_at": "2026-10-14",
+      "evidence_type": "route_rule"
+    },
+    {
+      "id": "R02",
+      "title": "Ridero: внутренний PDF для печати",
+      "url": "https://ridero.ru/faq/kak-podgotovit-maket-tekstovogo-blo/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn749733718view1",
+      "editorial_updated_at": "2026-10-14",
+      "evidence_type": "technical_requirements"
+    },
+    {
+      "id": "R03",
+      "title": "Ridero: изображения в редакторе",
+      "url": "https://ridero.ru/faq/kakovy-trebovaniya-k-illyustracziyam-ras/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn442063803view2",
+      "editorial_updated_at": null,
+      "evidence_type": "technical_requirements"
+    },
+    {
+      "id": "R04",
+      "title": "Ridero: размещение изображений и бесплатный лимит",
+      "url": "https://ridero.ru/faq/kak-raspolozhit-illyustracziyu-v-tekste/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn780905159view2",
+      "editorial_updated_at": "2026-09-16",
+      "evidence_type": "technical_requirements"
+    },
+    {
+      "id": "R05",
+      "title": "Ridero: цветная печать",
+      "url": "https://ridero.ru/faq/czvetnaya-i-cherno-belaya-pechat-tirazhej/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn476962471view1",
+      "editorial_updated_at": null,
+      "evidence_type": "route_rule"
+    },
+    {
+      "id": "R06",
+      "title": "Ridero: обложка",
+      "url": "https://ridero.ru/faq/kak-sozdat-svoyu-oblozhku/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn815464894view0",
+      "editorial_updated_at": "2026-09-02",
+      "evidence_type": "technical_requirements"
+    },
+    {
+      "id": "R07",
+      "title": "Ridero: PRO",
+      "url": "https://ridero.ru/faq/chto-takoe-pro-akkaunt-ridero/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn162801189view1",
+      "editorial_updated_at": "2026-10-14",
+      "evidence_type": "pricing_and_features"
+    },
+    {
+      "id": "R08",
+      "title": "Ridero: Яндекс Книги",
+      "url": "https://ridero.ru/faq/bookmate-ot-yandeks/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn749733718view2",
+      "editorial_updated_at": null,
+      "evidence_type": "distribution_and_compensation"
+    },
+    {
+      "id": "R09",
+      "title": "Пример PDF-комикса в Ridero",
+      "url": "https://ridero.ru/books/komanda_sofi_v_mire_chaturangi_2/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn780905159view0",
+      "editorial_updated_at": null,
+      "evidence_type": "catalogue_example_not_policy"
+    },
+    {
+      "id": "R10",
+      "title": "Ridero: роялти и выплаты",
+      "url": "https://ridero.ru/faq/kak-i-skolko-zarabatyvaet-pisatel/",
+      "access_date": "2026-12-07",
+      "web_ref": "turn476962471view2",
+      "editorial_updated_at": "2026-10-14",
+      "evidence_type": "compensation"
+    },
+    {
+      "id": "R11",
+      "title": "Ridero: услуги обложки",
+      "url": "https://ridero.ru/services/cover-design",
+      "access_date": "2026-12-07",
+      "web_ref": "turn190903631view3",
+      "editorial_updated_at": null,
+      "evidence_type": "service_evidence_not_blanket_ai_policy"
+    },
+    {
+      "id": "Y01",
+      "title": "Яндекс Книги: сотрудничество",
+      "url": "https://yandex.ru/support/books/ru/partners",
+      "access_date": "2026-12-07",
+      "web_ref": "turn442063803view0",
+      "editorial_updated_at": null,
+      "evidence_type": "publishing_route"
+    },
+    {
+      "id": "Y02",
+      "title": "Яндекс Книги: личная загрузка",
+      "url": "https://yandex.ru/support/books/ru/search",
+      "access_date": "2026-12-07",
+      "web_ref": "turn442063803view1",
+      "editorial_updated_at": null,
+      "evidence_type": "personal_reading_only"
+    },
+    {
+      "id": "Y03",
+      "title": "Яндекс Книги: комиксы",
+      "url": "https://books.yandex.ru/showcase/all/comicbooks-e4rzXLNc",
+      "access_date": "2026-12-07",
+      "web_ref": "turn162801189view0",
+      "editorial_updated_at": null,
+      "evidence_type": "catalogue_example_not_policy"
+    },
+    {
+      "id": "Y04",
+      "title": "Яндекс Книги: правила отзывов и полок",
+      "url": "https://yandex.ru/support/books/ru/rules",
+      "access_date": "2026-12-07",
+      "web_ref": "turn476962471view0",
+      "editorial_updated_at": null,
+      "evidence_type": "reader_content_scope"
+    }
+  ],
+  "confirmed": [
+    {
+      "id": "CF01",
+      "claim": "Ridero публикует собственный электронный PDF через PRO только в своём магазине.",
+      "source_ids": [
+        "R01"
+      ],
+      "route": "ridero_own_pdf_digital"
+    },
+    {
+      "id": "CF02",
+      "claim": "Существуют отдельные маршруты стандартного чёрно-белого POD и авторского цветного тиража.",
+      "source_ids": [
+        "R01",
+        "R02",
+        "R05"
+      ],
+      "route": "ridero_print"
+    },
+    {
+      "id": "CF03",
+      "claim": "Для заказа только авторского тиража PRO не нужен.",
+      "source_ids": [
+        "R02"
+      ],
+      "route": "ridero_author_print_run"
+    },
+    {
+      "id": "CF04",
+      "claim": "В каталогах обеих площадок существуют комиксы; пример Ridero имеет PDF.",
+      "source_ids": [
+        "R09",
+        "Y03"
+      ],
+      "limitation": "Каталог не является гарантией приёма следующего произведения."
+    },
+    {
+      "id": "CF05",
+      "claim": "Ridero поставляет книги в Яндекс Книги, но совместимость нашего собственного PDF этим не подтверждена.",
+      "source_ids": [
+        "R08",
+        "R01"
+      ],
+      "route": "ridero_to_yandex"
+    },
+    {
+      "id": "CF06",
+      "claim": "Яндекс предлагает автору обращаться к издателю; предложения издательств рассматриваются индивидуально.",
+      "source_ids": [
+        "Y01"
+      ],
+      "route": "publisher_to_yandex"
+    },
+    {
+      "id": "CF07",
+      "claim": "Личная загрузка Яндекс FB2/EPUB доступна только загрузившему читателю.",
+      "source_ids": [
+        "Y02"
+      ],
+      "is_catalogue_publication": false,
+      "is_monetization_route": false
+    },
+    {
+      "id": "CF08",
+      "claim": "Публичные правила Яндекса о контенте относятся к отзывам, комментариям и полкам.",
+      "source_ids": [
+        "Y04"
+      ],
+      "may_apply_as_catalogue_horror_ban": false
+    },
+    {
+      "id": "CF09",
+      "claim": "У Ridero есть услуга обложки с нейросетью и дизайнером.",
+      "source_ids": [
+        "R11"
+      ],
+      "is_blanket_ai_comic_acceptance_policy": false
+    }
+  ],
+  "known_technical_requirements": {
+    "ridero_own_pdf": {
+      "source_ids": [
+        "R01"
+      ],
+      "interior": "PDF",
+      "cover_upload": "разворот обложки",
+      "moderation": true,
+      "preview_generated": false,
+      "isbn_assigned_to_this_digital_route": false,
+      "electronic_store_scope": [
+        "Ridero"
+      ]
+    },
+    "ridero_pdf_interior": {
+      "source_ids": [
+        "R02"
+      ],
+      "standard_pod_trim_mm": [
+        [
+          145,
+          205
+        ],
+        [
+          205,
+          290
+        ]
+      ],
+      "bleed_mm_each_edge_if_needed": 5,
+      "crop_marks": false,
+      "uniform_portrait_pages": true,
+      "single_pages_in_reading_order": true,
+      "text_and_folio_min_margin_mm": 14,
+      "raster_resolution_dpi_at_placed_size": 300,
+      "standard_pod_color": "grayscale",
+      "color_print_or_digital_pdf_color": "RGB, no embedded ICC profiles",
+      "pdf_preset": "Press Quality",
+      "even_page_count": true,
+      "hardcover_multiple": 8,
+      "hardcover_count_includes_technical_pages": true,
+      "scope_note": "Авторский тираж допускает другой согласованный обрезной формат. Итоговое ТЗ перепроверить под заказ."
+    },
+    "ridero_editor_images": {
+      "source_ids": [
+        "R03",
+        "R04"
+      ],
+      "formats": [
+        "JPG",
+        "PNG"
+      ],
+      "color": "RGB",
+      "recommended_color_dpi": 250,
+      "recommended_bw_dpi": 150,
+      "max_file_size_mb_as_written": "10–12",
+      "free_image_count": 3,
+      "more_images_require": "PRO",
+      "full_page_mode_exists": true,
+      "editor_full_page_important_content_inset_mm": 10,
+      "full_page_preview_check_required": true
+    },
+    "ridero_cover": {
+      "source_ids": [
+        "R06"
+      ],
+      "front_template_export": "PNG",
+      "front_min_dpi": 150,
+      "print_spread_recommended_dpi": 300,
+      "distribution_pdf_color": "RGB, no embedded ICC profiles",
+      "bleed_mm": 5,
+      "spine": "Рассчитать по окончательным параметрам бумаги и переплёта; универсальная формула не принята.",
+      "hardcover": "Запросить макет."
+    },
+    "yandex_partner_comic": {
+      "source_ids": [
+        "Y01"
+      ],
+      "public_technical_spec_found": false,
+      "accepted_containers": null,
+      "image_resolution": null,
+      "color_profile": null,
+      "cover_dimensions": null,
+      "file_size_limit": null,
+      "needs_partner_TZ": true
+    },
+    "yandex_personal_upload": {
+      "source_ids": [
+        "Y02"
+      ],
+      "formats": [
+        "FB2",
+        "EPUB"
+      ],
+      "visibility": "uploader_only",
+      "evidence_for_partner_fixed_layout_epub": false
+    }
+  },
+  "compensation_and_costs": {
+    "ridero_pro": {
+      "source_ids": [
+        "R07"
+      ],
+      "currency": "RUB",
+      "month": 2700,
+      "quarter": 6700,
+      "year": 19700,
+      "verified_on": "2026-12-07",
+      "paid_service_not_authorized": true,
+      "retrieval_note": "Устаревший поисковый сниппет с 1500/4000/12000 не использован; цены взяты из открытой страницы.",
+      "own_layout_pod_publications_limit_per_month": 1
+    },
+    "ridero_sales": {
+      "source_ids": [
+        "R10"
+      ],
+      "model": "Автор задаёт желаемое вознаграждение; конечная цена и выплаты зависят от канала и договора.",
+      "withdrawal_minimum_rub": 1000,
+      "withdrawal_requires_author_request": true,
+      "historical_percentage_range_used_as_current_guarantee": false
+    },
+    "ridero_yandex_subscription": {
+      "source_ids": [
+        "R08"
+      ],
+      "model": "Ежемесячный фонд распределяется по относительному потреблению.",
+      "reported_measures": [
+        "characters",
+        "hours"
+      ],
+      "fixed_per_read_rate_verified": false,
+      "graphic_comic_measure_verified": false
+    },
+    "color_print_run": {
+      "source_ids": [
+        "R02",
+        "R05"
+      ],
+      "price": null,
+      "quote_requires": [
+        "trim",
+        "page_count",
+        "paper",
+        "binding",
+        "copy_count",
+        "delivery"
+      ],
+      "not_included_in_current_budget": true
+    }
+  },
+  "unknown_or_partner_confirmation_required": [
+    {
+      "id": "U01",
+      "topic": "Ridero → Яндекс для нашего комикса",
+      "question": "Принимается ли именно цветной постраничный комикс и через какой продукт/файл при ограничении собственного PDF магазином Ridero?",
+      "ask": "Ridero как поставщик",
+      "status": "not_confirmed",
+      "source_ids": [
+        "R01",
+        "R08"
+      ]
+    },
+    {
+      "id": "U02",
+      "topic": "Литрес → Яндекс",
+      "question": "Есть ли действующая доставка этого формата и произведения по выбранному договору автора?",
+      "ask": "Литрес/выбранный поставщик",
+      "status": "not_confirmed_from_public_official_sources",
+      "source_ids": []
+    },
+    {
+      "id": "U03",
+      "topic": "Файл Яндекс",
+      "question": "PDF, EPUB 3 Fixed Layout, пакет изображений или другой формат; ограничения веса, пикселей, цвета, обложки, шрифтов, текстового слоя и чтения?",
+      "ask": "Поставщик/Яндекс",
+      "status": "technical_TZ_required",
+      "source_ids": [
+        "Y01"
+      ]
+    },
+    {
+      "id": "U04",
+      "topic": "Графическое потребление",
+      "question": "Как оплачиваются страницы с рисунками и текстом в облаках; как выглядит отчёт, ставка/удержания и договор?",
+      "ask": "Поставщик Яндекс",
+      "status": "commercial_terms_required",
+      "source_ids": [
+        "R08"
+      ]
+    },
+    {
+      "id": "U05",
+      "topic": "Полноцветная печать",
+      "question": "Подтвердить формат, материал, профиль, PDF, вылеты, безопасную область, корешок, тираж и стоимость; доступность розничных каналов отдельно.",
+      "ask": "Ridero/выбранная типография",
+      "status": "print_TZ_and_quote_required",
+      "source_ids": [
+        "R02",
+        "R05",
+        "R06"
+      ]
+    },
+    {
+      "id": "U06",
+      "topic": "ИИ-иллюстрации",
+      "question": "Есть ли специальные правила приёма и маркировки нашего процесса, требования к подтверждению прав?",
+      "ask": "Каждый выбранный издатель/поставщик",
+      "status": "blanket_policy_not_established",
+      "source_ids": [
+        "R11",
+        "Y01",
+        "Y04"
+      ]
+    },
+    {
+      "id": "U07",
+      "topic": "Метаданные и модерация",
+      "question": "Подтвердить идентификатор/ISBN, возраст, участники, описание, права, специальные требования к хоррор-комиксу.",
+      "ask": "Выбранный канал публикации",
+      "status": "submission_requirements_to_confirm",
+      "source_ids": [
+        "R01",
+        "Y01"
+      ]
+    },
+    {
+      "id": "U08",
+      "topic": "Лимиты Ridero",
+      "question": "Уточнить максимальный вес собственного PDF и точный лимит изображения, указанный как 10–12 МБ.",
+      "ask": "Ridero",
+      "status": "exact_limits_to_confirm",
+      "source_ids": [
+        "R01",
+        "R03"
+      ]
+    }
+  ],
+  "action_checklist": [
+    {
+      "id": "A01",
+      "action": "Сохранить редактируемый оригинал: арт, векторный текст и облака, версии и происхождение материалов.",
+      "phase": "can_prepare_now",
+      "status": "production_recommendation",
+      "official_requirement": false
+    },
+    {
+      "id": "A02",
+      "action": "Собрать локальный пакет технической пробы из имеющихся трёх страниц и обложки.",
+      "phase": "can_prepare_now",
+      "status": "not_a_full_comic"
+    },
+    {
+      "id": "A03",
+      "action": "Выбрать электронный маршрут и подтвердить доставку графического романа в Яндекс.",
+      "phase": "before_distribution_commitment",
+      "depends_on": [
+        "U01",
+        "U02",
+        "U03",
+        "U04"
+      ]
+    },
+    {
+      "id": "A04",
+      "action": "Получить окончательное печатное ТЗ, затем сделать экспорт и физическую пробу.",
+      "phase": "before_print_release",
+      "depends_on": [
+        "U05"
+      ],
+      "payment_requires_author_instruction": true
+    },
+    {
+      "id": "A05",
+      "action": "Продолжать разрешённое производство полного комикса, вычитку и визуальную проверку всех полос.",
+      "phase": "production",
+      "blocked_by_all_unknowns": false
+    },
+    {
+      "id": "A06",
+      "action": "Проверить договор, метаданные, права, файлы и разрешение автора на конкретную подачу/платёж.",
+      "phase": "before_publication",
+      "depends_on": [
+        "U06",
+        "U07",
+        "U08"
+      ],
+      "automatic_submission_allowed": false
+    }
+  ],
+  "not_inferred": [
+    "Общая дистрибуция Ridero не снимает ограничение своего PDF одним магазином.",
+    "Личная загрузка Яндекс не равна публикации и монетизации.",
+    "Каталог комиксов не доказывает принятие нашего файла.",
+    "Правила комментариев не заменяют издательский договор.",
+    "Реклама ИИ-обложки не является общей политикой по ИИ-комиксам.",
+    "Цветной тираж не равен стандартному цветному POD в партнёрских магазинах.",
+    "Никакой прогноз дохода или автоматическое принятие не обещаны."
+  ],
+  "project_constraints": {
+    "only_existing_ChatGPT_budget": true,
+    "extra_services_activated": false,
+    "approved_visuals_changed": false,
+    "pilot_trim_mm": [
+      170,
+      255
+    ],
+    "pilot_is_final_print_master": false,
+    "this_research_reapproves_visuals": false
+  },
+  "report_file": "research/PUBLISHING_RIDERO_YANDEX_CURRENT.md",
+  "report_sha256": "204aa182c4f39275c88dcd50f18eba532222580ba65508e0dc4ab7bd159d2ac9"
+}

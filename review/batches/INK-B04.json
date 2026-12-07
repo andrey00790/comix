@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "review_mode": "adaptive_batches",
+  "format_status": "author_approved",
+  "batch_id": "INK-B04",
+  "batch_size": 5,
+  "review_ids": [
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W"
+  ],
+  "names": [
+    "Дочь Игоря и Алёны",
+    "Громов",
+    "Хозяйка северного магазина",
+    "Сын хозяйки магазина",
+    "Водяной"
+  ],
+  "status": "completed_author_approved",
+  "shown_review_ids": [
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W"
+  ],
+  "approved_new_review_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B",
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W"
+  ],
+  "approved_batch_review_ids": [
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W"
+  ],
+  "pending_review_ids": [],
+  "author_approved": true,
+  "batching_policy": {
+    "mode": "adaptive_batches",
+    "default_cards": 5,
+    "characters": 5,
+    "locations": 3,
+    "props": 5,
+    "consecutive_comic_pages": 3,
+    "cover_concepts": 1,
+    "corrections": "Only the named cards; preserve partial approvals and previously approved files.",
+    "rationale": "A practical review workflow selected at the author’s request; not a measured generation-speed optimum or an output-time guarantee.",
+    "author_request": "а по сколько за раз объектов имеет смысл ты как чат жпт с учетом времени скажи ?\nподбери оптимальный шаг и батч",
+    "chosen_by": "assistant_workflow_choice_author_requested",
+    "initial_batch_at_policy_choice": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07"
+    ]
+  },
+  "scope": "Все пять точных ink_v01 пакета INK-B04 утверждены автором.",
+  "entries": [
+    {
+      "review_id": "E02-C",
+      "registry_id": "char_igor_daughter",
+      "name": "Дочь Игоря и Алёны",
+      "source_board_id": "E02",
+      "source_region": "снизу слева",
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "base_sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+      "prompt_files": [
+        "prompts/style_tests/E02-C_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E02-C_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink rendering and shown additional design views; original approved designs remain approved where recorded.",
+      "preview": "exports/batches/INK_B04/E02-C.png",
+      "shown_views": "4 вида; портрет, профиль, выражение, полная фигура с зайцем и ступнями в носках.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "review_id": "E02-C",
+        "accepted_scope": [
+          "Точный показанный тушевой лист E02-C ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+        ],
+        "limitations": [
+          "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+        "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+        "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E02-D",
+      "registry_id": "char_gromov",
+      "name": "Громов",
+      "source_board_id": "E02",
+      "source_region": "снизу справа",
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "base_sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+      "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3",
+      "prompt_files": [
+        "prompts/style_tests/E02-D_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E02-D_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink rendering and shown additional design views; original approved designs remain approved where recorded.",
+      "preview": "exports/batches/INK_B04/E02-D.png",
+      "shown_views": "5 видов; портрет, профиль, два выражения, центральная фигура до середины бёдер. Обувь и полный рост не предлагаются.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "review_id": "E02-D",
+        "accepted_scope": [
+          "Точный показанный тушевой лист E02-D ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+        ],
+        "limitations": [
+          "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+        "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+        "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E03-A",
+      "registry_id": "char_north_shopkeeper",
+      "name": "Хозяйка северного магазина",
+      "source_board_id": "E03",
+      "source_region": "сверху слева",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E03.png",
+      "base_sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+      "prompt_files": [
+        "prompts/style_tests/E03-A_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E03-A_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink rendering and shown additional design views; original approved designs remain approved where recorded.",
+      "preview": "exports/batches/INK_B04/E03-A.png",
+      "shown_views": "5 видов: портрет, профиль, два выражения, полная фигура.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "review_id": "E03-A",
+        "accepted_scope": [
+          "Точный показанный тушевой лист E03-A ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+        ],
+        "limitations": [
+          "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+        "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+        "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E03-B",
+      "registry_id": "char_north_son",
+      "name": "Сын хозяйки магазина",
+      "source_board_id": "E03",
+      "source_region": "сверху справа",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E03.png",
+      "base_sha256": "703fc92836dcd3c43e7d4ef310e0704757ebb3fa5ae0182ae99b833d2bc27e21",
+      "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+      "prompt_files": [
+        "prompts/style_tests/E03-B_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E03-B_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink rendering and shown additional design views; original approved designs remain approved where recorded.",
+      "preview": "exports/batches/INK_B04/E03-B.png",
+      "shown_views": "5 видов: портрет, профиль, два выражения, полная фигура.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "review_id": "E03-B",
+        "accepted_scope": [
+          "Точный показанный тушевой лист E03-B ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали."
+        ],
+        "limitations": [
+          "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+        "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+        "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+      }
+    },
+    {
+      "review_id": "E03-W",
+      "registry_id": "char_water_spirit",
+      "name": "Водяной",
+      "source_board_id": "E03-W",
+      "source_region": "весь отдельный утверждённый лист",
+      "base_design_approved": true,
+      "base_file": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png",
+      "base_sha256": "d42c4b23f20d8f54104d69b88b4ef064daf66aca104a23b27efaa48236786004",
+      "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef",
+      "prompt_files": [
+        "prompts/style_tests/E03-W_xfiles_ink_v01.txt"
+      ],
+      "qa": "qa/style_tests/E03-W_xfiles_v01.json",
+      "status": "author_approved",
+      "author_approved": true,
+      "approval_scope": "Exact new standalone ink rendering and shown additional design views; original approved designs remain approved where recorded.",
+      "preview": "exports/batches/INK_B04/E03-W.png",
+      "shown_views": "4 состояния одного существа: портрет с отзвуком чужого лица, водная фигура, бревно, ослабленная сухая форма.",
+      "approval_record": {
+        "date": "2026-12-06",
+        "author_message_quote": "согласовано",
+        "author_message_id": null,
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "review_id": "E03-W",
+        "accepted_scope": [
+          "Точный показанный тушевой лист E03-W ink_v01: внешность, одежда, показанные ракурсы/состояния и видимые детали.",
+          "Четыре показанных состояния одного Водяного; будущие сценические изображения не утверждены автоматически."
+        ],
+        "limitations": [
+          "Утверждение относится к пяти карточкам INK-B04, не к другим персонажам, локациям, реквизиту или будущим страницам."
+        ],
+        "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+        "review_document_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+        "attached_library_file_id": "libfile_fde3_f-7d1fd436110081918e07566f9acc39c2_317ef82ee35c8191872b043b5cf52448"
+      }
+    }
+  ],
+  "previous_batch": "review/batches/INK-B03.json",
+  "on_confirm": "Completed; no repeat approval needed for these exact five masters.",
+  "on_changes": "Only new explicit requested changes can alter accepted masters.",
+  "next_review_phase": "continue_remaining_additional_cast_creatures_states_then_locations",
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+  "pdf_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+  "pdf_pages": 5,
+  "pdf_role": "Exact five displayed ink sheets, all explicitly approved.",
+  "generation_calls": 5,
+  "current_review_ids": [],
+  "completed_date": "2026-12-06",
+  "latest_author_quote": "согласовано",
+  "next_batch_id": "INK-B05"
+}

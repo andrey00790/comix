@@ -1,0 +1,118 @@
+{
+  "book_evidence": [
+    "PDF 4: в зале примерно сорок человек, свободные проходы между столами; посетители от студентов до пожилых, едят, пьют и разговаривают. Четыре человека на карточке — пример группы, не весь зал.",
+    "PDF 58: в отдельном кафе в цоколе Отдела старик читает газету двухнедельной давности, официантка приносит Артёму кофе. Возраст старика здесь сохранён."
+  ],
+  "design_proposals": [
+    "Четыре отдельных молодых взрослых лица и современная повседневная одежда в барной группе — визуальное решение адаптации по уточнению автора.",
+    "Разные бытовые группы листа не являются одной компанией и не переносятся целиком в любую локацию."
+  ],
+  "actual_views": [
+    "Верх слева: 2 официантки с накладными рожками без хвостов и 4 молодых современных посетителя за столом.",
+    "Верх справа: старик с газетой и официантка отдельного кафе Отдела.",
+    "Низ слева: 4 отдельных сельских, магазинных и кухонных типажа.",
+    "Низ справа: 2 рабочих, 2 грузчика и 1 прохожий."
+  ],
+  "source_pdf_pages": [
+    4,
+    16,
+    17,
+    19,
+    36,
+    41,
+    50,
+    58,
+    111,
+    121
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "G04",
+  "review_id": "G04",
+  "registry_id": "review_g04",
+  "name": "Бар, кафе Отдела, сельская и городская массовка",
+  "category": "group",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v03_young_bar_no_tails",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+  "image": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+  "output_path": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+  "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+  "image_sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+  "pixels": [
+    1774,
+    887
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+  "source_image_sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+  "source_version_was_author_approved": false,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+    "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+    "version": "xfiles_ink_v02_no_tail",
+    "author_approved": false
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/G04_young_bar_no_tails.txt",
+  "prompt_files": [
+    "prompts/revision_b10/G04_young_bar_no_tails.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/G04_young_bar_no_tails.txt": "1d5d6f886aa0fe95f9a61bd104da2c6c4cf06910e37928743a60a37013ea5669"
+  },
+  "prompt_sha256": "1d5d6f886aa0fe95f9a61bd104da2c6c4cf06910e37928743a60a37013ea5669",
+  "historical_source_qa": "qa/style_tests/G04_revision_2026_12_07.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/G04_revision.json",
+    "sha256": "144728673b77961b8a6c7ee20f88b2705d937fb9cca2023548235e58c44cbfd3"
+  },
+  "limitations": [
+    "Новая точная версия ожидает авторского просмотра; принятие исходного дизайна сохраняется.",
+    "Это референс групп, а не утверждённая сюжетная раскадровка. Состав и плотность людей в каждом кадре должны следовать конкретному эпизоду.",
+    "Остальные три четверти сохранены по содержанию и дизайну; после генеративного редактирования они не попиксельно идентичны исходнику."
+  ],
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "upper_left_people_count": 6,
+    "upper_left_seated_visitors": 4,
+    "upper_left_waitresses": 2,
+    "all_waitresses_no_tails": true,
+    "horns_on_headbands_only": true,
+    "patrons_young_adults": true,
+    "patrons_modern_daily_clothes": true,
+    "upper_right_elderly_man_and_cafe_waitress_preserved": true,
+    "lower_left_village_shop_kitchen_types_preserved": true,
+    "lower_right_workers_movers_passerby_preserved": true,
+    "objects_supported_and_no_floating_drinks_observed": true,
+    "hands_and_joint_connections_reviewed": true,
+    "grid_and_crop_preserved": true,
+    "no_text_or_new_symbols_added": true,
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "reference_files": [
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png"
+    ],
+    "references_viewed_after_generation": true,
+    "controlled_ink_contours": true,
+    "muted_local_colour": true,
+    "broad_form_shadows": true,
+    "no_photorealistic_or_3D_finish_observed": true,
+    "judgment": "The young bar group keeps the existing graphic ink language and the selected C01/C11/pilot finish. Different lighting and a neutral reference background are not a separate style."
+  },
+  "revision_note": "В верхней левой группе четыре посетителя заменены молодыми взрослыми в современной повседневной одежде. Обе официантки без хвостов, рожки накладные. Другие три сюжета и типажи сохранены.",
+  "author_override": "В барной группе — молодые современные посетители; у всех официанток отсутствуют хвосты, остаются накладные рожки. Люди и предметы выбираются по контексту конкретного эпизода.",
+  "reference_inputs": [],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

@@ -1,0 +1,103 @@
+{
+  "source_pdf_pages": [
+    11,
+    13,
+    14,
+    112,
+    113,
+    137,
+    138,
+    160,
+    161,
+    162,
+    163,
+    164,
+    169
+  ],
+  "book_evidence": [
+    "PDF 11,138,160:  — Квартира Макса в старой пятиэтажке у парка, третий этаж; обшарпанный подъезд и старая дверь.",
+    "PDF 13:  — Есть балкон и ночной городской двор; среда остаётся обычной городской квартирой.",
+    "PDF 14:  — Ванная/умывальник и зеркало относятся к бытовым действиям Артёма в квартире Макса.",
+    "PDF 160,161,162,163,164:  — Кухня: тайник под деревянной половицей у окна, свёрток с книгой; дверной проём и выключатель важны для встречи с Виталием. Позже упоминается плитка и щель между половицами; сочетание материалов не закреплено однозначно."
+  ],
+  "design_proposals": [
+    "План подъезда, балкона и ванной предложен для дополнительных ракурсов; существующий L03 не заменён.",
+    "Деревянная полоса у окна с тайником и плиточный проход — открытый вариант адаптации неоднозначного описания материалов. Это не новый утверждённый факт книги.",
+    "Обратный ракурс кухни должен сохранять материалы и предметный характер L03; книга в тайнике закрыта тканью.",
+    "В изображении тайник раскрыт как приподнятый щит из нескольких досок; исходный текст говорит о половице. Его точный размер — визуальное предложение, не изменение канона."
+  ],
+  "actual_views": [
+    "Верх слева: площадка старого подъезда с деревянной дверью.",
+    "Верх справа: балкон с открытой дверью и мокрым двором.",
+    "Низ слева: ванная, умывальник и пустое зеркало.",
+    "Низ справа: кухня от окна и открытого тайника к входу; деревянная зона пола и плиточный проход."
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Сочетание деревянного участка у окна с плиткой прохода требует отдельного авторского согласования из-за неоднозначности материалов в тексте.",
+    "Лист не устанавливает размеры квартиры и план всех комнат; подъезд, балкон и ванная — предлагаемые дополнительные ракурсы."
+  ],
+  "date": "2026-12-07",
+  "id": "LA07",
+  "review_id": "LA07",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+  "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "source_image": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+  "source_image_sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+  "source_qa": "qa/style_tests/LA07_xfiles_v01.json",
+  "source_qa_sha256": "c1c1fcfe43eb01f74b9857f51ce38336416a083fe15d09f24e74f09e4201b339",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "prompt_file": "prompts/revision_b10/LA07_style_locked.txt",
+  "prompt_sha256": "ef87a4d51c0d01f2768d1d3be4229ba3bbff5e36e805d17a2c5cd5fc073f2433",
+  "generation_tool": "built_in_image_gen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "generation_output": "/workspace/scratch/89b0d549f118/generated_images/exec-6ae429c0-65d3-407c-b1a8-22445dd7ee17.png",
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "style_calibration": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота: увереннее контур, крупнее связанные тени и цветовые плоскости, меньше мелкой фактуры и мягкого рендера. Планировка, состав кадров и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Сохранены лестничная площадка и деревянная дверь, балкон с ночным мокрым двором, ванная с пустым зеркалом и связной сантехникой, кухня с поднятым деревянным щитом тайника. В тайнике один закрытый свёрток. Деревянная зона у окна и плиточный проход сохранены; лица или новая география не добавлены. Износ стен, капли и отражения обобщены, функция предметов читается.",
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "author_review_required": true,
+  "preservation_note": "Semantic content and design preserved after full visual review; no claim of pixel-exact preservation during generative style editing."
+}

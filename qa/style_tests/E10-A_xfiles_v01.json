@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E10-A",
+  "id": "E10-A",
+  "registry_id": "char_sushi_manager",
+  "name": "Менеджер суши-бара",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+  "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/E10-A_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E10-A_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "59657b77c2e1ebe59f1635c296f2ffb30ad174d25cfb97c1c4984018a0ab164a",
+  "prompt_hashes": {
+    "prompts/style_tests/E10-A_xfiles_ink_v01.txt": "59657b77c2e1ebe59f1635c296f2ffb30ad174d25cfb97c1c4984018a0ab164a"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-eb2a68d3-42ba-43fa-9450-f69ef382be13.png",
+  "source_board": "review/assets/extra_characters/E10.png",
+  "source_region": "top-left quarter",
+  "source_board_sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E10.png",
+      "region": "top-left quarter",
+      "sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "author_approved": false,
+      "role": "identity candidate, selected person only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "drawing medium and muted flat colors only; no face/body/tattoo/costume transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    41
+  ],
+  "source_pdf_pages_read": [
+    41
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Менеджер бледнеет от вопросов, защищает Вячеслава, сообщает о ночной работе курьера и передаёт адреса доставок.",
+    "Подробное лицо, возраст, причёска и одежда в книге не заданы."
+  ],
+  "design_proposals": [
+    "Видимый возраст около35, тёмные волосы с боковым пробором, вытянутое лицо, худощавая комплекция, тёмно-синяя рубашка и часы перенесены из неутверждённого верхнего левого E10.",
+    "Тёмные брюки и обычная обувь — новые предложения, также предложены профиль и дополнительные выражения."
+  ],
+  "actual_views": [
+    "Крупный портрет3/4",
+    "Профиль",
+    "Первое выражение",
+    "Второе выражение",
+    "Полный рост"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_a",
+    "checks": [
+      "Пять видов, вытянутое лицо, одна причёска с боковым пробором, тёмно-синяя рубашка и тревожная мимика согласованы.",
+      "Кисти естественно соединены перед корпусом; два больших пальца, перекрывающиеся остальные пальцы и запястья читаются без лишних суставов. Часы закреплены на левом запястье.",
+      "Полная фигура и обе ступни целиком, вес на поверхности; униформа повара или дополнительная биография не добавлены."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-eb2a68d3-42ba-43fa-9450-f69ef382be13.png",
+      "prompt_file": "prompts/style_tests/E10-A_xfiles_ink_v01.txt",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Исходная групповая ячейка и этот новый отдельный лист ещё не утверждены автором. Решение ожидается по точному показанному PNG/PDF.",
+    "Нейтральный эталон внешности не утверждает автоматически будущие сюжетные состояния или сцены."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E10-A",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E10-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

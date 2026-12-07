@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "review_id": "C12",
+  "name": "Бармен",
+  "batch_id": "INK-B02",
+  "status": "author_approved",
+  "selected_option": "B",
+  "author_approved": true,
+  "approved_other_core_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+  ],
+  "scope": "Выбрать прежний ink_v01 или пробный мудрый/мистический ink_v02_mystic либо запросить правки. Подтверждение других четырёх персонажей не является выбором C12.",
+  "options": [
+    {
+      "id": "A",
+      "label": "Прежний",
+      "file": "review/assets/style_tests/C12_xfiles_ink_v01.png",
+      "version": "xfiles_ink_v01",
+      "sha256": "f3daee870426910697e766666c22e3344f4579feab05c786a39a999dafb80928",
+      "status": "not_selected_retained_history",
+      "rejected": false,
+      "author_approved": false
+    },
+    {
+      "id": "B",
+      "label": "Мудрый, с тонким намёком на мистику",
+      "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+      "version": "xfiles_ink_v02_mystic",
+      "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+      "status": "author_approved",
+      "rejected": false,
+      "author_approved": true,
+      "prompt": "prompts/style_tests/C12_xfiles_ink_v02_mystic.txt",
+      "qa": "qa/style_tests/C12_xfiles_v02_mystic.json"
+    }
+  ],
+  "on_confirm": "Record only the exact selected option and hash after explicit author choice; preserve the other option in history.",
+  "next_action": "Choice complete. Continue additional cast INK-B03.",
+  "active": false,
+  "approval_quote": "согласована вторая версия",
+  "approval_decision_id": "C12_INK_V02_MYSTIC_APPROVED",
+  "approved_master": {
+    "file": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+    "version": "xfiles_ink_v02_mystic",
+    "sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b"
+  }
+}

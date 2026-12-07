@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "batch_id": "INK-B10",
+  "status": "succeeded",
+  "source_receipt": "review/INK_B10_PDF_SAVE_RECEIPT.json",
+  "new_author_approvals_recorded": false,
+  "changes": {
+    "file": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "sha256": "78931638374d0fb27f058a07a68ab36fffd8ddb032e379033a7d8fc129623eaf",
+    "bytes": 27481802,
+    "pages": 50,
+    "visual_sheets": 43,
+    "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_000000009a2881f4acd9b71fcf19170a",
+    "version": 1,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_b10/INK_B10_CHANGES_PDF_BUILD.json",
+    "style_reference_page": 7,
+    "key_pages": {
+      "G04": 8,
+      "P02": 9,
+      "P07": 10,
+      "E07-B": 11,
+      "C01": 12,
+      "C11": 13
+    }
+  },
+  "full": {
+    "file": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "sha256": "9a9b0a8a1fe935e244c77d5fe13623d58fca038b534b22d9c039fde74cec4fd1",
+    "bytes": 37637943,
+    "pages": 118,
+    "visual_sheets": 65,
+    "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_000000001e9081f4b71ecf809f3f3e44",
+    "version": 1,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_b10/INK_CURRENT_UPDATED_PDF_BUILD.json",
+    "style_reference_page": 7,
+    "key_pages": {
+      "C01": 11,
+      "C11": 12,
+      "E07-B": 13,
+      "G04": 19,
+      "P02": 67,
+      "P07": 72
+    }
+  }
+}

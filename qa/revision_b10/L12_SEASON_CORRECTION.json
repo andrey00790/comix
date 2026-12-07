@@ -1,0 +1,23 @@
+{
+  "id": "L12",
+  "date": "2026-12-07",
+  "recorded_before_generation": true,
+  "status": "author_request_context_logic_parent_authorised",
+  "source_file": "source/book.pdf",
+  "source_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_evidence": [
+    {
+      "physical_pdf_page": 8,
+      "exact_quote": "Стояло весеннее утро."
+    },
+    {
+      "physical_pdf_page": 106,
+      "exact_quote": "На следующий день, ближе к вечеру,"
+    }
+  ],
+  "interpretation": "Spring continuity is explicit early in the story and is carried into this continuing case; the later location passage does not itself repeat the season. Old wet leaf litter is not a defect.",
+  "observed_source_issue": "Bright fresh yellow leaf carpet and sparse yellow outdoor leaves read as autumn.",
+  "narrow_correction": "AUTHORISED CONTEXT CORRECTION — SEASON\nThe ongoing story is set in spring (book physical page 8); chapter 8 follows the prior river case on the next day (page 106). Remove the obvious fresh golden autumn leaf carpet around the house. Keep the same trees and rain, with mostly bare early-spring branches and sparse small muted green buds rather than yellow autumn foliage; a little OLD dark wet litter is plausible. This is a narrow seasonal consistency correction, not a lush summer makeover. Keep all indoor plants, geranium, windows, weather, lighting and narrative objects unchanged.",
+  "invariants": "Keep panel layout, weather, light, building and tree topology, objects and narrative states. No new people or vegetation masses.",
+  "author_approved_result": false
+}

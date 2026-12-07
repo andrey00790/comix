@@ -1,0 +1,45 @@
+{
+  "batch": "INK-B02",
+  "date": "2026-12-06",
+  "status": "ready_for_author_review",
+  "author_approved": false,
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_02.pdf",
+  "pdf_sha256": "39bec43373790518f73ed283e8dfb95839294ef0bebe3e438213f187516aec59",
+  "pdf_bytes": 17452757,
+  "pages": 5,
+  "page_format": "A4 landscape",
+  "ids_in_order": [
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "source_artwork_unchanged": true,
+  "source_pixel_and_id_mapping_verified": true,
+  "visual_preview_review": {
+    "completed": true,
+    "ids_reviewed": [
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "results": [
+      "Все пять страниц просмотрены целиком.",
+      "Заголовки, имена, ID, статус и номера страниц читаемы и не перекрывают рисунок.",
+      "На каждой странице соответствующий персонаж; полный исходный лист показан без обрезки и без изменения пропорций.",
+      "Использованы окончательные C11 и C12 с хешами, подтверждёнными root.",
+      "Замечаний к размещению в PDF не обнаружено; художественное утверждение новых пяти мастеров остаётся за автором."
+    ]
+  },
+  "build_receipt": "exports/batches/INK_B02/build_receipt.json",
+  "previews": [
+    "exports/batches/INK_B02/C08.png",
+    "exports/batches/INK_B02/C09.png",
+    "exports/batches/INK_B02/C10.png",
+    "exports/batches/INK_B02/C11.png",
+    "exports/batches/INK_B02/C12.png"
+  ]
+}

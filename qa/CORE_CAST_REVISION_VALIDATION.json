@@ -1,0 +1,14 @@
+{
+  "result": "passed",
+  "core_characters": 12,
+  "core_approved": 11,
+  "new_core_candidate": "C03",
+  "other_new_approvals": 0,
+  "previous_location_approval_retained": "L01",
+  "additional_water_candidate": "E03-W",
+  "all_approved_image_hashes_match": true,
+  "catalogue_cards": 52,
+  "core_pdf_pages": 13,
+  "extra_generated_boards": 0,
+  "source_pdf_unchanged": true
+}

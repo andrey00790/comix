@@ -1,0 +1,895 @@
+{
+  "schema_version": "1.3",
+  "batch_id": "INK-B09",
+  "batch_size": 10,
+  "review_mode": "targeted_revisions_one_pdf",
+  "status": "awaiting_author_review",
+  "author_approved": false,
+  "format_status": "author_approved",
+  "review_ids": [
+    "E07-B",
+    "E08",
+    "C01",
+    "C11",
+    "G04",
+    "P02",
+    "L19",
+    "LA11",
+    "P09",
+    "B01-D"
+  ],
+  "pending_review_ids": [
+    "E07-B",
+    "E08",
+    "C01",
+    "C11",
+    "G04",
+    "P02",
+    "L19",
+    "LA11",
+    "P09",
+    "B01-D"
+  ],
+  "shown_review_ids": [
+    "E07-B",
+    "E08",
+    "C01",
+    "C11",
+    "G04",
+    "P02",
+    "L19",
+    "LA11",
+    "P09",
+    "B01-D"
+  ],
+  "approved_batch_review_ids": [],
+  "approved_new_review_ids": [
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C12",
+    "E01-A",
+    "E01-B",
+    "E01-C",
+    "E02-A",
+    "E02-B",
+    "E02-C",
+    "E02-D",
+    "E03-A",
+    "E03-B",
+    "E03-W",
+    "E03-C",
+    "E04-A",
+    "E04-B",
+    "E04-C",
+    "E04-D",
+    "E05-A",
+    "E05-B",
+    "E05-C",
+    "E06-A",
+    "E06-B",
+    "E06-C",
+    "E07-A",
+    "E09-A",
+    "E09-B",
+    "E09-C",
+    "E09-D",
+    "E10-A",
+    "E10-B",
+    "E10-C",
+    "E10-D",
+    "E11-A",
+    "E11-B",
+    "E11-C",
+    "E11-D",
+    "E12-A",
+    "E12-B",
+    "E12-C",
+    "E12-D",
+    "E13-A",
+    "E13-B",
+    "E13-C",
+    "E13-D",
+    "G01",
+    "G02",
+    "G03",
+    "B01-A",
+    "B01-B",
+    "B01-C",
+    "B02",
+    "B03",
+    "V01",
+    "V02",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "L01",
+    "L01_plan",
+    "L01b",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "L16",
+    "L17",
+    "L18",
+    "L20",
+    "L21",
+    "LA01",
+    "LA02",
+    "LA03",
+    "LA04",
+    "LA05",
+    "LA06",
+    "LA07",
+    "LA08",
+    "LA09",
+    "LA10",
+    "P01",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "K01"
+  ],
+  "entries": [
+    {
+      "review_id": "E07-B",
+      "registry_id": "char_epilogue_silhouettes",
+      "audit_id": null,
+      "name": "Женщина и ребёнок в эпилоге",
+      "category": "epilogue_pair",
+      "source_board_id": "E07",
+      "source_region": "справа",
+      "source_pdf_pages": [
+        190,
+        191
+      ],
+      "role_note": "Один парный образ. Свет скрывает лица; личности и пол ребёнка не раскрываются.",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E07.png",
+      "base_sha256": "0d15a4b5c2db2e041aa48c9da5720455bdeba8b6078a3f49f092a63e8565abf9",
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "version": "xfiles_ink_v02_light",
+      "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+      "prompt_files": [
+        "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt"
+      ],
+      "qa": "qa/style_tests/E07-B_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "coverage_audit_ids": [
+        "char_epilogue_silhouettes"
+      ],
+      "canon": [
+        "PDF190–191: у открытой двери женщина и маленький ребёнок; свет скрывает лица. Имена не раскрываются."
+      ],
+      "design_proposals": [
+        "Одежда, позы и размер силуэтов предложены. Пол ребёнка, личности и природа финала не определяются."
+      ],
+      "panel_map": [
+        "Два варианта освещения одной анонимной пары"
+      ],
+      "source_prompt_file": "prompts/assets/extra_characters/E07.md",
+      "production_method": "built_in_image_gen",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Светлая анонимная пара почти фронтально",
+        "Та же пара под небольшим углом; ребёнок делает шаг из светлой двери"
+      ],
+      "generation_calls": 1,
+      "visual_qa_passed": true,
+      "revision_note": "Усилен тёплый свет из двери. Лица женщины и ребёнка остаются скрытыми; позы и два вида сохранены.",
+      "author_override": "Автор попросил больше света. Лица и личности женщины и ребёнка, пол ребёнка и природа финала не раскрываются.",
+      "previous_version": {
+        "file": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+        "sha256": "49eea1630f537ecd1d6ab863fc02f103ee7962fa1a13061d6c3f0eb24a7719c5",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": false
+      }
+    },
+    {
+      "review_id": "E08",
+      "registry_id": "group_developer_thugs",
+      "audit_id": "group_developer_thugs",
+      "name": "Трое бандитов застройщика",
+      "category": "group",
+      "source_board_id": "E08",
+      "source_region": "все трое",
+      "source_pdf_pages": [
+        46,
+        47,
+        48,
+        49,
+        55
+      ],
+      "role_note": "Три различимых мужчины. Этот лист фиксирует внешность; оружие ставится по отдельным сценам.",
+      "base_design_approved": false,
+      "base_file": "review/assets/extra_characters/E08.png",
+      "base_sha256": "f77c7d08b193b025b74aa72eab623c1ab8d97eca5cfa2a8dae935ee505e95980",
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "version": "xfiles_ink_v02_hostile",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "prompt_files": [
+        "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt"
+      ],
+      "qa": "qa/style_tests/E08_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "coverage_audit_ids": [
+        "group_developer_thugs"
+      ],
+      "canon": [
+        "PDF 46: трое мужчин — крупные, крепкие, в кожаных куртках и берцах; привычны к насилию.",
+        "PDF 46–47: лысый с мясистым лицом и массивной цепью; выступает вперёд, говорит и бьёт Антона. Имя и формальный ранг не названы.",
+        "PDF 46–47: молодой нервный мужчина сначала с ножом; в других моментах эпизода у него секатор и пистолет.",
+        "PDF 46–49: третий участник не имеет индивидуального портретного описания сверх общих признаков группы.",
+        "PDF 48: всех троих убивает Вячеслав. PDF 55: Виталий обозначает их как трёх убийц из строительного бизнеса.",
+        "Эта группа не отождествлена с Громовым, людьми мэра или пятью бойцами Семёна."
+      ],
+      "design_proposals": [
+        "Левый: видимый возраст около 45; конкретное лицо, тёмная футболка и брюки — предложение.",
+        "Центральный: возраст около 25, короткие тёмные волосы и угловатое лицо — предложение; в карточке показан только нож, без смешивания разных фаз эпизода.",
+        "Правый: возраст около 40, русые волосы, продолговатое лицо и естественная неровная линия носа — предложение; не новый канонический шрам.",
+        "Точные оттенки курток, брюк, материал цепи и оружейные модели источником не заданы."
+      ],
+      "panel_map": [
+        "left / Лысый с массивной цепью",
+        "center / Молодой нервный с ножом",
+        "right / Третий крепкий бандит"
+      ],
+      "source_prompt_file": "prompts/assets/extra_characters/E08.md",
+      "production_method": "built_in_image_gen",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Верхний левый: крупный портрет лысого мужчины с цепью.",
+        "Верхний центральный: крупный портрет молодого нервного мужчины в худи.",
+        "Верхний правый: крупный портрет третьего мужчины в вязаном свитере.",
+        "Нижний левый: полный рост лысого мужчины, обе руки пустые.",
+        "Нижний центральный: полный рост молодого мужчины, обе руки пустые.",
+        "Нижний правый: полный рост третьего мужчины, обе руки пустые."
+      ],
+      "generation_calls": 1,
+      "visual_qa_passed": true,
+      "revision_note": "Лица троих бандитов стали более жестокими и презрительными. Сохранены три разных человека, одежда и шесть видов.",
+      "author_override": "Автор попросил усилить неприятность выражений лиц. Новые шрамы, биографии, оружие и этнические маркеры не вводятся.",
+      "previous_version": {
+        "file": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+        "sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": false
+      }
+    },
+    {
+      "review_id": "C01",
+      "registry_id": "char_artem",
+      "name": "Артём",
+      "category": "core_character",
+      "source_pdf_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        51,
+        52,
+        53,
+        188,
+        189,
+        190,
+        191
+      ],
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "version": "xfiles_ink_v02_stars",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "qa": "qa/style_tests/C01_revision_2026_12_07.json",
+      "canon": [
+        "Амнезия и профессиональные рефлексы. Внешность v05 принята автором. Число меток на левом запястье зависит от события."
+      ],
+      "design_proposals": [],
+      "panel_map": [],
+      "author_approved": false,
+      "status": "ready_for_author_review",
+      "base_design_approved": true,
+      "production_method": "built_in_image_gen",
+      "prompt_files": [
+        "prompts/style_tests/C01_xfiles_ink_v02_stars.txt"
+      ],
+      "visual_qa_passed": true,
+      "revision_note": "Пять пентаграмм на левом запястье заменены пятью лучистыми звёздами. Лицо, тело, одежда и остальные виды сохранены.",
+      "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+      "actual_views": [
+        "Крупный портрет, профиль и выражение лица",
+        "Полный рост спереди и сзади",
+        "Анатомически левое запястье: ровно пять лучистых меток"
+      ],
+      "previous_version": {
+        "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+        "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": true
+      }
+    },
+    {
+      "review_id": "C11",
+      "registry_id": "char_waitress",
+      "name": "Официантка бара",
+      "category": "core_character",
+      "source_pdf_pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "version": "xfiles_ink_v04_no_tail_celestial",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "qa": "qa/style_tests/C11_revision_2026_12_07.json",
+      "canon": [
+        "Красная юбка, чёрные топ и сапоги, декоративные рожки и хвост. Внешность принята по пилоту. Одна звезда в пламени и льду раскрывается по книге."
+      ],
+      "design_proposals": [],
+      "panel_map": [],
+      "author_approved": false,
+      "status": "ready_for_author_review",
+      "base_design_approved": true,
+      "production_method": "built_in_image_gen",
+      "prompt_files": [
+        "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt"
+      ],
+      "visual_qa_passed": true,
+      "revision_note": "Удалён хвост. Сохранены накладные рожки, лицо и одежда. Одна звезда между огнём и льдом теперь имеет светлый центр и свободные лучи.",
+      "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются. У всех официанток удалены декоративные хвосты; остаются накладные рожки на ободке.",
+      "actual_views": [
+        "Портрет, профиль, два выражения и полный рост",
+        "Накладные рожки, хвост отсутствует",
+        "Одна светящаяся звезда в пламени и льду в четырёх видах с видимой меткой"
+      ],
+      "previous_version": {
+        "file": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+        "sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": true
+      }
+    },
+    {
+      "review_id": "G04",
+      "registry_id": "review_g04",
+      "audit_id": null,
+      "name": "Бар, кафе Отдела, сельская и городская массовка",
+      "category": "group",
+      "source_board_id": "G04",
+      "source_region": "весь лист",
+      "source_pdf_pages": [
+        4,
+        16,
+        17,
+        19,
+        36,
+        41,
+        50,
+        58,
+        111,
+        121
+      ],
+      "role_note": "Four explicitly labelled group subpanels. Labels distinguish people from different scenes; layouts do not establish joint meetings, identities across cities or fixed crowd counts.",
+      "base_design_approved": false,
+      "base_file": "review/assets/groups/G04.png",
+      "base_sha256": "de98b3c4038fc9a2a480fce7460eea85c292548ddd620097d8a6ea27adec75fa",
+      "coverage_audit_ids": [
+        "group_bar_background",
+        "group_department_cafe",
+        "group_sushi_staff",
+        "group_likhobory_background",
+        "north_villagers",
+        "group_city_background",
+        "group_construction_workers",
+        "zoya_movers",
+        "neighbors"
+      ],
+      "canon": [
+        "PDF 4: в баре примерно 40 человек, от студентов до пожилых; официантки в красных коротких юбках, чёрных сапогах и топах, с ободками-рожками и декоративными хвостами. Верхняя левая ячейка — только образец публики.",
+        "Авторское визуальное правило: утверждённые основные бар и официантка сохраняются; картины со стен удалены. Новые официантки имеют отдельные лица и не заменяют C11.",
+        "PDF 58: в кафе в цоколе Отдела старик читает газету двухнедельной давности, официантка приносит кофе. Они не отождествлены с персонажами обычного городского кафе PDF 14–15.",
+        "PDF 16–17, 19, 36: жители Лихоборов и люди в магазине, настороженное отношение к чужаку, коллективный подарок деревни. Индивидуальные портреты и точный состав массовки не заданы.",
+        "PDF 41: за стойкой суши-бара работают повара; менеджер — отдельный человек и уже находится на E10.",
+        "PDF 50: рабочие в оранжевых жилетах отдыхают на бетонных блоках, один дремлет у экскаватора. PDF 111: грузчики носят коробки при переезде Зои. PDF 121: обычные городские люди во дворе/у машин.",
+        "Разные бытовые группы не объединены в новую постоянную компанию и не считаются одними людьми в разных населённых пунктах."
+      ],
+      "design_proposals": [
+        "Бар: две дополнительные официантки с разными причёсками и четыре посетителя разных возрастов — образец; лица, число изображённых и позиции за столом предложены.",
+        "Кафе: старик около 75 в пиджаке и свитере, официантка около 40 с пучком и фартуком — предложенные лица и одежда; газета и кофе заданы источником.",
+        "Сельская/магазинная/кухонная ячейка: четыре самостоятельных типажа — пожилая женщина, молодой сельский мужчина, работница магазина, повар. Возраст, пол части массовки и одежда — предложения; это монтаж людей из разных эпизодов.",
+        "Городская ячейка: два рабочих, два грузчика и один прохожий. Их количество, лица, возраст и одежда, кроме оранжевых жилетов и коробок, предложены.",
+        "Читаемый газетный текст и логотипы не генерируются; при необходимости они будут отдельными слоями в комиксе."
+      ],
+      "panel_map": [
+        "top_left / Две другие официантки и посетители бара",
+        "top_right / Старик с газетой и официантка кафе Отдела",
+        "bottom_left / Сельские жители, работница магазина, повар суши-бара",
+        "bottom_right / Рабочие, грузчики и городской прохожий"
+      ],
+      "source_prompt_file": "prompts/assets/groups/G04.md",
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "version": "xfiles_ink_v02_no_tail",
+      "prompt_files": [
+        "prompts/revision_2026_12_07/G04_v02_remove_tail.txt"
+      ],
+      "qa": "qa/style_tests/G04_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "production_method": "built_in_image_gen",
+      "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "pixels": [
+        1774,
+        887
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Верх слева: 2 другие официантки и 4 посетителя бара",
+        "Верх справа: старик с газетой и официантка кафе",
+        "Низ слева: 4 отдельных сельских/магазинных/кухонных типажа",
+        "Низ справа: 2 рабочих, 2 грузчика, 1 прохожий"
+      ],
+      "generation_calls": 1,
+      "visual_qa_passed": true,
+      "revision_note": "Удалён хвост официантки. Обе официантки бара остались с накладными рожками; остальные группы и предметы сохранены.",
+      "author_override": "У всех официанток удалены декоративные хвосты; остаются накладные рожки на ободке.",
+      "previous_version": {
+        "file": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+        "sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": false
+      }
+    },
+    {
+      "review_id": "P02",
+      "registry_id": "prop_p02",
+      "audit_id": null,
+      "name": "Метки и ритуальные знаки",
+      "category": "prop",
+      "source_board_id": "P02",
+      "source_region": "весь лист",
+      "source_pdf_pages": [
+        6,
+        32,
+        45,
+        98,
+        142,
+        158,
+        165,
+        170,
+        188
+      ],
+      "role_note": "",
+      "base_design_approved": false,
+      "base_file": "review/assets/objects/P02_symbols.png",
+      "base_sha256": "5869df88ce8ac28c3660310cf220b4144bb348cf955a0359f10e9a933de6a5ed",
+      "coverage_audit_ids": [
+        "variant_artem_anton_continuity"
+      ],
+      "canon": [
+        "Левое запястье: 5→4→3→2→1→0; PDF 170 — четыре следа и последняя звезда ниже.",
+        "У официантки одна звезда в пламени и льду. Знак у башни: три дуги, три клина, разомкнутая звезда."
+      ],
+      "design_proposals": [
+        "Геометрия рисунков; расположение исчезающих позиций не задано книгой."
+      ],
+      "panel_map": [],
+      "source_prompt_file": "prompts/assets/objects/P02.md",
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "version": "xfiles_ink_v02_celestial",
+      "prompt_files": [
+        "prompts/style_tests/P02_xfiles_ink_v02_celestial.txt"
+      ],
+      "qa": "qa/style_tests/P02_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "production_method": "deterministic_vector_diagram",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "pixels": [
+        1800,
+        1440
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Шесть стадий счёта",
+        "Обновлённый C11 без хвоста",
+        "Три части книг",
+        "Знак башни с раздельными лучами"
+      ],
+      "generation_calls": 0,
+      "visual_qa_passed": true,
+      "revision_note": "Обновлена вся схема звёзд и вставка C11. Счёт5→4→3→2→1→0 сохранён; звёздного переплетения больше нет.",
+      "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+      "previous_version": {
+        "file": "review/assets/style_tests/P02_xfiles_ink_v01.png",
+        "sha256": "07b0207297f32287fd51a3847562fcef3f030c60bc0353d9c028aa584498b0fe",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": false
+      }
+    },
+    {
+      "review_id": "L19",
+      "registry_id": "loc_tower",
+      "audit_id": null,
+      "name": "Водонапорная башня: ориентир, видение и штурм",
+      "category": "location",
+      "source_board_id": "L19",
+      "source_region": "весь лист",
+      "source_pdf_pages": [
+        8,
+        81,
+        117,
+        164,
+        165,
+        166,
+        170,
+        175,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      "role_note": "",
+      "base_design_approved": false,
+      "base_file": "review/assets/locations/L19_water_tower_physics_v03.png",
+      "base_sha256": "c2bc6f38078171f347658bd19775343bbb4b458957033236072b092d40609a49",
+      "coverage_audit_ids": [],
+      "canon": [
+        "PDF 8: старая кирпичная водонапорная башня с заколоченными окнами в конце городской улицы. PDF 81,117: ориентир над крышами/рекой.",
+        "PDF 164–166,170: в видении узнаваемая башня стала чёрной, гладкой, без окон, с узким тёмно-алым поясом света; огромная красная луна и поле, искажающееся как вода. Это особое пророческое состояние.",
+        "PDF 179–183: физическая башня при штурме узкая и чёрная, с вертикальными окнами/багровыми вспышками; широкое плоское поле, бетонные блоки, ямы старых траншей; ступени и железная дверь с узором.",
+        "PDF 183–185: внутри спиральная лестница, каменный ритуальный зал на верхней площадке без отдельной двери; багровый круг на полу, три разные книги в вершинах треугольника, перила и тёмный карниз. PDF 178: вентиляционная галерея с наружным техническим люком."
+      ],
+      "design_proposals": [
+        "Силуэт цилиндрической промышленной башни, число ярусов, форма кровли, поле зрения и схема лестницы — проектные решения.",
+        "В одном листе строго разделены временные состояния; ранний вид сохраняет кирпич, физический штурм — окна, видение — гладкие стены без окон."
+      ],
+      "panel_map": [
+        "Ранний ориентир в Затонске",
+        "Пророческое видение — отдельное состояние",
+        "Физическая башня: подход и вход",
+        "Спиральная лестница и верхний ритуальный зал"
+      ],
+      "source_prompt_file": "prompts/assets/physics/L19_iron_door_v03.txt",
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "version": "xfiles_ink_v02_radial_sign",
+      "prompt_files": [
+        "prompts/style_tests/L19_xfiles_ink_v02_radial_sign.txt"
+      ],
+      "qa": "qa/style_tests/L19_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "production_method": "built_in_image_gen",
+      "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Ранняя кирпичная башня с заколоченными окнами в городской улице",
+        "Отдельное видение: гладкая чёрная башня без окон, алая полоса и красная луна",
+        "Физическая башня ночью: вертикальные окна, железная дверь и ступени",
+        "Каменный верхний зал с перилами, кругом и тремя книгами"
+      ],
+      "generation_calls": 2,
+      "visual_qa_passed": true,
+      "revision_note": "С обложки третьей книги удалена звёздная сеть. Архитектура башни, ритуальный круг, три книги и освещение сохранены.",
+      "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+      "previous_version": {
+        "file": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+        "sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": true
+      }
+    },
+    {
+      "review_id": "LA11",
+      "registry_id": "loc_la11",
+      "audit_id": null,
+      "name": "Башня: лестница, галерея, зал и прерванный ритуал",
+      "category": "location",
+      "source_board_id": "LA11",
+      "source_region": "весь лист",
+      "source_pdf_pages": [
+        151,
+        178,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "role_note": "",
+      "base_design_approved": false,
+      "base_file": "review/assets/locations_additional/LA11.png",
+      "base_sha256": "846a9a44b49aa89881004f007a6d547241c60b4f34a961410b8617612d74c87f",
+      "coverage_audit_ids": [],
+      "canon": [
+        "PDF 183–184: винтовая лестница поднимается в красноватый сумрак, затем зал открывается сразу — без двери и порога.",
+        "PDF 178: выше ритуального зала есть вентиляционная галерея с наружным техническим люком. PDF 185: Вячеслав спрыгивает с тёмного карниза над залом.",
+        "PDF 184: на каменном полу багровый круг, в вершинах треугольника три книги — чёрная, светлая берестяная, третья тёмная.",
+        "PDF 187: круг рвётся в трёх местах, чёрную книгу отбрасывает к стене, белая переворачивается и загорается, третья ломается надвое.",
+        "PDF 187: потолок каменный, с трещинами, через которые сочится серый свет. Башня не описана как полностью обрушившаяся.",
+        "PDF 151: переплёт третьей книги почти чёрный, с вишнёвыми жилами на сгибах; этот признак подтверждён отдельно от описания зала."
+      ],
+      "design_proposals": [
+        "Геометрия лестницы, перил, технической галереи и карниза, конструкция люка — постановочное предложение для согласованного маршрута.",
+        "Точные размеры зала, положение лестницы относительно круга и графика ритуала предложены; это не рабочий архитектурный чертёж.",
+        "Каменный потолок исправляет ошибочную деревянную конструкцию прежнего неутверждённого L19.",
+        "Книги на листе — условные виды до окончательного утверждения реквизита P02; точные обложки должны быть приведены к утверждённым мастерам перед выпуском страниц.",
+        "Положение обломков, следы белого света и ракурс после ритуала предложены в рамках описанных последствий; персонажи и их тела не добавлены."
+      ],
+      "panel_map": [
+        "PDF 183,184: top_left — Внутри старой кирпичной водонапорной башни каменная лестница идёт спиралью вверх, простые металлические перила, красноватый свет просачивается сверху. Вверху зал открывается СРАЗУ, без двери и дополнительного порога. Сырой камень, никаких часов, неоновых ламп или готического собора.",
+        "PDF 178,185: top_right — Рабочий интерьер узкой технической вентиляционной галереи ВЫШЕ ритуального зала той же башни. У наружной стены простой технический люк открыт на ночное небо без красной луны; со стороны зала узкий тёмный карниз позволяет спрыгнуть вниз. Каменные стены, простые железные элементы, маленький обзор вниз. Не чердак с огромными деревянными стропилами, не второй ритуальный этаж.",
+        "PDF 184,185,186: bottom_left — Широкий вид верхнего каменного зала от конца винтовой лестницы: без промежуточной двери, с перилами сбоку и техническим тёмным карнизом выше. Каменный ПОТОЛОК, не открытые деревянные балки. На каменном полу багровый круг, в вершинах треугольника ровно три разные книги: мёртвая чёрная, светлая берестяная, тёмная с вишнёвыми прожилками. Достаточно места между лестницей, стеной и кругом для боя. Без персонажей; точная графика круга ещё предложение.",
+        "PDF 187,188: bottom_right — ТОЧНО тот же зал и ракурс после разрушения: багровый круг погас и разорван в трёх местах, остатки слабого белого свечения затухают. Чёрная книга отброшена к стене, светлая берестяная перевёрнута и обуглена, тёмная третья расколота надвое. На каменном потолке трещины с сочащимся серым светом. Башня стоит, пол и потолок не рухнули. Без тел, крови и победителей."
+      ],
+      "source_prompt_file": "prompts/assets/locations_additional/LA11.md",
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "version": "xfiles_ink_v02_radial_sign",
+      "prompt_files": [
+        "prompts/style_tests/LA11_xfiles_ink_v02_radial_sign.txt"
+      ],
+      "qa": "qa/style_tests/LA11_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "production_method": "built_in_image_gen",
+      "sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Последний поворот винтовой лестницы с выходом заподлицо в верхний зал",
+        "Техническая вентиляционная галерея над залом и наружный люк",
+        "Ритуальный зал с тремя книгами до срыва",
+        "Тот же зал после срыва: погасший круг, две половины третьей книги, треснувший каменный потолок"
+      ],
+      "generation_calls": 2,
+      "visual_qa_passed": true,
+      "revision_note": "Удалены звёздные сети с третьей книги. Разлом показывает две части одной книги с рваными краями; планировка и круги сохранены.",
+      "author_override": "Авторская правка визуальной адаптации: звёзды больше не изображаются пентаграммами. Количество меток и последовательность событий книги сохраняются.",
+      "previous_version": {
+        "file": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+        "sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": true
+      }
+    },
+    {
+      "review_id": "P09",
+      "registry_id": "prop_p09",
+      "audit_id": null,
+      "name": "Поздний транспорт и повторяющиеся салоны",
+      "category": "prop",
+      "source_board_id": "P09",
+      "source_region": "весь лист",
+      "source_pdf_pages": [
+        64,
+        88,
+        129,
+        153,
+        159,
+        178,
+        179
+      ],
+      "role_note": "",
+      "base_design_approved": false,
+      "base_file": "review/assets/objects/P09_trunk_physics_v03.png",
+      "base_sha256": "e50a16ee82f4a2e0d2b5b217dfaac0907f218ea9cd68f2e07ac453bc420f5f04",
+      "coverage_audit_ids": [],
+      "canon": [
+        "Две чёрные служебные машины без номеров у дома Лады (153).",
+        "Грязная серая «Шкода» без номеров и карта под козырьком (159).",
+        "Пикап Семёна и фургон Отдела; во фургоне двое впереди и пятеро сзади (178).",
+        "У служебной машины Антона багажник со скрытым отсеком, кодовой панелью и сдвигающейся внутренней стенкой (64,88,129)."
+      ],
+      "design_proposals": [
+        "Точные модели, окраска пикапа/фургона и оформление салона/контейнеров книгой не определены.",
+        "План рассадки показан как предложение, но сохраняет7мест."
+      ],
+      "panel_map": [
+        "Верх слева: серая «Шкода».",
+        "Верх справа: две чёрные служебные машины.",
+        "Середина слева: пикап Семёна.",
+        "Середина справа: фургон Отдела.",
+        "Низ слева: отсек в багажнике машины Антона.",
+        "Низ справа: салон фургона с двумя передними и пятью задними местами."
+      ],
+      "source_prompt_file": "prompts/assets/objects/P09_trunk_physics_v03.txt",
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "version": "xfiles_ink_v03_sedan_trunk",
+      "prompt_files": [
+        "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt",
+        "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt"
+      ],
+      "qa": "qa/style_tests/P09_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "production_method": "built_in_image_gen",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "pixels": [
+        1199,
+        1312
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Верх слева: грязный серый пятидверный хэтчбек Шкода.",
+        "Верх справа: две чёрные служебные машины с кузовом седан.",
+        "Середина слева: пикап Семёна.",
+        "Середина справа: пассажирский фургон Отдела.",
+        "Низ слева: обычный багажник седана с низким скрытым отсеком, двумя поддержанными кейсами, мешочками, закреплёнными короткими травами и флаконами.",
+        "Низ справа: семь мест в салоне фургона — два передних, два средних, три ближайших к заднему проёму."
+      ],
+      "generation_calls": 1,
+      "visual_qa_passed": true,
+      "revision_note": "Упрощены шумные отражения и фактуры. У багажника седана теперь ясно разделены неподвижное заднее стекло и металлическая крышка на петлях. Сохранены шесть видов, содержимое отсека и семь мест салона.",
+      "author_override": "Техническая и художественная чистка по поручению автора; сюжет и согласованный дизайн сохраняются.",
+      "previous_version": {
+        "file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+        "sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": true
+      }
+    },
+    {
+      "review_id": "B01-D",
+      "registry_id": "navii",
+      "audit_id": "navii",
+      "name": "Навьи: прозрачные фигуры без лиц",
+      "category": "bestiary",
+      "source_board_id": "B01",
+      "source_region": "низ справа",
+      "source_pdf_pages": [
+        165,
+        181,
+        182
+      ],
+      "role_note": "PDF 165,181,182:  — Навьи тонкие, почти прозрачные, парят в воздухе; вместо лиц провалы. Силуэты поднимаются из чёрной воды, позже участвуют в схватке.",
+      "base_design_approved": false,
+      "base_file": "review/assets/bestiary/B01.png",
+      "base_sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "coverage_audit_ids": [
+        "navii"
+      ],
+      "canon": [
+        "PDF 165,181,182:  — Навьи тонкие, почти прозрачные, парят в воздухе; вместо лиц провалы. Силуэты поднимаются из чёрной воды, позже участвуют в схватке."
+      ],
+      "design_proposals": [
+        "Степень туманности и конкретный контур навий — вариант визуализации; лиц, черепов и глаз не добавлено."
+      ],
+      "panel_map": [
+        "низ справа / Навьи — близкий этюд и дальний силуэт"
+      ],
+      "source_prompt_file": "prompts/assets/bestiary/B01_v02.txt",
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "version": "xfiles_ink_v02_hands",
+      "prompt_files": [
+        "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt"
+      ],
+      "qa": "qa/style_tests/B01-D_revision_2026_12_07.json",
+      "status": "ready_for_author_review",
+      "author_approved": false,
+      "approval_scope": "Exact displayed candidate sheet and its explicitly described design proposals only; no automatic approval of unseen scenes, future pages or publication.",
+      "production_method": "built_in_image_gen",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "actual_views": [
+        "Крупный вид навьи с двумя раскрытыми пятипалыми кистями",
+        "Уменьшённый полный силуэт с согласованными кистями"
+      ],
+      "generation_calls": 1,
+      "visual_qa_passed": true,
+      "revision_note": "Исправлены раскрытые кисти навьи: четыре длинных пальца и отдельный большой палец. Безликость, прозрачность и два вида сохранены.",
+      "author_override": "Техническая и художественная чистка по поручению автора; сюжет и согласованный дизайн сохраняются.",
+      "previous_version": {
+        "file": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+        "sha256": "fa507753157c7ddb0d7a6c3c332a78d7aed598a0e604b5070a3d6863af2c3536",
+        "version": "xfiles_ink_v01",
+        "was_author_approved": true
+      }
+    }
+  ],
+  "previous_batch": "review/batches/INK-B08.json",
+  "scope": "Four explicit art changes, their dependent references and concrete technical cleanup.",
+  "scope_confirmation_pending": false,
+  "progress_summary": {
+    "prior_individual_designs_approved": 53,
+    "b08_original_sheets": 63,
+    "b08_original_versions_approved": 59,
+    "current_reference_sheets_total": 116,
+    "current_reference_sheets_approved": 106,
+    "current_revisions_pending": 10,
+    "artwork_audited": 116,
+    "pilot_pages_audited": 3
+  },
+  "latest_author_quote": "Женщина и ребёнок в эпилоге - добавь больше света как ранее делал ты\n\nбандиты - более неприятными лица сделай как у бандитов чтобы отторжение было у читателя\n\nу официанток убери хвосты, оставь только рожки накладные\n\nтакже звезды сейчас выглядят как пентаграммы - нужно убрать и как реальная звезда сделать а то докопаться могут\n\nостальное - согласовано\n\nно пройдись еще раз, убери признаки ии генерации, иногда проскальзывает в картинках",
+  "individual_master_count_approved": 51,
+  "individual_design_count_approved": 53,
+  "pdf": {
+    "file": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "sha256": "fb2778d647dbc90100b878208d581ed30acdb80339e11553b1dc147df7945373",
+    "bytes": 4146497,
+    "pages": 12,
+    "visual_sheets": 10,
+    "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_00000000bde88210a4ce0f50204faedf",
+    "version": 0,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_2026_12_07/INK_B09_CHANGES_PDF_BUILD.json"
+  },
+  "full_pdf": {
+    "file": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "sha256": "ea8c393987020218387dee06ed1ff4054a827d2760602bc90db514aca90449b6",
+    "bytes": 37199252,
+    "pages": 107,
+    "visual_sheets": 65,
+    "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_00000000a0b4820a8725cdf52739c21e",
+    "version": 0,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_2026_12_07/INK_CURRENT_UPDATED_PDF_BUILD.json"
+  },
+  "breakdown": {
+    "epilogue_pair": 1,
+    "group": 2,
+    "core_character": 2,
+    "prop": 2,
+    "location": 2,
+    "bestiary": 1
+  },
+  "on_confirm": "Record approval for exact newly displayed versions; preserve prior approvals and unresolved editorial decisions.",
+  "on_changes": "Revise only named material, preserving other current accepted versions.",
+  "delivery_record": "review/INK_B09_DELIVERY.json"
+}

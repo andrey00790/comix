@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B03",
+  "id": "B03",
+  "registry_id": null,
+  "audit_id": "low_creatures",
+  "audit_ids": [
+    "low_creatures"
+  ],
+  "name": "Неназванная тварь на длинных локтях",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+  "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-653794df-f68c-47e2-9ff7-09fd60ecf200.png",
+  "prompt_file": "prompts/style_tests/B03_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/B03_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "9da9f324436981b85bc3368a993766ca36ed8e63819bbe851777d84a0fb33f77",
+  "prompt_hashes": {
+    "prompts/style_tests/B03_xfiles_ink_v01.txt": "9da9f324436981b85bc3368a993766ca36ed8e63819bbe851777d84a0fb33f77",
+    "prompts/assets/bestiary/B03.txt": "100520eff87acb7007abe708e455389e4aaaa461846661bae4687dc5878b95fe"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/bestiary/B03.txt"
+  ],
+  "source_board_id": "B03",
+  "source_board": "review/assets/bestiary/B03.png",
+  "source_region": "whole board",
+  "source_board_sha256": "d1ba4e989370f588d64b07f11eb2d5e6f5b3df01f9e96032f0b5ab9b70890982",
+  "reference_inputs": [
+    {
+      "file": "review/assets/bestiary/B03.png",
+      "sha256": "d1ba4e989370f588d64b07f11eb2d5e6f5b3df01f9e96032f0b5ab9b70890982",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    180,
+    181
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "В штурмовой волне181 описаны длинные локти, мокрая кожа и пасти с тонкими зубами.",
+    "Точная видовая принадлежность не названа; не присваивать имя и не объявлять тварь волком, упырём или навью."
+  ],
+  "design_proposals": [
+    "Конкретная голова, пропорции тела, число деталей суставов и оттенок кожи — художественная разработка.",
+    "Длинный хвост в этюде не установлен описанием на PDF181; это предложение дизайна, которое можно убрать. Не добавлять из-за него новую видовую принадлежность."
+  ],
+  "actual_views": [
+    "Полный низкий силуэт на четырёх конечностях",
+    "Крупно голова и передняя конечность"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Два масштаба одного предложенного дизайна, без нового видового имени.",
+      "Четыре конечности в общем виде имеют связные плечевые/тазовые точки, длинные суставчатые отрезки и опорные лапы.",
+      "Один хвост связан с телом; мокрота передана бликами, тонкие зубы сохранены.",
+      "Нет дополнительной конечности, висящей кисти, жертвы или усиления насилия."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/B03_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-653794df-f68c-47e2-9ff7-09fd60ecf200.png",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "prompt_sha256": "9da9f324436981b85bc3368a993766ca36ed8e63819bbe851777d84a0fb33f77",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Хвост, точная голова и план конечностей унаследованы от неутверждённого эскиза; на PDF181 задано лишь описание длинных локтей, мокрой кожи и тонких зубов.",
+    "В крупном плане тело обрезано намеренно; общая анатомия показана слева.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_b03",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

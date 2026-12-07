@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "kind": "comic_scene",
+  "status": "draft",
+  "scene_id": null,
+  "chapter_id": null,
+  "summary": null,
+  "source": {
+    "file": "source/book.pdf",
+    "sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+    "physical_pdf_pages": [],
+    "passages": []
+  },
+  "location": {
+    "review_id": null,
+    "zone": null,
+    "source_or_reason": null
+  },
+  "time": {
+    "time_of_day": null,
+    "season": null,
+    "source_or_reason": null
+  },
+  "cast": [],
+  "crowd_context": {
+    "population_hint": null,
+    "allowed_group_review_ids": [],
+    "source_or_reason": null
+  },
+  "props": [],
+  "continuity": {
+    "before": null,
+    "after": null,
+    "screen_axis": null,
+    "clear_routes": null
+  },
+  "disclosure_locks": [],
+  "author_overrides": [],
+  "context_files": [
+    "bible/STYLE_LOCK.md",
+    "bible/SCENE_CONTEXT_RULES.md",
+    "bible/PROFESSIONAL_COMIC_FINISH.md",
+    "bible/author_decisions.json"
+  ],
+  "panel_ids": [],
+  "author_approved": false,
+  "approval_record": null
+}

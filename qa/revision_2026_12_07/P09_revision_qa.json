@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P09",
+  "date": "2026-12-07",
+  "source_file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+  "source_sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+  "file": "review/assets/style_tests/P09_xfiles_ink_v02_clean_ink.png",
+  "output_path": "review/assets/style_tests/P09_xfiles_ink_v02_clean_ink.png",
+  "sha256": "50f2168505c3c665b6753c4440a78421394fb205f5986fcbd680bae119660ca3",
+  "pixels": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "version": "xfiles_ink_v02_clean_ink",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-1f146b96-9eba-48b7-ae46-32f847de1cf7.png",
+  "generated_attempts": [
+    "/workspace/scratch/89b0d549f118/generated_images/exec-1f146b96-9eba-48b7-ae46-32f847de1cf7.png"
+  ],
+  "prompt_files": [
+    "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt": "b1fcb00b1ef771160dea615925d1dc20f45bd2414441956b347819a550a4019c"
+  },
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bandits_remaining_revision",
+    "method": "Entire generated image visually inspected after each generation; B01-D right hand additionally inspected in enlarged crop before second correction.",
+    "checks": [
+      "Шесть панелей и прежние автомобильные силуэты сохранены.",
+      "Грязь и отражения упрощены в осмысленные крупные формы; объём авто сохранён.",
+      "Открытая крышка багажника, низкий скрытый отсек, два кейса, мешочки, закреплённые травы и флаконы различимы.",
+      "В салоне семь мест: два спереди, два в среднем ряду и три на ближней скамье.",
+      "Число сидений и существующая ориентация сохранены, новая схема салона не придумывалась.",
+      "Номера пустые, новых надписей/людей/оружия не добавлено."
+    ],
+    "remaining_blocking_issues": []
+  },
+  "original_unchanged": true,
+  "copied_without_raster_processing": true,
+  "scope_note": "New rendering is a review candidate. The existing author approval of unchanged designs does not automatically approve this exact new image."
+}

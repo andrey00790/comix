@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "file": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+  "checked_snapshot_sha256": "a2922b9f0627ddb3e11e56878806a464af300fcd1ca4f4549aa48aa7949ca03e",
+  "checked_snapshot_bytes": 57118741,
+  "current_pdf_sha256_at_report": "a2922b9f0627ddb3e11e56878806a464af300fcd1ca4f4549aa48aa7949ca03e",
+  "current_file_matches_checked_snapshot": true,
+  "build_metadata_matched_checked_snapshot": true,
+  "overall_result": "composition_navigation_and_bounds_pass; targeted_content_and_pagination_followups",
+  "checks": {
+    "page_count": 220,
+    "visual_cards_expected": 79,
+    "visual_cards_all_present": true,
+    "editorial_decisions_expected": 17,
+    "editorial_decisions_all_present": true,
+    "V03_T01_S01_S02_S03_all_present": true,
+    "cast_R_rows": 133,
+    "cast_missing_or_duplicate": false,
+    "location_F_rows": 126,
+    "location_missing_or_duplicate": false,
+    "remaining_scene_entries": 16,
+    "all_remaining_16_explicitly_listed_on_page209": true,
+    "approved_card_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "E01",
+      "E02",
+      "E03-W",
+      "L01"
+    ],
+    "approved_banner_count": 16,
+    "pending_banner_count": 63,
+    "approval_banner_mismatches": [],
+    "stale_E01_pending_phrase_absent": true,
+    "false_bar_window_phrase_absent": true,
+    "bar_page160_explicitly_says_no_windows": true,
+    "out_of_page_text_count": 0,
+    "substantial_text_collisions_count": 0,
+    "text_image_collisions_count": 0,
+    "missing_glyph_flags_count": 0,
+    "invalid_internal_links_count": 0,
+    "all_page_footers_present": true,
+    "toc_destination_errors_count": 0,
+    "pdf_bookmarks_count": 128
+  },
+  "findings": [
+    {
+      "id": "PQ01",
+      "severity": "medium_content",
+      "pages": [
+        18
+      ],
+      "status": "known_root_fix_in_progress",
+      "finding": "В карте глав3/4 перепутаны C04 и C05: глава3 о Семёне ссылается на C04, глава4 о Виталии — на C05. В самих карточках и реестре имена правильные.",
+      "required_change": "Глава3: C05 (Семён); глава4: C04 (Виталий). Проверить только эту страницу после пересборки."
+    },
+    {
+      "id": "PQ02",
+      "severity": "medium_content",
+      "pages": [
+        216
+      ],
+      "related_correct_pages": [
+        84,
+        108,
+        210
+      ],
+      "status": "reported_to_root",
+      "finding": "LI05 сформулирован как ещё существующие ступени горки и будущая правка; фактически L07 уже исправлен. LI03 описывает деревянные стропила без отметки, что текущий L19_physics_v02 уже имеет каменный потолок. Раздел выводит исторический finding/resolution без актуального correction_followup.",
+      "required_change": "Явно назвать исходные дефекты историческими и вывести выполненное исправление/новый файл. Сохранить статус кандидата, не добавлять утверждений."
+    },
+    {
+      "id": "PQ03",
+      "severity": "low_readability",
+      "pages": [
+        95
+      ],
+      "status": "reported_to_root",
+      "finding": "В текст физической проверки L12 попали служебные поля словаря: kind: canon_state; severity: medium; status: corrected; detail:.",
+      "required_change": "Вывести содержательное русское detail без технических ключей или перевести их в понятную подпись. Это не потеря текста."
+    },
+    {
+      "id": "PQ04",
+      "severity": "low_pagination",
+      "pages": [
+        39,
+        46,
+        48,
+        68,
+        97,
+        99,
+        101,
+        103,
+        105,
+        107,
+        117,
+        143
+      ],
+      "status": "reported_to_root",
+      "finding": "Некоторые карточки переносят только строку решения или короткий хвост на почти пустую страницу продолжения.",
+      "decision_only_pages": [
+        46,
+        99,
+        105,
+        117,
+        143
+      ],
+      "short_tail_pages": [
+        39,
+        48,
+        68,
+        97,
+        101,
+        103,
+        107
+      ],
+      "required_change": "По возможности зарезервировать место под строку решения или слегка уменьшить изображение соответствующей карточки. Содержимое не обрезано; это типографическая экономия и удобство просмотра, а не повреждение PDF."
+    }
+  ],
+  "critical_content_locations": {
+    "TOC": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "decisions": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "S01_S02_S03": [
+      32,
+      33,
+      34
+    ],
+    "T01": 36,
+    "E03": [
+      38,
+      39
+    ],
+    "E08": 44,
+    "V03": [
+      69,
+      70
+    ],
+    "L12": [
+      94,
+      95
+    ],
+    "P09": [
+      142,
+      143
+    ],
+    "long_card_LA11": [
+      130,
+      131
+    ],
+    "approved_gallery": [
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "cast_registry": [
+      161,
+      183
+    ],
+    "R091_Olga_school": 175,
+    "location_registry": [
+      184,
+      209
+    ],
+    "remaining16": 209,
+    "physics": [
+      210,
+      215
+    ],
+    "spatial_issues": [
+      216,
+      217
+    ],
+    "codex": 218,
+    "sources": [
+      219,
+      220
+    ]
+  },
+  "visual_review": {
+    "renderer": "Poppler pdftoppm,105dpi",
+    "rendered_and_contact_sheet_inspected_pages": [
+      1,
+      2,
+      4,
+      6,
+      32,
+      36,
+      38,
+      39,
+      44,
+      69,
+      70,
+      94,
+      95,
+      130,
+      131,
+      142,
+      143,
+      160,
+      161,
+      175,
+      183,
+      184,
+      209,
+      210,
+      216,
+      218,
+      219,
+      220
+    ],
+    "additionally_inspected_individual_page_renders": [
+      1,
+      2,
+      38,
+      69,
+      94,
+      130,
+      142,
+      161,
+      209,
+      219
+    ],
+    "observations": [
+      "Обложка, титулы и статусные полосы читаются; изображения вписаны целиком, не растянуты и не наезжают на текст.",
+      "Оглавление с правой колонкой номеров аккуратно; длинные заголовки и ссылки перенесены в пределах листа.",
+      "E03 явно исключает старую ячейку Водяного из решения; отдельный E03-W остаётся утверждён.",
+      "V03 содержит пять личин одного брата, без объявления новых людей или утверждения карты.",
+      "L12 в PDF показывает хлеб и молоко на полке за занавеской; кухня подписана как состояние до отъезда.",
+      "P09 содержит исправленный низкий багажник и семь посадочных мест; изображение полностью помещено на странице.",
+      "На длинной LA11 текст продолжается на131 без наложений; каменный зал и три книги видны.",
+      "Реестры имеют читаемые разделители и номера R/F; ограничение числа строк и уникальных людей объяснено.",
+      "Все16 оставшихся локационных вставок помещены на209; документ не объявляет их нарисованными.",
+      "Последние страницы и длинные URL не обрезаны; конечная220 содержит короткое завершение без пропавшего текста."
+    ],
+    "visual_layout_defects_beyond_reported_findings": []
+  },
+  "artifacts": {
+    "extracted_text": "qa/final_pdf/extracted_text.txt",
+    "extracted_toc": "qa/final_pdf/toc.json",
+    "all_220_page_geometry_records": "qa/final_pdf/programmatic_checks.json",
+    "renders": "qa/final_pdf/renders/"
+  },
+  "scope_limits": [
+    "Проверка чтения, состава и вёрстки итогового документа. Это не новый литературный аудит и не повторная сертификация физики82 изображений.",
+    "Автоматические проверки границ дополнены визуальной выборкой28 страниц; все220 страниц не объявляются отдельно просмотренными глазами.",
+    "Отчёт относится к конкретному SHA256. После адресных исправлений достаточно проверить затронутые страницы, актуальную нумерацию и ссылки; не заявлять новую версию полностью проверенной по старому хешу."
+  ],
+  "pdf_or_builder_modified": false,
+  "author_approvals_changed": 0,
+  "final_revision_followup": {
+    "date": "2026-12-06",
+    "final_pdf_sha256": "5d5c3510323916d8096b59a31645cb1432ee93c616183322f6f64f5bbbd8aef7",
+    "final_pages": 211,
+    "validation_report": "review/FINAL_BUILD_VALIDATION.json",
+    "addressed": [
+      "C04/C05 corrected in chapter map; C08 added and star wording clarified.",
+      "Historical LI findings now show current corrected status.",
+      "L12 technical dictionary keys removed from reader text.",
+      "Repeated decision/path lines removed; nine unnecessary continuation pages eliminated.",
+      "L19 iron door v03 visually checked; approved masters unchanged."
+    ],
+    "targeted_visual_checks": [
+      "qa/final_review_current/P09_page_133.png",
+      "qa/final_review_current/L12_page_092.png"
+    ],
+    "result": "addressed; final automated content, bounds, links, approval and inventory checks pass",
+    "limitations": "The independent 28-page visual sample above belongs to the original 220-page snapshot. Final checks are targeted to changed content and pagination."
+  }
+}

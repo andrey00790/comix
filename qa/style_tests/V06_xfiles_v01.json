@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "review_id": "V06",
+  "id": "V06",
+  "registry_id": null,
+  "audit_id": "variant_vyacheslav_combat",
+  "audit_ids": [
+    "variant_vyacheslav_combat"
+  ],
+  "name": "Вячеслав — пять пальцев-клинков и складывание в тень",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+  "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-365717a8-c3ac-462d-a898-81d0e9e5f292.png",
+  "prompt_file": "prompts/style_tests/V06_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/V06_xfiles_ink_v01.txt",
+    "prompts/style_tests/V06_xfiles_ink_v01_five_blades_correction.txt"
+  ],
+  "prompt_sha256": "b88d05f5dd31436e3cbf284e5f13eb0935592ca533b6e7572c88b2662bb86cb0",
+  "prompt_hashes": {
+    "prompts/style_tests/V06_xfiles_ink_v01.txt": "b88d05f5dd31436e3cbf284e5f13eb0935592ca533b6e7572c88b2662bb86cb0",
+    "prompts/style_tests/V06_xfiles_ink_v01_five_blades_correction.txt": "aa348a6ebb16728577558f7fd0a25ab343c90c1079a8d2e6d40ed9fb7c870a44"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [],
+  "source_board_id": "state_control_vyacheslav_hands_shadow",
+  "source_board": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+  "source_region": "new five-part hands-and-shadow control sheet",
+  "source_board_sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+      "sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+      "author_approved": true,
+      "approved_master_id": "C06",
+      "role": "EXACT accepted Vyacheslav face/body/clothes, preserve identity",
+      "region": "new five-part hands-and-shadow control sheet"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    43,
+    44,
+    45,
+    48,
+    49,
+    185,
+    186
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        43,
+        44
+      ],
+      "fact": "Пальцы Вячеслава удлиняются и истончаются, вместо ногтей — пять тёмных клинков."
+    },
+    {
+      "pages": [
+        45,
+        48,
+        49
+      ],
+      "fact": "Тело не растворяется, а складывается внутрь себя, в собственную тень; последующий след и возвращение связаны с тенью."
+    },
+    {
+      "pages": [
+        185,
+        186
+      ],
+      "fact": "Боевые проявления Вячеслава сохраняют его личность; карточка не изобретает новую атаку или жертву."
+    }
+  ],
+  "design_proposals": [
+    "Три контрольные фазы показаны как стояние, компактное складывание и пустая убывающая тень; конкретная покадровая постановка будет уточняться в сценарии.",
+    "Геометрия клинков и пропорция удлинения — визуальное предложение при точном количестве пяти пальцев."
+  ],
+  "actual_views": [
+    {
+      "position": "upper_left",
+      "description": "Портрет точного принятого Вячеслава C06."
+    },
+    {
+      "position": "upper_right",
+      "description": "Раскрытая ладонь с четырьмя пальцами и большим, ровно пять отдельных клинков."
+    },
+    {
+      "position": "lower_left",
+      "description": "Полная фигура стоит перед собственной тенью."
+    },
+    {
+      "position": "lower_middle",
+      "description": "Тело компактно складывается перед своей тенью; лицо и одежда сохраняются."
+    },
+    {
+      "position": "lower_right",
+      "description": "Убывающая тень на пустой поверхности без второго человека."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "После адресной правки увеличенная кисть имеет четыре длинных пальца и один большой; пересчитаны пять отдельных кончиков-клинков.",
+      "Основания пальцев связаны с одной ладонью, запястье соединено с предплечьем; нет шестого пальца или отдельного оружия.",
+      "Точное лицо и одежда C06 сохранены; нижние фигуры узнаваемы.",
+      "Нижние фазы используют совместимое направление света: тени уходят вправо от источника слева.",
+      "Нет дымового распада, разрубания тела, новых ран или жертв."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/V06_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-4fcd45aa-3f2f-4b46-aa59-d66ba2fe39fe.png",
+      "status": "technical_draft_only_four_blades_in_hand",
+      "sha256": "b8e63739aed64f8fbd3ad14ab4bdbec99739317fa458326bc7ffc64e2432f3e9",
+      "prompt_sha256": "b88d05f5dd31436e3cbf284e5f13eb0935592ca533b6e7572c88b2662bb86cb0",
+      "selected": false,
+      "author_approved": false
+    },
+    {
+      "attempt": 2,
+      "prompt_file": "prompts/style_tests/V06_xfiles_ink_v01_five_blades_correction.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-365717a8-c3ac-462d-a898-81d0e9e5f292.png",
+      "status": "selected_review_candidate_corrected",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "prompt_sha256": "aa348a6ebb16728577558f7fd0a25ab343c90c1079a8d2e6d40ed9fb7c870a44",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Средняя фаза читается как сжатая присевшая фигура; это исходный контроль движения, не окончательная покадровая анимация складывания.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "state_control_vyacheslav_hands_shadow",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

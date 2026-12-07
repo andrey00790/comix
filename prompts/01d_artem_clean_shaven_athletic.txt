@@ -1,0 +1,14 @@
+Revise Artyom's comic character sheet according to the author's latest correction.
+
+INPUT PRIORITY: Image 1 = author's photograph, reference for recognizable identity and facial proportions (eyes, eyebrows, nose, ears, lips and hairline). Image 2 = previous generated character sheet, reference ONLY for board structure, short buzz-cut hair, biker jacket design, dark clothing, boots and five tattoo marks. The author REJECTED its heavy bulky body and beard.
+
+REQUIRED CHANGES:
+- Remove the beard AND moustache completely in every face view. Clean-shaven skin: no stubble, no dark beard shadow, no goatee. Infer a natural clean-shaven chin and jaw consistent with the photographed person. Keep identity, don't replace him with a generic action movie actor.
+- The body is FIT, LEAN ATHLETIC and proportionate: moderately broad strong shoulders, defined arms, a trim waist and flat abdomen. A capable 35-year-old detective who trains, not a heavy powerlifter, not obese, not exaggeratedly bodybuilt, not the original gaunt skinny man either.
+- Slim the neck, cheeks and overall torso compared to image 2 without hollowing the face. The fitted leather jacket should follow a natural athletic silhouette rather than ballooning at chest or stomach. Comfortable dark straight trousers, balanced leg proportions.
+- More CINEMATIC visual presentation within an adult European graphic novel: three-dimensional facial form, controlled dramatic side light, strong readable shadow groups, convincing anatomy, muted charcoal and warm skin with subtly cooler shadows. Avoid flat all-over sepia, excessive brown noise, coarse grunge or a glossy photographic face pasted over drawing. Painterly realistic graphic art with crisp deliberate contours and smooth controlled gouache surfaces.
+- His short close-cropped buzz cut remains. No curls. Calm serious gaze, subtle tired eyes and faint dark under-eye circles appropriate to the novel, not an elderly man.
+
+COMPOSITION: a wide 3:2 polished reference sheet on a quiet neutral warm-gray background. Left: large three-quarter chest-up clean-shaven portrait. Middle: full-body front with FIT ATHLETIC body, black asymmetric-zip biker jacket, plain fitted charcoal tee, dark straight trousers and black boots. Center-right: matching back view. Bottom-left: clean-shaven profile and a tense alert expression. Far right: an isolated large LEFT palm/inner wrist, thumb on image-right, little finger on image-left. Exactly five small black interlaced five-point pentagrams in a single row across the inner left wrist. No more or fewer. Long jacket sleeves cover the wrists in full-body figures. Small scraped knuckles, no new scars, weapons, jewellery or bags.
+
+ALL face studies and full-body views must show the same recognizable clean-shaven man based on photo 1, same proportions and buzz cut. No text, captions, labels or watermarks.

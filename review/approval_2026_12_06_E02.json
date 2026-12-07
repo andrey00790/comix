@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "author_quote": "да все ок всех утверждаю",
+  "decision_id": "E02_V02_CAST_APPROVED",
+  "new_approved_registry_ids": [
+    "char_igor",
+    "char_alyona",
+    "char_igor_daughter",
+    "char_gromov"
+  ],
+  "approved_board": "E02",
+  "image": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+  "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+  "approved_master_version": "E02_v02_alyona_age25",
+  "limitations": [
+    "Приняты только четыре показанных образа актуального E02 v02; другие E/L/P/K и страницы не утверждены этим сообщением.",
+    "Образ Водяного остаётся принятым только по отдельному E03-W; старое изображение в общем E03 и остальные персонажи E03 этим решением не утверждаются."
+  ],
+  "core_approved": 12,
+  "additional_approved": 8,
+  "next_review_id": "E03",
+  "next_review_registry_ids": [
+    "char_north_shopkeeper",
+    "char_north_son",
+    "char_district_officer"
+  ],
+  "new_generation_calls": 0,
+  "additional_confirmation": {
+    "author_quote": "согласовал же",
+    "attached_file": "E02_Characters.pdf",
+    "meaning": "Дополнительное прямое подтверждение уже принятого E02; объём согласования не расширен."
+  }
+}

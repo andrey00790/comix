@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "project": "Незакрытый счёт — Comic Kit",
+  "version": "0.3.3",
+  "date": "2026-12-06",
+  "status": "full_book_review_materials_ready",
+  "author": "Андрей Яров",
+  "scope": {
+    "novel_pdf": "source/book.pdf",
+    "novel_physical_pages": 194,
+    "pilot_source_pdf_pages": [
+      3,
+      4,
+      5
+    ],
+    "comic_pages_generated": 3,
+    "panels_generated": 12,
+    "lettering_blocks": 14,
+    "full_novel_adaptation_completed": false
+  },
+  "research": {
+    "primary_reports_merged": 2,
+    "supplementary_reports_read": 3,
+    "synthesis": "research/RESEARCH_SYNTHESIS.md",
+    "habr_coverage": "research/HABR_PROMPT_COVERAGE.md",
+    "ab_test_performed": false
+  },
+  "current_references": {
+    "artem": "references/artem_v05_veteran.png",
+    "bar": "references/bar_v03_no_paintings.png",
+    "waitress_limited_role": "references/bar_v01.png (historical secondary only)",
+    "waitress_identity": [
+      "pages/raw/page_001.png",
+      "pages/raw/page_003.png"
+    ],
+    "anton": "review/assets/characters/C03_anton_v03_combat.png",
+    "water_spirit": "review/assets/extra_characters/E03_water_spirit_sheet_v01.png"
+  },
+  "accepted_by_author": {
+    "artem_base_likeness_and_build": true,
+    "bar_base_architecture_and_atmosphere": true,
+    "style_direction": true,
+    "artem_v05_appearance": true,
+    "bar_v03_architecture_and_atmosphere": true,
+    "waitress_pilot_appearance": true,
+    "approval_plan": true,
+    "core_cast_C01_C12": true,
+    "anton_v03_combat": true,
+    "water_spirit_E03_W_v01": true,
+    "E01_alexey_olga_fever_sergey": true,
+    "E02_v02_igor_alyona_daughter_gromov": true
+  },
+  "latest_image_edits": {
+    "artem_v05": "author_approved",
+    "bar_v03": "author_approved",
+    "anton_v03_combat": "author_approved",
+    "water_spirit_E03_W_v01": "author_approved"
+  },
+  "approval_files": {
+    "plan": "APPROVAL_PLAN.md",
+    "cast_and_locations": "bible/CAST_AND_LOCATIONS.md",
+    "registry": "bible/asset_registry.json",
+    "decisions": "bible/author_decisions.json"
+  },
+  "outputs": {
+    "pilot_pdf": "exports/comic_pilot.pdf",
+    "editable_pages": [
+      "pages/editable/page_001.svg",
+      "pages/editable/page_002.svg",
+      "pages/editable/page_003.svg"
+    ],
+    "previews": [
+      "exports/page_001_preview.png",
+      "exports/page_002_preview.png",
+      "exports/page_003_preview.png"
+    ],
+    "review_catalogue": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+    "review_index": "review/REVIEW_INDEX.md",
+    "review_manifest": "review/complete_manifest.json",
+    "core_character_review": "review/catalogue/Core_Characters.pdf",
+    "cast_coverage_audit": "review/COMPLETE_CAST_COVERAGE.json",
+    "cast_coverage_audit_data": "review/COMPLETE_CAST_COVERAGE.json",
+    "extra_character_review": "review/catalogue/Extra_Characters.pdf",
+    "approved_E01_review": "review/catalogue/E01_Characters.pdf",
+    "current_E02_review": "review/catalogue/E02_Characters.pdf",
+    "current_E03_review": "review/catalogue/E03_Characters.pdf",
+    "legacy_review_catalogue": "review/catalogue/Review_Catalog.pdf",
+    "compatibility_review_manifest": "review/catalogue_manifest.json",
+    "location_coverage_audit": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "complete_review_build_report": "review/complete_review_build.json"
+  },
+  "validation": {
+    "technical_lettering": "passed",
+    "visual_review": "reviewed_with_notes",
+    "visual_notes": "qa/PILOT_REVIEW.md",
+    "author_approved_pilot": false,
+    "print_ready": false,
+    "format_mm": [
+      170,
+      255
+    ],
+    "colour": "RGB",
+    "source_dpi": 153.0
+  },
+  "open_visual_notes": [
+    {
+      "id": "QA_HAND",
+      "page": "p001",
+      "panel": 4,
+      "note": "Drinking hand may read as left, while script proposed right; settle before continuing. Left-wrist tattoo remains hidden."
+    },
+    {
+      "id": "QA_AXIS",
+      "pages": [
+        "p001",
+        "p002",
+        "p003"
+      ],
+      "note": "Fix bar floor plan and explicitly stage hero turn for room scan before extending scene."
+    },
+    {
+      "id": "QA_TONE",
+      "page": "p003",
+      "panel": 2,
+      "note": "Small smile and waitress pose read warmer/flirtier than initial dry-joke staging; author to choose intended tone."
+    }
+  ],
+  "generation": {
+    "built_in_tool": true,
+    "api_key_used": false,
+    "external_paid_service_used": false,
+    "calls": 12,
+    "log": "qa/generation_log.json",
+    "calls_scope": "Historical pilot/reference stage only; current visual batches are logged separately in review/*generation.json.",
+    "current_logs": [
+      "review/characters_generation.json",
+      "review/extra_characters_generation.json",
+      "review/locations_02_11_generation.json",
+      "review/locations_12_21_generation.json",
+      "review/root_generation.json",
+      "review/root_assisted_generation.json",
+      "review/design_diagrams.json",
+      "review/revision_2026_12_05_generation.json",
+      "review/revision_2026_12_06_generation.json",
+      "review/C03_anton_generation_history.json",
+      "review/location_physics_corrections_a_generation.json",
+      "review/new_creatures_states_generation.json",
+      "review/new_groups_generation_a.json",
+      "review/new_groups_generation_b.json",
+      "review/new_locations_generation_a.json",
+      "review/new_locations_generation_b.json",
+      "review/new_locations_generation_c.json",
+      "review/new_root_generation.json",
+      "review/new_supporting_cast_generation.json",
+      "review/physics_locations_creatures_generation_b.json",
+      "review/physics_root_generation.json"
+    ]
+  },
+  "next_action": {
+    "description": "Review the complete 79-card package with the author here; record comments and explicit approvals by review ID and panel. Existing approvals are preserved.",
+    "after_core_cast": "Continue all remaining character, state, creature, group, location, object and cover reviews in this chat.",
+    "after_all_author_approvals": "Prepare final Codex package.",
+    "cloud_transfer": "cancelled_by_author; do not resume",
+    "current_review_candidate": "complete_review_package",
+    "current_review_pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+    "current_review_manifest": "review/complete_manifest.json",
+    "cast_audit": "review/COMPLETE_CAST_COVERAGE.json",
+    "location_audit": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "next_stage": "Collect author decisions on 63 pending visual cards; the 16 remaining scene sketches are explicitly unrendered and will be resolved during adaptation.",
+    "current_review_ids": [
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "L01_plan",
+      "L01b",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06",
+      "L07",
+      "L08",
+      "L09",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "K01",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "V01",
+      "V02",
+      "B01",
+      "B02",
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "LA01",
+      "LA02",
+      "LA03",
+      "LA04",
+      "LA05",
+      "LA06",
+      "LA07",
+      "LA08",
+      "LA09",
+      "LA10",
+      "LA11",
+      "E13",
+      "B03",
+      "P09"
+    ],
+    "current_review_registry_ids": [
+      "char_north_shopkeeper",
+      "char_north_son",
+      "char_district_officer",
+      "char_kostya",
+      "char_zoya",
+      "char_dima",
+      "char_marina",
+      "char_elena",
+      "char_shapeshifter_brother",
+      "char_nastya",
+      "char_koltsov",
+      "char_denis",
+      "char_nurse",
+      "char_higher_vampire",
+      "char_epilogue_silhouettes",
+      "loc_zaton_sk",
+      "loc_max_flat",
+      "loc_likhobory",
+      "loc_department",
+      "loc_zaton_hotel",
+      "loc_criminal_basement",
+      "loc_igor_village",
+      "loc_north_village",
+      "loc_leshy_forest",
+      "loc_mill_pool",
+      "loc_parkovaya_house",
+      "loc_malinsk",
+      "loc_construction",
+      "loc_lada_flat",
+      "loc_lada_ritual_house",
+      "loc_nav",
+      "loc_refuge_hut",
+      "loc_tower",
+      "loc_epilogue_home",
+      "loc_artem_past",
+      "prop_p01",
+      "prop_p03",
+      "prop_p04",
+      "prop_p05",
+      "prop_p06",
+      "prop_p07",
+      "prop_p08",
+      "loc_bar_states",
+      "cover_concept_01",
+      "prop_p02",
+      "layout_bar"
+    ]
+  },
+  "approval_progress": {
+    "counting_method": "Legacy production design groups are retained; they are not a census of people or rooms. Current package totals are in complete_review. 21 registry approvals /16 review IDs remain unchanged.",
+    "principal_character_designs": {
+      "total": 12,
+      "base_direction_accepted": 12,
+      "with_existing_visual_material": 12,
+      "latest_standalone_master_explicitly_approved": 12,
+      "identity_approved_from_pilot": 0,
+      "revision_requested": 0
+    },
+    "location_design_groups": {
+      "total": 21,
+      "base_direction_accepted": 1,
+      "with_existing_visual_material": 21,
+      "latest_location_master_explicitly_approved": 1
+    },
+    "pilot_pages": {
+      "created_and_lettered": 3,
+      "reviewed_technically": 3,
+      "author_approved": 0
+    },
+    "full_adaptation_script": "not_created; chapter map exists",
+    "publication_package": "not_started; review PDF only"
+  },
+  "generation_scope": "All visual reference candidates authorized; complete comic adaptation/print production not completed.",
+  "review_set": {
+    "core_character_designs": {
+      "total": 12,
+      "visual_material": 12,
+      "final_approved": 12,
+      "identity_approved_from_pilot": 0,
+      "not_created": 0
+    },
+    "additional_character_entries": {
+      "total": 23,
+      "visual_material": 23,
+      "boards_created": 7,
+      "boards_total": 7,
+      "final_approved": 8
+    },
+    "location_groups": {
+      "total": 21,
+      "visual_material": 21,
+      "final_approved": 1,
+      "not_created": 0
+    },
+    "objects": {
+      "total": 8,
+      "visual_material": 8,
+      "final_approved": 0
+    },
+    "bar_spatial_plan": "candidate_created",
+    "meaning": "Generated files are candidates. Only previously recorded approvals remain accepted.",
+    "scope_note": "Legacy registry grouping retained for compatibility; it is not the complete novel census or the current number of review sheets. Current 79-card counts are in complete_review and review/complete_manifest.json."
+  },
+  "current_review_scope": "Full book:79 visual cards,133 cast-audit rows and126 location/state rows.16 scene inserts remain unrendered. Existing21 registry approvals/16 review IDs are preserved; no new approvals.",
+  "coverage_audit": {
+    "completed": true,
+    "physical_pdf_pages_checked": 194,
+    "source_pdf_unchanged": true,
+    "report": "review/COMPLETE_CAST_COVERAGE.json",
+    "data": "review/COMPLETE_CAST_COVERAGE.json",
+    "finding": "The previous 35 character design entries were not the whole cast. Complete coverage separates people, groups, creatures, manifestations, disguises and mentions.79 visual cards are available; 16 identified scene inserts are not separately rendered.",
+    "future_material_status": "awaiting_full_package_author_review",
+    "location_data": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "cast_rows": 133,
+    "location_rows": 126,
+    "remaining_scene_sketches_not_rendered": 16,
+    "all_scene_states_rendered": false
+  },
+  "complete_review": {
+    "visual_cards": 79,
+    "approved_review_ids": 16,
+    "pending_review_cards": 63,
+    "approved_registry_records": 21,
+    "new_approvals": 0,
+    "categories": {
+      "characters": 26,
+      "locations": 34,
+      "objects": 9,
+      "cover": 1,
+      "variants": 2,
+      "bestiary": 3,
+      "groups": 4
+    },
+    "cast_coverage_rows": 133,
+    "location_coverage_rows": 126,
+    "remaining_scene_sketches_not_rendered": 16,
+    "all_scene_states_rendered": false,
+    "manifest": "review/complete_manifest.json",
+    "pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+    "build_report": "review/complete_review_build.json"
+  },
+  "full_review_document_ready": true,
+  "full_review_document": {
+    "path": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+    "pages": 211,
+    "status": "awaiting_author_comments"
+  }
+}

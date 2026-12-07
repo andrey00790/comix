@@ -1,0 +1,20 @@
+{
+  "id": "C01",
+  "old_file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+  "new_file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+  "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+  "prompt": "prompts/style_tests/C01_xfiles_ink_v02_stars.txt",
+  "production_method": "built_in_image_gen",
+  "author_approved": false,
+  "visual_qa": {
+    "inspected": true,
+    "result": "pass",
+    "notes": [
+      "На запястье ровно5 звёзд с ярким центром и тонкими лучами.",
+      "Пятиконечные пересечения удалены.",
+      "Общий вид лица, причёска, одежда и раскладка видов визуально сохранены.",
+      "Рука с5 пальцами и исходной ориентацией сохранена."
+    ]
+  },
+  "date": "2026-12-07"
+}

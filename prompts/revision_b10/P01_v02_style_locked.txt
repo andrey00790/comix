@@ -1,0 +1,11 @@
+Edit the FIRST attached image, the P01 approved-design reference sheet, to match the EXACT unified drawing language of the following attached style references.
+
+INPUT ROLES: image 1 is the only EDIT TARGET and fixes all content, objects, panel arrangement and geometry. Image 2 is the accepted bar comic page, and image 3 is the accepted Artem drawing language: STYLE REFERENCES ONLY. Do not transfer their characters, faces, clothes, furniture, amber lighting or story content into the target.
+
+STYLE: professional drawn suspense comic, decisive variable-weight black ink, large connected shadow masses, clear locally coloured light/shadow planes and economical purposeful hatching. Strengthen hierarchy and reduce small stochastic material noise, smooth photographic rendering, countless tiny highlights and blurry gradients. At normal page reading scale, the result must look made by the SAME inker and colourist as the bar page. Draw volume using designed shapes. Keep the target's scene-specific muted colours and lighting. Do not simply outline a photorealistic render.
+
+CONTENT INVARIANTS: preserve the entire target canvas, aspect ratio, exact panel count/order, accepted design, camera directions, physical construction, spatial relationships, necessary objects and counts. No cropping, additions, logos, captions, speech balloons or readable writing. No pentagrams or star mesh.
+
+SPECIFIC REQUIREMENTS: Preserve four panels and the three DIFFERENT books. Exactly three separate hollow triangles in every visible book sign, no pentagrams or star nets. First thick black leather; second thin pale birch bark and yellow resin pages; third dark with cherry veins, old cloth and exactly two twine wraps. The fourth panel compares the same three books. Simplify page-edge noise without fusing distinct covers or straps.
+
+OUTPUT: one finished reference sheet of the same layout and aspect ratio as image 1, all cells shown, clean professional ink finish, not a comparison collage. Keep enough detail to identify every item, but group minor texture so it cannot compete with the silhouettes.

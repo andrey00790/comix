@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "batch_id": "INK-B08",
+  "local_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+  "pdf_sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+  "library_response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/книга/Nezakryty_Schet_All_Remaining_Materials.pdf",
+      "file_id": "file_00000000f14c820a9f2aaadf23f7d0c2",
+      "library_file_id": "libfile_fde3_f-03b26c2db4808191870ab12b5bab4bcd_317ef82ee35c8191872b043b5cf52448",
+      "file_name": "Nezakryty_Schet_All_Remaining_Materials.pdf",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6a52acc4fcf081918b4795c495b5c119",
+      "mime_type": "application/pdf",
+      "library_artifact_type": "report",
+      "file_size_bytes": 203608496,
+      "external_connectors_accessed": false
+    },
+    "isError": false
+  }
+}

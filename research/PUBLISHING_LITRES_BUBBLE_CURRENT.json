@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "project": "Незакрытый счёт",
+  "checked_on": "2026-12-07",
+  "timezone": "Europe/Moscow",
+  "scope": [
+    "litres_authors",
+    "bubble"
+  ],
+  "method": {
+    "search_engine": "system1_search_query",
+    "official_sources_only": true,
+    "public_pages_only": true,
+    "external_actions_performed": []
+  },
+  "status": "research_complete_with_explicit_unknowns",
+  "does_not_change_author_approvals": true,
+  "internal_working_format": {
+    "source": "AGENTS.md",
+    "pilot_mm": [
+      170,
+      255
+    ],
+    "color_space": "RGB",
+    "editable_lettering": "SVG",
+    "publisher_mandated": false,
+    "print_ready": false,
+    "preserve_current_approved_designs": true
+  },
+  "litres_authors": {
+    "route": {
+      "type": "self_publish_pdf_with_moderation",
+      "confirmed": true,
+      "source_ids": [
+        "L01",
+        "L02"
+      ]
+    },
+    "digital_pdf": {
+      "format": "PDF",
+      "layout": "fixed_page",
+      "minimum_pages": 4,
+      "maximum_file_size_mb": 70,
+      "unit_as_published": "Мб",
+      "genre_group": "Комиксы и манга",
+      "publication_wizard_editor_available": false,
+      "publication_wizard_preview_available": false,
+      "serial_chapter_pdf_supported": false,
+      "print_run_via_this_pdf_route_supported": false,
+      "source_ids": [
+        "L01"
+      ]
+    },
+    "author_cabinet_formats": {
+      "confirmed": [
+        "DOCX",
+        "FB2",
+        "PDF"
+      ],
+      "epub": null,
+      "epub_fixed_layout": null,
+      "panel_navigation": null,
+      "source_ids": [
+        "L02"
+      ],
+      "partner_api_is_separate": true,
+      "partner_source_ids": [
+        "L08"
+      ]
+    },
+    "cover": {
+      "file_formats": [
+        "PNG",
+        "JPG"
+      ],
+      "color_space": "RGB",
+      "recommended_minimum_dimensions_px": [
+        2400,
+        3405
+      ],
+      "recommended_width_height_ratio_range": [
+        0.5,
+        0.75
+      ],
+      "maximum_file_size_mb": 5,
+      "front_only": true,
+      "title_matches_metadata": true,
+      "author_surname_required": true,
+      "reference_canvas_px": [
+        2400,
+        3405
+      ],
+      "important_elements_area_on_reference_canvas_px": [
+        1828,
+        2838
+      ],
+      "dpi_300_scope": "Печатная обложка; не разрешение печати PDF-комикса",
+      "source_ids": [
+        "L02"
+      ]
+    },
+    "interior_unknowns": [
+      "mandatory_color_space",
+      "effective_ppi",
+      "trim_size_mm",
+      "bleed_mm",
+      "safe_area_mm",
+      "icc_profile",
+      "pdf_x_profile",
+      "4000_character_general_minimum_applicability_to_comic_pdf"
+    ],
+    "monetization": {
+      "publishing_fee": "Бесплатная самопубликация; дополнительные услуги отдельно",
+      "paid_sales_require_verified_profile": true,
+      "setup_source_ids": [
+        "L07"
+      ],
+      "finished_ebook_rates": {
+        "starting_nonexclusive": 0.25,
+        "starting_exclusive": 0.35,
+        "advanced_nonexclusive": 0.5,
+        "advanced_exclusive": 0.7
+      },
+      "rate_source_ids": [
+        "L03"
+      ],
+      "advanced_requirements": [
+        "verified_profile",
+        "paid_work_at_least_300000_characters",
+        "200_sales_one_work_within_90_days",
+        "200_followers",
+        "self_employed_or_individual_entrepreneur_verified"
+      ],
+      "advanced_eligibility_of_this_project": "unknown",
+      "royalty_base": "Reader payments less platform commissions and applicable indirect taxes; bonus rubles excluded. Subscription use has a separate calculation.",
+      "royalty_base_source_ids": [
+        "L05"
+      ],
+      "guaranteed_income": null
+    },
+    "licensing": {
+      "base": "nonexclusive",
+      "unlimited": "exclusive",
+      "selective_partner_opt_out": false,
+      "partner_acceptance_guaranteed": false,
+      "delivery_of_this_pdf_to_yandex_guaranteed": false,
+      "source_ids": [
+        "L04"
+      ],
+      "resident_offer_scope": "Russian residents only; author residency not inferred",
+      "termination_notice_days_in_reviewed_offer": 14,
+      "other_licenses_require_case_review": true,
+      "contract_source_ids": [
+        "L05"
+      ]
+    },
+    "ai_policy": {
+      "cover": "FAQ describes disclosure via a link to the AI service or its terms.",
+      "text": "General rules reject AI-generated text without substantial revision.",
+      "broad_moderation_wording": "Section 5 additionally refers to absence of signs of automatically generated content.",
+      "interior_art_acceptance": "unknown_requires_clarification",
+      "source_ids": [
+        "L02",
+        "L06"
+      ],
+      "no_human_made_misrepresentation": true
+    },
+    "excluded_contest": {
+      "name": "Румиксы 2026",
+      "submission_deadline_moscow": "2026-10-25T23:59:00+03:00",
+      "closed_on_check_date": true,
+      "generative_ai_prohibited_all_stages": true,
+      "applies_to_general_self_publishing": false,
+      "source_ids": [
+        "L09"
+      ]
+    }
+  },
+  "bubble": {
+    "route": {
+      "type": "editorial_pitch",
+      "self_upload_publication_confirmed": false,
+      "full_novel_acceptance_guaranteed": false,
+      "source_ids": [
+        "B01",
+        "B02",
+        "B03"
+      ]
+    },
+    "public_contact": {
+      "address": "mail@bubble.ru",
+      "purpose": "Сотрудничество; BUBBLE ГАМ принимает идеи, сценарии и рисунки",
+      "gam_subject": "BUBBLE ГАМ",
+      "source_ids": [
+        "B02",
+        "B03"
+      ],
+      "no_message_sent": true
+    },
+    "published_pitch_guidance": {
+      "items": [
+        "script",
+        "brief_plot",
+        "optional_character_descriptions",
+        "sequential_comic_pages_for_portfolio"
+      ],
+      "source_ids": [
+        "B01"
+      ],
+      "article_published_on": "2024-05-03"
+    },
+    "visions": {
+      "independent_author_comics_line_confirmed": true,
+      "open_submission_of_this_project_confirmed": false,
+      "source_ids": [
+        "B04"
+      ]
+    },
+    "technical_unknowns": {
+      "submission_container": null,
+      "print_file_format": null,
+      "epub_fixed_layout": null,
+      "panel_delivery": null,
+      "trim_mm": null,
+      "bleed_mm": null,
+      "safe_area_mm": null,
+      "effective_ppi": null,
+      "color_space": null,
+      "icc_profile": null,
+      "ink_limit": null,
+      "pdf_x": null,
+      "cover_spine_template": null
+    },
+    "commercial_unknowns": [
+      "royalty_rate",
+      "advance",
+      "payment_base",
+      "payment_schedule",
+      "print_run",
+      "production_cost_responsibility",
+      "exclusivity",
+      "term",
+      "territory",
+      "digital_channels",
+      "adaptation_rights"
+    ],
+    "ai_policy": "No public publisher-wide acceptance rule found in searched official sources; clarify before submission.",
+    "unknown_evidence_scope": [
+      "B01",
+      "B02",
+      "B03",
+      "B04"
+    ],
+    "proposed_project_pitch_not_official_requirement": [
+      "short_pitch",
+      "full_synopsis_including_ending",
+      "first_chapter_script",
+      "finished_sequential_scene_with_lettering",
+      "selected_approved_references",
+      "volume_and_schedule_plan",
+      "honest_process_and_rights_statement"
+    ]
+  },
+  "internal_export_recommendations_not_publisher_requirements": {
+    "digital_pdf": "Separate RGB reading export, visual inspection on phone and at final page size; source art and lettering remain editable.",
+    "optional_digital_cover_px": [
+      2400,
+      3600
+    ],
+    "print_export": "Only after an actual printer/editor specification; never relabel pilot or reference-review PDF as print-ready.",
+    "epub_fxl": "Optional future derivative only if the actual receiving channel confirms it; not required for current confirmed Litres PDF route."
+  },
+  "checklist": [
+    {
+      "id": "PUB_LB_01",
+      "status": "todo",
+      "action": "Finish source-linked script and sequential pages with editable art/lettering."
+    },
+    {
+      "id": "PUB_LB_02",
+      "status": "todo",
+      "action": "Validate Litres PDF and cover against confirmed constraints and current upload form."
+    },
+    {
+      "id": "PUB_LB_03",
+      "status": "requires_platform_clarification",
+      "action": "Clarify Litres internal AI-illustration policy and PDF-comic character-count ambiguity."
+    },
+    {
+      "id": "PUB_LB_04",
+      "status": "author_commercial_decision",
+      "action": "Choose applicable contract, licensing scope, channels and price before actual publication."
+    },
+    {
+      "id": "PUB_LB_05",
+      "status": "todo",
+      "action": "Prepare BUBBLE editorial pitch; clarify receiving line, AI acceptance and current submission scope."
+    },
+    {
+      "id": "PUB_LB_06",
+      "status": "requires_actual_specification",
+      "action": "Get print/digital delivery and commercial terms from accepting editor or printer."
+    },
+    {
+      "id": "PUB_LB_07",
+      "status": "todo",
+      "action": "Record provenance, licences, proofreading and page-level visual QA; do not claim human-only creation."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Litres cover",
+      "decision": "Official sources conflict: L10 gives 20 MB / 500x625, L02 gives 5 MB / recommended 2400x3405 RGB. Use the stricter specialised FAQ profile, which also satisfies the blog minima, and verify the actual upload form."
+    },
+    {
+      "topic": "Litres text minimum",
+      "decision": "General 4000-character rule and specific PDF page rule coexist; applicability to graphically led comic needs clarification."
+    },
+    {
+      "topic": "AI policy scope",
+      "decision": "Cover source declaration is not blanket approval of all internal AI images; contest rules are separate."
+    },
+    {
+      "topic": "Partner file formats",
+      "decision": "Do not transfer publisher/API EPUB specifications to author-cabinet upload."
+    }
+  ],
+  "sources": [
+    {
+      "id": "L01",
+      "title": "Литрес Авторы: возможности PDF",
+      "url": "https://blog.selfpub.ru/vozmozhnosti-formata-pdf",
+      "web_refs": [
+        "turn706794781view2",
+        "turn595025795search0"
+      ],
+      "scope": "Самопубликация PDF, включая комиксы",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L02",
+      "title": "Литрес Авторы: электронная книга, обложка, источник изображения",
+      "url": "https://selfpub.ru/faq/ebook/",
+      "web_refs": [
+        "turn971208291view0",
+        "turn832820389view0",
+        "turn246778320view2"
+      ],
+      "scope": "Кабинет автора; актуальная FAQ",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L03",
+      "title": "Литрес Авторы: текущая таблица статусов и ставок",
+      "url": "https://selfpub.ru/status/",
+      "web_refs": [
+        "turn353263010view2"
+      ],
+      "scope": "Ставки по типу произведения и статусу",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L04",
+      "title": "Литрес Авторы: типы лицензии",
+      "url": "https://selfpub.ru/faq/license/",
+      "web_refs": [
+        "turn971208291view1",
+        "turn246778320view1"
+      ],
+      "scope": "Исключительность и каналы распространения",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L05",
+      "title": "Литрес: лицензионный договор-оферта для резидентов РФ",
+      "url": "https://selfpub.ru/offer/",
+      "redirect_url": "https://selfpub.ru/static-pages/offer/",
+      "web_refs": [
+        "turn489034462view0",
+        "turn153601753view3",
+        "turn153601753view0",
+        "turn153601753view4"
+      ],
+      "scope": "База вознаграждения, срок и прекращение; не условия для всех резидентств",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L06",
+      "title": "Литрес: правила размещения произведений",
+      "url": "https://selfpub.ru/publication_rules/",
+      "web_refs": [
+        "turn864014646view1"
+      ],
+      "scope": "Общие правила модерации, в том числе ИИ",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L07",
+      "title": "Литрес Авторы: первые шаги и подтверждение профиля",
+      "url": "https://selfpub.ru/faq/first-step/",
+      "web_refs": [
+        "turn595025795search2"
+      ],
+      "scope": "Самопубликация и возможность продаж",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L08",
+      "title": "Литрес: документация поставки контента партнёрами",
+      "url": "https://docs.litres.ru/public/8160749.html",
+      "web_refs": [
+        "turn551160884search11"
+      ],
+      "scope": "Отдельный издательский/API-канал; не подтверждение EPUB в кабинете автора",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L09",
+      "title": "Румиксы: правила конкурса 2026",
+      "url": "https://landing.selfpub.ru/rumixes_terms",
+      "web_refs": [
+        "turn489034462view2",
+        "turn246778320view0"
+      ],
+      "scope": "Только отдельный конкурс, не общая политика Литрес",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "B01",
+      "title": "BUBBLE: как создать и предложить комикс",
+      "url": "https://bubble.ru/news/magiya-tvorchestva-kak-sozdat-svoi-komiks-s-nulya",
+      "published_date": "2024-05-03",
+      "web_refs": [
+        "turn519877199view2",
+        "turn153601753view1"
+      ],
+      "scope": "Питч и портфолио, в частности BUBBLE ГАМ",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "B02",
+      "title": "BUBBLE: официальные контакты",
+      "url": "https://bubble.ru/contacts",
+      "web_refs": [
+        "turn519877199view1",
+        "turn150331358search2"
+      ],
+      "scope": "Контакт сотрудничества",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "B03",
+      "title": "BUBBLE ГАМ: страница серии и приглашение присылать материалы",
+      "url": "https://bubble.ru/category/pecatnye-komiksy/bubble-gam/about",
+      "web_refs": [
+        "turn706794781view0"
+      ],
+      "scope": "Альманах и редакционная подача",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "B04",
+      "title": "BUBBLE: издательство и независимые авторские комиксы Visions",
+      "url": "https://bubble.ru/about",
+      "web_refs": [
+        "turn150331358search0",
+        "turn353263010search4"
+      ],
+      "scope": "Профиль издательства; не условия приёма конкретного проекта",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "L10",
+      "title": "Литрес: пошаговый блог с расходящимися параметрами обложки",
+      "url": "https://www.blog.selfpub.ru/instrukciya-kak-stat-avtorom-litres",
+      "web_refs": [
+        "turn787065068view0"
+      ],
+      "scope": "Расхождение с профильной FAQ; не источник принятого экспортного ограничения",
+      "accessed_on": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "review_id": "G04",
+  "id": "G04",
+  "registry_id": null,
+  "audit_id": null,
+  "audit_ids": [
+    "group_bar_background",
+    "group_department_cafe",
+    "group_sushi_staff",
+    "group_likhobory_background",
+    "north_villagers",
+    "group_city_background",
+    "group_construction_workers",
+    "zoya_movers",
+    "neighbors"
+  ],
+  "name": "Бар, кафе, сельская и городская массовка",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+  "sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+  "pixels": [
+    1774,
+    887
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-38f6d9a6-67f0-4367-b4df-19009048f445.png",
+  "prompt_file": "prompts/style_tests/G04_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/G04_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "2daceed1f017c26a66b63b8d9ccb2048185d340fa24080ac52bffe3c2bf018aa",
+  "prompt_hashes": {
+    "prompts/style_tests/G04_xfiles_ink_v01.txt": "2daceed1f017c26a66b63b8d9ccb2048185d340fa24080ac52bffe3c2bf018aa",
+    "prompts/assets/groups/G04.md": "62ea9df3c66d3384c5a733194bb957bcc5b490b8050c47c3466ae484959dd7c6"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/groups/G04.md"
+  ],
+  "source_board_id": "G04",
+  "source_board": "review/assets/groups/G04.png",
+  "source_region": "whole board, four separate cells",
+  "source_board_sha256": "de98b3c4038fc9a2a480fce7460eea85c292548ddd620097d8a6ea27adec75fa",
+  "reference_inputs": [
+    {
+      "file": "review/assets/groups/G04.png",
+      "sha256": "de98b3c4038fc9a2a480fce7460eea85c292548ddd620097d8a6ea27adec75fa",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board, four separate cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    4,
+    16,
+    17,
+    19,
+    36,
+    41,
+    50,
+    58,
+    111,
+    121
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 4: в баре примерно 40 человек, от студентов до пожилых; официантки в красных коротких юбках, чёрных сапогах и топах, с ободками-рожками и декоративными хвостами. Верхняя левая ячейка — только образец публики.",
+    "Авторское визуальное правило: утверждённые основные бар и официантка сохраняются; картины со стен удалены. Новые официантки имеют отдельные лица и не заменяют C11.",
+    "PDF 58: в кафе в цоколе Отдела старик читает газету двухнедельной давности, официантка приносит кофе. Они не отождествлены с персонажами обычного городского кафе PDF 14–15.",
+    "PDF 16–17, 19, 36: жители Лихоборов и люди в магазине, настороженное отношение к чужаку, коллективный подарок деревни. Индивидуальные портреты и точный состав массовки не заданы.",
+    "PDF 41: за стойкой суши-бара работают повара; менеджер — отдельный человек и уже находится на E10.",
+    "PDF 50: рабочие в оранжевых жилетах отдыхают на бетонных блоках, один дремлет у экскаватора. PDF 111: грузчики носят коробки при переезде Зои. PDF 121: обычные городские люди во дворе/у машин.",
+    "Разные бытовые группы не объединены в новую постоянную компанию и не считаются одними людьми в разных населённых пунктах."
+  ],
+  "design_proposals": [
+    "Бар: две дополнительные официантки с разными причёсками и четыре посетителя разных возрастов — образец; лица, число изображённых и позиции за столом предложены.",
+    "Кафе: старик около 75 в пиджаке и свитере, официантка около 40 с пучком и фартуком — предложенные лица и одежда; газета и кофе заданы источником.",
+    "Сельская/магазинная/кухонная ячейка: четыре самостоятельных типажа — пожилая женщина, молодой сельский мужчина, работница магазина, повар. Возраст, пол части массовки и одежда — предложения; это монтаж людей из разных эпизодов.",
+    "Городская ячейка: два рабочих, два грузчика и один прохожий. Их количество, лица, возраст и одежда, кроме оранжевых жилетов и коробок, предложены.",
+    "Читаемый газетный текст и логотипы не генерируются; при необходимости они будут отдельными слоями в комиксе."
+  ],
+  "actual_views": [
+    "Верх слева: 2 другие официантки и 4 посетителя бара",
+    "Верх справа: старик с газетой и официантка кафе",
+    "Низ слева: 4 отдельных сельских/магазинных/кухонных типажа",
+    "Низ справа: 2 рабочих, 2 грузчика, 1 прохожий"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Число лиц 6/2/4/5, всего17; в баре нет повторения C11.",
+      "Напитки и свеча стоят на столе, поднос барной официантки удерживается, кофейный поднос опирается на стол; газета удерживается двумя кистями.",
+      "Оба ящика грузчиков имеют согласованную перспективу и опору на руки; двое рабочих сидят на бетонном блоке.",
+      "Газета использует пустые блоки макета, без псевдослов; на стенах бара нет картин/рам.",
+      "Публика и бытовые типажи не представлены как один постоянный коллектив."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/G04_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-38f6d9a6-67f0-4367-b4df-19009048f445.png",
+      "sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+      "prompt_sha256": "2daceed1f017c26a66b63b8d9ccb2048185d340fa24080ac52bffe3c2bf018aa",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это набор примеров массовки, не изображение всех примерно40 посетителей бара.",
+    "Часть ног кадрирована исходной композицией; скрытая опора не заявлена как проверенная. Открытые пальцы, столы и ящики проверены.",
+    "Нижние ячейки собирают независимые типажи из разных эпизодов; такую общую сцену не переносить в сценарий.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_g04",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

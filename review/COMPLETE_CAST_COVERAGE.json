@@ -1,0 +1,5834 @@
+{
+  "source": "source/book.pdf",
+  "source_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "counting_note": "Это учёт ролей, групп, видов, состояний и упоминаний. Число строк не равно количеству уникальных людей.",
+  "rows": [
+    {
+      "registry_id": "char_artem",
+      "name": "Артём",
+      "review_id": "C01",
+      "source_pdf_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "source_audit_refs": [
+        "1:char_artem",
+        "2:artem",
+        "3:artem"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C01"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_max",
+      "name": "Максим Лебедев / Макс",
+      "review_id": "C02",
+      "source_pdf_pages": [
+        5,
+        8,
+        23,
+        35,
+        37,
+        51,
+        52,
+        55,
+        57,
+        61,
+        62,
+        85,
+        86,
+        94,
+        97,
+        98,
+        99,
+        100,
+        103,
+        115,
+        136,
+        137,
+        144,
+        151,
+        152,
+        153,
+        168,
+        189
+      ],
+      "source_audit_refs": [
+        "1:char_max",
+        "2:max",
+        "3:max"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C02"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_anton",
+      "name": "Антон",
+      "review_id": "C03",
+      "source_pdf_pages": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80,
+        81,
+        82,
+        86,
+        99,
+        106,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153,
+        154,
+        155,
+        156,
+        169,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "source_audit_refs": [
+        "1:char_anton",
+        "2:anton",
+        "3:anton"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [
+        "Боевой C03 v03 принят явным решением автора «утверждаю Антона и водяного». Прежняя версия не утверждена. Поздние ранения/сутулость не являются базовым телосложением."
+      ],
+      "review_assets": [
+        "C03"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_vitaly",
+      "name": "Виталий Сергеевич",
+      "review_id": "C04",
+      "source_pdf_pages": [
+        34,
+        35,
+        36,
+        37,
+        55,
+        56,
+        57,
+        58,
+        59,
+        83,
+        84,
+        85,
+        99,
+        106,
+        111,
+        124,
+        125,
+        134,
+        142,
+        154,
+        155,
+        156,
+        160,
+        161,
+        162,
+        163,
+        164,
+        167,
+        172,
+        184,
+        186,
+        187
+      ],
+      "source_audit_refs": [
+        "1:char_vitaly",
+        "2:vitaly",
+        "3:vitaly"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C04"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_semyon",
+      "name": "Семён",
+      "review_id": "C05",
+      "source_pdf_pages": [
+        17,
+        18,
+        19,
+        23,
+        24,
+        25,
+        26,
+        32,
+        33,
+        34,
+        35,
+        36,
+        170,
+        172,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "source_audit_refs": [
+        "1:char_semyon",
+        "3:semyon"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C05"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_vyacheslav",
+      "name": "Вячеслав",
+      "review_id": "C06",
+      "source_pdf_pages": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        55,
+        56,
+        130,
+        135,
+        167,
+        172,
+        174,
+        175,
+        178,
+        185,
+        186
+      ],
+      "source_audit_refs": [
+        "1:char_vyacheslav",
+        "2:vyacheslav",
+        "3:vyacheslav"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C06"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_lada",
+      "name": "Лада / Яга",
+      "review_id": "C07",
+      "source_pdf_pages": [
+        116,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        153,
+        154,
+        156,
+        168,
+        169,
+        170,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "source_audit_refs": [
+        "2:lada",
+        "3:lada"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C07"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_leshy",
+      "name": "Леший",
+      "review_id": "C08",
+      "source_pdf_pages": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        132,
+        163,
+        168,
+        169,
+        170,
+        174,
+        176,
+        177,
+        178,
+        180,
+        181,
+        182,
+        183
+      ],
+      "source_audit_refs": [
+        "2:leshy",
+        "3:leshy"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C08"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_house_spirit",
+      "name": "Домовой / дедушка-соседушка",
+      "review_id": "C09",
+      "source_pdf_pages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        115,
+        164,
+        169
+      ],
+      "source_audit_refs": [
+        "2:house_spirit",
+        "3:domovoy"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C09"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_waitress",
+      "name": "Официантка бара",
+      "review_id": "C11",
+      "source_pdf_pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_audit_refs": [
+        "1:char_waitress"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C11"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_bartender",
+      "name": "Бармен",
+      "review_id": "C12",
+      "source_pdf_pages": [
+        6,
+        7,
+        167,
+        168,
+        189,
+        190
+      ],
+      "source_audit_refs": [
+        "1:char_bartender",
+        "3:bartender"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C12"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_shapeshifter_sister",
+      "name": "Сестра-перевёртыш",
+      "review_id": "C10",
+      "source_pdf_pages": [
+        127,
+        128,
+        129,
+        131,
+        132,
+        133,
+        157,
+        158,
+        159,
+        174,
+        177,
+        178,
+        179,
+        180,
+        182
+      ],
+      "source_audit_refs": [
+        "2:shapeshifter_sister",
+        "3:sister"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "core_cast_approved",
+      "notes": [],
+      "review_assets": [
+        "C10"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_alexey",
+      "name": "Алексей Карпов",
+      "review_id": "E01",
+      "source_pdf_pages": [
+        12,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "source_audit_refs": [
+        "1:char_alexey"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Образ на E01 утверждён автором 2026-12-06; реквизит согласуется отдельно."
+      ],
+      "approved_review_id": "E01",
+      "approval_decision_id": "E01_CAST_APPROVED",
+      "review_assets": [
+        "E01"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_olga_fever",
+      "name": "Ольга / лихорадка в её облике",
+      "review_id": "E01",
+      "source_pdf_pages": [
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "source_audit_refs": [
+        "1:char_olga_fever"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Умершая Ольга и принявшая её облик лихорадка — не одна онтологическая сущность, но связанный лицевой дизайн. Маска и воспоминания не увеличивают число самостоятельных главных карточек.",
+        "Образ на E01 утверждён автором 2026-12-06; реквизит согласуется отдельно."
+      ],
+      "approved_review_id": "E01",
+      "approval_decision_id": "E01_CAST_APPROVED",
+      "review_assets": [
+        "E01"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_sergey",
+      "name": "Серёга",
+      "review_id": "E01",
+      "source_pdf_pages": [
+        15,
+        16
+      ],
+      "source_audit_refs": [
+        "1:char_sergey"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Образ на E01 утверждён автором 2026-12-06; реквизит согласуется отдельно."
+      ],
+      "approved_review_id": "E01",
+      "approval_decision_id": "E01_CAST_APPROVED",
+      "review_assets": [
+        "E01"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_igor",
+      "name": "Игорь",
+      "review_id": "E02",
+      "source_pdf_pages": [
+        65,
+        66,
+        67,
+        68,
+        70,
+        71,
+        72,
+        73,
+        74,
+        76,
+        77,
+        79,
+        80,
+        82,
+        85,
+        167
+      ],
+      "source_audit_refs": [
+        "1:char_igor",
+        "2:igor",
+        "3:igor_dream"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Образ на актуальном E02 v02 явно утверждён автором 2026-12-06."
+      ],
+      "approved_review_id": "E02",
+      "approval_decision_id": "E02_V02_CAST_APPROVED",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "сверху слева"
+      },
+      "review_assets": [
+        "E02"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_alyona",
+      "name": "Алёна",
+      "review_id": "E02",
+      "source_pdf_pages": [
+        58,
+        59,
+        65,
+        71,
+        73,
+        74,
+        76,
+        77,
+        78,
+        79,
+        80,
+        85,
+        103,
+        132
+      ],
+      "source_audit_refs": [
+        "1:char_alyona",
+        "2:alyona",
+        "3:alyona"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "В E02 v02 исправлено прежнее предложение возраста около 35: Алёна показана молодой женщиной около 25 по досье PDF 58; эта версия утверждена. Возраст источника — оценка внутри досье, а не переписанная биография.",
+        "Образ на актуальном E02 v02 явно утверждён автором 2026-12-06."
+      ],
+      "approved_review_id": "E02",
+      "approval_decision_id": "E02_V02_CAST_APPROVED",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "сверху справа"
+      },
+      "review_assets": [
+        "E02"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "registry_id": "char_igor_daughter",
+      "name": "Дочь Игоря и Алёны",
+      "review_id": "E02",
+      "source_pdf_pages": [
+        65,
+        73,
+        74,
+        77,
+        78,
+        79,
+        80
+      ],
+      "source_audit_refs": [
+        "1:char_igor_daughter",
+        "2:igor_daughter"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Образ на актуальном E02 v02 явно утверждён автором 2026-12-06."
+      ],
+      "approved_review_id": "E02",
+      "approval_decision_id": "E02_V02_CAST_APPROVED",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "снизу слева"
+      },
+      "review_assets": [
+        "E02"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E02-C",
+        "master": {
+          "file": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336"
+        },
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_gromov",
+      "name": "Громов",
+      "review_id": "E02",
+      "source_pdf_pages": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "source_audit_refs": [
+        "2:gromov"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Образ на актуальном E02 v02 явно утверждён автором 2026-12-06."
+      ],
+      "approved_review_id": "E02",
+      "approval_decision_id": "E02_V02_CAST_APPROVED",
+      "approved_master": {
+        "file": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+        "version": "E02_v02_alyona_age25",
+        "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46",
+        "board_position": "снизу справа"
+      },
+      "review_assets": [
+        "E02"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E02-D",
+        "master": {
+          "file": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3"
+        },
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_north_shopkeeper",
+      "name": "Хозяйка северного магазина",
+      "review_id": "E03",
+      "source_pdf_pages": [
+        87,
+        88,
+        89,
+        91,
+        95,
+        96,
+        140
+      ],
+      "source_audit_refs": [
+        "2:shopkeeper",
+        "3:shopkeeper_reference"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E03"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E03-A",
+        "master": {
+          "file": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d"
+        },
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_north_son",
+      "name": "Сын хозяйки магазина",
+      "review_id": "E03",
+      "source_pdf_pages": [
+        88,
+        91,
+        95
+      ],
+      "source_audit_refs": [
+        "2:shopkeeper_son"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E03"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E03-B",
+        "master": {
+          "file": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71"
+        },
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_water_spirit",
+      "name": "Водяной",
+      "review_id": "E03",
+      "source_pdf_pages": [
+        100,
+        102,
+        103,
+        104,
+        105,
+        108,
+        114,
+        115,
+        140
+      ],
+      "source_audit_refs": [
+        "2:water_spirit",
+        "3:water_reference"
+      ],
+      "visual_status": "author_approved",
+      "work_status": "approved_additional_character",
+      "notes": [
+        "Отдельный E03-W с водной, древесной и ослабленной сухой формами утверждён автором. Основной состав C01–C12 не расширяется; остальные персонажи общего E03 не утверждены."
+      ],
+      "additional_review_ids": [
+        "E03-W"
+      ],
+      "approved_review_id": "E03-W",
+      "review_assets": [
+        "E03-W"
+      ],
+      "review_note": "Показанный мастер утверждён.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E03-W",
+        "master": {
+          "file": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef"
+        },
+        "decision_id": "INK_B04_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_district_officer",
+      "name": "Участковый Затона",
+      "review_id": "E03",
+      "source_pdf_pages": [
+        99,
+        101,
+        103,
+        105
+      ],
+      "source_audit_refs": [
+        "2:district_officer"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E03"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E03-C",
+        "master": {
+          "file": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4"
+        },
+        "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_kostya",
+      "name": "Костя",
+      "review_id": "E04",
+      "source_pdf_pages": [
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "source_audit_refs": [
+        "2:kostya"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E04"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E04-A",
+        "master": {
+          "file": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268"
+        },
+        "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_zoya",
+      "name": "Баба Зоя",
+      "review_id": "E04",
+      "source_pdf_pages": [
+        108,
+        110,
+        111,
+        112
+      ],
+      "source_audit_refs": [
+        "2:zoya"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E04"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E04-B",
+        "master": {
+          "file": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8"
+        },
+        "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_dima",
+      "name": "Дима",
+      "review_id": "E04",
+      "source_pdf_pages": [
+        116,
+        119,
+        120,
+        121,
+        122,
+        123,
+        126,
+        131,
+        133
+      ],
+      "source_audit_refs": [
+        "2:dima",
+        "3:dima"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E04"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E04-C",
+        "master": {
+          "file": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a"
+        },
+        "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_marina",
+      "name": "Марина",
+      "review_id": "E04",
+      "source_pdf_pages": [
+        116,
+        117,
+        119,
+        120
+      ],
+      "source_audit_refs": [
+        "2:marina"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E04"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E04-D",
+        "master": {
+          "file": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b"
+        },
+        "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_elena",
+      "name": "Елена Воронцова",
+      "review_id": "E05",
+      "source_pdf_pages": [
+        122,
+        123,
+        124,
+        126,
+        131,
+        133
+      ],
+      "source_audit_refs": [
+        "2:elena",
+        "3:elena"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E05"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E05-A",
+        "master": {
+          "file": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a"
+        },
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_shapeshifter_brother",
+      "name": "Брат-перевёртыш",
+      "review_id": "E05",
+      "source_pdf_pages": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        125,
+        126,
+        128,
+        129,
+        131,
+        132
+      ],
+      "source_audit_refs": [
+        "2:shapeshifter_brother",
+        "3:brother"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E05"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E05-B",
+        "master": {
+          "file": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da"
+        },
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_nastya",
+      "name": "Настя",
+      "review_id": "E05",
+      "source_pdf_pages": [
+        58,
+        84,
+        134,
+        161,
+        162
+      ],
+      "source_audit_refs": [
+        "1:char_nastya",
+        "2:nastya",
+        "3:nastya"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [
+        "E05 не утверждён. PDF 58: около 7 лет, светлые волосы, щербатая улыбка; учесть расхождение с прежним предложением тёмно-русых волос."
+      ],
+      "review_assets": [
+        "E05"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E05-C",
+        "master": {
+          "file": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c"
+        },
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_koltsov",
+      "name": "Кольцов",
+      "review_id": "E06",
+      "source_pdf_pages": [
+        125,
+        172,
+        174,
+        176,
+        177,
+        178,
+        180,
+        181,
+        182,
+        183
+      ],
+      "source_audit_refs": [
+        "2:koltsov",
+        "3:koltsov"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E06"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E06-A",
+        "master": {
+          "file": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb"
+        },
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_denis",
+      "name": "Денис",
+      "review_id": "E06",
+      "source_pdf_pages": [
+        125,
+        172,
+        174,
+        175,
+        176,
+        177,
+        178,
+        181
+      ],
+      "source_audit_refs": [
+        "2:duty_archivist_phone",
+        "3:denis"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [
+        "PDF 172 и 174 прямо подтверждают: Денис — дежурный, с которым говорили по телефону из Малинска на 125. Это один персонаж; пожилой заведующий 85–86 не объединяется с ним."
+      ],
+      "review_assets": [
+        "E06"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E06-B",
+        "master": {
+          "file": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592"
+        },
+        "decision_id": "INK_B06_ALL_FIVE_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_nurse",
+      "name": "Медсестра Отдела",
+      "review_id": "E06",
+      "source_pdf_pages": [
+        169,
+        172,
+        174,
+        178
+      ],
+      "source_audit_refs": [
+        "3:nurse"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [],
+      "review_assets": [
+        "E06"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E06-C",
+        "master": {
+          "file": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_higher_vampire",
+      "name": "Высший вампир",
+      "review_id": "E07",
+      "source_pdf_pages": [
+        83,
+        184,
+        185,
+        186,
+        187
+      ],
+      "source_audit_refs": [
+        "2:ancient_vampire",
+        "3:higher_vampire"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [
+        "Вампир 83 и высший вампир 184–187 сведены к одному существующему дизайну E07 как обоснованное решение адаптации. Прямой фразы узнавания в 184–185 нет; тождество не объявлено дословно доказанным."
+      ],
+      "review_assets": [
+        "E07"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast",
+      "current_ink_approval": {
+        "review_id": "E07-A",
+        "master": {
+          "file": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "registry_id": "char_epilogue_silhouettes",
+      "name": "Женский и детский силуэты эпилога",
+      "review_id": "E07",
+      "source_pdf_pages": [
+        136,
+        150,
+        190,
+        191
+      ],
+      "source_audit_refs": [
+        "3:epilogue_family"
+      ],
+      "visual_status": "candidate_awaiting_author_review",
+      "work_status": "pending_additional_cast_review",
+      "notes": [
+        "Одна дизайн-группа женщины и ребёнка. Лица, имена и буквальное воскрешение не установлены; не приравнивать к доказанной биографии всех семейных фрагментов памяти."
+      ],
+      "review_assets": [
+        "E07"
+      ],
+      "review_note": "Показан кандидат; требуется решение автора.",
+      "inventory_category": "existing_cast"
+    },
+    {
+      "audit_id": "char_cafe_waitress",
+      "category": "individual_gaps",
+      "name": "Официантка обычного кафе",
+      "source_pdf_pages": [
+        14,
+        15
+      ],
+      "source_audit_refs": [
+        "1:char_cafe_waitress"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            14,
+            15
+          ],
+          "text": "Принимает заказ американо/беляша и через телефон находит Серёгу."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Одна ячейка эпизодического состава или устойчивый сценический промпт.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не C11 из мистического бара и не официантка кафе в цоколе Отдела.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E09"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_cafe_waitress",
+      "current_ink_approval": {
+        "review_id": "E09-A",
+        "master": {
+          "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_likhobory_messenger",
+      "category": "individual_gaps",
+      "name": "Мальчик-посыльный из Лихоборов",
+      "source_pdf_pages": [
+        34
+      ],
+      "source_audit_refs": [
+        "1:char_likhobory_messenger"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            34
+          ],
+          "text": "Запыхавшийся пацан лет 14, упирается руками в колени и зовёт Артёма к старосте."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Короткий эпизодический эталон подростка около 14 лет.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не сын хозяйки северного магазина.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E09"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_likhobory_messenger",
+      "current_ink_approval": {
+        "review_id": "E09-B",
+        "master": {
+          "file": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_vitaly_driver",
+      "category": "individual_gaps",
+      "name": "Сопровождающий Виталия у BMW",
+      "source_pdf_pages": [
+        34
+      ],
+      "source_audit_refs": [
+        "1:char_vitaly_driver"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            34
+          ],
+          "text": "Мужчина лет 35, джинсы, кожаная куртка, спокойный взгляд; курит и направляет Артёма в дом."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Эпизодический образ: около 35, джинсы, кожаная куртка.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Имя и должность не названы; тождество с Антоном не доказано. Сохраняется прежний технический ключ, слово driver не устанавливает профессию.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E09"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_vitaly_driver",
+      "current_ink_approval": {
+        "review_id": "E09-C",
+        "master": {
+          "file": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_young_department_operative",
+      "category": "individual_gaps",
+      "name": "Молодой оперативник с перевязанной рукой",
+      "source_pdf_pages": [
+        36,
+        37,
+        83
+      ],
+      "source_audit_refs": [
+        "1:char_young_department_operative",
+        "2:department_recurring_staff"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            36,
+            37
+          ],
+          "text": "Парень лет 25; кобура под мышкой, нож на поясе, рука перевязана почти до локтя; рассказывает о демоне и обращается к Артёму."
+        },
+        {
+          "pages": [
+            81,
+            83
+          ],
+          "text": "На 83 узнаётся парень, рассказывавший страшилки двум девушкам; ещё девушка рассыпает бумаги."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Один повторяемый образ рассказчика: около 25, кобура, нож, повязка.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Рассказчик, узнаваемый на 83, связан с ранней сценой 36–37. Две слушательницы и остальные сотрудники учтены в группе Отдела; не считать рассказчика дважды и не называть его Денисом.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E09"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_young_department_operative",
+      "current_ink_approval": {
+        "review_id": "E09-D",
+        "master": {
+          "file": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_sushi_manager",
+      "category": "individual_gaps",
+      "name": "Менеджер суши-бара",
+      "source_pdf_pages": [
+        41
+      ],
+      "source_audit_refs": [
+        "1:char_sushi_manager"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            41
+          ],
+          "text": "Бледнеет, защищает Вячеслава, выдаёт лист адресов и объясняет ночные смены."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Эпизодическая ячейка/промпт для диалога и передачи адресов.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Имя и подробный портрет не заданы.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E10"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_sushi_manager",
+      "current_ink_approval": {
+        "review_id": "E10-A",
+        "master": {
+          "file": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_bitten_sushi_customer",
+      "category": "individual_gaps",
+      "name": "Укушенный клиент в халате",
+      "source_pdf_pages": [
+        41
+      ],
+      "source_audit_refs": [
+        "1:char_bitten_sushi_customer"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            41
+          ],
+          "text": "Мужчина в халате, бледный, усталый, не помнит курьера; два прокола на шее."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Эпизодический крупный план живого уставшего клиента с двумя следами на шее.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не осмотренная мёртвая жертва на 38–39.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E10"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_bitten_sushi_customer",
+      "current_ink_approval": {
+        "review_id": "E10-B",
+        "master": {
+          "file": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_antons_former_trainee",
+      "category": "individual_gaps",
+      "name": "Прежний стажёр Антона",
+      "source_pdf_pages": [
+        53,
+        54,
+        60
+      ],
+      "source_audit_refs": [
+        "1:char_antons_former_trainee"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            53,
+            54,
+            60
+          ],
+          "text": "Антон прямо говорит: напарник до Артёма, не Макс; при встрече с русалкой прятался на дереве."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P3",
+      "future_material": "Эпизодический образ, только если рассказ о русалке визуализируется.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Прямо сказано «не Макс». Прятался на дереве, не был повешен; смерть этого стажёра не утверждается.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E10"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_antons_former_trainee",
+      "current_ink_approval": {
+        "review_id": "E10-C",
+        "master": {
+          "file": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_smalltown_duty_officer",
+      "category": "individual_gaps",
+      "name": "Дежурный маленького участка",
+      "source_pdf_pages": [
+        64,
+        65
+      ],
+      "source_audit_refs": [
+        "1:char_smalltown_duty_officer"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            64,
+            65
+          ],
+          "text": "Спорит с хозяйкой Зорьки, объясняет историю Игоря и отправляет к начальнику."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Одна эпизодическая ячейка участка.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не участковый Затона и не дежурный Малинска.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E10"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_smalltown_duty_officer",
+      "current_ink_approval": {
+        "review_id": "E10-D",
+        "master": {
+          "file": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_zorka_owner",
+      "category": "individual_gaps",
+      "name": "Пожилая хозяйка коровы Зорьки",
+      "source_pdf_pages": [
+        64,
+        65
+      ],
+      "source_audit_refs": [
+        "1:char_zorka_owner"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            64,
+            65
+          ],
+          "text": "Пожилая женщина требует арестовать ведьму и компенсацию; уходит, бормоча ругательства."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Эпизодический образ заявительницы.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Зорька — её корова; не ещё одна человеческая героиня.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E11"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_zorka_owner",
+      "current_ink_approval": {
+        "review_id": "E11-A",
+        "master": {
+          "file": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_smalltown_police_chief",
+      "category": "individual_gaps",
+      "name": "Начальник маленького участка в деле Игоря",
+      "source_pdf_pages": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "source_audit_refs": [
+        "1:char_smalltown_police_chief",
+        "2:town_police_chief"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            65,
+            66,
+            67,
+            68
+          ],
+          "text": "Невысокий мужчина лет 50; дорогая ручка и часы, закрытая поза; говорит с Антоном об Игоре и мэре."
+        },
+        {
+          "pages": [
+            66,
+            67,
+            68
+          ],
+          "text": "Закрытая поза, дорогая личная ручка и часы 66; признаётся, что разрешил забрать бумаги Игоря 67."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P1",
+      "future_material": "Один эпизодический портрет/лист для диалогов 65–68.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Два аудита описывали одного человека: невысокий мужчина около 50, дорогие ручка и часы. Не Виталий.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E11"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "char_smalltown_police_chief",
+      "current_ink_approval": {
+        "review_id": "E11-B",
+        "master": {
+          "file": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "archive_head",
+      "category": "individual_gaps",
+      "name": "Пожилой заведующий архивом Отдела",
+      "source_pdf_pages": [
+        85,
+        86
+      ],
+      "source_audit_refs": [
+        "2:archive_head"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            85,
+            86
+          ],
+          "text": "На 85 пожилой мужчина за стойкой, огромные очки; на 86 поспешно объясняет гул вентиляцией/трубами."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Одна ячейка пожилого сотрудника за стойкой с огромными очками.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не подтверждён как Денис. Поздний текст связывает Дениса именно со звонком 125, а не с заведующим 85–86.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E11"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "archive_head",
+      "current_ink_approval": {
+        "review_id": "E11-C",
+        "master": {
+          "file": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "vitaly_secretary",
+      "category": "individual_gaps",
+      "name": "Секретарь Виталия",
+      "source_pdf_pages": [
+        83,
+        124,
+        125
+      ],
+      "source_audit_refs": [
+        "2:vitaly_secretary"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            83,
+            124,
+            125
+          ],
+          "text": "На 83 говорит, что начальник уехал; на 124–125 отвечает по телефону о личном отсутствии."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Один устойчивый служебный образ для очного эпизода и телефонных ответов.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Внешность не задана подробно; не превращать звонки в новых секретарей.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E11"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "vitaly_secretary",
+      "current_ink_approval": {
+        "review_id": "E11-D",
+        "master": {
+          "file": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "malinsk_investigator",
+      "category": "individual_gaps",
+      "name": "Следователь Малинска",
+      "source_pdf_pages": [
+        119,
+        120,
+        122,
+        123
+      ],
+      "source_audit_refs": [
+        "2:malinsk_investigator"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            119,
+            120,
+            122,
+            123
+          ],
+          "text": "На 119 развалился с сигаретой в углу рта; показывает видео и объявляет невиновных убийцами."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P1",
+      "future_material": "Отдельный эпизодический портрет для нескольких сцен допроса и просмотра записей.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не начальник участка 65–68 и не участковый Затона.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E12"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "malinsk_investigator",
+      "current_ink_approval": {
+        "review_id": "E12-A",
+        "master": {
+          "file": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "zoya_daughter",
+      "category": "individual_gaps",
+      "name": "Дочь бабы Зои",
+      "source_pdf_pages": [
+        110,
+        111
+      ],
+      "source_audit_refs": [
+        "2:zoya_daughter"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            110,
+            111
+          ],
+          "text": "На 111 моложавая, дорогой пуховик; приводит газель и говорит матери «Поехали, холодно»."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Эпизодический образ моложавой женщины в дорогом пуховике.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Действует при переезде; не мать Зои из рассказа о прошлом.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E12"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "zoya_daughter",
+      "current_ink_approval": {
+        "review_id": "E12-B",
+        "master": {
+          "file": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "malinsk_sergeant_original",
+      "category": "individual_gaps",
+      "name": "Обычный сержант — оригинал скопированного лица",
+      "source_pdf_pages": [
+        118,
+        119,
+        121
+      ],
+      "source_audit_refs": [
+        "2:malinsk_sergeant_original"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            118,
+            119,
+            121
+          ],
+          "text": "У входа сержант; затем у стойки почти то же лицо, рост, шея, но другая форма и пластика 118."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P1",
+      "future_material": "Один шаблон лица/формы и его точный повтор у брата-перевёртыша.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Оригинал и чужая личина не являются двумя новыми именованными оперативниками; различать пластику.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E12"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "malinsk_sergeant_original",
+      "current_ink_approval": {
+        "review_id": "E12-C",
+        "master": {
+          "file": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "wounded_department",
+      "category": "individual_gaps",
+      "name": "Безымянный раненый сотрудник в избе",
+      "source_pdf_pages": [
+        172,
+        174,
+        178
+      ],
+      "source_audit_refs": [
+        "3:wounded_department"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            172,
+            174,
+            178
+          ],
+          "text": "Из пяти добравшихся до переправы один раненый остаётся с медсестрой; она перевязывает его у окна."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Одна ячейка в группе выживших либо устойчивый сценический промпт перевязки.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Остаётся с медсестрой. Не Антон и не Артём, которые уходят к башне. Имя, возраст и тип раны не заданы.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E12"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "individual_gaps",
+      "registry_id": "wounded_department",
+      "current_ink_approval": {
+        "review_id": "E12-D",
+        "master": {
+          "file": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "ginger_cat",
+      "category": "animal_gap",
+      "name": "Рыжий дворовый кот с порванным ухом",
+      "source_pdf_pages": [
+        108,
+        109,
+        112
+      ],
+      "source_audit_refs": [
+        "2:ginger_cat"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            108,
+            109,
+            112
+          ],
+          "text": "На 109 рыжий драный, порванное ухо; на 112 идёт с Артёмом, трётся о банку, провожает до машины."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Небольшой повторяемый эталон животного.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не объявлять его домовым, фамильяром или новым магическим артефактом.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E13"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "animal_gap",
+      "registry_id": "ginger_cat"
+    },
+    {
+      "audit_id": "char_taxi_driver_initial",
+      "category": "scene_only_roles",
+      "name": "Таксист первой поездки",
+      "source_pdf_pages": [
+        9,
+        10,
+        11
+      ],
+      "source_audit_refs": [
+        "1:char_taxi_driver_initial"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "text": "Кивает, везёт по адресу; будит пассажира и смотрит в зеркало."
+        }
+      ],
+      "coverage": "scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Отдельное обычное лицо/силуэт водителя в сценическом промпте.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не Серёга; полная карточка не обязательна.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E13"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "scene_only_roles",
+      "registry_id": "char_taxi_driver_initial",
+      "current_ink_approval": {
+        "review_id": "E13-A",
+        "master": {
+          "file": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "char_first_murder_victim",
+      "category": "scene_only_roles",
+      "name": "Первая осмотренная жертва земельного дела",
+      "source_pdf_pages": [
+        38,
+        39
+      ],
+      "source_audit_refs": [
+        "1:char_first_murder_victim"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            38,
+            39
+          ],
+          "text": "Худой мужчина лет 30 в домашней одежде; сероватая кожа, два аккуратных надреза на шее."
+        }
+      ],
+      "coverage": "scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Описание тела/домашней одежды для сцены осмотра.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Худой мужчина около 30; не живой укушенный клиент.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E13"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "scene_only_roles",
+      "registry_id": "char_first_murder_victim",
+      "current_ink_approval": {
+        "review_id": "E13-B",
+        "master": {
+          "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "role_alexey_mother_memory",
+      "category": "scene_only_roles",
+      "name": "Мать Алексея в памяти/иллюзии",
+      "source_pdf_pages": [
+        29
+      ],
+      "source_audit_refs": [
+        "1:role_alexey_mother_memory"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            29
+          ],
+          "text": "Женщина обтирает больному ребёнку лоб, он называет её мамой; лицо на мгновение меняется."
+        }
+      ],
+      "coverage": "scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Сценическая роль женщины, обтирающей ребёнку лоб; неопределённость лица сохранить.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не создавать самостоятельную новую нечисть.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E13"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Новый индивидуальный кандидат; внешность согласовать.",
+      "inventory_category": "scene_only_roles",
+      "registry_id": "role_alexey_mother_memory",
+      "current_ink_approval": {
+        "review_id": "E13-C",
+        "master": {
+          "file": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+          "version": "xfiles_ink_v01",
+          "sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba"
+        },
+        "decision_id": "INK_B07_ALL_21_APPROVED",
+        "author_approved": true
+      }
+    },
+    {
+      "audit_id": "group_elderly_witnesses",
+      "category": "groups",
+      "name": "Две бабушки-свидетельницы",
+      "source_pdf_pages": [
+        39,
+        40
+      ],
+      "source_audit_refs": [
+        "1:group_elderly_witnesses"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            39,
+            40
+          ],
+          "text": "Две различённые старушки на лавке сообщают о курьере и других убийствах."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Парный этюд/один групповой лист с двумя различными лицами.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Два собеседника; не баба Зоя.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G01"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_developer_thugs",
+      "category": "groups",
+      "name": "Трое бандитов застройщика",
+      "source_pdf_pages": [
+        46,
+        47,
+        48,
+        49,
+        55
+      ],
+      "source_audit_refs": [
+        "1:group_developer_thugs"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            46,
+            47,
+            48,
+            49,
+            55
+          ],
+          "text": "Все крепкие, в кожаных куртках и берцах; один лысый с мясистым лицом и массивной цепью, второй молодой нервный, третий не детализирован."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P1",
+      "future_material": "Один групповой эталон трёх различимых мужчин.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Лысый с цепью, молодой нервный и третий менее подробно описанный; не Громов и его люди автоматически.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E08"
+      ],
+      "review_panel": "все трое",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups",
+      "registry_id": "group_developer_thugs"
+    },
+    {
+      "audit_id": "group_department_staff",
+      "category": "groups",
+      "name": "Сотрудники, охрана и оперативники Отдела",
+      "source_pdf_pages": [
+        36,
+        37,
+        40,
+        45,
+        55,
+        81,
+        83,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "source_audit_refs": [
+        "1:group_department_background",
+        "2:department_recurring_staff",
+        "3:department_hostiles"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            36,
+            37,
+            40,
+            45,
+            55
+          ],
+          "text": "Фотографирование/отпечатки/медосмотр; две девушки слушают оперативника; охранник; аналитики проверяют метки."
+        },
+        {
+          "pages": [
+            81,
+            83
+          ],
+          "text": "На 83 узнаётся парень, рассказывавший страшилки двум девушкам; ещё девушка рассыпает бумаги."
+        },
+        {
+          "pages": [
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159
+          ],
+          "text": "У крыльца двое в бронежилетах; автоматы, затем погоня с фонарями и командами."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Единая группа дизайна Отдела с подразделами: офис/оформление, две слушательницы, охрана, вооружённая засада и погоня.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Рассказчик 36–37/83 выделен выше и не дублируется. Двум оперативникам у крыльца 154–155 закрепить различимость; общее число погони не названо. Не объявлять административных сотрудников теми же конкретными преследователями.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G02"
+      ],
+      "review_panel": "верхние две ячейки",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "forest_survivors_three",
+      "category": "groups",
+      "name": "Трое других спасённых из леса",
+      "source_pdf_pages": [
+        88,
+        91,
+        95
+      ],
+      "source_audit_refs": [
+        "2:forest_survivors_three"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            88,
+            91,
+            95
+          ],
+          "text": "На 91 на поляне четверо: женщина, двое мужчин и подросток; один мужчина отвечает."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Один групповой этюд женщины и двух мужчин.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Всего спасённых четверо: сын хозяйки магазина уже есть в E03.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G01"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "semyon_five",
+      "category": "groups",
+      "name": "Пятеро людей Семёна",
+      "source_pdf_pages": [
+        172,
+        174,
+        178,
+        181,
+        182
+      ],
+      "source_audit_refs": [
+        "3:semyon_five"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            172,
+            174,
+            178,
+            181,
+            182
+          ],
+          "text": "Пятеро крепких немолодых молчаливых мужчин; охотничьи ружья и подручное снаряжение; все пятеро распределены в пикапе."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Один групповой лист пяти крепких немолодых мужчин с охотничьим/подручным вооружением.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не придумывать имена и биографии. Раненый на левом фланге 181 может быть одним из пятерых, а не шестым.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G02"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "water_witnesses",
+      "category": "groups",
+      "name": "Свидетели дел Водяного",
+      "source_pdf_pages": [
+        101,
+        102
+      ],
+      "source_audit_refs": [
+        "2:water_witnesses"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            101,
+            102
+          ],
+          "text": "Старый пляжный фельдшер 101, брат рыбака и двое должников ростовщика 102; двое свидетелей на мосту упомянуты 101."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Групповой промпт расследования: старый пляжный фельдшер, брат рыбака, двое должников; свидетели моста — упоминание.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не объединять пляжного фельдшера со случайным медиком из другой сцены.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G01"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "dima_friends_manager",
+      "category": "groups",
+      "name": "Друзья Димы и управляющий бани",
+      "source_pdf_pages": [
+        120,
+        122
+      ],
+      "source_audit_refs": [
+        "2:dima_friends_manager"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            120,
+            122
+          ],
+          "text": "Один друг не отвечает, второй путается во времени; управляющий открывает видеоархив 122."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Один групповой промпт опросов/алиби при включении монтажа.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Имена и внешность не заданы; один друг не отвечает, другой путается, управляющий открывает запись.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G03"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "elena_alibi_witnesses",
+      "category": "groups",
+      "name": "Соседка и сын Елены",
+      "source_pdf_pages": [
+        123,
+        124,
+        126
+      ],
+      "source_audit_refs": [
+        "2:elena_alibi_witnesses"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            123,
+            124,
+            126
+          ],
+          "text": "Соседка приносит лекарства; сын на вахте в Тюмени, присылает историю звонков."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Сценические лица для опроса соседки и видеозвонка сына.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не сын хозяйки северного магазина. Полные карточки только при необходимости повторных крупных планов.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G01"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "bank_victims",
+      "category": "groups",
+      "name": "Семеро погибших в банке",
+      "source_pdf_pages": [
+        116,
+        118,
+        119
+      ],
+      "source_audit_refs": [
+        "2:bank_victims"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            116,
+            118,
+            119
+          ],
+          "text": "На 118 семь тел/контуров, охранник у входа; на 119 видеозапись женщины с ребёнком."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Инвентарь сцены: охранник, Марина, её ребёнок и ещё четверо; подробные лица только для выбранных кадров.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Марина уже E04; ребёнок и охранник отдельно прежним реестром не покрыты. Не семь новых основных карточек и не семь дополнительных лиц сверх Марины.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G03"
+      ],
+      "review_panel": "низ слева; Марина отдельно E04",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "shop_victims",
+      "category": "groups",
+      "name": "Трое погибших в магазине: муж Елены, продавщица, ещё один человек",
+      "source_pdf_pages": [
+        122,
+        123
+      ],
+      "source_audit_refs": [
+        "2:shop_victims"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            122,
+            123
+          ],
+          "text": "На 122 мужчина идёт к ложной Елене с объятием, затем продавщица, затем ещё один человек."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P2",
+      "future_material": "Состав и роли для видеозаписи; лица — последующее предложение.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "На 122 пересказ «мужа и двух посетителей» расходится с конкретной записью, где названа продавщица. Для действия использовать запись; исходный текст не менять.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G03"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "water_victims_four",
+      "category": "groups",
+      "name": "Четверо недавних жертв Водяного",
+      "source_pdf_pages": [
+        101,
+        102,
+        103
+      ],
+      "source_audit_refs": [
+        "2:water_victims_four"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            101,
+            102,
+            103
+          ],
+          "text": "Пловец 18 лет; женщина, боявшаяся воды; трезвый мужчина-ростовщик; старик-рыбак."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Текстовый состав: пловец 18 лет, женщина, ростовщик, старик-рыбак; лицо пловца — вариант морфинга.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не отдельные четыре паспорта автоматически. Чужое лицо в водяной форме связано с E03-W.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E03-W"
+      ],
+      "review_panel": "водяной и морфинг; досье по сцене",
+      "review_note": "Четверо учтены текстом; четыре самостоятельных портрета не созданы. Предлагается досье/морфинг, если D05 не требует полного флешбэка.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_medics",
+      "category": "groups",
+      "name": "Медики, полиция и собравшиеся у дома Алёны; поздние медики",
+      "source_pdf_pages": [
+        80,
+        81,
+        133,
+        169
+      ],
+      "source_audit_refs": [
+        "2:ambulance_police_onlookers",
+        "3:medics"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            80,
+            81
+          ],
+          "text": "На 80 приезжают две скорые, полиция, люди у ворот; фельдшер берётся за дверь машины."
+        },
+        {
+          "pages": [
+            133,
+            169
+          ],
+          "text": "Антону зашивали бок; Артёму перелили кровь и зашили рану; скорая у подъезда."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Групповые сценические инструкции для скорой/полиции/больницы с разными местными лицами.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Объединён вид материала, а не доказанная идентичность работников разных городов. Медсестра Отдела E06 — отдельный известный образ.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G02"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "malinsk_police_background",
+      "category": "groups",
+      "name": "Полицейские, дежурный и конвоиры Малинска",
+      "source_pdf_pages": [
+        118,
+        119,
+        121,
+        123,
+        124
+      ],
+      "source_audit_refs": [
+        "2:malinsk_police_background"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            118,
+            119,
+            121,
+            123,
+            124
+          ],
+          "text": "Полицейский у банковской ленты 118; дежурный направляет 119; конвоир выводит Диму 121 и Елену 124."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Один набор формы и сценических типажей участка.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Сержант-оригинал и следователь выделены отдельно; не придумывать остальных поимённо.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G03"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_crime_scene_police",
+      "category": "groups",
+      "name": "Полицейский у входа и следственная группа",
+      "source_pdf_pages": [
+        38
+      ],
+      "source_audit_refs": [
+        "1:group_crime_scene_police"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            38
+          ],
+          "text": "Полицейский говорит «Закрыто»; на площадке криминалисты, опер, участковый."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Фоновый/диалоговый промпт осмотра квартиры.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не путать участкового этой сцены с участковым Затона E03.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G03"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_smalltown_station_background",
+      "category": "groups",
+      "name": "Двое сотрудников снаружи и посетители маленького участка",
+      "source_pdf_pages": [
+        64
+      ],
+      "source_audit_refs": [
+        "1:group_smalltown_station_background"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            64
+          ],
+          "text": "Снаружи курят двое; внутри пара посетителей на лавке."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Группа фона участка.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Дежурный, начальник и хозяйка Зорьки перечислены отдельно.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G03"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_bar_background",
+      "category": "groups",
+      "name": "Посетители и другие официантки мистического бара",
+      "source_pdf_pages": [
+        4
+      ],
+      "source_audit_refs": [
+        "1:group_bar_background"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            4
+          ],
+          "text": "Около 40 посетителей от студентов до пожилых; несколько официанток в общей форме."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Массовка бара; единая форма официанток при разных лицах.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "C11 не клонируется на каждую сотрудницу.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_department_cafe",
+      "category": "groups",
+      "name": "Старик с газетой и официантка кафе Отдела",
+      "source_pdf_pages": [
+        58
+      ],
+      "source_audit_refs": [
+        "1:group_department_cafe"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            58
+          ],
+          "text": "Старик читает двухнедельную газету, официантка приносит кофе заранее."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Две фоновые сценические роли.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не C11 и не официантка обычного кафе 14–15.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_sushi_staff",
+      "category": "groups",
+      "name": "Повара суши-бара",
+      "source_pdf_pages": [
+        41
+      ],
+      "source_audit_refs": [
+        "1:group_sushi_staff"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            41
+          ],
+          "text": "Повара за стойкой, рабочий телефон и лист адресов выдают у диспетчера."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Фоновый промпт кухни/стойки.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Менеджер выделен отдельно. Упомянутый рабочий диспетчер вынесен в текстовый указатель.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_other_bitten_clients",
+      "category": "groups",
+      "name": "Ещё трое укушенных клиентов",
+      "source_pdf_pages": [
+        42
+      ],
+      "source_audit_refs": [
+        "1:group_other_bitten_clients"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            42
+          ],
+          "text": "Три адреса с той же картиной слабости, следов и провалов памяти."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Групповой сценический монтаж адресов.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "С первым клиентом 41 всего четыре посещённых адреса, не три клиента всего.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "E10"
+      ],
+      "review_panel": "верх справа — только стилевой ориентир живого пострадавшего",
+      "review_note": "Трое других клиентов учтены отдельно; не копировать лицо первого. Предлагается короткий монтаж по D05; отдельные портреты ещё не созданы.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_likhobory_background",
+      "category": "groups",
+      "name": "Жители Лихоборов и работники магазина",
+      "source_pdf_pages": [
+        16,
+        17,
+        19,
+        25,
+        36
+      ],
+      "source_audit_refs": [
+        "1:group_likhobory_background"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            16,
+            17,
+            19,
+            25,
+            36
+          ],
+          "text": "Направляют Артёма, смотрят настороженно, молчат; деревня передаёт продукты."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Массовка деревни и магазина.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Мальчик-посыльный и Семён выделены отдельно.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "north_villagers",
+      "category": "groups",
+      "name": "Толпа северной деревни",
+      "source_pdf_pages": [
+        95
+      ],
+      "source_audit_refs": [
+        "2:north_villagers"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            95
+          ],
+          "text": "Почти вся деревня у дороги, спасённого поят из ковша."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Фон встречи спасённых.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не переносить лицами жителей Лихоборов автоматически.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_city_background",
+      "category": "groups",
+      "name": "Горожане: дворник, пассажиры, водители, подростки, женщина с собакой, бабка с пакетом",
+      "source_pdf_pages": [
+        9,
+        37,
+        39,
+        57,
+        81,
+        82,
+        114,
+        138,
+        139
+      ],
+      "source_audit_refs": [
+        "1:group_city_background",
+        "2:city_background",
+        "3:city_background"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            9,
+            37,
+            39,
+            57
+          ],
+          "text": "Дворник в оранжевом жилете; автомобилисты; городская толпа и набитый трамвай."
+        },
+        {
+          "pages": [
+            81,
+            82,
+            114
+          ],
+          "text": "На 81 женщина выгуливает маленькую собаку; на 82 подростки смеются; на 114 люди на переходе."
+        },
+        {
+          "pages": [
+            138,
+            139
+          ],
+          "text": "Дворовая бабка с пакетом; люди идут на работу."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Несколько местных фоновых ансамблей для соответствующих сцен.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Это объединение типа работ, не утверждение, что в разных городах встречаются одни люди.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "G04 — набор типажей для фона. Пассажиры, подростки, женщина с собакой и прочие городские подтипы из списка не отрисованы каждый отдельно; конкретный состав и действие задаются будущей сценой.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "group_construction_workers",
+      "category": "groups",
+      "name": "Рабочие у перекопанного двора",
+      "source_pdf_pages": [
+        50
+      ],
+      "source_audit_refs": [
+        "1:group_construction_workers"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            50
+          ],
+          "text": "Оранжевые жилеты, курят на бетонных блоках, один дремлет у экскаватора."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Фон рабочих в оранжевых жилетах.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Национальность не описана; не придумывать её как факт.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "zoya_movers",
+      "category": "groups",
+      "name": "Грузчики при переезде Зои",
+      "source_pdf_pages": [
+        111
+      ],
+      "source_audit_refs": [
+        "2:zoya_movers"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            111
+          ],
+          "text": "Таскают коробки у газели 111."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Групповой фон у газели и коробок.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Количество не уточняется.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "низ справа",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "neighbors",
+      "category": "groups",
+      "name": "Соседи, вызвавшие скорую, и слышимые соседи",
+      "source_pdf_pages": [
+        144,
+        164,
+        169
+      ],
+      "source_audit_refs": [
+        "3:neighbors"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            144,
+            164,
+            169
+          ],
+          "text": "За соседней дверью вода; позже шум и крики на лестнице; Лада говорит, что соседи вызвали скорую."
+        }
+      ],
+      "coverage": "group_or_scene_prompt_needed",
+      "priority": "P3",
+      "future_material": "Сценический фон/звук; лица только при показе в кадре.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Сосед за стеной 144 и вызвавшие скорую 164/169 не доказаны одними людьми.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "G04"
+      ],
+      "review_panel": "фон по эпизоду; одинаковые лица не подразумеваются",
+      "review_note": "Групповой кандидат или набор типажей; детали и число для сцены задаются по книге.",
+      "inventory_category": "groups"
+    },
+    {
+      "audit_id": "char_rusalka_past_case",
+      "category": "creature_gaps",
+      "name": "Русалка из прежнего дела Антона",
+      "source_pdf_pages": [
+        53,
+        54,
+        55,
+        60
+      ],
+      "source_audit_refs": [
+        "1:char_rusalka_past_case"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            53,
+            54,
+            55,
+            60
+          ],
+          "text": "Чёрные волосы, белая кожа, светящиеся глаза; сидит на коряге; крючковатые ногти и жабры под шеей."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P1",
+      "future_material": "Отдельный видовой концепт для иллюстрации рассказа Антона.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Чёрные волосы, белая кожа, светящиеся глаза, крючковатые ногти, жабры под шеей. Не добавлять рыбий хвост/корону/трезубец как якобы книжные признаки. В P07 русалки нет.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "B01"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Новый видовой кандидат.",
+      "inventory_category": "creature_gaps",
+      "registry_id": "char_rusalka_past_case"
+    },
+    {
+      "audit_id": "wolf_creature",
+      "category": "creature_gaps",
+      "name": "Волчья тварь с человеческими глазами",
+      "source_pdf_pages": [
+        164,
+        165
+      ],
+      "source_audit_refs": [
+        "3:wolf_creature"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            164,
+            165
+          ],
+          "text": "Вытянутая волчья морда с человеческими глазами; встаёт на задние лапы, становится выше/шире, мелькает человеческий профиль."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P1",
+      "future_material": "Отдельный тип в бестиарии; варианты на четырёх и задних лапах.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Название вида неизвестно Артёму; не закреплять автоматически слово «оборотень». P07 показывает другую, низкую длинную тварь.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "B01"
+      ],
+      "review_panel": "верх справа",
+      "review_note": "Новая волчья тварь; вид не назван оборотнем.",
+      "inventory_category": "creature_gaps",
+      "registry_id": "wolf_creature"
+    },
+    {
+      "audit_id": "ghouls",
+      "category": "creature_gaps",
+      "name": "Рядовые упыри башни",
+      "source_pdf_pages": [
+        164,
+        165,
+        182
+      ],
+      "source_audit_refs": [
+        "3:ghouls"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            164,
+            165,
+            182
+          ],
+          "text": "В видении длинные руки и полая грудь; при штурме широкий упырь с руками как лопаты."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P1",
+      "future_material": "Типовой образ и два варианта телосложения: полая грудь/длинные руки и широкий упырь с руками как лопаты.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не Вячеслав и не высший вампир. P07 не задаёт отдельный образ этих упырей.",
+      "related_registry_ids": [],
+      "review_assets": [
+        "B01"
+      ],
+      "review_panel": "низ слева",
+      "review_note": "Типовой упырь; широкий вариант для боя задаётся сценой, не отдельный именованный персонаж.",
+      "inventory_category": "creature_gaps"
+    },
+    {
+      "audit_id": "navii",
+      "category": "creature_gaps",
+      "name": "Навьи — неупокоенные души у башни",
+      "source_pdf_pages": [
+        165,
+        181,
+        182
+      ],
+      "source_audit_refs": [
+        "3:navii"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            165,
+            181,
+            182
+          ],
+          "text": "Тонкие почти прозрачные фигуры с провалами вместо лиц; встают из чёрной воды, атакуют Лешего."
+        }
+      ],
+      "coverage": "partial",
+      "priority": "P2",
+      "future_material": "Уточнение ближнего вида и боевых движений.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Дальние безликие силуэты L17 уже есть; не объявлять полное отсутствие. Почти прозрачные тонкие фигуры с провалами вместо лиц, выходят из чёрной воды.",
+      "related_registry_ids": [
+        "loc_nav"
+      ],
+      "review_assets": [
+        "B01",
+        "L17"
+      ],
+      "review_panel": "низ справа B01; дальние силуэты L17",
+      "review_note": "Ближний вид165; глаз в182 требует сценического уточнения, не запрета глаз у всего вида.",
+      "inventory_category": "creature_gaps"
+    },
+    {
+      "audit_id": "dark_silhouette",
+      "category": "manifestation_gap",
+      "name": "Высокий неподвижный тёмный силуэт",
+      "source_pdf_pages": [
+        96,
+        97,
+        137,
+        168
+      ],
+      "source_audit_refs": [
+        "2:dark_dream_silhouette",
+        "3:dark_silhouette"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            96,
+            97
+          ],
+          "text": "На 96 высокая неподвижная фигура будто вырезана из мира; на 97 вместо пальцев чёрные отростки-корни."
+        },
+        {
+          "pages": [
+            137,
+            168
+          ],
+          "text": "Нечеловеческий высокий силуэт без чётких границ; в барном бреду назван тем же; без лица и голоса."
+        }
+      ],
+      "coverage": "partial",
+      "priority": "P1",
+      "future_material": "Один неопределённый этюд/набор состояний: силуэт и рука с чёрными корневыми отростками.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Объединены появления 96–97/137/168 как линия визуального проявления, без умножения актёрского состава. Не присваивать имя, лицо и установленную биографию; не объявлять буквальным портретом древнего бога. P07 передаёт общее давление, но не эту фигуру.",
+      "related_registry_ids": [
+        "prop_p07"
+      ],
+      "review_assets": [
+        "B02"
+      ],
+      "review_panel": "два вида",
+      "review_note": "Неопределённая фигура и корнеподобная рука; имя не добавлено.",
+      "inventory_category": "manifestation_gap"
+    },
+    {
+      "audit_id": "devils",
+      "category": "already_covered_types",
+      "name": "Черти",
+      "source_pdf_pages": [
+        69,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        165
+      ],
+      "source_audit_refs": [
+        "2:devils",
+        "3:devils"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            69,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "text": "На 75 низкие, сгорбленные, кожа как обугленная древесина, длинные руки, жёлтые глаза, копыта."
+        },
+        {
+          "pages": [
+            165
+          ],
+          "text": "Маленькие жилистые, копытца и узкие плечи; один щёлкает зубами, другой тянет ржавую цепь."
+        }
+      ],
+      "coverage": "existing_candidate",
+      "priority": "P3",
+      "future_material": "Использовать существующий кандидат P07; цепь и количество задавать в сцене.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Покрыты типом, но сам P07 не утверждён. Не переносить условный барный фон концепта в события книги.",
+      "related_registry_ids": [
+        "prop_p07"
+      ],
+      "review_assets": [
+        "P07"
+      ],
+      "review_panel": "верх слева",
+      "review_note": "Внешность-кандидат; бар на фоне не является местом эпизода.",
+      "inventory_category": "already_covered_types"
+    },
+    {
+      "audit_id": "low_creatures",
+      "category": "states",
+      "name": "Низкая длинная тварь и вариант на длинных локтях",
+      "source_pdf_pages": [
+        180,
+        181
+      ],
+      "source_audit_refs": [
+        "3:low_creatures"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            180,
+            181
+          ],
+          "text": "Первая тварь низкая, длинная, конечности складываются не туда; следующая волна — длинные локти, мокрая кожа и тонкие зубы."
+        }
+      ],
+      "coverage": "partial",
+      "priority": "P2",
+      "future_material": "Дополнить промпт P07 длинными локтями, мокрой кожей и тонкими зубами для 181.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Базовая низкая тварь уже нарисована; это уточнение вида/состояния, не найденный новый именованный герой.",
+      "related_registry_ids": [
+        "prop_p07"
+      ],
+      "review_assets": [
+        "P07",
+        "B03"
+      ],
+      "review_panel": "низкая тварь и длинные локти",
+      "review_note": "Два типовых этюда; таксономическое тождество не устанавливается.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "unnamed_ancient",
+      "category": "already_covered_types",
+      "name": "Безымянная древняя угроза",
+      "source_pdf_pages": [
+        24,
+        55,
+        60,
+        62,
+        162,
+        163,
+        165,
+        176,
+        177
+      ],
+      "source_audit_refs": [
+        "1:entity_unnamed_ancient",
+        "3:unnamed_god"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            24,
+            55,
+            60,
+            62
+          ],
+          "text": "Семён говорит о спящем внизу; PDF 62 живое чёрное небо и тот, кого не должно быть в мире."
+        },
+        {
+          "pages": [
+            162,
+            163,
+            165,
+            176,
+            177
+          ],
+          "text": "Виталий называет того, чьё имя вырезали из истории; последствия — расплетание мира и утрата различий."
+        }
+      ],
+      "coverage": "existing_abstract_candidate",
+      "priority": "P3",
+      "future_material": "Сохранить правила воздействия, чёрное небо и давление из P07.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не назначать имя, человеческий портрет или готовую мифологическую биографию. Связь со всеми неопределёнными фигурами не превращать в доказанное портретное тождество.",
+      "related_registry_ids": [
+        "prop_p07"
+      ],
+      "review_assets": [
+        "P07",
+        "B02"
+      ],
+      "review_panel": "давление / неопределённое проявление",
+      "review_note": "Без буквального портрета названного бога.",
+      "inventory_category": "already_covered_types"
+    },
+    {
+      "audit_id": "nav_voices",
+      "category": "already_covered_types",
+      "name": "Голоса и дальние безликие обитатели Нави",
+      "source_pdf_pages": [
+        150,
+        151,
+        152,
+        153,
+        166
+      ],
+      "source_audit_refs": [
+        "3:nav_voices"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            150,
+            151,
+            152,
+            153,
+            166
+          ],
+          "text": "Мужские, женские и детские голоса; силуэты без лиц; позже слышатся чужие голоса Виталия, Макса, Антона."
+        }
+      ],
+      "coverage": "existing_background_candidate",
+      "priority": "P3",
+      "future_material": "Фон/звуковой слой и дальние силуэты L17.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не создавать отдельного носителя каждого женского, мужского и детского голоса.",
+      "related_registry_ids": [
+        "loc_nav"
+      ],
+      "review_assets": [
+        "L17"
+      ],
+      "review_panel": "среда и дальние силуэты",
+      "review_note": "Голоса оформляются отдельно в тексте.",
+      "inventory_category": "already_covered_types"
+    },
+    {
+      "audit_id": "variant_alexey_ages",
+      "category": "states",
+      "name": "Алексей: ребёнок,17 лет,около 25 лет",
+      "source_pdf_pages": [
+        29,
+        30
+      ],
+      "source_audit_refs": [
+        "1:variant_alexey_ages"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            29,
+            30
+          ],
+          "text": "Память лихорадки последовательно меняет его возраст."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Возрастная связка существующего лица для воспоминания.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не три новых человека.",
+      "related_registry_ids": [
+        "char_alexey"
+      ],
+      "review_assets": [
+        "E01",
+        "LA03"
+      ],
+      "review_panel": "лицевая основа / сцены памяти",
+      "review_note": "Возрастные лица ребёнка,17лет и25лет отдельно не отрисованы; инструкция по возрастной непрерывности согласуется по D05/D09 перед соответствующими кадрами.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_olga_school",
+      "category": "states",
+      "name": "Ольга: школьная память и искажение иллюзии",
+      "source_pdf_pages": [
+        29,
+        30
+      ],
+      "source_audit_refs": [
+        "1:variant_olga_school"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            29,
+            30
+          ],
+          "text": "Выпускной, белый бант, первый поцелуй; затем когти и отсутствие тени."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Возрастной вариант с белым бантом и состояние иллюзии без тени.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Сохранять лицевую связь с утверждённым E01. Школьное состояние и белый бант отдельно не отрисованы и не утверждены.",
+      "related_registry_ids": [
+        "char_olga_fever"
+      ],
+      "review_assets": [
+        "E01",
+        "LA03"
+      ],
+      "review_panel": "лицевая основа / берег",
+      "review_note": "Школьный возраст и белый бант — сценический вариант; не переносить взрослый вид буквально.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_shapeshifter_brother",
+      "category": "states",
+      "name": "Брат-перевёртыш: карта личин и гибель",
+      "source_pdf_pages": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        125,
+        126,
+        128,
+        129,
+        131,
+        132
+      ],
+      "source_audit_refs": [
+        "2:shapeshifter_brother",
+        "3:brother"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            125,
+            126,
+            128,
+            129
+          ],
+          "text": "На 126 сформулировано «Три маски — одна тварь»."
+        },
+        {
+          "pages": [
+            131,
+            132
+          ],
+          "text": "Копирует Антона, Елену из магазина, Диму, Артёма. После гибели тонкое почти прозрачное тело, длинные руки с лишними суставами."
+        }
+      ],
+      "coverage": "partial",
+      "priority": "P1",
+      "future_material": "Карта «лицо источника → личина → пластика»: сержант, Дима, Елена, Антон, Артём; отдельное состояние тонкого тела после гибели.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "«Три маски — одна тварь» на 126. Не объявлять придуманный опорный портрет достоверным истинным лицом.",
+      "related_registry_ids": [
+        "char_shapeshifter_brother",
+        "char_dima",
+        "char_elena",
+        "char_anton",
+        "char_artem"
+      ],
+      "review_assets": [
+        "E05",
+        "V01",
+        "V03"
+      ],
+      "review_panel": "основной образ, состояния, карта масок",
+      "review_note": "Пять личин одного брата, не пять новых существ.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_shapeshifter_sister",
+      "category": "states",
+      "name": "Сестра-перевёртыш: Артём, тёмноволосая девушка, запаздывающая тень",
+      "source_pdf_pages": [
+        127,
+        128,
+        129,
+        131,
+        132,
+        133,
+        157,
+        158,
+        159,
+        174,
+        177,
+        178,
+        179,
+        180,
+        182
+      ],
+      "source_audit_refs": [
+        "2:shapeshifter_sister",
+        "3:sister"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            127,
+            128,
+            129
+          ],
+          "text": "На 127 молодая бледная женщина, слишком светлые глаза, тень запаздывает."
+        },
+        {
+          "pages": [
+            131,
+            132,
+            133,
+            157,
+            158,
+            159,
+            174,
+            177,
+            178,
+            179,
+            180,
+            182
+          ],
+          "text": "В лесу облик Артёма; в избе тёмноволосая девушка с резкими скулами и своими глазами; перед падением лицо на миг Артёмово."
+        }
+      ],
+      "coverage": "partial",
+      "priority": "P1",
+      "future_material": "Таблица личин/пластики на основе принятого C10.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Это одна героиня; светлые глаза и отдельно движущаяся тень сохраняют связь. Её первозданный облик не установлен.",
+      "related_registry_ids": [
+        "char_shapeshifter_sister",
+        "char_artem"
+      ],
+      "review_assets": [
+        "C10",
+        "V02"
+      ],
+      "review_panel": "принятая основа и новые маски",
+      "review_note": "Новые состояния V02 требуют решения; C10 остаётся утверждён.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_igor_dream",
+      "category": "states",
+      "name": "Игорь в послераневом бреду",
+      "source_pdf_pages": [
+        167
+      ],
+      "source_audit_refs": [
+        "3:igor_dream"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            167
+          ],
+          "text": "Стоит мокрый в дверном проёме; вместо глаз тёмные ямы с тусклым красным светом."
+        }
+      ],
+      "coverage": "missing",
+      "priority": "P2",
+      "future_material": "Состояние существующего лица: мокрый, тёмные глазницы с тусклым красным светом.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Отдельный новый герой не нужен; реальная дальнейшая судьба Игоря не доказывается этим бредом.",
+      "related_registry_ids": [
+        "char_igor"
+      ],
+      "review_assets": [
+        "E02",
+        "LA06"
+      ],
+      "review_panel": "основа / бред",
+      "review_note": "Мокрый, тёмные глазницы с тусклым красным светом167. Отдельная карточка состояния не создана; не меняет принятого Игоря.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_vyacheslav_combat",
+      "category": "states",
+      "name": "Вячеслав: пальцы-клинки, уход в тень, финальный бой",
+      "source_pdf_pages": [
+        43,
+        44,
+        48,
+        185,
+        186
+      ],
+      "source_audit_refs": [
+        "1:char_vyacheslav",
+        "3:vyacheslav"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            47,
+            48,
+            49,
+            55,
+            56
+          ],
+          "text": "Высокий тощий ночной курьер в чёрном; пальцы вытягиваются в тёмные клинки 43; почти чёрные глаза 44."
+        },
+        {
+          "pages": [
+            135,
+            167,
+            172,
+            174,
+            175,
+            178,
+            185,
+            186
+          ],
+          "text": "Курьер на велосипеде, купон; приходит в избу, входит сверху и борется с высшим вампиром."
+        }
+      ],
+      "coverage": "partial",
+      "priority": "P2",
+      "future_material": "Сценический этюд рук и правила перехода в тень.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "C06 принят как основная внешность; базовые руки на нём человеческие. Не менять принятое лицо.",
+      "related_registry_ids": [
+        "char_vyacheslav"
+      ],
+      "review_assets": [
+        "C06"
+      ],
+      "review_panel": "эталон; бой по сцене",
+      "review_note": "Пальцы-клинки, уход в тень, финальный бой43–48/185–186. Форму движений задаёт отдельная раскадровка.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_max",
+      "category": "states",
+      "name": "Макс: ранний сон, истощение, Навь и прозрачность в бреду",
+      "source_pdf_pages": [
+        5,
+        8,
+        23,
+        35,
+        37,
+        51,
+        52,
+        55,
+        57,
+        61,
+        62,
+        85,
+        86,
+        94,
+        97,
+        98,
+        99,
+        100,
+        103,
+        115,
+        136,
+        137,
+        144,
+        151,
+        152,
+        153,
+        168,
+        189
+      ],
+      "source_audit_refs": [
+        "1:char_max",
+        "2:max",
+        "3:max"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            5,
+            8,
+            23,
+            35,
+            37,
+            51,
+            52,
+            55,
+            57,
+            61,
+            62
+          ],
+          "text": "Письмо подписано Максом; в сне PDF 51 он встаёт между стволом и дверью; PDF 61–62 показан отдельно."
+        },
+        {
+          "pages": [
+            85,
+            86,
+            94,
+            97,
+            98,
+            99,
+            100,
+            103,
+            115
+          ],
+          "text": "На 97 осунулся сильнее, губы потрескались, руки в карманах, кривая усмешка."
+        },
+        {
+          "pages": [
+            136,
+            137,
+            144,
+            151,
+            152,
+            153,
+            168,
+            189
+          ],
+          "text": "В Нави суше, старше, серое лицо, впалые щёки, грязная прожжённая одежда; в бреду свет проходит сквозь лицо."
+        }
+      ],
+      "coverage": "partly_defined_requires_scene_mapping",
+      "priority": "P2",
+      "future_material": "Сценическая таблица состояний одного принятого C02; уточнять только недостающие варианты.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "C02 уже учитывает Навь. Не считать каждый сон/возраст новым лицом.",
+      "related_registry_ids": [
+        "char_max"
+      ],
+      "review_assets": [
+        "C02",
+        "L21",
+        "L17"
+      ],
+      "review_panel": "базовое лицо / сон / Навь",
+      "review_note": "Один Макс; истощение и прозрачность зависят от конкретного сна. Дополнительные состояния согласуются на страницах.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_leshy",
+      "category": "states",
+      "name": "Леший: связан, освобождён, ранен у башни",
+      "source_pdf_pages": [
+        91,
+        92,
+        93,
+        94,
+        180,
+        181,
+        182,
+        183
+      ],
+      "source_audit_refs": [
+        "2:leshy",
+        "3:leshy"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            85,
+            86,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ],
+          "text": "На 92 нечеловечески высокий, широкоплечий, длинные руки, ветви/мох в волосах, тусклый зелёный свет глаз."
+        },
+        {
+          "pages": [
+            132,
+            163,
+            168,
+            169,
+            170,
+            174,
+            176,
+            177,
+            178,
+            180,
+            181,
+            182,
+            183
+          ],
+          "text": "В избе у печи, закрывает лесную дорогу, участвует в штурме."
+        }
+      ],
+      "coverage": "partly_defined_requires_scene_mapping",
+      "priority": "P2",
+      "future_material": "Путы, изменение свечения глаз и поздние повреждения поверх C08.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Смерть Лешего прямо не объявлена.",
+      "related_registry_ids": [
+        "char_leshy"
+      ],
+      "review_assets": [
+        "C08",
+        "L10"
+      ],
+      "review_panel": "основа / связанные состояния",
+      "review_note": "Путы, освобождение и раны у башни — разные моменты. Базовое лицо утверждено; постановка позднего боя ещё не утверждена.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_water_spirit",
+      "category": "states",
+      "name": "Водяной: бревно, водная форма, чужие лица, сухая ослабленная форма",
+      "source_pdf_pages": [
+        100,
+        102,
+        103,
+        104,
+        105
+      ],
+      "source_audit_refs": [
+        "2:water_spirit",
+        "3:water_reference"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            100,
+            102,
+            103,
+            104,
+            105,
+            108,
+            114,
+            115
+          ],
+          "text": "Бревно с глазами и водный седой старик с зелёной бородой 102; чужое лицо 103; на суше ссыхается 104."
+        },
+        {
+          "pages": [
+            140
+          ],
+          "text": "Артём вспоминает архивное дело на том берегу, которое уже вёл Макс."
+        }
+      ],
+      "coverage": "approved_reference_exists",
+      "priority": "P2",
+      "future_material": "Отдельный E03-W и показанные состояния утверждены. Дальше — проверка непрерывности по сценам; новая генерация сейчас не назначается.",
+      "status": "approved_reference_scene_checks_pending",
+      "approval_status": "author_approved",
+      "notes": "Материалы — тяжёлая чёрная вода, тина и мокрая земля. Потеря силы на сухом камне; после гибели лужа/тина. Водяной остаётся дополнительным персонажем, основной состав —12.",
+      "related_registry_ids": [
+        "char_water_spirit"
+      ],
+      "approval_scope": "Показанные на существующем E03-W состояния; будущие сценические изображения не утверждаются автоматически.",
+      "review_assets": [
+        "E03-W"
+      ],
+      "review_panel": "весь принятый лист",
+      "review_note": "Показанные состояния уже утверждены; повторно не согласовываются.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_artem_anton_continuity",
+      "category": "states",
+      "name": "Артём и Антон: накопление ран, меток и ограничения движений",
+      "source_pdf_pages": [
+        37,
+        43,
+        46,
+        47,
+        78,
+        105,
+        112,
+        138,
+        141,
+        171,
+        172,
+        173,
+        176,
+        177,
+        181,
+        184,
+        185
+      ],
+      "source_audit_refs": [
+        "1:char_artem",
+        "1:char_anton",
+        "2:artem",
+        "2:anton",
+        "3:artem",
+        "3:anton"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "text": "Главный участник повествования; имя получает из письма на PDF 5."
+        },
+        {
+          "pages": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            53,
+            54,
+            55,
+            56,
+            57,
+            59,
+            60,
+            63,
+            64,
+            65
+          ],
+          "text": "При знакомстве крепкий, опытный, спокойный; давление в разговоре 39; боевые действия 43, стойкость при пытке 46–47; убеждения 38/56/57/60."
+        },
+        {
+          "pages": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "text": "Действует на всём проверенном участке."
+        },
+        {
+          "pages": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            80,
+            81,
+            82,
+            86,
+            99,
+            106,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "text": "Система/убеждения: «Понимание не отменяет последствий» (129); опытный боевой напарник в сценах 75–80."
+        },
+        {
+          "pages": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191
+          ],
+          "text": "Главный действующий герой, изменяющийся счёт на левом запястье, рана бока и финальный выход."
+        },
+        {
+          "pages": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            153,
+            154,
+            155,
+            156,
+            169,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185
+          ],
+          "text": "PDF 141: правила для него — позвоночник; PDF 172 держался за устав; в 171 сутулится и носит мешковатую куртку после ранений."
+        }
+      ],
+      "coverage": "scene_continuity_required",
+      "priority": "P1",
+      "future_material": "Сценическая таблица непрерывности: события/повязки/стороны/рабочая рука/число меток.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не новые внешности. C03 уже переделан в боевой базовый образ; раненая сутулость 171 не используется как базовая комплекция. Число звёзд меняется по событиям, а не после любого спасения.",
+      "related_registry_ids": [
+        "char_artem",
+        "char_anton"
+      ],
+      "review_assets": [
+        "C01",
+        "C03",
+        "P02"
+      ],
+      "review_panel": "основы / счёт",
+      "review_note": "Накопление ран и ограничения руки вести по сценам. Отдельный постоянный дизайн новых шрамов не вводится.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_house_spirit",
+      "category": "states",
+      "name": "Домовой: перенос через уголёк и спасение Артёма",
+      "source_pdf_pages": [
+        110,
+        111,
+        112,
+        113,
+        164,
+        169
+      ],
+      "source_audit_refs": [
+        "2:house_spirit",
+        "3:domovoy"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            115
+          ],
+          "text": "На 110 ниже пояса, борода-пакля, глаза-угольки, пальцы-корни."
+        },
+        {
+          "pages": [
+            164,
+            169
+          ],
+          "text": "Уголёк в банке оживает, пальцы скребут пол, открывается замок; Лада объясняет спасение Артёма его помощью."
+        }
+      ],
+      "coverage": "partly_defined_requires_scene_mapping",
+      "priority": "P2",
+      "future_material": "Правила сценического присутствия: уголёк в железной чайной банке, действие пальцев и замка.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не помещать буквальное маленькое тело в стеклянную банку; уголь и невидимость не новые персонажи.",
+      "related_registry_ids": [
+        "char_house_spirit"
+      ],
+      "review_assets": [
+        "C09",
+        "P04",
+        "LA07"
+      ],
+      "review_panel": "основа / уголёк / спасение",
+      "review_note": "Уголёк в чайной банке и действие у замка — сценические состояния, не новые существа.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "variant_north_shopkeeper",
+      "category": "states",
+      "name": "Хозяйка северного магазина: обычный и лесной костюм, морок",
+      "source_pdf_pages": [
+        87,
+        88,
+        89,
+        91,
+        95,
+        96
+      ],
+      "source_audit_refs": [
+        "2:shopkeeper"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            87,
+            88,
+            89,
+            91,
+            95,
+            96
+          ],
+          "text": "На 87 около 45 лет, уставшее лицо, тёмные волосы; на 88 старая куртка, резиновые сапоги, плетёная корзина."
+        }
+      ],
+      "coverage": "partly_defined_requires_scene_mapping",
+      "priority": "P3",
+      "future_material": "Костюмный вариант куртка/сапоги/корзина и сценическое исчезновение морока.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Морок не доказывает, что человеческая хозяйка сама умеет исчезать.",
+      "related_registry_ids": [
+        "char_north_shopkeeper"
+      ],
+      "review_assets": [
+        "E03",
+        "L09",
+        "L10"
+      ],
+      "review_panel": "основа / костюм в лесу",
+      "review_note": "Куртка, резиновые сапоги и корзина; морок исчезает по сцене. Отдельный костюмный лист ещё не создан.",
+      "inventory_category": "states"
+    },
+    {
+      "audit_id": "role_surveillance_partner",
+      "category": "mentions",
+      "name": "Неназванный напарник в машине наблюдения",
+      "source_pdf_pages": [
+        9,
+        10
+      ],
+      "source_audit_refs": [
+        "1:role_surveillance_partner"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            9,
+            10
+          ],
+          "text": "Крупные руки, след снятого кольца, кофе, фраза «Птичка в клетке»."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Руки/кофе/след кольца; затенённая сценическая роль.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "В коридорном сне 51 напарник прямо Макс; тождество всех ранних фрагментов не объявлять доказанным без прямой привязки.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "role_past_door_person",
+      "category": "mentions",
+      "name": "Человек за дверью в сне",
+      "source_pdf_pages": [
+        14,
+        51
+      ],
+      "source_audit_refs": [
+        "1:role_past_door_person"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            14,
+            51
+          ],
+          "text": "По другую сторону двери живой человек; в 51 поднимает руку, заслоняясь от света."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Неясный силуэт/поднятая рука в выбранном кадре.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Имя, пол и лицо не заданы; отдельный узнаваемый портрет не нужен.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "role_family_memory",
+      "category": "mentions",
+      "name": "Женский смех, детские шаги и тёплая память",
+      "source_pdf_pages": [
+        13,
+        61,
+        93,
+        96
+      ],
+      "source_audit_refs": [
+        "1:role_family_memory",
+        "2:unknown_memory_presence"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            13,
+            61
+          ],
+          "text": "Женский смех, босые детские шаги, неразборчивое слово; лиц не видно."
+        },
+        {
+          "pages": [
+            93,
+            96
+          ],
+          "text": "На 93 тепло доверия без имени/лица; на 96 детский голос и лёгкие босые шаги."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Голоса, свет и неясные силуэты.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не умножать родственников и не приписывать им доказанные лица из эпилога. E07-B — визуальная опора, не подтверждение биографии.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "prop_sergey_photo_people",
+      "category": "mentions",
+      "name": "Мужчина и девушка на фото Серёги",
+      "source_pdf_pages": [
+        15
+      ],
+      "source_audit_refs": [
+        "1:prop_sergey_photo_people"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            15
+          ],
+          "text": "Фото на зеркале: молодой мужчина и девушка на лугу."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Фоновая фотография как реквизит.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не установлено, что мужчина — молодой Серёга.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_anton_exwife",
+      "category": "mentions",
+      "name": "Бывшая жена Антона",
+      "source_pdf_pages": [
+        50
+      ],
+      "source_audit_refs": [
+        "1:mention_anton_exwife"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            50
+          ],
+          "text": "Антон цитирует ушедшую жену: он разучился видеть людей и видит угрозы."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текст реплики/воспоминания, портрет пока не нужен.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не приравнивать к Марине: Марина названа бывшей девушкой Антона, тождество с женой не заявлено.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_fire_demon_widow",
+      "category": "mentions",
+      "name": "Огненный демон, вдова и маска её мужа",
+      "source_pdf_pages": [
+        36
+      ],
+      "source_audit_refs": [
+        "1:mention_fire_demon_widow"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            36
+          ],
+          "text": "Молодой оперативник рассказывает о демоне в облике умершего мужа и вдове у могилы."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Только рассказ; групповой флешбэк — если адаптация решит его показать.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не смешивать с Ольгой/Алексеем; не создавать отдельное человеческое лицо демона без потребности сцены.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_rusalka_victims",
+      "category": "mentions",
+      "name": "Пятеро пропавших парней и девушка-свидетельница",
+      "source_pdf_pages": [
+        53,
+        54
+      ],
+      "source_audit_refs": [
+        "1:mention_rusalka_victims"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            53,
+            54
+          ],
+          "text": "Пятеро молодых парней пропали за месяц; местная девушка рассказывает о возлюбленном."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовый состав истории о русалке; изображение при выбранном флешбэке.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Тела тогда не нашли; не объявлять подтверждённую гибель каждого.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_wishing_couple",
+      "category": "mentions",
+      "name": "Пара из истории о вечной молодости",
+      "source_pdf_pages": [
+        63
+      ],
+      "source_audit_refs": [
+        "1:mention_wishing_couple"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            63
+          ],
+          "text": "Читатели книги получают вечность без права умереть и начинают разлагаться."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовая история, при необходимости один групповой флешбэк.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Имена, пол и лица не заданы; не нужны отдельные основные карточки.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_wish_granter",
+      "category": "mentions",
+      "name": "Исполнитель желаний",
+      "source_pdf_pages": [
+        63
+      ],
+      "source_audit_refs": [
+        "1:mention_wish_granter"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            63
+          ],
+          "text": "В книге нашли способ призвать исполнителя желаний."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Только текстовое упоминание.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Облик и природа не описаны; джинн не является установленным каноном.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_alyona_grandmother",
+      "category": "mentions",
+      "name": "Бабушка Алёны",
+      "source_pdf_pages": [
+        59,
+        64,
+        71,
+        76
+      ],
+      "source_audit_refs": [
+        "1:mention_alyona_grandmother",
+        "2:alyona_grandmother"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            59,
+            64
+          ],
+          "text": "Ведьма, умершая десять лет назад; о ней вспоминает и хозяйка Зорьки."
+        },
+        {
+          "pages": [
+            71,
+            76
+          ],
+          "text": "Говорили, что была ведьмой 71; книга найдена в её сарае 76."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текст о происхождении книги/сарае и смерти бабушки.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не Лада, не бабка Лады и не хозяйка северного магазина.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_zorka",
+      "category": "mentions",
+      "name": "Корова Зорька",
+      "source_pdf_pages": [
+        64
+      ],
+      "source_audit_refs": [
+        "1:mention_zorka"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            64
+          ],
+          "text": "Хозяйка требует возместить гибель коровы Зорьки."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовая запись гибели животного.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не человеческая героиня; отдельный портрет животного необязателен.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "group_other_murder_victims",
+      "category": "mentions",
+      "name": "Две другие жертвы земельного дела",
+      "source_pdf_pages": [
+        38,
+        40,
+        45
+      ],
+      "source_audit_refs": [
+        "1:group_other_murder_victims"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            38,
+            40,
+            45
+          ],
+          "text": "Всего три убийства; осмотрена одна жертва, остальные названы по делам/адресам."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Досье/адреса/упоминания.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "С осмотренной жертвой всего три убийства; не смешивать с четырьмя живыми укушенными клиентами.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mention_misc_unseen",
+      "category": "mentions",
+      "name": "Сосед, неизвестный наблюдатель/посетитель квартиры, владельцы животных и старики Отдела",
+      "source_pdf_pages": [
+        8,
+        11,
+        12,
+        55,
+        58
+      ],
+      "source_audit_refs": [
+        "1:mention_misc_unseen"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            8,
+            11,
+            12,
+            55,
+            58
+          ],
+          "text": "Взгляд в спину; следы чужого поиска; слышимый сосед; пересказы о случаях и стариках."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текст, звуки, следы чужого поиска; лица необязательны.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не превращать неопределённые следы/голоса в доказанных самостоятельных антагонистов.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "water_previous_deaths",
+      "category": "mentions",
+      "name": "Предшествующие погибшие из историй жертв Водяного",
+      "source_pdf_pages": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "source_audit_refs": [
+        "2:water_previous_deaths"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            100,
+            101,
+            102,
+            103
+          ],
+          "text": "Пятеро утопленников 11 летназад 100; пьяный приятель пловца 101; чужой ребёнок 101; сосед рыбака 102; погибшие должники 102; сестра участкового 103."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовый инвентарь: пять старых утопленников; приятель пловца; чужой ребёнок; сосед рыбака; должники; сестра участкового.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Пять старых смертей и четыре нынешние жертвы — разные группы; изображение только при выбранном флешбэке.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mayor",
+      "category": "mentions",
+      "name": "Умерший мэр городка",
+      "source_pdf_pages": [
+        66,
+        67,
+        68,
+        69,
+        71,
+        72,
+        74,
+        77
+      ],
+      "source_audit_refs": [
+        "2:mayor"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            74,
+            77
+          ],
+          "text": "На 68 в комнате уже меловой контур, не видимый живой персонаж."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Досье и меловой контур; портрет только при отдельном показе прошлого.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не Громов; в настоящем действия живым не появляется.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mayor_agents",
+      "category": "mentions",
+      "name": "Люди мэра, изъявшие и уничтожившие бумаги Игоря",
+      "source_pdf_pages": [
+        67,
+        72
+      ],
+      "source_audit_refs": [
+        "2:mayor_agents"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            67,
+            72
+          ],
+          "text": "Люди забрали бумаги под видом проверки; копии сожжены."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Пересказ; группа для флешбэка только при адаптационном решении.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не объявлять их полицейскими или конкретными сотрудниками Отдела без текста.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "local_veterinarian",
+      "category": "mentions",
+      "name": "Ветеринар в деле Алёны",
+      "source_pdf_pages": [
+        73
+      ],
+      "source_audit_refs": [
+        "2:local_veterinarian"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            73
+          ],
+          "text": "Смотрел умершую собаку, сказал — сердце."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Пересказ диагноза, отдельный портрет не нужен.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не связывать с другими врачами.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mysterious_city_man_north",
+      "category": "mentions",
+      "name": "Человек из города, давший знаки хозяйке",
+      "source_pdf_pages": [
+        95
+      ],
+      "source_audit_refs": [
+        "2:mysterious_city_man_north"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            95
+          ],
+          "text": "Хозяйка не может вспомнить ни лица, ни имени; он дал ритуальные знаки и искал книгу."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текст/безликий фрагмент прошлого.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Хозяйка не может вспомнить лицо или имя. Тождество с другими организаторами не объявлять установленным.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mysterious_city_man_developer",
+      "category": "mentions",
+      "name": "Человек в штатском с выправкой, указавший Диме лес",
+      "source_pdf_pages": [
+        121
+      ],
+      "source_audit_refs": [
+        "2:mysterious_city_man_developer"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            121
+          ],
+          "text": "Показал, где рубить; после его визита разрешения выданы за неделю."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текст/безликий фрагмент прошлого.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Сходство функции с человеком 95 не доказывает единственную личность.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "forest_man",
+      "category": "mentions",
+      "name": "Организатор вырубки из рассказа сестры",
+      "source_pdf_pages": [
+        158
+      ],
+      "source_audit_refs": [
+        "3:forest_man"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            158
+          ],
+          "text": "Сестра говорит, что лицо не удержать в памяти; он здесь, идёт за Артёмом с фонарями."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовый намёк: лицо не удерживается в памяти, он среди преследующих с фонарями.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не назначать новое узнаваемое лицо и не объявлять это Виталием без прямого подтверждения.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "realtor_parkovaya",
+      "category": "mentions",
+      "name": "Риелторша из рассказа Зои",
+      "source_pdf_pages": [
+        108
+      ],
+      "source_audit_refs": [
+        "2:realtor_parkovaya"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            108
+          ],
+          "text": "Выбросила хлеб из угла и плюнула в ведро."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Рассказ о нарушении уговора с домовым; флешбэк по необходимости.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Внешность и имя не даны.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "mikhalna",
+      "category": "mentions",
+      "name": "Михална",
+      "source_pdf_pages": [
+        108
+      ],
+      "source_audit_refs": [
+        "2:mikhalna"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            108
+          ],
+          "text": "Риелторша вошла в её пустую квартиру."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовое упоминание пустой квартиры.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "В действии не показана; разговорное отчество не требует отдельной карточки.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "zoya_mother",
+      "category": "mentions",
+      "name": "Мать Зои",
+      "source_pdf_pages": [
+        108
+      ],
+      "source_audit_refs": [
+        "2:zoya_mother"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            108
+          ],
+          "text": "Учила оставлять хлеб хозяину дома."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Упоминание семейной традиции оставлять хлеб.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не дочь Зои, которая действует в настоящем.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "kostya_former_landlady",
+      "category": "mentions",
+      "name": "Прежняя хозяйка жилья Кости",
+      "source_pdf_pages": [
+        109
+      ],
+      "source_audit_refs": [
+        "2:kostya_former_landlady"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            109
+          ],
+          "text": "Подняла плату втрое."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовое упоминание повышения платы.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не объединять с риелторшей 108 без подтверждения.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "earlier_armed_visitor_to_house_spirit",
+      "category": "mentions",
+      "name": "Прежний посетитель домового с железом",
+      "source_pdf_pages": [
+        110
+      ],
+      "source_audit_refs": [
+        "2:earlier_armed_visitor_to_house_spirit"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            110
+          ],
+          "text": "Домовой говорит: один уже приходил с железом."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Неопределённый прошлый визит, без нового портрета.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не назначать имя Макса, Антона или другого оперативника.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "vitaly_daughter",
+      "category": "mentions",
+      "name": "Дочь Виталия, мать Насти",
+      "source_pdf_pages": [
+        161
+      ],
+      "source_audit_refs": [
+        "3:vitaly_daughter"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            161
+          ],
+          "text": "Виталий говорит, что дочь с тех пор с ним не разговаривает."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовая запись семейного последствия, портрет пока не нужен.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не Настя и не другая существующая героиня.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "lada_grandmother",
+      "category": "mentions",
+      "name": "Бабка Лады",
+      "source_pdf_pages": [
+        146
+      ],
+      "source_audit_refs": [
+        "3:lada_grandmother"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            146
+          ],
+          "text": "Лада предлагает ритуал за городом около дома своей бабки."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Упоминание дома для ритуала.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Жива ли она и как выглядит, не установлено.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "vyacheslav_dispatcher",
+      "category": "mentions",
+      "name": "Рабочий диспетчер Вячеслава",
+      "source_pdf_pages": [
+        172
+      ],
+      "source_audit_refs": [
+        "3:vyacheslav_dispatcher"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            172
+          ],
+          "text": "Антон сообщает, что Вячеслав вышел через рабочего диспетчера."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Упоминание контакта; отдельный портрет не нужен.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "В рабочем контексте 41 тоже есть диспетчер; не вводить второе лицо и не заявлять идентичность конкретных работников без текста.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "contact_anton",
+      "category": "mentions",
+      "name": "Контакт Антона для освобождения Димы",
+      "source_pdf_pages": [
+        133
+      ],
+      "source_audit_refs": [
+        "3:contact_anton"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            133
+          ],
+          "text": "Антон устроил освобождение одним звонком нужному человеку."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Телефонное упоминание без самостоятельной сцены.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Имя/лицо не заданы.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "attackers_family",
+      "category": "mentions",
+      "name": "Неназванные пришедшие в дом Виталия",
+      "source_pdf_pages": [
+        161
+      ],
+      "source_audit_refs": [
+        "3:attackers_family"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            161
+          ],
+          "text": "Виталий говорит: за ним пришли в дом, но нашли не его."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Текстовая запись события.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Кто и сколько — не установлено; лица и сцену гибели внучки не выдумывать.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "other_department",
+      "category": "mentions",
+      "name": "Остальные вырвавшиеся из Отдела и твари в вентиляции",
+      "source_pdf_pages": [
+        172
+      ],
+      "source_audit_refs": [
+        "3:other_department"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            172
+          ],
+          "text": "Из Отдела вырвались двенадцать, до переправы добрались пятеро; существа вылезали из вентиляции."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Пересказ событий: вырвались 12, до переправы дошли 5.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Не заказывать 12 карточек. Поимённый состав пятерых не дан; медсестра и раненый не разрешают автоматически арифметику без постановочного решения.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    },
+    {
+      "audit_id": "dog",
+      "category": "mentions",
+      "name": "Лающая собака за стеной",
+      "source_pdf_pages": [
+        164
+      ],
+      "source_audit_refs": [
+        "3:dog"
+      ],
+      "evidence": [
+        {
+          "pages": [
+            164
+          ],
+          "text": "За стеной лает собака, когда домовой поднимает шум."
+        }
+      ],
+      "coverage": "text_or_prop_only",
+      "priority": "P3",
+      "future_material": "Звуковой эффект.",
+      "status": "pending_additional_cast_review",
+      "approval_status": "not_approved",
+      "notes": "Визуальный паспорт не нужен, пока животное не показано.",
+      "related_registry_ids": [],
+      "review_assets": [],
+      "review_panel": "текстовое упоминание",
+      "review_note": "Самостоятельного лица не требуется при предложенной адаптации D05. Если будет введён полноценный флешбэк — нужен новый сценический дизайн.",
+      "inventory_category": "mentions"
+    }
+  ],
+  "counts": {
+    "existing_cast": 35,
+    "individual_gaps": 16,
+    "animal_gap": 1,
+    "scene_only_roles": 3,
+    "groups": 25,
+    "creature_gaps": 4,
+    "manifestation_gap": 1,
+    "already_covered_types": 3,
+    "states": 13,
+    "mentions": 32
+  },
+  "approval_status_reference": "bible/asset_registry.json and review/INK_RESTYLE_MANIFEST.json contain current exact approvals; original audit statuses are historical inventory."
+}

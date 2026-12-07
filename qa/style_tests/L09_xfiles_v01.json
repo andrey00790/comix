@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L09",
+  "id": "L09",
+  "registry_id": "L09",
+  "stable_audit_id": "L09",
+  "name": "Северная деревня и магазин",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+  "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L09_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L09_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "2298a3892f3d61e0178e0e48d062154a026107befe56265758ed451e6595070f",
+  "prompt_hashes": {
+    "prompts/style_tests/L09_xfiles_ink_v01.txt": "2298a3892f3d61e0178e0e48d062154a026107befe56265758ed451e6595070f"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6db56aa3-f9aa-43d6-b27c-af949455127b.png",
+  "source_board": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1",
+  "source_design_prompt": "prompts/assets/locations/L09_north_village.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L09_north_village_v02_book_wrap.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "80a781759f241fb87d6ac3f396f40d92b3fc5416dcc6c8f2f9c64a8e3d7c98f1"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    85,
+    86,
+    87,
+    88,
+    94,
+    95,
+    96,
+    98
+  ],
+  "source_pdf_pages_read": [
+    85,
+    86,
+    87,
+    88,
+    94,
+    95,
+    96,
+    98
+  ],
+  "book_evidence": [
+    "PDF 85-87: Северное направление примерно в восьми часах от Затонска; лесная дорога между елями. Деревня: старые деревянные избы, тёмные крыши и редкие огни.",
+    "PDF 87: Бывший магазин в старом деревянном здании: тепло, несколько столов, советский холодильник и прилавок.",
+    "PDF 95-96, 98: Кухня хозяйки с тусклой лампой и чашками; для ночлега раскладушка в тёмной подсобке; на столе позднее лежит книга.",
+    "PDF 94/98: вторая книга имеет берестяную обложку; закрытая ткань на паспорте среды не заменяет её канонический вид в сцене раскрытия."
+  ],
+  "design_proposals": [
+    "Четыре бытовых пространства: вечерняя деревня, торговая комната, кухня, подсобка.",
+    "Север передаётся еловым лесом, влажностью и неброскими домами, без добавления зимнего снега.",
+    "Кухня и подсобка поданы как сцены хозяйки магазина, без утверждения точного пристроя/плана здания.",
+    "Свёрток сохранён из исправленного source v02 как нейтральная реквизитная заглушка."
+  ],
+  "actual_views": [
+    "Верх слева: вечерний въезд и бывший магазин.",
+    "Верх справа: магазин с прилавком и старым холодильником.",
+    "Низ слева: кухня хозяйки.",
+    "Низ справа: подсобка с раскладушкой и закрытым свёртком."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Четыре бытовых вида, современные электрические лампы и советский холодильник сохранены.",
+      "Раскладушка опирается на две пары складывающихся металлических ног, узкий проход остаётся.",
+      "На столе закрытый плоский книжный свёрток; не выдумана кожаная обложка второй книги.",
+      "Чашки, столы, полки, раковина и провода расположены с опорой; людей, снега и магического свечения нет."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+      "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6db56aa3-f9aa-43d6-b27c-af949455127b.png",
+      "prompt_file": "prompts/style_tests/L09_xfiles_ink_v01.txt",
+      "prompt_sha256": "2298a3892f3d61e0178e0e48d062154a026107befe56265758ed451e6595070f",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Книга скрыта тканью только для паспорта среды; в эпизоде PDF 98 показывается берестяная обложка по будущему утверждённому P01."
+  ],
+  "source_design_prompt_sha256": "8b3d44bec34174f929ab2bd7dd2198d1f302eea6f82290007816ca4e6b67a242",
+  "resolved_registry_id": "loc_north_village",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

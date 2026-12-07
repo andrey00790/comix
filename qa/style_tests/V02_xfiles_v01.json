@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "review_id": "V02",
+  "id": "V02",
+  "registry_id": null,
+  "audit_id": "variant_shapeshifter_sister",
+  "audit_ids": [
+    "variant_shapeshifter_sister"
+  ],
+  "name": "Сестра-перевёртыш — маски и поведение тени",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+  "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-df08fe91-c4db-4707-bcf9-0264bf4ea03d.png",
+  "prompt_file": "prompts/style_tests/V02_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/V02_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "584136eb67a85da4028f394064a68e47ec3a62525f14d1c3120acc4f48b725e9",
+  "prompt_hashes": {
+    "prompts/style_tests/V02_xfiles_ink_v01.txt": "584136eb67a85da4028f394064a68e47ec3a62525f14d1c3120acc4f48b725e9",
+    "prompts/assets/variants/V02.txt": "6e2ebfd97e024777076b79532ce23bbb582c0eb1dc47decbf9bca27c787e441d"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/variants/V02.txt"
+  ],
+  "source_board_id": "V02",
+  "source_board": "review/assets/variants/V02.png",
+  "source_region": "whole board, five separate state cells",
+  "source_board_sha256": "51f3c2f051973fde69e8b93eb1e75d157dfe84701b9f8a66d322e85e12ae83f3",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+      "sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8",
+      "author_approved": true,
+      "approved_master_id": "C10",
+      "role": "EXACT accepted sister identity, base face and pale eyes",
+      "region": "whole board, five separate state cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "EXACT accepted Artyom identity for middle male mask only, plus ink medium",
+      "region": null
+    },
+    {
+      "file": "review/assets/variants/V02.png",
+      "sha256": "51f3c2f051973fde69e8b93eb1e75d157dfe84701b9f8a66d322e85e12ae83f3",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "historical composition, dark-haired mask proposal and shadow-control design only",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    127,
+    128,
+    132,
+    157,
+    158,
+    159,
+    174,
+    178,
+    182
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 127,128:  — Исходно показана бледная молодая женщина с необычно светлыми глазами и немного запаздывающей тенью.",
+    "PDF 132:  — У тела брата её тень впервые не отстаёт и движется в такт.",
+    "PDF 157,158,159:  — Подмена Артёма: те же голос, фигура, рост, поворот головы и походка; она надевает его косуху и застёгивает до горла.",
+    "PDF 174,178:  — Финальная человеческая маска — темноволосая девушка с острыми скулами; свои светлые глаза сохранены, взгляд утомлённый.",
+    "PDF 182:  — Лицо кратко становится Артёмом и возвращается к её собственному; отдельная нечеловеческая анатомия не раскрыта."
+  ],
+  "design_proposals": [
+    "Форма и укладка тёмных волос, конкретные черты финальной маски и одежда кроме косухи в сцене подмены являются художественным вариантом.",
+    "Два нижних этюда шага и стены созданы для ясного сравнения поведения тени и не вводят новые события книги.",
+    "Левый верхний портрет C10 присутствует только как контекст утверждённого образца; новый лист не заменяет C10."
+  ],
+  "actual_views": [
+    "Верх слева: принятый C10 как опора",
+    "Верх в центре: маска Артёма с застёгнутой косухой",
+    "Верх справа: темноволосая финальная маска",
+    "Низ слева: запаздывающая тень",
+    "Низ справа: синхронная тень"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "Опорный женский портрет соответствует C10, мужской — чисто выбритому C01; нет гибридного лица.",
+      "Косуха мужской маски застёгнута до горла; финальная маска темноволосая со светлыми глазами.",
+      "В левом контроле поднятая рука фигуры не совпадает с опущенной рукой тени; в правом поднятые руки фигуры и тени совпадают.",
+      "Обе тени уходят от верхнего переднего левого света вправо/назад; напольные части связаны с опорными стопами.",
+      "Фигуры не имеют лишних рук или оторванных стоп;5 ячеек относятся к одной сестре в разных состояниях."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/V02_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-df08fe91-c4db-4707-bcf9-0264bf4ea03d.png",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "prompt_sha256": "584136eb67a85da4028f394064a68e47ec3a62525f14d1c3120acc4f48b725e9",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Нижние этюды — сравнительный контроль поведения, не новые события романа.",
+    "Синхронность соответствует132 и не переносится автоматически на все следующие появления.",
+    "Точная внешность темноволосой маски остаётся новым предложением; C10/C01 не заменены.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "review_v02",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E10-C",
+  "registry_id": "char_antons_former_trainee",
+  "name": "Прежний стажёр Антона",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "image": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+  "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d9de60c2-1fbb-482b-9752-87542bcd47ea.png",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E10.png",
+      "sha256": "eed7d19a62385e44fa5758e4b6824921ab8b76f8a1e5ebc8f806140d7671dd4f",
+      "region": "lower-left quadrant",
+      "role": "unapproved identity/costume proposal, only specified quadrant"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E10-C_xfiles_ink_v01.txt",
+  "prompt_sha256": "ab2ffe8c866b17abb421b22447608ad11dec3fd2c656d9064a67472f2c27be09",
+  "exact_prompt_saved_before_generation": true,
+  "source_pdf_pages": [
+    53,
+    54,
+    60
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    {
+      "pages": [
+        53,
+        54
+      ],
+      "fact": "Антон рассказывает о прежнем напарнике-стажёре, прямо уточняя «не Макс». После встречи с русалкой того находят на дереве: он залез и решил переждать до утра."
+    },
+    {
+      "pages": [
+        60
+      ],
+      "fact": "Антон повторяет, что напарника сняли с дерева. Не утверждается, что этот стажёр был повешен или погиб."
+    }
+  ],
+  "design_proposals": [
+    "Возраст около23, тёмные кудри, узкое лицо и полевая куртка из неутверждённой E10, а не подробное описание романа.",
+    "Точные брюки, обувь, профиль, полный рост и мимика — новые предложения."
+  ],
+  "actual_views": [
+    "Слева сверху — крупный портрет3/4",
+    "Верхняя середина — профиль",
+    "Слева снизу — отдельная мимика",
+    "Нижняя середина — вторая мимика/жест",
+    "Справа — полный рост с обеими ступнями"
+  ],
+  "visual_qa": {
+    "reviewed_by": "remaining_cast_b",
+    "reviewed": true,
+    "identity": "Сохранены молодое узкое лицо, тёмные кудри, большие глаза, обычное стройное тело, полевая куртка и свитер; внешность отличается от Макса и Артёма.",
+    "specific": "Нейтральный живой персонаж; дерево, верёвка, раны и сцена гибели отсутствуют.",
+    "physics": "Две руки с обычными кистями, обе ступни в ботинках опираются на поверхность, брюки и куртка не срастаются с телом.",
+    "lower_body_scope": "Точные тёмные брюки и ботинки предложены для эталона.",
+    "style": "Чёткий рисунок тушью, крупные чёрные тени, плоские приглушённые тона, единая внешность и костюм во всех видах.",
+    "layout": "Пять отдельных видов; головы, полная фигура и обувь помещаются, надписи и логотипы отсутствуют.",
+    "blocking_issues": []
+  },
+  "limitations": [
+    "Исходный групповой дизайн и новый отдельный лист ещё не утверждены автором.",
+    "Карточка задаёт внешность; конкретные будущие действия и сценические состояния согласуются отдельно."
+  ],
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "generated",
+      "selected": true,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-d9de60c2-1fbb-482b-9752-87542bcd47ea.png",
+      "sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "prompt_file": "prompts/style_tests/E10-C_xfiles_ink_v01.txt"
+    }
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E10-C",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E10-C из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

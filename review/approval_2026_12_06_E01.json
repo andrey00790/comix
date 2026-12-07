@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "author_quote": "да слушай мне нравится\nутверждаю",
+  "decision_id": "E01_CAST_APPROVED",
+  "new_approved_registry_ids": [
+    "char_alexey",
+    "char_olga_fever",
+    "char_sergey"
+  ],
+  "approved_board": "E01",
+  "image": "review/assets/extra_characters/E01.png",
+  "sha256": "4b430de301ebf027f7334e2b192201b35115733c83bf6e36e65f857736e43405",
+  "approved_master_version": "E01_v01",
+  "accepted_scope": {
+    "char_alexey": [
+      "Внешность, возраст, одежда и пластика Алексея Карпова на показанном листе E01."
+    ],
+    "char_olga_fever": [
+      "Женский облик Ольги / лихорадки и показанное отражение сущности на листе E01."
+    ],
+    "char_sergey": [
+      "Внешность, возраст, одежда и пластика Серёги на показанном листе E01."
+    ]
+  },
+  "limitations": [
+    "Приняты только указанные образы E01; другие E/L/P/K и страницы не утверждены этим сообщением.",
+    "Амулет Серёги остаётся отдельным неутверждённым реквизитом; принятие персонажа не утверждает схему амулета."
+  ],
+  "core_approved": 12,
+  "additional_approved": 4,
+  "next_review_id": "E02",
+  "new_generation_calls": 0
+}

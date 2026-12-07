@@ -1,0 +1,681 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-07",
+  "agent": "waitress_cast_revision",
+  "scope": {
+    "individual_masters": 53,
+    "additional_group_sheets": [
+      "G04"
+    ],
+    "pilot_pages": 3,
+    "reviewed_total_original_assets": 57
+  },
+  "current_request": "Remove waitress tails; preserve detachable horns; replace pentagram-like stars; audit images for anatomical and professional comic-art quality.",
+  "approvals_changed": false,
+  "all_source_files_unchanged": true,
+  "reviewed_assets": [
+    {
+      "id": "C01",
+      "name": "Артём",
+      "source_path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "source_sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_01.jpg",
+      "result": "author_requested_symbol_revision_by_root",
+      "notes": [
+        "На старой вставке запястья 5 пересечённых пятиконечных звёзд. Root заменил на 5 лучистых меток, новый C01_v02 просмотрен: количество и лицо сохранены."
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "Максим Лебедев / Макс",
+      "source_path": "review/assets/style_tests/C02_xfiles_ink_v01.png",
+      "source_sha256": "a447c80729e7f76cbf6156b5aee229ab20568ed5c60da2a7fa06312198fec2b8",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_01.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C03",
+      "name": "Антон",
+      "source_path": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+      "source_sha256": "c6be00479bb210f28b42327250eb9a3145fbda9083e689dfe932c07b11f690c3",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_01.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C04",
+      "name": "Виталий Сергеевич",
+      "source_path": "review/assets/style_tests/C04_xfiles_ink_v01.png",
+      "source_sha256": "77387d22e2e0fcb1649c14c68f0f9d0083477815f193a035e312960c5368a7a8",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_01.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C05",
+      "name": "Семён",
+      "source_path": "review/assets/style_tests/C05_xfiles_ink_v01.png",
+      "source_sha256": "e7ec051f8277d0f14687a0219c8cfedebca858484c50bee341452779e47d1728",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_01.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C06",
+      "name": "Вячеслав",
+      "source_path": "review/assets/style_tests/C06_xfiles_ink_v01.png",
+      "source_sha256": "3a2e9999ae430815935dfea32ea4c1954cc6a46bfd80d7c3edfe68884f775e9e",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_01.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C07",
+      "name": "Лада / Яга",
+      "source_path": "review/assets/style_tests/C07_xfiles_ink_v01.png",
+      "source_sha256": "3cda290cc71329282bda6db0ae29729fd78f23b7bfb9be536f32652f719c3413",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_02.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C08",
+      "name": "Леший",
+      "source_path": "review/assets/style_tests/C08_xfiles_ink_v01.png",
+      "source_sha256": "067e823c81c4bcbbfdffbced1a233b76b1fb906e844cb48b43e244fb26501dee",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_02.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C09",
+      "name": "Домовой / дедушка-соседушка",
+      "source_path": "review/assets/style_tests/C09_xfiles_ink_v01.png",
+      "source_sha256": "af11ae8edf3d2666a0c1df0fc42dd08d72b5bd7828c8490f62a199088b854232",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_02.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C10",
+      "name": "Сестра-перевёртыш",
+      "source_path": "review/assets/style_tests/C10_xfiles_ink_v01.png",
+      "source_sha256": "624e814bf8bab3db55a5fde9ced866c0c8a5a8f6e21f87a31360c750be46ebb8",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_02.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "C11",
+      "name": "Официантка бара",
+      "source_path": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+      "source_sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1",
+      "review_method": "full sheet in 6-up contact sheet; original detail additionally viewed",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_02.jpg",
+      "result": "revised_by_this_agent",
+      "notes": [
+        "Хвост удалён; накладные рожки на ободке сохранены.",
+        "Во всех 4 видах с видимой грудью одна метка: маленький круглый светлый центр с тонкими лучами, красный огонь и синий лёд по сторонам. Нет пятиконечного замкнутого контура и пересечений.",
+        "Пять ракурсов, одежда и лицо сохранены; v02/v03 являются промежуточными, финальный кандидат v04."
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "Бармен",
+      "source_path": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+      "source_sha256": "4f11921779f1703781ee240f532795a211f41ffb2f199ef805021e2f74ca114b",
+      "review_method": "full sheet in 6-up contact sheet; original detail additionally viewed",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_02.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Кисти и удержание предмета/взаимодействие рук дополнительно просмотрены крупно; подтверждённого слияния пальцев или лишних рук не выявлено."
+      ]
+    },
+    {
+      "id": "E01-A",
+      "name": "Алексей Карпов",
+      "source_path": "review/assets/style_tests/E01-A_xfiles_ink_v01.png",
+      "source_sha256": "e3ff6caa6447ad37bd71580c4c510d813293ae5f12d73ee4f0619ebdec9b743b",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_03.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E01-B",
+      "name": "Ольга / лихорадка",
+      "source_path": "review/assets/style_tests/E01-B_xfiles_ink_v01.png",
+      "source_sha256": "3e977b9f5883bfe361a2afeff1e71e6653ea7f14a5a3d6f7830ab695e45ed878",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_03.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E01-C",
+      "name": "Серёга",
+      "source_path": "review/assets/style_tests/E01-C_xfiles_ink_v01.png",
+      "source_sha256": "7753d0543548f518d16523bf6df4c351729a1bf5fc9182e9f75356d641b7d81c",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_03.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E02-A",
+      "name": "Игорь",
+      "source_path": "review/assets/style_tests/E02-A_xfiles_ink_v01.png",
+      "source_sha256": "9bdffab78d368b97c0ff0171840f3288a5c33d6bf58fa79e589175e6a4c32d21",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_03.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E02-B",
+      "name": "Алёна",
+      "source_path": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+      "source_sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_03.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E02-C",
+      "name": "Дочь Игоря и Алёны",
+      "source_path": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+      "source_sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_03.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E02-D",
+      "name": "Громов",
+      "source_path": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+      "source_sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_04.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E03-A",
+      "name": "Хозяйка северного магазина",
+      "source_path": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+      "source_sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_04.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E03-B",
+      "name": "Сын хозяйки магазина",
+      "source_path": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+      "source_sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_04.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E03-W",
+      "name": "Водяной",
+      "source_path": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "source_sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_04.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Корнеобразные пальцы/водоросли — принятые сверхъестественные особенности Водяного, не ошибка анатомии."
+      ]
+    },
+    {
+      "id": "E03-C",
+      "name": "Участковый Затона",
+      "source_path": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+      "source_sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_04.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E04-A",
+      "name": "Костя",
+      "source_path": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+      "source_sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_04.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E04-B",
+      "name": "Баба Зоя",
+      "source_path": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+      "source_sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_05.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E04-C",
+      "name": "Дима",
+      "source_path": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+      "source_sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_05.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E04-D",
+      "name": "Марина",
+      "source_path": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+      "source_sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_05.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E05-A",
+      "name": "Елена Воронцова",
+      "source_path": "review/assets/style_tests/E05-A_xfiles_ink_v01.png",
+      "source_sha256": "377118030e5c5704ff260edafae0cabeefb99a363d395d4643d99e6581180d4a",
+      "review_method": "full sheet in 6-up contact sheet; original detail additionally viewed",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_05.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Кисти и удержание предмета/взаимодействие рук дополнительно просмотрены крупно; подтверждённого слияния пальцев или лишних рук не выявлено."
+      ]
+    },
+    {
+      "id": "E05-B",
+      "name": "Брат-перевёртыш",
+      "source_path": "review/assets/style_tests/E05-B_xfiles_ink_v01.png",
+      "source_sha256": "92a4f62444f567757b462d4ca7cb27938659f2eabfd61388776b3f9a0a8873da",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_05.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Дополнительный сустав предплечья — намеренное свойство перевёртыша; не исправлялся как ошибка."
+      ]
+    },
+    {
+      "id": "E05-C",
+      "name": "Настя",
+      "source_path": "review/assets/style_tests/E05-C_xfiles_ink_v01.png",
+      "source_sha256": "ddf921e499e4645a46d57134c10dfde0b4567620000c1e8c3cea59109cee562c",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_05.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E06-A",
+      "name": "Кольцов",
+      "source_path": "review/assets/style_tests/E06-A_xfiles_ink_v01.png",
+      "source_sha256": "95ce77d1afb04fd174adde1bc019432d41d619f1fe029a43bd5d4550707d22bb",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_06.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E06-B",
+      "name": "Денис",
+      "source_path": "review/assets/style_tests/E06-B_xfiles_ink_v01.png",
+      "source_sha256": "1eda1d4555bec66958b54a9c59a16eb60920e958d6ac14d3af01c3e73bc15592",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_06.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E06-C",
+      "name": "Медсестра Отдела",
+      "source_path": "review/assets/style_tests/E06-C_xfiles_ink_v01.png",
+      "source_sha256": "ca4ecb67674323f42675650fcaf74328c564bb95eec4cb01abd9d8d67df126da",
+      "review_method": "full sheet in 6-up contact sheet; original detail additionally viewed",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_06.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Кисти и удержание предмета/взаимодействие рук дополнительно просмотрены крупно; подтверждённого слияния пальцев или лишних рук не выявлено."
+      ]
+    },
+    {
+      "id": "E07-A",
+      "name": "Высший вампир",
+      "source_path": "review/assets/style_tests/E07-A_xfiles_ink_v01.png",
+      "source_sha256": "bffd873eadf98362c29e8d6da5ea991bd9e7e5f84c196e16f6e6af673e780ac0",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_06.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E09-A",
+      "name": "Официантка обычного кафе",
+      "source_path": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "source_sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_06.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Это официантка обычного кафе: хвостов и рогов в исходнике нет; добавлять рога не нужно."
+      ]
+    },
+    {
+      "id": "E09-B",
+      "name": "Мальчик-посыльный из Лихоборов",
+      "source_path": "review/assets/style_tests/E09-B_xfiles_ink_v01.png",
+      "source_sha256": "3e1164a34c1626ff85800561c6e8e87ec4619724ceefe563e00ed1afeedcf6ba",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_06.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E09-C",
+      "name": "Сопровождающий Виталия у BMW",
+      "source_path": "review/assets/style_tests/E09-C_xfiles_ink_v01.png",
+      "source_sha256": "cebfa4b165e42e81c41c53b2891df13d4cb52c2102b7f5113534675ea14079d9",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_07.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E09-D",
+      "name": "Молодой оперативник с перевязанной рукой",
+      "source_path": "review/assets/style_tests/E09-D_xfiles_ink_v01.png",
+      "source_sha256": "ef407d6d25b64cac33ea8cd8a318b381a3f66a90ae7467ca87119e7724fafa5f",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_07.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E10-A",
+      "name": "Менеджер суши-бара",
+      "source_path": "review/assets/style_tests/E10-A_xfiles_ink_v01.png",
+      "source_sha256": "f7850187f870470458b29c48829603e9bf6a696eeba3b2c3ed9c2a30bdd4e82e",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_07.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E10-B",
+      "name": "Укушенный клиент в халате",
+      "source_path": "review/assets/style_tests/E10-B_xfiles_ink_v01.png",
+      "source_sha256": "d52f08b5fa753e112159d47f7c3abd5714768332cc42ad907d7f1b196cf36a8a",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_07.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E10-C",
+      "name": "Прежний стажёр Антона",
+      "source_path": "review/assets/style_tests/E10-C_xfiles_ink_v01.png",
+      "source_sha256": "fd0f808a3989b168afe4ebab9c430b4470b452edd317983effd71076a8d3c183",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_07.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E10-D",
+      "name": "Дежурный маленького участка",
+      "source_path": "review/assets/style_tests/E10-D_xfiles_ink_v01.png",
+      "source_sha256": "e1cd1ca178dade796815e83584a93d42af0c37ba853bee9448238ee43adffc30",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_07.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E11-A",
+      "name": "Хозяйка коровы Зорьки",
+      "source_path": "review/assets/style_tests/E11-A_xfiles_ink_v01.png",
+      "source_sha256": "4ad481971a1f25377f601b74aade84e109e9865f3ad48551f01060d0ab8b6f50",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_08.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E11-B",
+      "name": "Начальник маленького участка",
+      "source_path": "review/assets/style_tests/E11-B_xfiles_ink_v01.png",
+      "source_sha256": "f531c42cc058a37c1d75080478ba0babd4d3362b746631e09386e9812a4560ac",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_08.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E11-C",
+      "name": "Заведующий архивом Отдела",
+      "source_path": "review/assets/style_tests/E11-C_xfiles_ink_v01.png",
+      "source_sha256": "8683b9211ffd6224f804634a6010039bcab8a9a77971d0cdfabc23582f6fb14d",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_08.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E11-D",
+      "name": "Секретарь Виталия",
+      "source_path": "review/assets/style_tests/E11-D_xfiles_ink_v01.png",
+      "source_sha256": "50fdb07dee7cb57a3d72be70dbd100f6a900f081b2997918c70484c38c70d3ed",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_08.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E12-A",
+      "name": "Следователь Малинска",
+      "source_path": "review/assets/style_tests/E12-A_xfiles_ink_v01.png",
+      "source_sha256": "95ce21c51715aa5a62bfc963515ab5c6db01e8d12723e1395f5671f7ba770512",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_08.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E12-B",
+      "name": "Дочь бабы Зои",
+      "source_path": "review/assets/style_tests/E12-B_xfiles_ink_v01.png",
+      "source_sha256": "6c98468f7f553394ddc25934feedb6ea66a10583bfef77fec825698e4176f3da",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_08.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E12-C",
+      "name": "Настоящий сержант",
+      "source_path": "review/assets/style_tests/E12-C_xfiles_ink_v01.png",
+      "source_sha256": "57f2ead6ddeeb37ec487f3126510a1696560d2f6d6676f0ba5fce9de8efcf898",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_09.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E12-D",
+      "name": "Раненый сотрудник в избе",
+      "source_path": "review/assets/style_tests/E12-D_xfiles_ink_v01.png",
+      "source_sha256": "9988835042b6ee47fbeaade2e6a618da77e3bb62d4510ca72250b82bcb172055",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_09.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E13-A",
+      "name": "Таксист первой поездки",
+      "source_path": "review/assets/style_tests/E13-A_xfiles_ink_v01.png",
+      "source_sha256": "222a10742bc937f7088debaae77a02eb7dfbb3c160f0ea48f2521f0996a7a57f",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_09.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E13-B",
+      "name": "Первая жертва земельного дела",
+      "source_path": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+      "source_sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "review_method": "full sheet in 6-up contact sheet",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_09.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": []
+    },
+    {
+      "id": "E13-C",
+      "name": "Мать Алексея в воспоминании",
+      "source_path": "review/assets/style_tests/E13-C_xfiles_ink_v01.png",
+      "source_sha256": "a769d9e43581dbb1ab81a29984af3013aba3347e2f7d793941b95c6f7ca0dbba",
+      "review_method": "full sheet in 6-up contact sheet; original detail additionally viewed",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_09.jpg",
+      "result": "no_confirmed_visual_defect_at_review_scale",
+      "notes": [
+        "Кисти и удержание предмета/взаимодействие рук дополнительно просмотрены крупно; подтверждённого слияния пальцев или лишних рук не выявлено."
+      ]
+    },
+    {
+      "id": "G04",
+      "name": "Бар, кафе Отдела, сельская и городская массовка",
+      "source_path": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+      "source_sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+      "review_method": "full sheet in 6-up contact sheet; original detail additionally viewed",
+      "contact_sheet": "qa/revision_2026_12_07/cast_previews/cast_09.jpg",
+      "result": "revised_by_this_agent",
+      "notes": [
+        "Удалён хвост крайней левой официантки в верхней левой панели. Обе официантки с накладными рожками; остальные 3 панели, предметы, лица и число людей сохранены."
+      ]
+    }
+  ],
+  "pilot_pages": [
+    {
+      "id": "P001",
+      "source_path": "/workspace/scratch/89b0d549f118/recovered/style_test/Nezakryty_Schet_Comic_Kit/pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "review_method": "original full page visual inspection",
+      "tail_visible": false,
+      "star_visible": false,
+      "result": "no_requested_costume_or_star_revision_needed",
+      "notes": [
+        "Звёзды скрыты; хвосты не изображены; накладные рожки официантки и принятый бар сохранены.",
+        "Матовая тушевая рисовка, ясная иерархия контура/теней, уверенные плоские цветовые пятна."
+      ]
+    },
+    {
+      "id": "P002",
+      "source_path": "/workspace/scratch/89b0d549f118/recovered/style_test/Nezakryty_Schet_Comic_Kit/pages/raw/xfiles/page_002_xfiles_v01.png",
+      "sha256": "ed87bd5c7e0688f0c55d28597d8bf6fed68dd9e4fce73b7227743d34e98336d1",
+      "review_method": "original full page visual inspection",
+      "tail_visible": false,
+      "star_visible": false,
+      "result": "no_requested_costume_or_star_revision_needed",
+      "notes": [
+        "Звёзды скрыты; хвосты не изображены; накладные рожки официантки и принятый бар сохранены.",
+        "Матовая тушевая рисовка, ясная иерархия контура/теней, уверенные плоские цветовые пятна."
+      ]
+    },
+    {
+      "id": "P003",
+      "source_path": "/workspace/scratch/89b0d549f118/recovered/style_test/Nezakryty_Schet_Comic_Kit/pages/raw/xfiles/page_003_xfiles_v01.png",
+      "sha256": "cd67b6e8d30e5cd001ec373af32f85eec87d84987de9fe9194f1c60d2a99f1b7",
+      "review_method": "original full page visual inspection",
+      "tail_visible": false,
+      "star_visible": false,
+      "result": "no_requested_costume_or_star_revision_needed",
+      "notes": [
+        "Звёзды скрыты; хвосты не изображены; накладные рожки официантки и принятый бар сохранены.",
+        "Матовая тушевая рисовка, ясная иерархия контура/теней, уверенные плоские цветовые пятна."
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "C11",
+      "source": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+      "source_sha256": "634be864cadd8d472c9cce9e276d3e5bd1805566e093d2ec3d58090800879fb1",
+      "output": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "output_sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt",
+      "production_method": "built_in_image_gen",
+      "visually_inspected": true,
+      "author_approved": false,
+      "notes": [
+        "Хвост удалён; накладные рожки на ободке сохранены.",
+        "Во всех 4 видах с видимой грудью одна метка: маленький круглый светлый центр с тонкими лучами, красный огонь и синий лёд по сторонам. Нет пятиконечного замкнутого контура и пересечений.",
+        "Пять ракурсов, одежда и лицо сохранены; v02/v03 являются промежуточными, финальный кандидат v04."
+      ]
+    },
+    {
+      "id": "G04",
+      "source": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+      "source_sha256": "7ef912be3634df0767cd3eb3cc3abbbfb22d2a06b9771bc5e6059bf335fe609d",
+      "output": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "output_sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "pixels": [
+        1774,
+        887
+      ],
+      "prompt_file": "prompts/revision_2026_12_07/G04_v02_remove_tail.txt",
+      "production_method": "built_in_image_gen",
+      "visually_inspected": true,
+      "author_approved": false,
+      "notes": [
+        "Удалён хвост крайней левой официантки в верхней левой панели. Обе официантки с накладными рожками; остальные 3 панели, предметы, лица и число людей сохранены."
+      ]
+    }
+  ],
+  "style_review": {
+    "strengths": [
+      "Цельная тушевая графика с крупными чёрными массами и матовым цветом.",
+      "Стабильные лица между ракурсами; различаются возраст, характер и пластика.",
+      "Руки, поддержка предметов и опора фигур читаются; крупно проверены наиболее сложные взаимодействия.",
+      "Фото/3D-блеска и расплывчатых псевдодеталей, требующих срочной замены мастер-листов, не выявлено."
+    ],
+    "production_notes": [
+      "Модельные листы намеренно повторяют ракурсы; при рисовании сцен разнообразить позы и кадрирование, не вставлять один и тот же портрет механически.",
+      "При расширении кадра и печатной подготовке снова проверять контуры, мелкие предметы и кисти в конечном масштабе."
+    ],
+    "assessment_limit": "Визуальная художественная проверка выявляет конкретные видимые проблемы; не доказывает человеческое происхождение или абсолютную неотличимость от ручного рисунка."
+  },
+  "unresolved_visual_blockers": [],
+  "handoff_to_root": [
+    "Использовать C11 v04 и G04 v02 как новые кандидаты.",
+    "Заменить встроенную старую C11 в P02/приложениях новой версией.",
+    "Root фиксирует авторское согласование неизменённых листов и отдельное ожидание новых версий.",
+    "Пилотные растры восстановлены из style_test; правки хвостов/звёзд не потребовались."
+  ]
+}

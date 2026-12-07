@@ -1,0 +1,123 @@
+{
+  "source_pdf_pages": [
+    8,
+    65,
+    66,
+    67,
+    68,
+    69,
+    74,
+    75,
+    76,
+    77
+  ],
+  "book_evidence": [
+    "PDF 65–68: просторный кабинет начальника в конце здания, шкафы, диванчик, холодильник, стол у окна и дорогая ручка.",
+    "PDF 68–69: большой коттедж мэра в стиле средневекового замка, высокий забор, патрульная машина и лента.",
+    "PDF 74–76: новый двухэтажный дом Громова с панорамными окнами, гостиная, паркет, стол, коридор и мелкий чёрный пепел.",
+    "PDF 76–77: спальня Алёны, толстая старая книга в чёрной обложке на столе; дочь в дальней комнате за запертой дверью.",
+    "PDF 8: прямо указано весеннее утро начала основной линии. PDF 75: в текущем расследовании герой думает о том, чему до этой недели не поверил бы. Золотистый свежий осенний опад исходника не соответствует этому короткому весеннему ходу событий."
+  ],
+  "design_proposals": [
+    "Точные планы четырёх мест, мебель, расположение проходов, фасад коттеджа и внешние украшения книги продолжают исторический кандидат; это не дословные книжные подробности."
+  ],
+  "actual_views": [
+    "Кабинет районного начальника полиции",
+    "Современный коттедж мэра с башнеобразными углами и ограждённым входом",
+    "Гостиная Громова до боя",
+    "Спальня Алёны со столом, чёрной книгой и коридором к закрытой детской"
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Стилизованный коттедж мэра не является водонапорной башней.",
+    "Гостиная показана до разрушения стола; боевое состояние и лица участников отдельные.",
+    "Лист не раскрывает детскую комнату или лицо ребёнка."
+  ],
+  "date": "2026-12-07",
+  "id": "LA04",
+  "review_id": "LA04",
+  "version": "xfiles_ink_v03_style_locked_spring",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+  "image": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+  "output_path": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+  "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "source_image": "review/assets/style_tests/LA04_xfiles_ink_v02_style_locked.png",
+  "source_image_sha256": "191a1ed3f2ecc1639b6afc14aff24aaf46d63585d04cc19644ca3bdb81017244",
+  "source_qa": "qa/revision_b10/LA04_style_v02_historical_qa.json",
+  "source_qa_sha256": "8fb2a631469f5ea05ba3946de624aea25b8fdea00c76826e02f798aebca5901b",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "prompt_file": "prompts/revision_b10/LA04_style_locked_spring.txt",
+  "prompt_sha256": "7ee63b3574a6849575aa159c5681f6cd6034d4b5e3292d705c34733daeb343d0",
+  "generation_tool": "built_in_image_gen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "generation_output": "/workspace/scratch/89b0d549f118/generated_images/exec-3674ac55-637b-4245-91b3-9f3d2bf598d0.png",
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style_only"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only"
+    }
+  ],
+  "style_calibration": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+  "revision_note": "Рисунок приведён к единой тушевой манере пилота. Отдельно уличная листва за окнами и у коттеджа исправлена на молодую весеннюю, свежий золотой осенний опад убран. Планировка, интерьер, тёплый свет и сюжетные состояния сохранены.",
+  "author_override": "Все материалы выполняются в едином стиле согласованных барных страниц, Артёма и официантки. Наполнение сцен соответствует контексту.",
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "source_and_style_refs_viewed_before_generation": true,
+    "same_four_panel_grid": true,
+    "same_major_layouts_and_camera_views": true,
+    "scene_specific_colour_and_light_preserved": true,
+    "no_people_or_new_story_events_added": true,
+    "no_bar_objects_imported_from_style_refs": true,
+    "architecture_supports_passages_and_prop_counts_reviewed": true,
+    "case_specific_observations": "Четыре разные локации сохранены. Кабинет с холодильником, диваном и столом у окна; коттедж с двумя башенными углами, одной патрульной машиной и лентой; целая гостиная до боя; закрытая чёрная книга и закрытая детская дверь в спальне. Людей нет. Паркет, кирпич и ткани обобщены, проходы и мебель сохранены. Сезонная точечная правка: за окнами и у коттеджа молодая приглушённая зелень/почки вместо осенней золотой листвы, свежий золотой опад убран. Тёплые лампы, отражения, интерьерные вазы и картина сохранены.",
+    "blocking_issues": [],
+    "season_continuity_checked": true,
+    "same_approved_ink_style_after_local_season_edit": true
+  },
+  "style_qa": {
+    "confident_dark_contours": true,
+    "large_connected_shadow_masses": true,
+    "clear_local_colour_planes": true,
+    "reduced_microtexture": true,
+    "sparser_form_following_hatching": true,
+    "graphic_reflections_and_highlights": true,
+    "matches_pilot_and_L01_simplification": true
+  },
+  "author_review_required": true,
+  "preservation_note": "Semantic content and design preserved after full visual review; no claim of pixel-exact preservation during generative style editing.",
+  "historical_previous_qa": "qa/revision_b10/LA04_style_v02_historical_qa.json",
+  "revision_pipeline": [
+    {
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+      "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "role": "original_current_design"
+    },
+    {
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v02_style_locked.png",
+      "sha256": "191a1ed3f2ecc1639b6afc14aff24aaf46d63585d04cc19644ca3bdb81017244",
+      "prompt_file": "prompts/revision_b10/LA04_style_locked.txt",
+      "role": "style_harmonization_before_season_fix"
+    }
+  ],
+  "prompt_files": [
+    "prompts/revision_b10/LA04_style_locked.txt",
+    "prompts/revision_b10/LA04_style_locked_spring.txt"
+  ],
+  "prompt_sha256_by_file": {
+    "prompts/revision_b10/LA04_style_locked.txt": "7dc88b626f60cec74a346cfaee44d53450273c19e1e91aceac5cdc0261a6c179",
+    "prompts/revision_b10/LA04_style_locked_spring.txt": "7ee63b3574a6849575aa159c5681f6cd6034d4b5e3292d705c34733daeb343d0"
+  }
+}

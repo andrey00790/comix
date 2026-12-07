@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B01-B",
+  "id": "B01-B",
+  "audit_id": "wolf_creature",
+  "registry_id": "wolf_creature",
+  "name": "Волчья тварь с человеческими глазами",
+  "batch_id": "INK-B08",
+  "batch_id_provisional": true,
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+  "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/B01-B_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/B01-B_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "dfb81aad3e2478b7fbb7c143b781db36ed736fa3f25349dc2cb7e08bb9a2e7b6",
+  "prompt_hashes": {
+    "prompts/style_tests/B01-B_xfiles_ink_v01.txt": "dfb81aad3e2478b7fbb7c143b781db36ed736fa3f25349dc2cb7e08bb9a2e7b6"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a99c91b5-358f-4c39-a3de-ed4c68b4270f.png",
+  "source_board": "review/assets/bestiary/B01.png",
+  "source_region": "upper right",
+  "source_board_sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+  "reference_inputs": [
+    {
+      "file": "review/assets/bestiary/B01.png",
+      "region": "upper right",
+      "sha256": "48bfe232a79473c8751ccaf415b4d414d104a237afe7b56986dcea60340f81f4",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    164,
+    165
+  ],
+  "source_pdf_pages_read": [
+    164,
+    165
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 164–165: в эпизоде сна/видения у башни появляется существо с вытянутой волчьей мордой и человеческими глазами.",
+    "Существо поднимается на задние лапы, выглядит выше и шире; в нём на мгновение проступает человеческий профиль.",
+    "Артём не знает названия существа; книга не закрепляет за ним вид «оборотень», новую человеческую личность, биографию или устойчивую отдельную человеческую форму.",
+    "Изображение башни и нападения не входит в этот эталонный лист: здесь фиксируются только внешность и состояния одного существа."
+  ],
+  "design_proposals": [
+    "Точная длина шерсти, тёмно-бурый оттенок, ушные раковины, массивность плеч и пропорции четырёх конечностей продолжают неутверждённую верхнюю правую ячейку B01.",
+    "Видимые светлые склеры, круглые человеческие зрачки и тёмные радужки делают книжное отличие читаемым без добавления свечения глаз.",
+    "Две передние и две задние конечности согласованы в двух положениях; детальная геометрия кистеподобных передних лап, стоп и суставов — консервативное предложение дизайна, а не полное анатомическое описание книги.",
+    "Человеческий профиль выполнен одним непрерывным переходным силуэтом в том же меховом объёме. Это четвёртый этюд состояния, не отдельный пятый персонаж и не установленная человеческая внешность."
+  ],
+  "actual_views": [
+    "Верхний левый крупный портрет вытянутой волчьей морды с человеческими глазами.",
+    "Нижняя левая полная фигура на четырёх лапах с четырьмя видимыми точками опоры.",
+    "Правая полная фигура на задних лапах; две передние конечности опущены, обе стопы опираются на землю.",
+    "Нижний средний единый профиль переходного состояния: человеческие черты внутри прежнего мехового силуэта."
+  ],
+  "actual_study_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Все четыре этюда относятся к одному существу: совпадают густая тёмная шерсть, массивный плечевой пояс и общий объём головы.",
+      "В крупном портрете видны светлые склеры и круглые человеческие зрачки, без свечения или звериной вертикальной формы.",
+      "В положении на четырёх лапах показаны ровно две передние и две задние конечности. Видимые лапы опираются на одну поверхность; грудная клетка и таз соединены без разрыва.",
+      "В вертикальной позе те же две задние ноги держат вес, передние лапы свисают сбоку; нет дополнительных локтей, конечностей, хвоста, крыльев или предметов.",
+      "Переходный профиль представляет один контур головы с одной парой лицевых признаков; нет двойного лица, прозрачного наложения или отдельного человеческого тела.",
+      "Обе полные фигуры помещаются на листе; лапы не обрезаны. В крупном портрете край меха/уха касается рамки, но дублирующий полный вид содержит силуэт целиком."
+    ],
+    "style": "Чёткая тушь переменной толщины, крупные чёрные тени, редкая штриховка и плоские приглушённые цвета; непрозрачный серый фон.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-a99c91b5-358f-4c39-a3de-ed4c68b4270f.png",
+      "prompt_file": "prompts/style_tests/B01-B_xfiles_ink_v01.txt",
+      "prompt_sha256": "dfb81aad3e2478b7fbb7c143b781db36ed736fa3f25349dc2cb7e08bb9a2e7b6",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый отдельный лист — кандидат на согласование, author_approved:false; исходная ячейка B01 также не утверждена.",
+    "Название вида и самостоятельная человеческая личность не установлены. Не подписывать как канонически установленного «оборотня».",
+    "Полная геометрия конечностей и переходного лица — предложенная визуализация краткого описания; дополнительные формы ещё не определены.",
+    "Лист не утверждает сцену нападения или башню: окружение должно проверяться отдельно по сценарию и книге."
+  ],
+  "resolved_registry_id": "wolf_creature",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L15",
+  "id": "L15",
+  "registry_id": "L15",
+  "stable_audit_id": "L15",
+  "name": "Городская квартира Лады на Витебской линии",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01_spring_fix",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+  "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 2,
+  "successful_generations": 2,
+  "prompt_file": "prompts/style_tests/L15_xfiles_ink_v01_spring_fix.txt",
+  "prompt_files": [
+    "prompts/style_tests/L15_xfiles_ink_v01.txt",
+    "prompts/style_tests/L15_xfiles_ink_v01_spring_fix.txt"
+  ],
+  "prompt_sha256": "dccd78d5371144e092aa4351f08b24f245d1e1788c1dadcd2a9d87682e7c0cee",
+  "prompt_hashes": {
+    "prompts/style_tests/L15_xfiles_ink_v01.txt": "1de10a9da7854355516be442d68b82e2aa084df03744e8d58520d4b627ab4a30",
+    "prompts/style_tests/L15_xfiles_ink_v01_spring_fix.txt": "dccd78d5371144e092aa4351f08b24f245d1e1788c1dadcd2a9d87682e7c0cee"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-031bc259-21fa-42db-9f9a-7930c5e768a0.png",
+  "source_board": "review/assets/locations/L15_lada_flat.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "521e3e37b22806bb5ad81ff567404d1b388c72f1a75c56f694d1e09b00d48cb5",
+  "source_design_prompt": "prompts/assets/locations/L15_lada_flat.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L15_lada_flat.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "521e3e37b22806bb5ad81ff567404d1b388c72f1a75c56f694d1e09b00d48cb5"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    },
+    {
+      "file": "review/assets/style_tests/drafts/L15_xfiles_ink_v01_autumn_draft.png",
+      "sha256": "28c1b3262c11f402ec1c15a2cdd85b0f8ad0de292dd44412d031581b1e54a571",
+      "role": "Exact first ink candidate used as sole reference for local season correction; geometry and panels preserved",
+      "author_approved": false
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    8,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "source_pdf_pages_read": [
+    8,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "book_evidence": [
+    "PDF 141–143: Витебская линия, старый квартал, более низкие дома и узкие дворы; подъезд с серыми стенами и старыми почтовыми ящиками.",
+    "PDF 143: пятый этаж, мигающая лампа; обычная железная дверь без номера, дешёвая коричневая краска, новый глазок; на двери нет костей, трав или сказочных украшений.",
+    "PDF 144: у двери есть полка, куда Лада ставит кружку. Весь разговор происходит у порога.",
+    "PDF 146: ритуал нельзя провести в этой квартире; для него едут за город.",
+    "Физическая PDF8: «Стояло весеннее утро». Убран осенний мотив, унаследованный от старого sourceboard."
+  ],
+  "design_proposals": [
+    "Вид двора и фасада, форма лестничных перил и узкий фрагмент прихожей за дверью — нейтральные предложения.",
+    "Не проектируем неописанные кухню, спальню или магическую мастерскую как факт романа.",
+    "Адресная сезонная коррекция: молодая приглушённая серо-зелёная листва/почки, удалён свежий жёлтый листопад; небольшой старый влажный бурый опад допустим."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Старый узкий двор с высоким жилым домом и обычными машинами."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Обшарпанная лестница, почтовые ящики, холодный свет."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Площадка пятого этажа и ненумерованная железная дверь в коричневой краске."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Вид из прихожей через ту же дверь; чашка на полке у порога."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual comparison of full first ink candidate and built-in image_gen seasonal edit. PNG copied unchanged; no retouching or resizing.",
+    "checks": [
+      "Сохранены четыре исходных камеры и городская среда; квартира не смешана с загородным ритуальным домом.",
+      "Проверены опоры лестницы, ограждения, ящиков, автомобилей, двери и чашки; видимых зависших объектов нет.",
+      "Коричневая дверь без номера, новый глазок, обычные ручка и звонок; нет оккультного декора.",
+      "Прихожая остаётся узкой; не добавлены неподтверждённые спальня, кухня или мастерская.",
+      "Людей и читаемых надписей нет; сохранены крупные тушевые тени и плоский цвет.",
+      "После адресной правки листва двора стала серо-зелёной, свежий жёлтый осенний опад убран; допускается немного старого влажного бурого мусора.",
+      "Повторно сверены все четыре кадра: фасад, автомобили, лестница, почтовые ящики, коричневая дверь и чашка сохранены; интерьеры визуально совпадают по планировке и состоянию.",
+      "Ремонт сезона не добавил людей, букв, новых комнат, дверей или неподтверждённого магического декора."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "superseded_seasonal_cue_autumn",
+      "file": "review/assets/style_tests/drafts/L15_xfiles_ink_v01_autumn_draft.png",
+      "sha256": "28c1b3262c11f402ec1c15a2cdd85b0f8ad0de292dd44412d031581b1e54a571",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-22ac157b-1e6d-4187-ba8a-f6f4f7e4b7d3.png",
+      "prompt_file": "prompts/style_tests/L15_xfiles_ink_v01.txt",
+      "prompt_sha256": "1de10a9da7854355516be442d68b82e2aa084df03744e8d58520d4b627ab4a30",
+      "author_approved": false,
+      "rejection_reason": "Жёлтая листва и свежий осенний листопад противоречат весеннему началу на физической PDF8."
+    },
+    {
+      "attempt": 2,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-031bc259-21fa-42db-9f9a-7930c5e768a0.png",
+      "prompt_file": "prompts/style_tests/L15_xfiles_ink_v01_spring_fix.txt",
+      "prompt_sha256": "dccd78d5371144e092aa4351f08b24f245d1e1788c1dadcd2a9d87682e7c0cee",
+      "reference_inputs": [
+        {
+          "file": "review/assets/style_tests/drafts/L15_xfiles_ink_v01_autumn_draft.png",
+          "sha256": "28c1b3262c11f402ec1c15a2cdd85b0f8ad0de292dd44412d031581b1e54a571"
+        }
+      ],
+      "author_approved": false,
+      "reason": "Local spring-season continuity repair only"
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Верх здания частично вне кадра; этажность по видимому фрагменту не является фасадным обмером."
+  ],
+  "source_design_prompt_sha256": "55dd2f0fee2802b0bd4816a178dbf1c57cc066ddc6ba09f8da9df3ef2a1c1b54",
+  "resolved_registry_id": "loc_lada_flat",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

@@ -1,0 +1,1268 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "project": "Незакрытый счёт",
+  "revision": "b10",
+  "reviewer_task": "/root/b10_bar_crowd",
+  "status": "visual_audit_complete_pending_author_review",
+  "scope": "Финальный визуальный просмотр 38 выбранных новых листов; дополнительно неизменённый текущий P02. Проверка не утверждает материалы за автора.",
+  "summary": {
+    "new_sheets_expected": 38,
+    "new_sheets_inspected": 38,
+    "selected_hashes_verified": 38,
+    "contact_sheets_inspected": 7,
+    "new_sheets_viewed_full_resolution_again_in_final_pass": 5,
+    "supplemental_unchanged_sheets_inspected": 1,
+    "blocking_findings_observed": 0,
+    "pending_ids": [],
+    "author_approvals_changed": false,
+    "original_art_pixels_modified_by_this_audit": false
+  },
+  "method": [
+    "Каждый выбранный PNG сопоставлен с точным хешем соответствующего QA; 38 уникальных ID, пропусков и дубликатов нет.",
+    "Созданы только контактные JPEG для проверки; исходные PNG не изменялись. Все семь контактных листов просмотрены визуально.",
+    "Сопоставлены реальные pilot001, C01, C11 и L01; они показаны в отдельном контрольном контакте, а не заменены словесным представлением стиля.",
+    "В финальном проходе повторно крупно просмотрены G04, E07-B, P07, P09, LA11 и дополнительно неизменённый P02. LA04–LA11 и исправления этого агента также проходили полный визуальный просмотр при создании.",
+    "Оценивались уверенность контуров, крупные тени, локальный цвет, степень обобщения, видимая анатомическая связность, опоры предметов и конкретные авторские исправления. Для 33 остальных новых листов финальное сравнение было по контактам, а не попиксельным аудитом."
+  ],
+  "style_anchors": [
+    {
+      "id": "Pilot 001",
+      "image": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "id": "C01",
+      "image": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "C11",
+      "image": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "L01",
+      "image": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "pixels": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "style_anchor_contact": "qa/revision_b10/final_contacts/reference_anchors.jpg",
+  "style_conclusion": "Все 38 выбранных листов сохраняют общую графическую систему: выразительный контур, выборочную штриховку, локальные цветовые плоскости и связанные тёмные массы. Остались допустимые различия освещения и материала: светлый эпилог, дневная деревня, холодный дождливый город, ночные и ритуальные сцены. Явных новых живописных, фотографических или 3D-выбросов при этом просмотре не обнаружено. Детализация крупного предмета или архитектуры не приравнивается автоматически к смене стиля.",
+  "required_checks": {
+    "G04": {
+      "pass_observed": true,
+      "image_sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "checks": [
+        "Четыре молодых современных посетителя в верхней левой барной группе.",
+        "Две барные официантки без хвостов; рожки сохранены.",
+        "Старик с газетой остаётся в отдельном кафе Отдела; сельские типажи и рабочие сохранены."
+      ]
+    },
+    "P02": {
+      "pass_observed": true,
+      "unchanged": true,
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "checks": [
+        "Встроенная текущая C11 без хвоста.",
+        "Лучистые звёзды с отдельными лучами; пересекающегося пятиконечного контура нет.",
+        "Сохранён графический ряд активных меток 5→4→3→2→1→0."
+      ]
+    },
+    "P07": {
+      "pass_observed": true,
+      "selected_version": "xfiles_ink_v03_style_locked",
+      "checks": [
+        "Две передние и две задние конечности верхнего правого существа связаны с телом.",
+        "Отдельной ноги нет; стопы имеют контакт с землёй.",
+        "Верхняя левая сцена использует гостиную Громова.",
+        "Нижние кадры и графический стиль сохранены."
+      ],
+      "season_context_qa": "qa/revision_b10/P07_season_context_check.json"
+    },
+    "E07-B": {
+      "pass_observed": true,
+      "checks": [
+        "Светлый дверной проём и контровой свет сохранены.",
+        "Женщина и ребёнок показаны анонимно; лица не выдуманы.",
+        "Пол ребёнка не определён; контур и тканевые плоскости графичны."
+      ]
+    },
+    "LA11": {
+      "pass_observed": true,
+      "checks": [
+        "До: три книги.",
+        "После: чёрная целая, светлая повреждённая и третья, состоящая из двух узких половин одной разломанной книги.",
+        "Рваные края двух половин обращены друг к другу.",
+        "На третьей обложке трещины/жилки, без пятиконечной пентаграммы.",
+        "Разрыв круга и трещины каменного свода сохранены."
+      ]
+    },
+    "spring_corrections": {
+      "ids": [
+        "L06",
+        "L10",
+        "L12",
+        "LA01",
+        "LA04"
+      ],
+      "pass_observed": true,
+      "checks": [
+        "Выбраны новые версии с молодой зеленью/почками или голыми ветвями.",
+        "Явного свежего осеннего листопада в этих выбранных листах не обнаружено.",
+        "Тёплый свет, комнатные сухие ветки и старый лесной грунт сами по себе не объявляются сезонной ошибкой."
+      ]
+    }
+  },
+  "contacts": [
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "ids": [
+        "E07-B",
+        "G04",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ],
+      "sha256": "8d5e1c2ca343cfe0fbd8bc06724488c1e06dc90bec78bdac4784550e75d8e7c0",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "ids": [
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L10",
+        "L11"
+      ],
+      "sha256": "82ecfef5dbc1fdee3bc6f0fbc7a184d67ef96d76467f390c66b82dc490a6ce35",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "ids": [
+        "L14",
+        "L15",
+        "L16",
+        "L18",
+        "L19",
+        "L20"
+      ],
+      "sha256": "8b6a4f7ea771e0e2da8cb7eb03909ba49d97439529e4363fdeece77a8548a425",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "ids": [
+        "L21",
+        "LA01",
+        "LA02",
+        "LA03",
+        "LA04",
+        "LA05"
+      ],
+      "sha256": "176e62062e93e90aa7edd9a2a4e8836bada57505341ee1d0aef2905687d2867f",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "ids": [
+        "LA06",
+        "LA07",
+        "LA08",
+        "LA09",
+        "LA10",
+        "LA11"
+      ],
+      "sha256": "869f0ecbcd69b5f9653258d1c247b6241138fa91e151e6e46ffbd898974b1495",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "ids": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "sha256": "55799546a9ba9d0816fb07818daa347019a66c41ba4ded293a91a488774cae6b",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    },
+    {
+      "file": "qa/revision_b10/final_contacts/new_selected_07.jpg",
+      "ids": [
+        "P09",
+        "L12"
+      ],
+      "sha256": "81c7df3ea21e2b885d6a87cfbc6fbe5111fd40508ad9a1f64eb2f6e4e7b58749",
+      "visually_inspected": true,
+      "qa_derivative_only": true
+    }
+  ],
+  "items": [
+    {
+      "id": "E07-B",
+      "image": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+      "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+      "qa": "qa/revision_b10/E07-B_revision.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+      "file_bytes": 2268160,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": true,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Два вида женщины и ребёнка. Сильный свет сохранён; лица намеренно неразличимы, пол ребёнка не определён. Ткань и тени снова даны чёткими плоскостями, контур не растворяется в фотографическом свечении."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "G04",
+      "image": "review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "sha256": "9eec00c91b6f8e227bc6a2adff888d9d92af29548dae4c2cc647bbeeb4a1eed0",
+      "qa": "qa/revision_b10/G04_revision.json",
+      "version": "xfiles_ink_v03_young_bar_no_tails",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/G04_xfiles_ink_v03_young_bar_no_tails.png",
+      "file_bytes": 2853793,
+      "pixels": [
+        1774,
+        887
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": true,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "В барной четверти четыре молодых взрослых посетителя в современной повседневной одежде и две официантки. Хвостов нет; рожки выглядят аксессуаром. Пожилой читатель с газетой остаётся в отдельном кафе Отдела, а сельские и рабочие группы не подменены молодёжью."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L02",
+      "image": "review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "sha256": "593aa79a1335c0ce1c6bef4ad855801282f58f64fce9f95613f5e8d18b3acc5d",
+      "qa": "qa/revision_b10/L02_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L02_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2972918,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Мокрый российский городской квартал, кирпичный двор, трамвай и площадка читаются одной графической манерой. Молодая листва и почки согласуются с весной; архитектурные линии не превращаются в фотографическую микрофактуру."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L03",
+      "image": "review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+      "sha256": "b053af61cb2ebb1baa8d515ae8d68032f57d7957e3aa25d63ed61627964b2492",
+      "qa": "qa/revision_b10/L03_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L03_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2702999,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Комната и кухня сохранены как обжитое пространство с определёнными опорами мебели. Ткань, дерево, растения и меловой рисунок различаются за счёт контуров и локального цвета; явного нового дефекта конструкции не видно."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L04",
+      "image": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+      "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8",
+      "qa": "qa/revision_b10/L04_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 3003132,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Дневной двор, спальня, ночной защищённый двор и речной берег различаются светом, сохраняя единую тушь. Стены, колодец, кровать, печь и предметы имеют читаемые основания."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L05",
+      "image": "review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+      "sha256": "95ca27aa67ccf9a8ee96ff37ccd206d5d73f1d50b71ad62bfd86f26b30329165",
+      "qa": "qa/revision_b10/L05_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L05_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2381647,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_01.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Фасад, коридор, кабинет и архив имеют общую систему чётких контуров и крупных теней. Различие тёплого оконного света и нейтрального служебного света не является стилевым выбросом."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L06",
+      "image": "review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+      "sha256": "ca1f7d172cf1eb8a8e13b7c11f081e665b2ea21e2b22e48c8543e8d902c3c421",
+      "qa": "qa/revision_b10/L06_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L06_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2564612,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Гостиничный номер, санузел, кафе и вид двора выполнены графично. За окнами молодой прирост и голые ветви; явного свежего осеннего листопада в выбранной версии нет."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L07",
+      "image": "review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+      "sha256": "6ff0fb9fc184b5ecb3b9d3f0e061e1cfd02e46f918b40e9af5b7fc3e23ab6b4d",
+      "qa": "qa/revision_b10/L07_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L07_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2831204,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Квартира, два вида кафе, вход современного здания, помещение с двумя стульями и двор удерживают заданную степень обобщения. Мебель и ограждения имеют опоры; лишних фигур не добавлено."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L08",
+      "image": "review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+      "sha256": "28b3f5bdf8b043a7bb37407a4bc5130fe9b64095bb03f3f48eb508a8b08d2b77",
+      "qa": "qa/revision_b10/L08_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L08_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2938541,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Шесть локационных ячеек сохраняют разнообразие служебных, деревенских и состоятельных интерьеров. Материалы переданы плоскостями и линией; более сложная архитектура не сопровождается фотографическим рендером."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L09",
+      "image": "review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+      "sha256": "623e21c0326c7ab5d3eccc141c8d736f3c6f777d00bd3c525d2694d7d4170fb4",
+      "qa": "qa/revision_b10/L09_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L09_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2400270,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Деревенский магазин, торговый интерьер, кухня и спальное место используют уверенные контуры и ограниченную палитру. Банки, чайная посуда, кровать и полки читаются раздельными предметами."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L10",
+      "image": "review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+      "sha256": "7abe657d59fbda9a26637a8588623b010861aeea6208e05020bb5fcc16898969",
+      "qa": "qa/revision_b10/L10_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L10_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2941456,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Лес и последовательные состояния пня с красной нитью выполнены крупными графическими массами. Редкие молодые листья/почки не выглядят осенним свежим листопадом; прошлогодний лесной грунт сам по себе не противоречит весне."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L11",
+      "image": "review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+      "sha256": "74d0f92d76b533c4efe1d92d333fdf972d3d48e2507798b103c08f03e1228eda",
+      "qa": "qa/revision_b10/L11_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L11_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2654940,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_02.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Причал, сваи, верёвка, рыба и соль читаются раздельно; дневное и закатное состояния сохраняют единую манеру. Вода передана графическими полосами и отражениями без фотографического блеска."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L14",
+      "image": "review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+      "sha256": "792d515b37aef0f8590a89d2660ded09205eec6225993f85981355a828a9c9f9",
+      "qa": "qa/revision_b10/L14_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L14_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2479111,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Стройплощадка, пень, спуск и затопленный подвал сохраняют конструктивную читаемость. Выразительные корни являются сюжетным мотивом; они не выглядят случайно оторванными от пня предметами."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L15",
+      "image": "review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+      "sha256": "8e45af0018a3859ff3f43b2c79add8315ae6943a144e664869e792ef7eea3f55",
+      "qa": "qa/revision_b10/L15_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L15_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2318054,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Двор, лестница и два состояния входа в квартиру выполнены единой тушью. Повторяющиеся двери, перила и площадки не расходятся явно по конструкции."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L16",
+      "image": "review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+      "sha256": "8bc0ed23d4f859931e75039deaaee69fb97a31eb00a2fbe00931bc887183f18e",
+      "qa": "qa/revision_b10/L16_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L16_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2671772,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Хижина, обрядовый интерьер, дверной знак и лесной проход выдержаны в общем стиле. Утварь и три свечи читаются раздельно; детали дерева и трав обобщены, а не превращены в шум."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L18",
+      "image": "review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+      "sha256": "8741cba110784f3bf742387c2920d87378e9042a46a3c01b27427e6510274f14",
+      "qa": "qa/revision_b10/L18_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L18_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2544752,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Речной дом, печь, костёр и стол с картой используют те же контуры и большие тени. Дневной/вечерний цвет и тёплая печь остаются осмысленным световым разнообразием."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L19",
+      "image": "review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "sha256": "7fedd724cbb06432b95bf3eee0d51ad70e504340c924c778fc74213f07bd79a1",
+      "qa": "qa/revision_b10/L19_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L19_xfiles_ink_v03_style_locked.png",
+      "file_bytes": 2479433,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Городская водонапорная башня, кошмарный образ с красной луной, реальный вход и ритуальный зал намеренно различаются состоянием. Их общая графическая манера сохранена; кошмар не перенесён на физическую башню."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L20",
+      "image": "review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+      "sha256": "39b2a25c305447b53b019b8c0fa03626599b23247dd0e5b1f2d0f078cf494111",
+      "qa": "qa/revision_b10/L20_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L20_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2680817,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_03.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Светлый эпилоговый дом, поле и дверной свет графичны. Мелкие дальние силуэты не задают личности женщины/ребёнка. Усиленная светлота соответствует запросу автора, а не является случайной сменой техники."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "L21",
+      "image": "review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+      "sha256": "b482f8a00630eaceb3363d5c9c1675450fa31ed5320e1f14d19c464fe30d49a4",
+      "qa": "qa/revision_b10/L21_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L21_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2074989,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Дождливое наблюдение, фасад и два состояния двери сохраняют уверенную линию. Неясная тень за открытой дверью остаётся неясной; не добавлена новая подробно спроектированная личность."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA01",
+      "image": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+      "qa": "qa/revision_b10/LA01_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2544063,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Разные кафе/служебный вход остаются отдельными местами; мебель, еда и оборудование рационально распределены. За окнами весенние деревья; единый стиль не сводит все сцены к барному оранжевому свету."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA02",
+      "image": "review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+      "sha256": "f46fea50ec40cce0c86fba5eee8a03aca3060a7760b2deb18b3727bea2703645",
+      "qa": "qa/revision_b10/LA02_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA02_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2630398,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Гостевая комната, стол, деревенский магазин и лесное подношение сохраняют опоры и предметную ясность. Растения и ткань остаются графическими; фото/3D-сдвига не видно."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA03",
+      "image": "review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+      "sha256": "9ad800ced32ab6dc2aece8f2d088ac88742249a2faf1524215dea546762efdc3",
+      "qa": "qa/revision_b10/LA03_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA03_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2424635,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Две спальни, берег и кухня имеют согласованные контуры и цветовые массы. Тёплая жилая и холодная пустая кровать отличаются состоянием и светом, а не техникой исполнения."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA04",
+      "image": "review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+      "sha256": "d13af1940af12f95c2acf8e1240810f3d542e5cd9cae827ba65702b2101cabac",
+      "qa": "qa/revision_b10/LA04_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked_spring",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA04_xfiles_ink_v03_style_locked_spring.png",
+      "file_bytes": 2672473,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Выбран v03 с молодой серо-зелёной растительностью/почками снаружи. Кабинет, дом мэра, гостиная Громова и спальня Алёны сохранены. Золотистые комнатные ветки в вазах и тёплый свет не заменены; свежего осеннего ковра листьев нет."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA05",
+      "image": "review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+      "sha256": "d595ae2ff66e543bc646c45761d324d8698d2ccb6cee2424584e43792430e15e",
+      "qa": "qa/revision_b10/LA05_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA05_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2329056,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_04.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Служебные и больничные коридоры, рабочее место с ноутбуком и приёмная графичны; экраны показывают пустое пространство без добавленного сюжетного действия. Проводка, мебель и двери не демонстрируют явного нового разрыва."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA06",
+      "image": "review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+      "sha256": "75fcfb5e51d8fa19f18a077fba4a98183f61018ce4b4e558ea1be9def4f0b5c7",
+      "qa": "qa/revision_b10/LA06_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA06_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2390058,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Зал под чёрным небом: одна закрытая книга и пламя; каменный круг: одна открытая и две закрытые книги. Оконное воспоминание и пустой город остаются другими состояниями. Все четыре ячейки используют ту же тушь."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA07",
+      "image": "review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+      "sha256": "a577adba2aa899ad42f14281bbc2aa17952df703debca7060e7444e68f9f0a0a",
+      "qa": "qa/revision_b10/LA07_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA07_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2335906,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Лестничная площадка, балкон, санузел с пустым зеркалом и кухонный тайник сохранены. Трубы связаны с сантехникой; открытый деревянный настил и одна обёрнутая книга читаются однозначно."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA08",
+      "image": "review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+      "sha256": "d5f0cbbdcec680b55b605c95d7672d7b8d8afc65e399bc4aa9a84a7aaf3c58e9",
+      "qa": "qa/revision_b10/LA08_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA08_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2985916,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "У дома две чёрные машины с открытыми дверями, дым без пожара дома; внутри различимы повреждённое и открытое окна, три свечи и огонь в печи. В лесу молодой прирост; отдельная закрытая Шкода не получает выдуманный способ доступа."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA09",
+      "image": "review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+      "sha256": "56622229cab0b332e4d004970ce256766dcf8d3eeb78cfe80afc512e3da51db8",
+      "qa": "qa/revision_b10/LA09_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA09_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2768448,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Приём вещдоков с одним свёртком и сейфом, коридор до/после повреждения и речная тропа сохраняют контекст. Повреждения конкретны: стекло, бумаги, вентиляция, стул; лишних тел или обрушения не добавлено."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA10",
+      "image": "review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+      "sha256": "e8f91f951486d445c59fc400a3f6e1e72ca8890dd935f54b2805c4ad6004fbff",
+      "qa": "qa/revision_b10/LA10_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA10_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2577323,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Физическая кирпичная башня с окнами, блоками и траншеей сохранена. За открытой дверью читается ровная площадка перед винтовой лестницей. Графический контур остаётся сильным даже в ночном освещении."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "LA11",
+      "image": "review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+      "sha256": "7ab0909ef292fb19a9bd4a5c715374742032ac6507cade52f54fc8751acb4a75",
+      "qa": "qa/revision_b10/LA11_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/LA11_xfiles_ink_v03_style_locked.png",
+      "file_bytes": 2398598,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_05.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": true,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "До ритуала три книги; после — целая чёрная у стены, обгоревшая светлая и одна третья книга, разломанная на две узкие половины с обращёнными друг к другу рваными краями. На обложке трещины/жилки, не пентаграмма; круг разорван, каменный свод потрескался без полного обрушения."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "P01",
+      "image": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+      "sha256": "31545a00a6537263869e658f57421244c22c2224dc27478d998dd28555657712",
+      "qa": "qa/revision_b10/P01_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2560835,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Материалы трёх книг, обёртка, шнур и отдельные треугольники различимы. Крупные светотеневые плоскости и тушь сохраняются; детальная кромка страниц оправдана крупным планом предмета."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "P03",
+      "image": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+      "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+      "qa": "qa/revision_b10/P03_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2709340,
+      "pixels": [
+        1024,
+        1536
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Бумаги, ключи, пища, блокнот, перчатки и кошелёк сохраняют предметную форму и опоры. Наклонные грани и заломы читаются намеренно, без заметного слияния разных предметов."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "P04",
+      "image": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+      "sha256": "d9a5e7bd0193930dfe1dd0d8a1ed6ef41fe75c8a6bebdcf67b77843c90474503",
+      "qa": "qa/revision_b10/P04_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2532961,
+      "pixels": [
+        1024,
+        1536
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Курительница, шнур, флаконы, солнечный медальон и травы выполнены в том же графическом стиле. Лучистый медальон не выглядит пятиконечной пересекающейся звездой."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "P05",
+      "image": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+      "sha256": "a9b89a32f3e9175cdbce6706e27d03bb4065b04c6d32a44cfe7352d4f49f9da6",
+      "qa": "qa/revision_b10/P05_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2282917,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Шесть ножей и ножны: клинки связаны с рукоятями, крупные тени и локальный цвет едины. Орнамент и разные материалы не переходят в фотографическую отделку. Это визуальный реквизит, не производственные чертежи."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "P06",
+      "image": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+      "sha256": "eb5ac14ee25c61684e19112d7bd529a288a1565b03ff351c2afbef858a99076c",
+      "qa": "qa/revision_b10/P06_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2318058,
+      "pixels": [
+        1199,
+        1312
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Автомобили и велосипед опираются на землю, колёса и кузова связаны; открытый багажник имеет видимую крышку. Упрощённые отражения и крупные тени согласуются с новым P09."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    },
+    {
+      "id": "P07",
+      "image": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+      "sha256": "adbae0d6e4047e7953660681e5b3695dbdc7939f3573f6df89691a4e0825fa11",
+      "qa": "qa/revision_b10/P07_style_qa.json",
+      "version": "xfiles_ink_v03_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+      "file_bytes": 2580729,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_06.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": true,
+      "full_sheet_view_earlier_in_same_revision": true,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "У верхнего правого существа визуально читаются две передние и две задние конечности, связанные с плечевым поясом/тазом; отдельной ноги нет. Верхний левый чёрт стоит в современной гостиной Громова, не в баре. Нижние пустой город и защитный дым сохранены."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false,
+      "nonblocking_followup": [
+        "В новых кадрах гостиной использовать весенний LA04 v03. Золотистые ветки в вазах и тёплые отражения сами по себе не доказывают осенний сезон."
+      ]
+    },
+    {
+      "id": "P09",
+      "image": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+      "sha256": "bea3ca7170bb178b7eb26b312cd607c74d45a3ca9f28f4c962cf391696ec35c4",
+      "qa": "qa/revision_b10/P09_style_qa.json",
+      "version": "xfiles_ink_v04_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+      "file_bytes": 2696952,
+      "pixels": [
+        1199,
+        1312
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_07.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": true,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Шесть транспортных ячеек выполнены чёткой тушью. В открытом багажнике седана видны крышка/петли, закрытые кейсы и закреплённые отдельные запасы; нет плавающей мешанины оружия и трав. В микроавтобусе видны два передних и пять задних мест, но ориентация ближайшей скамьи остаётся предложением."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false,
+      "nonblocking_followup": [
+        "Для сюжетной посадки закрепить рабочую схему проходов, ориентацию рядов и ремней; текущий лист не инженерная схема автомобиля.",
+        "Содержимое закрытых кейсов не раскрыто; доступ к запертой Шкоде в этой карточке не решается."
+      ]
+    },
+    {
+      "id": "L12",
+      "image": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+      "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+      "qa": "qa/revision_b10/L12_style_qa.json",
+      "version": "xfiles_ink_v02_style_locked",
+      "author_approved": false,
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+      "file_bytes": 2726651,
+      "pixels": [
+        1536,
+        1024
+      ],
+      "hash_matches_selected_qa": true,
+      "contact_sheet": "qa/revision_b10/final_contacts/new_selected_07.jpg",
+      "contact_sheet_visually_inspected": true,
+      "full_source_resolution_view_in_final_pass": false,
+      "full_sheet_view_earlier_in_same_revision": false,
+      "style_verdict": "consistent_with_locked_graphic_method",
+      "visual_verdict": "no_blocking_issue_observed",
+      "observations": [
+        "Пять ячеек: девятиэтажный дом, площадка, комната Кости, кухня Зои до и после отъезда. Жёлтый абажур есть только в обжитом состоянии; в пустом остаётся горшочек на плите. За окнами нет нового осеннего листопада."
+      ],
+      "blocking_findings": [],
+      "new_author_approval_recorded": false
+    }
+  ],
+  "supplemental_unchanged": [
+    {
+      "id": "P02",
+      "image": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "absolute_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "file_bytes": 788682,
+      "pixels": [
+        1800,
+        1440
+      ],
+      "full_resolution_viewed": true,
+      "visual_verdict": "no_tail_or_pentagram_issue_observed",
+      "author_approval_changed": false
+    }
+  ],
+  "blocking_findings": [],
+  "nonblocking_followup": [
+    {
+      "id": "P09",
+      "issue": "Ориентация ближайшей трёхместной скамьи и проходы/ремни микроавтобуса остаются художественным предложением.",
+      "when": "Закрепить при раскадровке посадки/езды; не требуется повторная генерация справочного листа ради формальности."
+    },
+    {
+      "id": "P07",
+      "issue": "Тёплые ветки в помещении и отражения за стеклом не доказывают осень.",
+      "when": "Для последующих кадров гостиной использовать LA04 v03 с закреплённой весенней растительностью."
+    }
+  ],
+  "limits": [
+    "Это редакционный визуальный аудит референсных листов, а не доказательство отсутствия каждого мелкого дефекта. Значительная часть финального обзора проведена в контактном масштабе; проблемные и обязательные зоны просмотрены крупно.",
+    "Утверждение «выглядит профессионально» является оценкой художественной связности. Генеративное происхождение не скрывается; не выдаётся гарантия, что изображения нарисованы человеком или что их происхождение невозможно распознать.",
+    "Проверка не заменяет авторское согласование этих новых версий, сценарную раскадровку полного комикса или предпечатный контроль типографии.",
+    "Физическая связность оценивалась по видимым контурам, пересечениям и опорам. Не заявляется инженерная точность автомобилей, мебели, оружейного реквизита или конструкций.",
+    "Число и размещение людей в будущих сюжетных кадрах должны следовать конкретному эпизоду книги; пустые локационные карточки не являются готовыми массовками.",
+    "Генеративно отредактированные области не заявляются попиксельно идентичными прежним версиям. Отсутствие заметного смыслового дрейфа не является обещанием абсолютного совпадения."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "shared_pdfs_changed": false,
+  "images_regenerated_during_final_audit": 0,
+  "original_art_pixels_edited_during_final_audit": false
+}

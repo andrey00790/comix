@@ -1,0 +1,11 @@
+Edit the FIRST attached image, the P03 approved-design reference sheet, to match the EXACT unified drawing language of the following attached style references.
+
+INPUT ROLES: image 1 is the only EDIT TARGET and fixes all content, objects, panel arrangement and geometry. Image 2 is the accepted bar comic page, and image 3 is the accepted Artem drawing language: STYLE REFERENCES ONLY. Do not transfer their characters, faces, clothes, furniture, amber lighting or story content into the target.
+
+STYLE: professional drawn suspense comic, decisive variable-weight black ink, large connected shadow masses, clear locally coloured light/shadow planes and economical purposeful hatching. Strengthen hierarchy and reduce small stochastic material noise, smooth photographic rendering, countless tiny highlights and blurry gradients. At normal page reading scale, the result must look made by the SAME inker and colourist as the bar page. Draw volume using designed shapes. Keep the target's scene-specific muted colours and lighting. Do not simply outline a photorealistic render.
+
+CONTENT INVARIANTS: preserve the entire target canvas, aspect ratio, exact panel count/order, accepted design, camera directions, physical construction, spatial relationships, necessary objects and counts. No cropping, additions, logos, captions, speech balloons or readable writing. No pentagrams or star mesh.
+
+SPECIFIC REQUIREMENTS: Preserve all six panels: damaged stamp-free envelope and letter with no readable writing; exactly two keys and one blue magnetic fob with connected rings; closed dark notebook; yellow creased sushi coupon with red stripes and no invented lettering; wallet, TWO overlapping gloves, plaid handkerchief and lighter; same oily envelope close-up. No phone/documents added. Paint the oil stain and wet paper as simple graphic colour shapes, not a photographic texture.
+
+OUTPUT: one finished reference sheet of the same layout and aspect ratio as image 1, all cells shown, clean professional ink finish, not a comparison collage. Keep enough detail to identify every item, but group minor texture so it cannot compete with the silhouettes.

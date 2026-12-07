@@ -1,0 +1,40 @@
+{
+  "source_hashes": {
+    "book": true,
+    "cover": true,
+    "author_face": true,
+    "author_bar": true
+  },
+  "raw_art_hashes": {
+    "p001": true,
+    "p002": true,
+    "p003": true
+  },
+  "pdf_page_count": 3,
+  "pdf_trim_mm": [
+    [
+      170.0,
+      255.0
+    ],
+    [
+      170.0,
+      255.0
+    ],
+    [
+      170.0,
+      255.0
+    ]
+  ],
+  "label_count": 14,
+  "labels_extractable": true,
+  "all_json_parse": true,
+  "manual_visual_review": "All three final previews inspected by assembler and root; artistic caveats recorded in qa/PILOT_REVIEW.md.",
+  "date": "2026-12-05",
+  "status": "passed_for_review_proof; not_author_approved; not_print_ready",
+  "approval_registry_counts": {
+    "core_characters": 12,
+    "additional_design_entries": 23,
+    "location_groups": 21
+  },
+  "markdown_local_links": "all_resolve"
+}

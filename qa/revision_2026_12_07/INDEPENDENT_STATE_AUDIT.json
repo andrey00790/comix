@@ -1,0 +1,1666 @@
+{
+  "date": "2026-12-07",
+  "role": "independent_read_only_integration_audit",
+  "status": "passed",
+  "scope": "State, hashes, approval history, current-reference selection and links; PDFs intentionally excluded",
+  "counts": {
+    "current116": 116,
+    "approved106": 106,
+    "pending10": 10,
+    "full_review65": 65,
+    "original_B08_accepted59": 59,
+    "original_individual_designs53": 53
+  },
+  "checks": [
+    {
+      "check": "active10ids",
+      "passed": true,
+      "detail": [
+        "B01-D",
+        "C01",
+        "C11",
+        "E07-B",
+        "E08",
+        "G04",
+        "L19",
+        "LA11",
+        "P02",
+        "P09"
+      ]
+    },
+    {
+      "check": "manifest116unique",
+      "passed": true
+    },
+    {
+      "check": "manifest106approved10pending",
+      "passed": true,
+      "detail": {
+        "ready_for_author_review": 10,
+        "author_approved": 106
+      }
+    },
+    {
+      "check": "allpendinglistsconsistent",
+      "passed": true
+    },
+    {
+      "check": "fullreview65ids",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_E07-B",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_E07-B",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_E07-B",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_E07-B",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_E08",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_E08",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_E08",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_E08",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_C01",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_C01",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_C01",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_C01",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_C11",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_C11",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_C11",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_C11",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_G04",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_G04",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_G04",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_G04",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_P02",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_P02",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_P02",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_P02",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_L19",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_L19",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_L19",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_L19",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_LA11",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_LA11",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_LA11",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_LA11",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_P09",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_P09",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_P09",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_P09",
+      "passed": true
+    },
+    {
+      "check": "newpathhash_B01-D",
+      "passed": true,
+      "detail": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      }
+    },
+    {
+      "check": "newrefs_exist_B01-D",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "newnotapproved_B01-D",
+      "passed": true
+    },
+    {
+      "check": "newregistryguard_B01-D",
+      "passed": true
+    },
+    {
+      "check": "all116currenthashes",
+      "passed": true
+    },
+    {
+      "check": "exact59accepted_ids",
+      "passed": true
+    },
+    {
+      "check": "exact4exceptions",
+      "passed": true
+    },
+    {
+      "check": "accepted59exactoldversions",
+      "passed": true
+    },
+    {
+      "check": "old53approvedpreserved",
+      "passed": true
+    },
+    {
+      "check": "old51currentunchanged",
+      "passed": true
+    },
+    {
+      "check": "oldapprovedbase_C01",
+      "passed": true
+    },
+    {
+      "check": "oldapprovedbase_C11",
+      "passed": true
+    },
+    {
+      "check": "priorindividualdesigns53",
+      "passed": true
+    },
+    {
+      "check": "nohistoricalrevisedfile_currentapproved",
+      "passed": true
+    },
+    {
+      "check": "planapproved_status",
+      "passed": true
+    },
+    {
+      "check": "planonlybottomcaptionpixels",
+      "passed": true,
+      "detail": {
+        "old_size": [
+          1600,
+          1280
+        ],
+        "new_size": [
+          1600,
+          1280
+        ],
+        "difference_bbox": [
+          81,
+          1125,
+          1137,
+          1148
+        ]
+      }
+    },
+    {
+      "check": "editorialD01_D16notautomaticallyapproved",
+      "passed": true,
+      "detail": [
+        {
+          "id": "D01",
+          "status": "partially_defined",
+          "open": true
+        },
+        {
+          "id": "D02",
+          "status": "partially_defined",
+          "open": true
+        },
+        {
+          "id": "D03",
+          "status": "partially_defined",
+          "open": true
+        },
+        {
+          "id": "D04",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D05",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D06",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D07",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D08",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D09",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D10",
+          "status": "partially_defined",
+          "open": true
+        },
+        {
+          "id": "D11",
+          "status": "partially_defined",
+          "open": true
+        },
+        {
+          "id": "D12",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D13",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D14",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D15",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D16",
+          "status": "awaiting_specific_decision",
+          "open": true
+        },
+        {
+          "id": "D17",
+          "status": "accepted_workflow",
+          "open": false
+        }
+      ]
+    },
+    {
+      "check": "support_file_exists_scripts/build_revision_progress.py",
+      "passed": true
+    },
+    {
+      "check": "support_file_exists_qa/revision_2026_12_07/FINAL_VISUAL_AUDIT.json",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "new_records": [
+    {
+      "id": "E07-B",
+      "path": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt",
+        "qa/style_tests/E07-B_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "89f787c611bc4271f4aca39e6c18d78613ab38f79d2f60704946875d584c3c0a"
+    },
+    {
+      "id": "E08",
+      "path": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt",
+        "qa/style_tests/E08_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "96a18ce29ed3cddce1baf48706f4c61108c02e0632c857f8ff476c4c77e914e1"
+    },
+    {
+      "id": "C01",
+      "path": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/C01_xfiles_ink_v02_stars.txt",
+        "qa/style_tests/C01_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "9a6f14034f6e40d3bb31fca3e9fdcee9bf434809a198f3cec83283024a8fd0e4"
+    },
+    {
+      "id": "C11",
+      "path": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt",
+        "qa/style_tests/C11_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "2fa524554e43130aa4ced767f92c992b9e47728747d4ac04809f977c6bc11be3"
+    },
+    {
+      "id": "G04",
+      "path": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/revision_2026_12_07/G04_v02_remove_tail.txt",
+        "qa/style_tests/G04_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "681bf88a885ed4c86d70c86b6663a7e611d534d33832492d62b176c50860d394"
+    },
+    {
+      "id": "P02",
+      "path": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/P02_xfiles_ink_v02_celestial.txt",
+        "qa/style_tests/P02_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "vector_source",
+        "vector_pdf",
+        "embedded_reference",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "8e60e8ad538a9a121d58e15005f07c12d0f5935af67f930eaca1caf380467371"
+    },
+    {
+      "id": "L19",
+      "path": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/L19_xfiles_ink_v02_radial_sign.txt",
+        "qa/style_tests/L19_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "60636c7f2d9b6bad59521d997bfcd2277e796d47257766ee9427a40f608a0ae8"
+    },
+    {
+      "id": "LA11",
+      "path": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/LA11_xfiles_ink_v02_radial_sign.txt",
+        "qa/style_tests/LA11_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "54b6a05cf9c79a0c4315ef008472d54e9db1f1d5c81d1e3f821fc81b3dd863b0"
+    },
+    {
+      "id": "P09",
+      "path": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt",
+        "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt",
+        "qa/style_tests/P09_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa",
+        "revision_pipeline"
+      ],
+      "normalized_qa_sha256": "bed5ebdde2abf593d11132bfe6e7aaf772ceecaa739a1d8d63c1f0ac74f37086"
+    },
+    {
+      "id": "B01-D",
+      "path": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "matches": {
+        "active": true,
+        "manifest": true,
+        "fullreview": true,
+        "registry": true
+      },
+      "references": [
+        "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt",
+        "qa/style_tests/B01-D_revision_2026_12_07.json"
+      ],
+      "qa_keys": [
+        "book_evidence",
+        "design_proposals",
+        "actual_views",
+        "limitations",
+        "source_pdf_pages",
+        "schema_version",
+        "review_id",
+        "id",
+        "registry_id",
+        "name",
+        "batch_id",
+        "date",
+        "status",
+        "review_status",
+        "author_approved",
+        "version",
+        "file",
+        "image",
+        "output_path",
+        "sha256",
+        "pixels",
+        "mode",
+        "transparent_background",
+        "production_method",
+        "prompt_files",
+        "prompt_file",
+        "prompt_sha256",
+        "prompt_hashes",
+        "author_override",
+        "revision_note",
+        "source_book",
+        "source_book_sha256",
+        "source_image",
+        "source_image_sha256",
+        "historical_source_qa",
+        "historical_source_qa_role",
+        "current_generation_evidence",
+        "visual_qa"
+      ],
+      "normalized_qa_sha256": "fdbadfd90572368a4418a6131f8a6c37aa07300f797d241fbeda9a5a53564052"
+    }
+  ],
+  "historical_revision_paths_excluded_from_current_approved": [
+    "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+    "review/assets/style_tests/C01_xfiles_ink_v01.png",
+    "review/assets/style_tests/C11_xfiles_ink_v01.png",
+    "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+    "review/assets/style_tests/E08_xfiles_ink_v01.png",
+    "review/assets/style_tests/G04_xfiles_ink_v01.png",
+    "review/assets/style_tests/L19_xfiles_ink_v01.png",
+    "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+    "review/assets/style_tests/P02_xfiles_ink_v01.png",
+    "review/assets/style_tests/P09_xfiles_ink_v01.png"
+  ],
+  "editorial_statuses": [
+    {
+      "id": "D01",
+      "status": "partially_defined",
+      "open": true
+    },
+    {
+      "id": "D02",
+      "status": "partially_defined",
+      "open": true
+    },
+    {
+      "id": "D03",
+      "status": "partially_defined",
+      "open": true
+    },
+    {
+      "id": "D04",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D05",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D06",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D07",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D08",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D09",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D10",
+      "status": "partially_defined",
+      "open": true
+    },
+    {
+      "id": "D11",
+      "status": "partially_defined",
+      "open": true
+    },
+    {
+      "id": "D12",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D13",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D14",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D15",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D16",
+      "status": "awaiting_specific_decision",
+      "open": true
+    },
+    {
+      "id": "D17",
+      "status": "accepted_workflow",
+      "open": false
+    }
+  ],
+  "files_modified_by_auditor": [
+    "qa/revision_2026_12_07/INDEPENDENT_STATE_AUDIT.json",
+    "AGENTS.md",
+    "bible/STYLE_GUIDE.md",
+    "APPROVAL_PLAN.md",
+    "CODEX_START_HERE.md",
+    "START_HERE.md",
+    "README.md",
+    "REVIEW_STATE_README.md",
+    "WORKFLOW.md",
+    "review/EDITORIAL_DECISIONS.json"
+  ],
+  "documentation_sync": [
+    {
+      "file": "AGENTS.md",
+      "before_sha256": "e20153289a04c528d7be7d9f68789e7fe1430cf6c43d9deb0c52204e9d3eb0c5",
+      "after_sha256": "2491bc0ba91d89e7eeb5e245f50fcdc6513cdc6285f12ac2e0cdefddf04ff444",
+      "reason": "Removed stale active approval/version instructions; preserved current canon, workflow, budget and production constraints.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/AGENTS.md"
+    },
+    {
+      "file": "bible/STYLE_GUIDE.md",
+      "before_sha256": "2d82f596885a3166df12c63db73f974da07f2bd7f7e08ae2e333a0d1e82a37f0",
+      "after_sha256": "f8d0601f3ede23f3ece31a453941a17ef077448494f5d2c9d08e81d7d102e26d",
+      "reason": "Removed old active C01/C11/pentagram/tail instructions and stale approvals; retained art, canon, page and material constraints.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/bible/STYLE_GUIDE.md"
+    },
+    {
+      "file": "APPROVAL_PLAN.md",
+      "before_sha256": "0206226517ed38bc976cf9494e3e431de4261b96b2a3a5f2b11493bb6bf6e29e",
+      "after_sha256": "27ee3dce9087e85ff8b5599470b125b7577dcef5137f14cd79cdca3979fba7f5",
+      "reason": "Replaced stale active scope/counts/startup inputs with B09 state and existing authoritative entry points; preserved history and production boundaries.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/APPROVAL_PLAN.md"
+    },
+    {
+      "file": "CODEX_START_HERE.md",
+      "before_sha256": "b1d4205a22f19e30e4f5fdcb3d620634316eb38fc0665b629dc1c8052f74b453",
+      "after_sha256": "7be7e21387848970e88076f52db94771ce80412efefc8e490278879d2a45d40f",
+      "reason": "Replaced stale active scope/counts/startup inputs with B09 state and existing authoritative entry points; preserved history and production boundaries.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/CODEX_START_HERE.md"
+    },
+    {
+      "file": "START_HERE.md",
+      "before_sha256": "e580805682920215651da66754d8dd5dabbef3aae3ea7ceab26095252113a36d",
+      "after_sha256": "94654b2d1ce51fa0bd2f92537a9a37d84fac862169f781f2db0d31aff557dab8",
+      "reason": "Replaced stale active scope/counts/startup inputs with B09 state and existing authoritative entry points; preserved history and production boundaries.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/START_HERE.md"
+    },
+    {
+      "file": "README.md",
+      "before_sha256": "06d8021a1baa083bd4e2c11d1a799370848be4f6ce1e912b692a0805bccafe74",
+      "after_sha256": "f78059cf4c86d57dcaa85b4aa748819ef0707d061dd20b49ce8620badb2fdf3c",
+      "reason": "Replaced stale active scope/counts/startup inputs with B09 state and existing authoritative entry points; preserved history and production boundaries.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/README.md"
+    },
+    {
+      "file": "REVIEW_STATE_README.md",
+      "before_sha256": "526110149959d5f920e26c536398b1470273fca666bb0e4b10944fe434c69c90",
+      "after_sha256": "b06cfe3ecaa25b699047cc9a1c986794b969a07bc31e1eb8dfc590296c00d472",
+      "reason": "Replaced stale active scope/counts/startup inputs with B09 state and existing authoritative entry points; preserved history and production boundaries.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/REVIEW_STATE_README.md"
+    },
+    {
+      "file": "WORKFLOW.md",
+      "before_sha256": "35259afcd6c5bb138cfbb1968fb895b9095f7b18bfa267d6cf2bdecde320396b",
+      "after_sha256": "2f66b1d9a95c2bdf685eed0377b2cbcb2612207fc0932acde17c0302999b620d",
+      "reason": "Replaced historical generation inputs and costume tails with current ink references; made restoration/input checks explicit; preserved script schema and production workflow.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/WORKFLOW.md"
+    },
+    {
+      "file": "review/EDITORIAL_DECISIONS.json",
+      "before_sha256": "c8c8723bb47e65c6d575b3980439c670d4d31d9f8342bd825473f331b73cbf16",
+      "after_sha256": "a28ac00ce553950fde991daf5adba7dc76214291f339d4c740853444e5469663",
+      "reason": "Changed next_gates workflow only; proposals/current_review and all other fields preserved exactly.",
+      "historical_copy": "review/history/before_2026_12_07_author_changes/review/EDITORIAL_DECISIONS.json"
+    }
+  ],
+  "documentation_validation": {
+    "files": [
+      "AGENTS.md",
+      "bible/STYLE_GUIDE.md",
+      "APPROVAL_PLAN.md",
+      "START_HERE.md",
+      "README.md",
+      "CODEX_START_HERE.md",
+      "REVIEW_STATE_README.md",
+      "WORKFLOW.md"
+    ],
+    "markdown_links_checked": true,
+    "broken_links": [],
+    "stale_active_flags": [],
+    "preserved_constraints": [
+      "source PDF authoritative194pages; visual overrides do not rewrite novel",
+      "no paid APIs/external services/background cloud/GitHub migration",
+      "C01 clean-shaven athletic civilian veteran; no invented rank/scars",
+      "C12 chosen mystic v02 and original chestnut Alyona preserved",
+      "bar has no paintings/frames; early exterior windows/door and late props excluded",
+      "no waitress tails; decorative horns only; celestial star override",
+      "art, editable lettering and script remain separate",
+      "exact approvals preserved; new files and D01-D16 not automatically approved",
+      "print-ready/export and complete comic not claimed",
+      "historical input restoration required before pilot build"
+    ],
+    "editorial_only_next_gates_changed": true,
+    "old_warnings_resolved": true
+  },
+  "resolved_warnings": [
+    {
+      "id": "STALE_ACTIVE_MARKDOWN",
+      "severity": "medium",
+      "detail": "Active AGENTS.md and STYLE_GUIDE.md retain older paragraphs calling B08 active/63pending, C01v01 current and L01 a candidate, despite correct new header. Root notified; fix requested."
+    },
+    {
+      "id": "EDITORIAL_NEXT_GATE_STALE",
+      "severity": "low",
+      "detail": "EDITORIAL_DECISIONS.json.next_gates still starts with 63sheet B08 decision; D01–D16 themselves correctly remain open. Root notified."
+    }
+  ],
+  "pending_qa_metadata_corrections": [],
+  "final_checked_P09_sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+  "resolved_qa_metadata_corrections": [
+    {
+      "id": "E07-B",
+      "qa": "qa/style_tests/E07-B_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/E07-B_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png"
+        },
+        {
+          "field": "version",
+          "value": "xfiles_ink_v01",
+          "expected": "xfiles_ink_v02_light"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/E07-B_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/style_tests/E07-B_xfiles_ink_v02_light.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "qa": "qa/style_tests/E08_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png"
+        },
+        {
+          "field": "version",
+          "value": "xfiles_ink_v01",
+          "expected": "xfiles_ink_v02_hostile"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/E08_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "qa": "qa/style_tests/C11_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/C11_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png"
+        },
+        {
+          "field": "status",
+          "value": "author_approved",
+          "expected": "ready_for_author_review"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/C11_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/revision_2026_12_07/C11_v04_celestial_reference_match.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "qa": "qa/style_tests/G04_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/G04_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png"
+        },
+        {
+          "field": "version",
+          "value": "xfiles_ink_v01",
+          "expected": "xfiles_ink_v02_no_tail"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/G04_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/revision_2026_12_07/G04_v02_remove_tail.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L19",
+      "qa": "qa/style_tests/L19_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png"
+        },
+        {
+          "field": "version",
+          "value": "xfiles_ink_v01",
+          "expected": "xfiles_ink_v02_radial_sign"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/L19_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/style_tests/L19_xfiles_ink_v02_radial_sign.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LA11",
+      "qa": "qa/style_tests/LA11_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png"
+        },
+        {
+          "field": "version",
+          "value": "xfiles_ink_v01",
+          "expected": "xfiles_ink_v02_radial_sign"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/LA11_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/style_tests/LA11_xfiles_ink_v02_radial_sign.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "qa": "qa/style_tests/P09_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/P09_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/style_tests/P09_xfiles_ink_v02_clean_ink.txt",
+            "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B01-D",
+      "qa": "qa/style_tests/B01-D_revision_2026_12_07.json",
+      "mismatches": [
+        {
+          "field": "output_path",
+          "value": "review/assets/style_tests/B01-D_xfiles_ink_v01.png",
+          "expected": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png"
+        },
+        {
+          "field": "version",
+          "value": "xfiles_ink_v01",
+          "expected": "xfiles_ink_v02_hands"
+        },
+        {
+          "field": "prompt_file",
+          "value": "prompts/style_tests/B01-D_xfiles_ink_v01.txt",
+          "expected_one_of": [
+            "prompts/style_tests/B01-D_xfiles_ink_v02_hands_attempt02.txt"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing_note": "Focused recheck of all10normalized current QA records passed. Historical metadata is isolated; exact current paths, versions, image hashes, prompts and pending author statuses match active entries. No approvals or manifests changed by this closing check.",
+  "qa_metadata_normalization_recheck": {
+    "date": "2026-12-07",
+    "scope": "Only the previously reported QA metadata group; no PDF or broader audit expansion",
+    "count": 10,
+    "checks_per_record": 13,
+    "passed": true,
+    "errors": [],
+    "results": [
+      {
+        "id": "E07-B",
+        "qa": "qa/style_tests/E07-B_revision_2026_12_07.json",
+        "qa_sha256": "89f787c611bc4271f4aca39e6c18d78613ab38f79d2f60704946875d584c3c0a",
+        "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+        "version": "xfiles_ink_v02_light",
+        "image_sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "E08",
+        "qa": "qa/style_tests/E08_revision_2026_12_07.json",
+        "qa_sha256": "96a18ce29ed3cddce1baf48706f4c61108c02e0632c857f8ff476c4c77e914e1",
+        "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+        "version": "xfiles_ink_v02_hostile",
+        "image_sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "C01",
+        "qa": "qa/style_tests/C01_revision_2026_12_07.json",
+        "qa_sha256": "9a6f14034f6e40d3bb31fca3e9fdcee9bf434809a198f3cec83283024a8fd0e4",
+        "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+        "version": "xfiles_ink_v02_stars",
+        "image_sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "C11",
+        "qa": "qa/style_tests/C11_revision_2026_12_07.json",
+        "qa_sha256": "2fa524554e43130aa4ced767f92c992b9e47728747d4ac04809f977c6bc11be3",
+        "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+        "version": "xfiles_ink_v04_no_tail_celestial",
+        "image_sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "G04",
+        "qa": "qa/style_tests/G04_revision_2026_12_07.json",
+        "qa_sha256": "681bf88a885ed4c86d70c86b6663a7e611d534d33832492d62b176c50860d394",
+        "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+        "version": "xfiles_ink_v02_no_tail",
+        "image_sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "P02",
+        "qa": "qa/style_tests/P02_revision_2026_12_07.json",
+        "qa_sha256": "8e60e8ad538a9a121d58e15005f07c12d0f5935af67f930eaca1caf380467371",
+        "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+        "version": "xfiles_ink_v02_celestial",
+        "image_sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "L19",
+        "qa": "qa/style_tests/L19_revision_2026_12_07.json",
+        "qa_sha256": "60636c7f2d9b6bad59521d997bfcd2277e796d47257766ee9427a40f608a0ae8",
+        "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+        "version": "xfiles_ink_v02_radial_sign",
+        "image_sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "LA11",
+        "qa": "qa/style_tests/LA11_revision_2026_12_07.json",
+        "qa_sha256": "54b6a05cf9c79a0c4315ef008472d54e9db1f1d5c81d1e3f821fc81b3dd863b0",
+        "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+        "version": "xfiles_ink_v02_radial_sign",
+        "image_sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "P09",
+        "qa": "qa/style_tests/P09_revision_2026_12_07.json",
+        "qa_sha256": "bed5ebdde2abf593d11132bfe6e7aaf772ceecaa739a1d8d63c1f0ac74f37086",
+        "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+        "version": "xfiles_ink_v03_sedan_trunk",
+        "image_sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      },
+      {
+        "id": "B01-D",
+        "qa": "qa/style_tests/B01-D_revision_2026_12_07.json",
+        "qa_sha256": "fdbadfd90572368a4418a6131f8a6c37aa07300f797d241fbeda9a5a53564052",
+        "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+        "version": "xfiles_ink_v02_hands",
+        "image_sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+        "checks": {
+          "id_and_registry_match": true,
+          "current_file_image_output_match": true,
+          "version_match": true,
+          "current_image_hash_match": true,
+          "pending_author_status": true,
+          "prompt_list_match": true,
+          "primary_prompt_is_current": true,
+          "primary_prompt_hash_match": true,
+          "all_prompt_hashes_match": true,
+          "historical_qa_exists": true,
+          "historical_role_explicit": true,
+          "current_evidence_exists": true,
+          "normalization_receipt_hash_match": true
+        },
+        "passed": true
+      }
+    ],
+    "normalization_report": "qa/revision_2026_12_07/QA_METADATA_NORMALIZATION.json",
+    "normalization_report_sha256": "1706a19f11940b9734fc5e1ea581a894549f67a0acb6e20ed7729b8b4be7706f"
+  }
+}

@@ -1,0 +1,26 @@
+Use case: style-transfer.
+Asset type: four-panel environment reference sheet for the Russian supernatural detective comic «Незакрытый счёт». Edit the supplied first image; retain its scene content and staging.
+
+INPUT ROLES
+Image 1 = EDIT TARGET, L11 old mill pool. It is the only source for location geometry, objects, panel composition, weather and time of day.
+Image 2 = DRAWING-STYLE REFERENCE ONLY, the approved L01 bar interior.
+Image 3 = DRAWING-STYLE REFERENCE ONLY, the approved first bar comic page.
+Do not import any bar architecture, people, furniture, horns, lanterns or general orange lighting from images 2–3. Borrow their actual drawing language: confident variable ink contours, broad deliberate black shadows, economical directional hatching and flat muted local colour.
+
+PRIMARY CHANGE
+Re-illustrate all four panels of image 1 in the clearly hand-drawn ink-comic manner of images 2–3. Make the drawing noticeably more graphic and selective. Build forms with strong silhouette contours and a small number of hard-edged shadow shapes. Simplify stone, timber, grass, foliage and water into designed shapes. Remove pervasive tiny surface marks and smooth painted/3D-looking modelling. This is a true drawing-method change, with expressive solid ink shapes throughout, not a tracing filter or heavy outline over the existing detailed rendering. Avoid glossy photographic reflections, micro-speckle, excessive wood grain, airbrushed volumes, bloom and decorative noise. Keep proportions credible, with calm observational comic drawing rather than exaggerated cartoon shapes.
+
+LOCKED COMPOSITION AND CONTENT
+Keep the exact landscape 2-by-2 panel arrangement and black dividers. Preserve the viewpoint, shoreline boundary and major object placement in EACH panel.
+Upper left: same evening wide view of the black still pool, ruined mill piles and line of rotting timber, stone bank and garage row on the right, rusty floating pontoon at bottom left, surrounding trees and dusk sky. Keep the existing single small practical light by the garage. No intact mill building.
+Upper right: same low shoreline view; dark water and upright ruined piles at left, rotting timber boundary running diagonally, dry uneven stone slabs at right, grass at the junction. Preserve the readable separation of water, rotten sill and safe dry stone. No new footbridge or stairs.
+Lower left: same prepared dry stone foreground; exactly THREE distinct fish lying together on the existing brown paper at bottom left; one pale flour mound to their right; the same grey steel cable coiled on the dry slabs and fastened around the large surviving post at right. Keep the post on the dry side and the fastening clearly supported. Preserve the fish, flour, cable, post, timber boundary and water as separate readable objects. Do not turn the cable into a magical effect or extra animal.
+Lower right: same pool, garage row and rusty pontoon from the related wide viewpoint, now in MORNING light. Retain the morning rays as a few clean graphic shapes, and readable light ripples on the water. Keep the distant tiny insects if visible as a sparse restrained hint. The ruined mill remains ruined; no new structures.
+
+TIME, COLOUR AND WATER
+Keep upper-left/upper-right/lower-left in their original dusk or evening context, with dark still water and restrained cool grey/olive/brown local colours, and muted sunset accents where already present. Before the event the water stays unnaturally still: reflections may be simplified vertical silhouettes, but no invented ripples or waves.
+Keep the lower-right panel as the brighter morning state, with simple horizontal ripple shapes and restrained sunlight. Do not colour every panel with the warm orange palette of the bar references. The setting is outdoors beside Russian garages and the remnants of an old mill.
+
+FINISH AND INVARIANTS
+Wood grain: a few purposeful cuts rather than many fine streaks. Grass: grouped shapes and selected blades rather than individual hair-like lines everywhere. Foliage: grouped silhouettes with clear negative spaces. Stone: simple hard-edged planes and only structurally useful cracks. Water: sparse designed reflection shapes appropriate to each state. Fish: exactly three, coherent head-to-body-to-tail forms, no duplicated fins or extra tails.
+No added people, creatures, boats, weapons, signs, inscriptions, speech balloons, labels, logos or watermarks. Keep the four views and all narrative objects. Change only the illustration treatment, and preserve the original panel-specific light and spatial logic. Opaque background.

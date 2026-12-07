@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-05",
+  "entries": [
+    {
+      "id": "L12",
+      "output": "review/assets/locations/L12_parkovaya_house.png",
+      "prompt_file": "prompts/assets/locations/L12_parkovaya_house.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-fbd86674-90fc-4ec7-a0fb-2bd518c2eb3d.png",
+      "sha256": "06311a2518b27a2eeecc1b150483289f0ae7a1293c2f507fb74fa8a40b80d67e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: четыре ракурса; дом ещё стоит, городской подъезд и кухня без русской печи; без персонажей и читаемого текста.",
+        "Мелочь к согласованию: хлеб и молоко художник разместил на столе, а не на книжной полке за занавеской; точную мизансцену уточнять при отрисовке эпизода."
+      ]
+    },
+    {
+      "id": "L13",
+      "output": "review/assets/locations/L13_malinsk.png",
+      "prompt_file": "prompts/assets/locations/L13_malinsk.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-e0e33750-1a45-408b-b6d8-245cb4e60f03.png",
+      "sha256": "d7064da986305c3060fc49e3da5ebf61352d7c20ec6db48edc85bb82ea394acb",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: банк, магазин, полиция и дешёвая гостиница; российская предметная среда, без персонажей и читаемых логотипов.",
+        "Планировки, обстановка гостиницы и тип магазина — предложения дизайна; книга их детально не задаёт."
+      ]
+    },
+    {
+      "id": "L14",
+      "output": "review/assets/locations/L14_sosnovy_bereg.png",
+      "prompt_file": "prompts/assets/locations/L14_sosnovy_bereg.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-f3bc399e-b6e3-427b-b4b9-5634ff7a3866.png",
+      "sha256": "9668e991e34b9776eb859bceefd55b52eca5ca3682d5bdfd66a9367957b8c3bc",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: пустая ночная стройка, два крана, срубленный тотем, вход и сырой подвал с корнями; нет персонажей и текста.",
+        "Графика следа на пне и точная архитектура — кандидаты дизайна, не утверждённые канонические схемы."
+      ]
+    },
+    {
+      "id": "L15",
+      "output": "review/assets/locations/L15_lada_flat.png",
+      "prompt_file": "prompts/assets/locations/L15_lada_flat.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-bc18465f-69e4-4b09-80b7-5f21610e8961.png",
+      "sha256": "521e3e37b22806bb5ad81ff567404d1b388c72f1a75c56f694d1e09b00d48cb5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: старый городской двор, подъезд, простая коричневая дверь без номера, порог с чайной кружкой; без ритуального декора и персонажей.",
+        "Фасад, марки старых машин и предметы прихожей — визуальные предложения; крупные планы автомобилей из листа не превращать в обязательный реквизит."
+      ]
+    },
+    {
+      "id": "L16",
+      "output": "review/assets/locations/L16_lada_ritual_house.png",
+      "prompt_file": "prompts/assets/locations/L16_lada_ritual_house.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-74b84830-07e7-4974-8ba0-8ca73d74a271.png",
+      "sha256": "4516a227c2c4842f9d6a33a3b0dc04cb78ff6e54e3769768ff47a9acf780847c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: тёмный лесной дом, три чёрные свечи, мел и ритуальные предметы, резные метки косяка, вход между двумя деревьями.",
+        "Точная графика меток, планировка и резьба наличников — кандидаты. Нет сказочной избушки на ногах, каменного портала или портретов."
+      ]
+    },
+    {
+      "id": "L17",
+      "output": "review/assets/locations/L17_nav.png",
+      "prompt_file": "prompts/assets/locations/L17_nav.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-0dcd9a17-abfc-43a7-8697-19cb0509b19a.png",
+      "sha256": "ba300f466515d3ecbd5a96396305e843e073192d843494703d399f48c70a5f15",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: фиолетовый свет без солнца, меняющийся лес, песок, далёкие безликие силуэты, чёрный туман и серебряный край.",
+        "Серебряная кромка в последнем кадре довольно яркая; это вариант визуализации, не отдельное подтверждённое книжное явление молнии."
+      ]
+    },
+    {
+      "id": "L18",
+      "output": "review/assets/locations/L18_refuge_hut.png",
+      "prompt_file": "prompts/assets/locations/L18_refuge_hut.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-e00c12a8-d567-472c-bddd-3e8b2f21d800.png",
+      "sha256": "159cd4b63fdf77b30f741e96c97fe7f6fdd1d5d0f01b8a1d13dab6efc108a712",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: отдельная лесная изба, угол выздоровления с лампой и печью, река со скамьёй и костром, стол с картой; без героев.",
+        "Не считать эту избу тождественной дому бабки Лады. Взаимное положение мебели, русло реки и схема карты — визуальные предложения."
+      ]
+    },
+    {
+      "id": "L19",
+      "output": "review/assets/locations/L19_water_tower.png",
+      "prompt_file": "prompts/assets/locations/L19_water_tower.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-95061fbd-af99-4a84-a758-acc8b51ab447.png",
+      "sha256": "ce27c7b25629500865e4427913934c49ac5f4d77f077e06d39da5574c3f0b8ba",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: ранняя кирпичная башня, отдельно пророческая чёрная башня под красной луной, физический вход ночью без красной луны, ритуальный зал с тремя разными книгами.",
+        "Точная архитектура, графика круга и условный знак на железной двери — кандидаты дизайна. В книжной сцене у дверного узора отмечен слабый зелёный отблеск; в этом общем листе он не читается. При постановке эпизода учесть.",
+        "Дизайн трёх книг на общем плане предварительный; согласованные отдельные карточки реквизита имеют приоритет."
+      ]
+    },
+    {
+      "id": "L20",
+      "output": "review/assets/locations/L20_epilogue_home.png",
+      "prompt_file": "prompts/assets/locations/L20_epilogue_home.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-3db28227-cdf0-45df-a6df-4174f2b14013.png",
+      "sha256": "debffe1e72128b9e884a51d8bc1b6ec721ede581b50d1365a78b21e28c40f10f",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: пыльная дорога, тёплый дом, только дальние силуэты женщины и ребёнка без различимых лиц, растворение в свете.",
+        "Облик дома и время суток — дизайн-предложения. Сцена не подтверждает буквальное физическое воскрешение и не раскрывает имён семьи."
+      ]
+    },
+    {
+      "id": "L21",
+      "output": "review/assets/locations/L21_past_dreams.png",
+      "prompt_file": "prompts/assets/locations/L21_past_dreams.md",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b6e306f0-f1ce-4f5a-a3ae-a748912178de.png",
+      "sha256": "b0fca699eafa7d19d924c41137904889b79427df7277ee345609c3260864b976",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "review_status": "generated_for_author_review",
+      "notes": [
+        "Просмотрено: машина наблюдения и фасад отдельно от коридора и тёплой комнаты; неизвестные фигуры остаются дальними силуэтами.",
+        "Не объявлять оба дома одним установленным местом. Марка автомобиля, детали фасада, пол и шкафчик коридора — визуальные предложения."
+      ]
+    }
+  ]
+}

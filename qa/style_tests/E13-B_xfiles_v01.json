@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E13-B",
+  "id": "E13-B",
+  "registry_id": "char_first_murder_victim",
+  "name": "Первая осмотренная жертва земельного дела",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "image": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+  "file": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E13-B_xfiles_ink_v01.png",
+  "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-28370ec9-35fc-4561-b959-2d756e7eb416.png",
+  "prompt_file": "prompts/style_tests/E13-B_xfiles_ink_v01.txt",
+  "prompt_sha256": "f0d02d892eb83ee1e1006b31fa51eb126ed297192a8cd238f8098eab63598873",
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E13.png",
+      "sha256": "23aedb285549c0c6bfa8629d53c791ac0553b8de343ba62a1162556d0ad05cdf",
+      "source_board": "E13",
+      "region": "top right",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    38,
+    39
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 38: худой мужчина около тридцати лет, в домашней одежде, погибший обнаружен в спальне. Серое лицо создаёт первое впечатление сна; книжная сцена также содержит небольшие повреждения шеи.",
+    "PDF 39: продолжается осмотр и обсуждение инсценировки. Это первая осмотренная жертва земельного дела, не живой укушенный посетитель суши-бара в халате."
+  ],
+  "design_proposals": [
+    "Короткие кудрявые тёмные волосы, точные черты и простая серая футболка продолжают исходную неутверждённую ячейку; тёмные домашние брюки, носки, форма подушки и тонкого покрывала — предложения.",
+    "Карточка представляет нейтральный эталон внешности с анатомически целой кожей; она не изображает смерть натуралистически, не оживляет героя и не вводит прижизненное событие. Повреждения шеи этой карточкой не разработаны."
+  ],
+  "actual_views": [
+    "Крупный лежащий портрет в три четверти с закрытыми глазами",
+    "Профиль головы на подушке",
+    "Полная горизонтально лежащая фигура"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_c",
+    "checks": [
+      "Три вида одной внешности, все с закрытыми глазами; нет разговора, мимической игры и стоячих прижизненных поз.",
+      "Голова лежит на подушке; тело и обе руки поддержаны поверхностью, ноги укрыты лёгким покрывалом и заканчиваются двумя ступнями в носках.",
+      "Кисти и видимые пальцы читаются; часть дальних пальцев естественно скрыта ракурсом.",
+      "Лицо, кудри, футболка и пропорции худого взрослого согласованы. Нет крови, ран, сверхъестественных признаков и насилия в кадре."
+    ],
+    "style": "Чёткая тушь, крупные чёрные тени, плоские приглушённые цвета. Фотографическая фактура исходника заменена выбранной рисовкой.",
+    "text": "Подписей, логотипов и баблов не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-28370ec9-35fc-4561-b959-2d756e7eb416.png",
+      "sha256": "e460f37eff73e86ec0dea7e6cca7a7dd41b22eee78fdac83fb0b1284b8c2001b",
+      "prompt_file": "prompts/style_tests/E13-B_xfiles_ink_v01.txt"
+    }
+  ],
+  "limitations": [
+    "Исходная ячейка и этот отдельный тушевой лист ещё не утверждены автором.",
+    "Это нейтральный эталон внешности; он не утверждает все будущие состояния и сюжетные сцены."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E13-B",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E13-B из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди.",
+      "Утверждён эталон внешности погибшего, без добавления прижизненного события."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

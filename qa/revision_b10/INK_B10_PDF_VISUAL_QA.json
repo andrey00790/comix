@@ -1,0 +1,2155 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "INK-B10",
+  "date": "2026-12-07",
+  "reviewer": "/root/b10_creature",
+  "visual_layout_review": "passed",
+  "author_approvals_changed": false,
+  "all_pages_rendered_and_contact_reviewed": true,
+  "blocking_issues": [],
+  "method": "All pages rendered through Poppler at 105 dpi and inspected as contact sheets; selected risk pages inspected at full rendered size. PDF text, bounds, links, bookmarks, dimensions and source hashes checked by builder.",
+  "layout_checks": [
+    "Intro progress agrees with current master registry: accepted designs and current file statuses are separated.",
+    "All changes-summary table rows fit, repeated headers are present, and no card/side-text/legend overlap was found.",
+    "One style-anchor page per PDF contains real pilot001 and current C01/C11 master images, with no new approval implied.",
+    "Long card explanations continue in full-catalogue appendix and retain source PDF references.",
+    "P02 and L01_plan remain vectors; visible labels and diagrams are intact.",
+    "G04, P02 and P07 cards and former page mapping inspected closely.",
+    "D06/D07/D08 descriptions distinguish accepted designs from exact current rendering statuses.",
+    "Printed comic production readiness is not claimed."
+  ],
+  "notes": [
+    "Some inherited technical limitations in the full appendix remain in English; meaning and source/status facts are preserved. No layout defect or approval conflict results.",
+    "The vector reference diagrams retain their original small secondary labels, which are zoomable; this review PDF is not the final print comic."
+  ],
+  "documents": {
+    "changes": {
+      "pdf": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+      "pdf_sha256": "78931638374d0fb27f058a07a68ab36fffd8ddb032e379033a7d8fc129623eaf",
+      "bytes": 27481802,
+      "pages": 50,
+      "visual_sheets": 43,
+      "approved_current_cards": 0,
+      "pending_current_cards": 43,
+      "style_reference_page": 7,
+      "build_report": "qa/revision_b10/INK_B10_CHANGES_PDF_BUILD.json",
+      "contacts": [
+        "qa/revision_b10/pdf_contacts/changes_01.jpg",
+        "qa/revision_b10/pdf_contacts/changes_02.jpg",
+        "qa/revision_b10/pdf_contacts/changes_03.jpg",
+        "qa/revision_b10/pdf_contacts/changes_04.jpg"
+      ],
+      "full_size_pages_reviewed": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "card_page_map": [
+        {
+          "page": 8,
+          "review_id": "G04",
+          "author_approved": false
+        },
+        {
+          "page": 9,
+          "review_id": "P02",
+          "author_approved": false
+        },
+        {
+          "page": 10,
+          "review_id": "P07",
+          "author_approved": false
+        },
+        {
+          "page": 11,
+          "review_id": "E07-B",
+          "author_approved": false
+        },
+        {
+          "page": 12,
+          "review_id": "C01",
+          "author_approved": false
+        },
+        {
+          "page": 13,
+          "review_id": "C11",
+          "author_approved": false
+        },
+        {
+          "page": 14,
+          "review_id": "E08",
+          "author_approved": false
+        },
+        {
+          "page": 15,
+          "review_id": "B01-D",
+          "author_approved": false
+        },
+        {
+          "page": 16,
+          "review_id": "L02",
+          "author_approved": false
+        },
+        {
+          "page": 17,
+          "review_id": "L03",
+          "author_approved": false
+        },
+        {
+          "page": 18,
+          "review_id": "L04",
+          "author_approved": false
+        },
+        {
+          "page": 19,
+          "review_id": "L05",
+          "author_approved": false
+        },
+        {
+          "page": 20,
+          "review_id": "L06",
+          "author_approved": false
+        },
+        {
+          "page": 21,
+          "review_id": "L07",
+          "author_approved": false
+        },
+        {
+          "page": 22,
+          "review_id": "L08",
+          "author_approved": false
+        },
+        {
+          "page": 23,
+          "review_id": "L09",
+          "author_approved": false
+        },
+        {
+          "page": 24,
+          "review_id": "L10",
+          "author_approved": false
+        },
+        {
+          "page": 25,
+          "review_id": "L11",
+          "author_approved": false
+        },
+        {
+          "page": 26,
+          "review_id": "L12",
+          "author_approved": false
+        },
+        {
+          "page": 27,
+          "review_id": "L14",
+          "author_approved": false
+        },
+        {
+          "page": 28,
+          "review_id": "L15",
+          "author_approved": false
+        },
+        {
+          "page": 29,
+          "review_id": "L16",
+          "author_approved": false
+        },
+        {
+          "page": 30,
+          "review_id": "L18",
+          "author_approved": false
+        },
+        {
+          "page": 31,
+          "review_id": "L19",
+          "author_approved": false
+        },
+        {
+          "page": 32,
+          "review_id": "L20",
+          "author_approved": false
+        },
+        {
+          "page": 33,
+          "review_id": "L21",
+          "author_approved": false
+        },
+        {
+          "page": 34,
+          "review_id": "LA01",
+          "author_approved": false
+        },
+        {
+          "page": 35,
+          "review_id": "LA02",
+          "author_approved": false
+        },
+        {
+          "page": 36,
+          "review_id": "LA03",
+          "author_approved": false
+        },
+        {
+          "page": 37,
+          "review_id": "LA04",
+          "author_approved": false
+        },
+        {
+          "page": 38,
+          "review_id": "LA05",
+          "author_approved": false
+        },
+        {
+          "page": 39,
+          "review_id": "LA06",
+          "author_approved": false
+        },
+        {
+          "page": 40,
+          "review_id": "LA07",
+          "author_approved": false
+        },
+        {
+          "page": 41,
+          "review_id": "LA08",
+          "author_approved": false
+        },
+        {
+          "page": 42,
+          "review_id": "LA09",
+          "author_approved": false
+        },
+        {
+          "page": 43,
+          "review_id": "LA10",
+          "author_approved": false
+        },
+        {
+          "page": 44,
+          "review_id": "LA11",
+          "author_approved": false
+        },
+        {
+          "page": 45,
+          "review_id": "P01",
+          "author_approved": false
+        },
+        {
+          "page": 46,
+          "review_id": "P03",
+          "author_approved": false
+        },
+        {
+          "page": 47,
+          "review_id": "P04",
+          "author_approved": false
+        },
+        {
+          "page": 48,
+          "review_id": "P05",
+          "author_approved": false
+        },
+        {
+          "page": 49,
+          "review_id": "P06",
+          "author_approved": false
+        },
+        {
+          "page": 50,
+          "review_id": "P09",
+          "author_approved": false
+        }
+      ],
+      "all_pages": [
+        {
+          "page": 1,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Незакрытый счёт"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 2,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Как найти замечания из прежнего PDF"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 3,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Изменённые листы и проверка качества"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 4,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 5,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 6,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 7,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Единый рисунок · реальные эталоны"
+          ],
+          "style_reference_page": true
+        },
+        {
+          "page": 8,
+          "review_id": "G04",
+          "author_approved": false,
+          "section_titles": [
+            "G04 · Бар, кафе Отдела, сельская и городская массовка"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 9,
+          "review_id": "P02",
+          "author_approved": false,
+          "section_titles": [
+            "P02 · Метки и ритуальные знаки"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 10,
+          "review_id": "P07",
+          "author_approved": false,
+          "section_titles": [
+            "P07 · Нечисть и проявления границы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 11,
+          "review_id": "E07-B",
+          "author_approved": false,
+          "section_titles": [
+            "E07-B · Женщина и ребёнок в эпилоге"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 12,
+          "review_id": "C01",
+          "author_approved": false,
+          "section_titles": [
+            "C01 · Артём"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 13,
+          "review_id": "C11",
+          "author_approved": false,
+          "section_titles": [
+            "C11 · Официантка бара"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 14,
+          "review_id": "E08",
+          "author_approved": false,
+          "section_titles": [
+            "E08 · Трое бандитов застройщика"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 15,
+          "review_id": "B01-D",
+          "author_approved": false,
+          "section_titles": [
+            "B01-D · Навьи: прозрачные фигуры без лиц"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 16,
+          "review_id": "L02",
+          "author_approved": false,
+          "section_titles": [
+            "L02 · Затонск и выходной переулок"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 17,
+          "review_id": "L03",
+          "author_approved": false,
+          "section_titles": [
+            "L03 · Квартира-кабинет Макса"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 18,
+          "review_id": "L04",
+          "author_approved": false,
+          "section_titles": [
+            "L04 · Лихоборы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 19,
+          "review_id": "L05",
+          "author_approved": false,
+          "section_titles": [
+            "L05 · Отдел"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 20,
+          "review_id": "L06",
+          "author_approved": false,
+          "section_titles": [
+            "L06 · Отель Артёма в Затонске"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 21,
+          "review_id": "L07",
+          "author_approved": false,
+          "section_titles": [
+            "L07 · Места дела Вячеслава"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 22,
+          "review_id": "L08",
+          "author_approved": false,
+          "section_titles": [
+            "L08 · Безымянный городок дела Игоря и Алёны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 23,
+          "review_id": "L09",
+          "author_approved": false,
+          "section_titles": [
+            "L09 · Северная деревня и магазин"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 24,
+          "review_id": "L10",
+          "author_approved": false,
+          "section_titles": [
+            "L10 · Лес Лешего"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 25,
+          "review_id": "L11",
+          "author_approved": false,
+          "section_titles": [
+            "L11 · Затон у старой мельницы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 26,
+          "review_id": "L12",
+          "author_approved": false,
+          "section_titles": [
+            "L12 · Дом под снос на Парковой"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 27,
+          "review_id": "L14",
+          "author_approved": false,
+          "section_titles": [
+            "L14 · Стройка «Сосновый берег»"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 28,
+          "review_id": "L15",
+          "author_approved": false,
+          "section_titles": [
+            "L15 · Городская квартира Лады на Витебской линии"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 29,
+          "review_id": "L16",
+          "author_approved": false,
+          "section_titles": [
+            "L16 · Дом бабки Лады и вход в Навь"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 30,
+          "review_id": "L18",
+          "author_approved": false,
+          "section_titles": [
+            "L18 · Лесная изба-убежище и река"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 31,
+          "review_id": "L19",
+          "author_approved": false,
+          "section_titles": [
+            "L19 · Водонапорная башня: ориентир, видение и штурм"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 32,
+          "review_id": "L20",
+          "author_approved": false,
+          "section_titles": [
+            "L20 · Дорога и дом эпилога"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 33,
+          "review_id": "L21",
+          "author_approved": false,
+          "section_titles": [
+            "L21 · Сны и прошлое: наблюдение и коридор выстрела"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 34,
+          "review_id": "LA01",
+          "author_approved": false,
+          "section_titles": [
+            "LA01 · Затонск: три разных кафе и больница"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 35,
+          "review_id": "LA02",
+          "author_approved": false,
+          "section_titles": [
+            "LA02 · Лихоборы: гостевой домик, дом Семёна и дорога"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 36,
+          "review_id": "LA03",
+          "author_approved": false,
+          "section_titles": [
+            "LA03 · Чужая память: четыре среды Алексея"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 37,
+          "review_id": "LA04",
+          "author_approved": false,
+          "section_titles": [
+            "LA04 · Дело Игоря и Алёны: недостающие пространства"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 38,
+          "review_id": "LA05",
+          "author_approved": false,
+          "section_titles": [
+            "LA05 · Малинск: расследование и больница"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 39,
+          "review_id": "LA06",
+          "author_approved": false,
+          "section_titles": [
+            "LA06 · Сны Артёма: зал, круг, тепло и пустой мир"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 40,
+          "review_id": "LA07",
+          "author_approved": false,
+          "section_titles": [
+            "LA07 · Квартира Макса: дополнительные ракурсы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 41,
+          "review_id": "LA08",
+          "author_approved": false,
+          "section_titles": [
+            "LA08 · У дома Лады: засада, побег и лесовозный карман"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 42,
+          "review_id": "LA09",
+          "author_approved": false,
+          "section_titles": [
+            "LA09 · Отдел: сейф, первый этаж и путь уцелевших"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 43,
+          "review_id": "LA10",
+          "author_approved": false,
+          "section_titles": [
+            "LA10 · Башня: поле, левый фланг и железная дверь"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 44,
+          "review_id": "LA11",
+          "author_approved": false,
+          "section_titles": [
+            "LA11 · Башня: лестница, галерея, зал и прерванный ритуал"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 45,
+          "review_id": "P01",
+          "author_approved": false,
+          "section_titles": [
+            "P01 · Три книги"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 46,
+          "review_id": "P03",
+          "author_approved": false,
+          "section_titles": [
+            "P03 · Письмо, ключи и бумажные следы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 47,
+          "review_id": "P04",
+          "author_approved": false,
+          "section_titles": [
+            "P04 · Домовой и ритуальные предметы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 48,
+          "review_id": "P05",
+          "author_approved": false,
+          "section_titles": [
+            "P05 · Шесть ножей — клинки, рукояти и ножны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 49,
+          "review_id": "P06",
+          "author_approved": false,
+          "section_titles": [
+            "P06 · Транспорт"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 50,
+          "review_id": "P09",
+          "author_approved": false,
+          "section_titles": [
+            "P09 · Поздний транспорт и повторяющиеся салоны"
+          ],
+          "style_reference_page": false
+        }
+      ]
+    },
+    "full": {
+      "pdf": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+      "pdf_sha256": "9a9b0a8a1fe935e244c77d5fe13623d58fca038b534b22d9c039fde74cec4fd1",
+      "bytes": 37637943,
+      "pages": 118,
+      "visual_sheets": 65,
+      "approved_current_cards": 22,
+      "pending_current_cards": 43,
+      "style_reference_page": 7,
+      "build_report": "qa/revision_b10/INK_CURRENT_UPDATED_PDF_BUILD.json",
+      "contacts": [
+        "qa/revision_b10/pdf_contacts/full_01.jpg",
+        "qa/revision_b10/pdf_contacts/full_02.jpg",
+        "qa/revision_b10/pdf_contacts/full_03.jpg",
+        "qa/revision_b10/pdf_contacts/full_04.jpg",
+        "qa/revision_b10/pdf_contacts/full_05.jpg",
+        "qa/revision_b10/pdf_contacts/full_06.jpg",
+        "qa/revision_b10/pdf_contacts/full_07.jpg",
+        "qa/revision_b10/pdf_contacts/full_08.jpg"
+      ],
+      "full_size_pages_reviewed": [
+        10,
+        33,
+        52,
+        80,
+        91,
+        108
+      ],
+      "card_page_map": [
+        {
+          "page": 11,
+          "review_id": "C01",
+          "author_approved": false
+        },
+        {
+          "page": 12,
+          "review_id": "C11",
+          "author_approved": false
+        },
+        {
+          "page": 13,
+          "review_id": "E07-B",
+          "author_approved": false
+        },
+        {
+          "page": 14,
+          "review_id": "E13-D",
+          "author_approved": true
+        },
+        {
+          "page": 15,
+          "review_id": "E08",
+          "author_approved": false
+        },
+        {
+          "page": 16,
+          "review_id": "G01",
+          "author_approved": true
+        },
+        {
+          "page": 17,
+          "review_id": "G02",
+          "author_approved": true
+        },
+        {
+          "page": 18,
+          "review_id": "G03",
+          "author_approved": true
+        },
+        {
+          "page": 19,
+          "review_id": "G04",
+          "author_approved": false
+        },
+        {
+          "page": 20,
+          "review_id": "B01-A",
+          "author_approved": true
+        },
+        {
+          "page": 21,
+          "review_id": "B01-B",
+          "author_approved": true
+        },
+        {
+          "page": 22,
+          "review_id": "B01-C",
+          "author_approved": true
+        },
+        {
+          "page": 23,
+          "review_id": "B01-D",
+          "author_approved": false
+        },
+        {
+          "page": 24,
+          "review_id": "B02",
+          "author_approved": true
+        },
+        {
+          "page": 25,
+          "review_id": "B03",
+          "author_approved": true
+        },
+        {
+          "page": 26,
+          "review_id": "V01",
+          "author_approved": true
+        },
+        {
+          "page": 27,
+          "review_id": "V02",
+          "author_approved": true
+        },
+        {
+          "page": 28,
+          "review_id": "V04",
+          "author_approved": true
+        },
+        {
+          "page": 29,
+          "review_id": "V05",
+          "author_approved": true
+        },
+        {
+          "page": 30,
+          "review_id": "V06",
+          "author_approved": true
+        },
+        {
+          "page": 31,
+          "review_id": "V07",
+          "author_approved": true
+        },
+        {
+          "page": 32,
+          "review_id": "L01",
+          "author_approved": true
+        },
+        {
+          "page": 33,
+          "review_id": "L01_plan",
+          "author_approved": true
+        },
+        {
+          "page": 34,
+          "review_id": "L01b",
+          "author_approved": true
+        },
+        {
+          "page": 35,
+          "review_id": "L02",
+          "author_approved": false
+        },
+        {
+          "page": 36,
+          "review_id": "L03",
+          "author_approved": false
+        },
+        {
+          "page": 37,
+          "review_id": "L04",
+          "author_approved": false
+        },
+        {
+          "page": 38,
+          "review_id": "L05",
+          "author_approved": false
+        },
+        {
+          "page": 39,
+          "review_id": "L06",
+          "author_approved": false
+        },
+        {
+          "page": 40,
+          "review_id": "L07",
+          "author_approved": false
+        },
+        {
+          "page": 41,
+          "review_id": "L08",
+          "author_approved": false
+        },
+        {
+          "page": 42,
+          "review_id": "L09",
+          "author_approved": false
+        },
+        {
+          "page": 43,
+          "review_id": "L10",
+          "author_approved": false
+        },
+        {
+          "page": 44,
+          "review_id": "L11",
+          "author_approved": false
+        },
+        {
+          "page": 45,
+          "review_id": "L12",
+          "author_approved": false
+        },
+        {
+          "page": 46,
+          "review_id": "L13",
+          "author_approved": true
+        },
+        {
+          "page": 47,
+          "review_id": "L14",
+          "author_approved": false
+        },
+        {
+          "page": 48,
+          "review_id": "L15",
+          "author_approved": false
+        },
+        {
+          "page": 49,
+          "review_id": "L16",
+          "author_approved": false
+        },
+        {
+          "page": 50,
+          "review_id": "L17",
+          "author_approved": true
+        },
+        {
+          "page": 51,
+          "review_id": "L18",
+          "author_approved": false
+        },
+        {
+          "page": 52,
+          "review_id": "L19",
+          "author_approved": false
+        },
+        {
+          "page": 53,
+          "review_id": "L20",
+          "author_approved": false
+        },
+        {
+          "page": 54,
+          "review_id": "L21",
+          "author_approved": false
+        },
+        {
+          "page": 55,
+          "review_id": "LA01",
+          "author_approved": false
+        },
+        {
+          "page": 56,
+          "review_id": "LA02",
+          "author_approved": false
+        },
+        {
+          "page": 57,
+          "review_id": "LA03",
+          "author_approved": false
+        },
+        {
+          "page": 58,
+          "review_id": "LA04",
+          "author_approved": false
+        },
+        {
+          "page": 59,
+          "review_id": "LA05",
+          "author_approved": false
+        },
+        {
+          "page": 60,
+          "review_id": "LA06",
+          "author_approved": false
+        },
+        {
+          "page": 61,
+          "review_id": "LA07",
+          "author_approved": false
+        },
+        {
+          "page": 62,
+          "review_id": "LA08",
+          "author_approved": false
+        },
+        {
+          "page": 63,
+          "review_id": "LA09",
+          "author_approved": false
+        },
+        {
+          "page": 64,
+          "review_id": "LA10",
+          "author_approved": false
+        },
+        {
+          "page": 65,
+          "review_id": "LA11",
+          "author_approved": false
+        },
+        {
+          "page": 66,
+          "review_id": "P01",
+          "author_approved": false
+        },
+        {
+          "page": 67,
+          "review_id": "P02",
+          "author_approved": false
+        },
+        {
+          "page": 68,
+          "review_id": "P03",
+          "author_approved": false
+        },
+        {
+          "page": 69,
+          "review_id": "P04",
+          "author_approved": false
+        },
+        {
+          "page": 70,
+          "review_id": "P05",
+          "author_approved": false
+        },
+        {
+          "page": 71,
+          "review_id": "P06",
+          "author_approved": false
+        },
+        {
+          "page": 72,
+          "review_id": "P07",
+          "author_approved": false
+        },
+        {
+          "page": 73,
+          "review_id": "P08",
+          "author_approved": true
+        },
+        {
+          "page": 74,
+          "review_id": "P09",
+          "author_approved": false
+        },
+        {
+          "page": 75,
+          "review_id": "K01",
+          "author_approved": true
+        }
+      ],
+      "all_pages": [
+        {
+          "page": 1,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Незакрытый счёт"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 2,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Как найти замечания из прежнего PDF"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 3,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Изменённые листы и проверка качества"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 4,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 5,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 6,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 7,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Единый рисунок · реальные эталоны"
+          ],
+          "style_reference_page": true
+        },
+        {
+          "page": 8,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Навигация · листы 1–22"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 9,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Навигация · листы 23–44"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 10,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Навигация · листы 45–65"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 11,
+          "review_id": "C01",
+          "author_approved": false,
+          "section_titles": [
+            "C01 · Артём"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 12,
+          "review_id": "C11",
+          "author_approved": false,
+          "section_titles": [
+            "C11 · Официантка бара"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 13,
+          "review_id": "E07-B",
+          "author_approved": false,
+          "section_titles": [
+            "E07-B · Женщина и ребёнок в эпилоге"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 14,
+          "review_id": "E13-D",
+          "author_approved": true,
+          "section_titles": [
+            "E13-D · Рыжий дворовый кот"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 15,
+          "review_id": "E08",
+          "author_approved": false,
+          "section_titles": [
+            "E08 · Трое бандитов застройщика"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 16,
+          "review_id": "G01",
+          "author_approved": true,
+          "section_titles": [
+            "G01 · Свидетели и выжившие"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 17,
+          "review_id": "G02",
+          "author_approved": true,
+          "section_titles": [
+            "G02 · Группы Отдела, люди Семёна и медицинские типажи"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 18,
+          "review_id": "G03",
+          "author_approved": true,
+          "section_titles": [
+            "G03 · Полиция, свидетели алиби и гражданские Малинска"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 19,
+          "review_id": "G04",
+          "author_approved": false,
+          "section_titles": [
+            "G04 · Бар, кафе Отдела, сельская и городская массовка"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 20,
+          "review_id": "B01-A",
+          "author_approved": true,
+          "section_titles": [
+            "B01-A · Русалка из прежнего дела Антона"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 21,
+          "review_id": "B01-B",
+          "author_approved": true,
+          "section_titles": [
+            "B01-B · Волчья тварь с человеческими глазами"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 22,
+          "review_id": "B01-C",
+          "author_approved": true,
+          "section_titles": [
+            "B01-C · Упыри: худой и широкий типы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 23,
+          "review_id": "B01-D",
+          "author_approved": false,
+          "section_titles": [
+            "B01-D · Навьи: прозрачные фигуры без лиц"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 24,
+          "review_id": "B02",
+          "author_approved": true,
+          "section_titles": [
+            "B02 · Неопределённый тёмный силуэт и корнеподобная рука"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 25,
+          "review_id": "B03",
+          "author_approved": true,
+          "section_titles": [
+            "B03 · Неназванная тварь на длинных локтях"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 26,
+          "review_id": "V01",
+          "author_approved": true,
+          "section_titles": [
+            "V01 · Брат-перевёртыш — проявление и тело после смерти"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 27,
+          "review_id": "V02",
+          "author_approved": true,
+          "section_titles": [
+            "V02 · Сестра-перевёртыш — маски и поведение тени"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 28,
+          "review_id": "V04",
+          "author_approved": true,
+          "section_titles": [
+            "V04 · Возрастные варианты памяти Алексея и Ольги"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 29,
+          "review_id": "V05",
+          "author_approved": true,
+          "section_titles": [
+            "V05 · Субъективные состояния Макса и Игоря"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 30,
+          "review_id": "V06",
+          "author_approved": true,
+          "section_titles": [
+            "V06 · Вячеслав: пальцы-клинки и уход в тень"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 31,
+          "review_id": "V07",
+          "author_approved": true,
+          "section_titles": [
+            "V07 · Хозяйка северного магазина: лесная одежда"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 32,
+          "review_id": "L01",
+          "author_approved": true,
+          "section_titles": [
+            "L01 · Мистический бар — новая тушевая версия"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 33,
+          "review_id": "L01_plan",
+          "author_approved": true,
+          "section_titles": [
+            "L01_plan · Постановочная схема бара"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 34,
+          "review_id": "L01b",
+          "author_approved": true,
+          "section_titles": [
+            "L01b · Бар — дополнительные ракурсы и состояния"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 35,
+          "review_id": "L02",
+          "author_approved": false,
+          "section_titles": [
+            "L02 · Затонск и выходной переулок"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 36,
+          "review_id": "L03",
+          "author_approved": false,
+          "section_titles": [
+            "L03 · Квартира-кабинет Макса"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 37,
+          "review_id": "L04",
+          "author_approved": false,
+          "section_titles": [
+            "L04 · Лихоборы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 38,
+          "review_id": "L05",
+          "author_approved": false,
+          "section_titles": [
+            "L05 · Отдел"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 39,
+          "review_id": "L06",
+          "author_approved": false,
+          "section_titles": [
+            "L06 · Отель Артёма в Затонске"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 40,
+          "review_id": "L07",
+          "author_approved": false,
+          "section_titles": [
+            "L07 · Места дела Вячеслава"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 41,
+          "review_id": "L08",
+          "author_approved": false,
+          "section_titles": [
+            "L08 · Безымянный городок дела Игоря и Алёны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 42,
+          "review_id": "L09",
+          "author_approved": false,
+          "section_titles": [
+            "L09 · Северная деревня и магазин"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 43,
+          "review_id": "L10",
+          "author_approved": false,
+          "section_titles": [
+            "L10 · Лес Лешего"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 44,
+          "review_id": "L11",
+          "author_approved": false,
+          "section_titles": [
+            "L11 · Затон у старой мельницы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 45,
+          "review_id": "L12",
+          "author_approved": false,
+          "section_titles": [
+            "L12 · Дом под снос на Парковой"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 46,
+          "review_id": "L13",
+          "author_approved": true,
+          "section_titles": [
+            "L13 · Малинск: банк, магазин, участок и гостиница"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 47,
+          "review_id": "L14",
+          "author_approved": false,
+          "section_titles": [
+            "L14 · Стройка «Сосновый берег»"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 48,
+          "review_id": "L15",
+          "author_approved": false,
+          "section_titles": [
+            "L15 · Городская квартира Лады на Витебской линии"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 49,
+          "review_id": "L16",
+          "author_approved": false,
+          "section_titles": [
+            "L16 · Дом бабки Лады и вход в Навь"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 50,
+          "review_id": "L17",
+          "author_approved": true,
+          "section_titles": [
+            "L17 · Навь"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 51,
+          "review_id": "L18",
+          "author_approved": false,
+          "section_titles": [
+            "L18 · Лесная изба-убежище и река"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 52,
+          "review_id": "L19",
+          "author_approved": false,
+          "section_titles": [
+            "L19 · Водонапорная башня: ориентир, видение и штурм"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 53,
+          "review_id": "L20",
+          "author_approved": false,
+          "section_titles": [
+            "L20 · Дорога и дом эпилога"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 54,
+          "review_id": "L21",
+          "author_approved": false,
+          "section_titles": [
+            "L21 · Сны и прошлое: наблюдение и коридор выстрела"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 55,
+          "review_id": "LA01",
+          "author_approved": false,
+          "section_titles": [
+            "LA01 · Затонск: три разных кафе и больница"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 56,
+          "review_id": "LA02",
+          "author_approved": false,
+          "section_titles": [
+            "LA02 · Лихоборы: гостевой домик, дом Семёна и дорога"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 57,
+          "review_id": "LA03",
+          "author_approved": false,
+          "section_titles": [
+            "LA03 · Чужая память: четыре среды Алексея"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 58,
+          "review_id": "LA04",
+          "author_approved": false,
+          "section_titles": [
+            "LA04 · Дело Игоря и Алёны: недостающие пространства"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 59,
+          "review_id": "LA05",
+          "author_approved": false,
+          "section_titles": [
+            "LA05 · Малинск: расследование и больница"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 60,
+          "review_id": "LA06",
+          "author_approved": false,
+          "section_titles": [
+            "LA06 · Сны Артёма: зал, круг, тепло и пустой мир"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 61,
+          "review_id": "LA07",
+          "author_approved": false,
+          "section_titles": [
+            "LA07 · Квартира Макса: дополнительные ракурсы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 62,
+          "review_id": "LA08",
+          "author_approved": false,
+          "section_titles": [
+            "LA08 · У дома Лады: засада, побег и лесовозный карман"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 63,
+          "review_id": "LA09",
+          "author_approved": false,
+          "section_titles": [
+            "LA09 · Отдел: сейф, первый этаж и путь уцелевших"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 64,
+          "review_id": "LA10",
+          "author_approved": false,
+          "section_titles": [
+            "LA10 · Башня: поле, левый фланг и железная дверь"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 65,
+          "review_id": "LA11",
+          "author_approved": false,
+          "section_titles": [
+            "LA11 · Башня: лестница, галерея, зал и прерванный ритуал"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 66,
+          "review_id": "P01",
+          "author_approved": false,
+          "section_titles": [
+            "P01 · Три книги"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 67,
+          "review_id": "P02",
+          "author_approved": false,
+          "section_titles": [
+            "P02 · Метки и ритуальные знаки"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 68,
+          "review_id": "P03",
+          "author_approved": false,
+          "section_titles": [
+            "P03 · Письмо, ключи и бумажные следы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 69,
+          "review_id": "P04",
+          "author_approved": false,
+          "section_titles": [
+            "P04 · Домовой и ритуальные предметы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 70,
+          "review_id": "P05",
+          "author_approved": false,
+          "section_titles": [
+            "P05 · Шесть ножей — клинки, рукояти и ножны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 71,
+          "review_id": "P06",
+          "author_approved": false,
+          "section_titles": [
+            "P06 · Транспорт"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 72,
+          "review_id": "P07",
+          "author_approved": false,
+          "section_titles": [
+            "P07 · Нечисть и проявления границы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 73,
+          "review_id": "P08",
+          "author_approved": true,
+          "section_titles": [
+            "P08 · Предметы бара и счёт"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 74,
+          "review_id": "P09",
+          "author_approved": false,
+          "section_titles": [
+            "P09 · Поздний транспорт и повторяющиеся салоны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 75,
+          "review_id": "K01",
+          "author_approved": true,
+          "section_titles": [
+            "K01 · Лицевая обложка — концепт 01"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 76,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Дополнительные пояснения к листам",
+            "E07-B · Женщина и ребёнок в эпилоге",
+            "E13-D · Рыжий дворовый кот",
+            "E08 · Трое бандитов застройщика",
+            "G01 · Свидетели и выжившие"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 77,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "G02 · Группы Отдела, люди Семёна и медицинские типажи",
+            "G03 · Полиция, свидетели алиби и гражданские Малинска"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 78,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "G04 · Бар, кафе Отдела, сельская и городская массовка",
+            "B01-A · Русалка из прежнего дела Антона",
+            "B01-B · Волчья тварь с человеческими глазами"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 79,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "B02 · Неопределённый тёмный силуэт и корнеподобная рука",
+            "V02 · Сестра-перевёртыш — маски и поведение тени",
+            "L02 · Затонск и выходной переулок",
+            "L03 · Квартира-кабинет Макса"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 80,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L04 · Лихоборы",
+            "L05 · Отдел"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 81,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L06 · Отель Артёма в Затонске",
+            "L07 · Места дела Вячеслава",
+            "L08 · Безымянный городок дела Игоря и Алёны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 82,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L09 · Северная деревня и магазин",
+            "L10 · Лес Лешего",
+            "L11 · Затон у старой мельницы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 83,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L12 · Дом под снос на Парковой",
+            "L13 · Малинск: банк, магазин, участок и гостиница",
+            "L14 · Стройка «Сосновый берег»"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 84,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L15 · Городская квартира Лады на Витебской линии",
+            "L16 · Дом бабки Лады и вход в Навь",
+            "L17 · Навь",
+            "L18 · Лесная изба-убежище и река"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 85,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L19 · Водонапорная башня: ориентир, видение и штурм",
+            "L20 · Дорога и дом эпилога"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 86,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "L21 · Сны и прошлое: наблюдение и коридор выстрела",
+            "LA01 · Затонск: три разных кафе и больница",
+            "LA02 · Лихоборы: гостевой домик, дом Семёна и дорога",
+            "LA03 · Чужая память: четыре среды Алексея"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 87,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "LA04 · Дело Игоря и Алёны: недостающие пространства",
+            "LA05 · Малинск: расследование и больница",
+            "LA06 · Сны Артёма: зал, круг, тепло и пустой мир"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 88,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "LA07 · Квартира Макса: дополнительные ракурсы",
+            "LA08 · У дома Лады: засада, побег и лесовозный карман"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 89,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "LA09 · Отдел: сейф, первый этаж и путь уцелевших",
+            "LA10 · Башня: поле, левый фланг и железная дверь"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 90,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "LA11 · Башня: лестница, галерея, зал и прерванный ритуал",
+            "P01 · Три книги",
+            "P03 · Письмо, ключи и бумажные следы",
+            "P04 · Домовой и ритуальные предметы"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 91,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "P05 · Шесть ножей — клинки, рукояти и ножны",
+            "P06 · Транспорт",
+            "P07 · Нечисть и проявления границы",
+            "P09 · Поздний транспорт и повторяющиеся салоны"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 92,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 93,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Индивидуальные образы: утверждённая основа"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 94,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 95,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "V03 · пять чужих лиц одного перевёртыша"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 96,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Счёт на левом запястье"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 97,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Непрерывность предметов, ран и костюма"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 98,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 99,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "16 сценических вставок"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 100,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 101,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "25 групповых тем: охват и ограничения"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 102,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 103,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 104,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "32 ролей и образов из упоминаний"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 105,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 106,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 107,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Редакционные решения D01–D16"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 108,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 109,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 110,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 111,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 112,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "T01 · реплики, внутренний голос и звуки"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 113,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "K01-T · текстовая подача комикса"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 114,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "Полный синопсис · со спойлерами"
+          ],
+          "style_reference_page": false
+        },
+        {
+          "page": 115,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 116,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 117,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [],
+          "style_reference_page": false
+        },
+        {
+          "page": 118,
+          "review_id": null,
+          "author_approved": null,
+          "section_titles": [
+            "После согласования — проект для Codex"
+          ],
+          "style_reference_page": false
+        }
+      ]
+    }
+  },
+  "original_page_mapping": [
+    {
+      "original_page": 11,
+      "review_id": "G04",
+      "changes_pdf_page": 8,
+      "full_pdf_page": 19
+    },
+    {
+      "original_page": 59,
+      "review_id": "P02",
+      "changes_pdf_page": 9,
+      "full_pdf_page": 67
+    },
+    {
+      "original_page": 64,
+      "review_id": "P07",
+      "changes_pdf_page": 10,
+      "full_pdf_page": 72
+    }
+  ]
+}

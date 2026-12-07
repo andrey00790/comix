@@ -1,0 +1,104 @@
+{
+  "batch_id": "INK-B05",
+  "date": "2026-12-06",
+  "status": "ready_for_author_review",
+  "author_approved": true,
+  "entries": [
+    {
+      "review_id": "E03-C",
+      "image": "review/assets/style_tests/E03-C_xfiles_ink_v01.png",
+      "sha256": "759536e8124cc9c9e25b0a060e1327a7cba07e361473f42c3d4bb943ec56c4a4",
+      "qa": "qa/style_tests/E03-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, полная фигура."
+    },
+    {
+      "review_id": "E04-A",
+      "image": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+      "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268",
+      "qa": "qa/style_tests/E04-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, полная фигура."
+    },
+    {
+      "review_id": "E04-B",
+      "image": "review/assets/style_tests/E04-B_xfiles_ink_v01.png",
+      "sha256": "75512b690ae9b695e30343b1392c27d2c86463a8eb33cd6fceb3ca92e6feffe8",
+      "qa": "qa/style_tests/E04-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, полная фигура."
+    },
+    {
+      "review_id": "E04-C",
+      "image": "review/assets/style_tests/E04-C_xfiles_ink_v01.png",
+      "sha256": "cc78c9b1e114db20c09fad5e2a2e985440093e00b727ece1c4f90051ce526b4a",
+      "qa": "qa/style_tests/E04-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, центральная сидящая фигура до колен. Полный рост и обувь не заданы."
+    },
+    {
+      "review_id": "E04-D",
+      "image": "review/assets/style_tests/E04-D_xfiles_ink_v01.png",
+      "sha256": "1be7f1efaea517beed9660eb73a4627aeb0f016f0a97446f0eb5f183b051d59b",
+      "qa": "qa/style_tests/E04-D_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": false,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, полная фигура."
+    }
+  ],
+  "source_book_unchanged": true,
+  "historical_B04_pdf_unchanged": true,
+  "approved_ink_master_count": 22,
+  "previous_alyona_master": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+  "book_evidence": "Individual QA files list source pages and distinguish PDF facts from accepted designs or proposals.",
+  "root_visual_checks": [
+    "All five complete source artworks inspected by root; four also inspected by their generating agents, officer by root.",
+    "Faces and clothing remain consistent across shown views.",
+    "Visible hands, folder/laptop support, sitting posture and standing feet checked; no obvious critical artifacts observed.",
+    "All five are ordinary human identity designs; Dima remains bald and heavyset, Zoya an ordinary frail elderly woman; no new supernatural traits added."
+  ],
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_05.pdf",
+  "pdf_sha256": "98163d4958c84c6f70238dcb409bdfc3827e89c115efc8edc4f150c46adb5fb6",
+  "build_receipt": "exports/batches/INK_B05/build_receipt.json",
+  "limitations": [
+    "Все пять текущих внешностей и новые листы — кандидаты; прежние групповые ячейки также не были утверждены.",
+    "Reference-sheet PDF is not the final printed comic; current review snapshot is not the final Codex handoff."
+  ],
+  "pdf_visual_review": {
+    "reviewer": "extra_characters",
+    "pages_viewed": 5,
+    "result": "All headings, names, complete images and pending-review status checked; no layout clipping or overlap."
+  },
+  "approval_decision": "INK_B05_ALL_FIVE_APPROVED",
+  "approval_quote": "согласовано \nдальше",
+  "approval_scope": "Five exact INK-B05 masters; original generation checks preserved."
+}

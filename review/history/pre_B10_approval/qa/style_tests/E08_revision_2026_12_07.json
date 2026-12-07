@@ -1,0 +1,79 @@
+{
+  "book_evidence": [
+    "PDF 46: перед героями стоят трое крупных крепких мужчин в кожаных куртках и берцах; лысый имеет мясистое лицо и массивную цепь.",
+    "PDF 46: второй мужчина молодой и нервный. Подробный портрет третьего в этом эпизоде не дан.",
+    "PDF 47: оружие и инструменты появляются последовательно внутри сцены; этот нейтральный эталон внешности их не изображает.",
+    "PDF 48–49: позднейшие повреждения и смерть относятся к состояниям сюжетной сцены, не к этому эталону.",
+    "PDF 55: трое названы убийцами из строительного бизнеса; связь с людьми Громова этим не установлена."
+  ],
+  "design_proposals": [
+    "Конкретные самостоятельные лица, примерный возраст, причёски и комплекция перенесены из ранее неутверждённой E08; книга задаёт только перечисленные общие признаки.",
+    "Чёрная футболка и одна цепь у лысого, тёмное худи и оливково-коричневые брюки карго у молодого, вязаный свитер и короткие русые волосы у третьего — детали предложенного исходного дизайна.",
+    "Шесть нарисованных видов — три портрета и три полные фигуры; третий мужчина показан с опущенными руками вместо скрещённых, у молодого убран нож. Все руки пустые.",
+    "Формы новых портретов, нейтральные позы, плоские приглушённые цвета и тушевая интерпретация являются кандидатами для согласования автора."
+  ],
+  "actual_views": [
+    "Верхний левый: крупный портрет лысого мужчины с цепью.",
+    "Верхний центральный: крупный портрет молодого нервного мужчины в худи.",
+    "Верхний правый: крупный портрет третьего мужчины в вязаном свитере.",
+    "Нижний левый: полный рост лысого мужчины, обе руки пустые.",
+    "Нижний центральный: полный рост молодого мужчины, обе руки пустые.",
+    "Нижний правый: полный рост третьего мужчины, обе руки пустые."
+  ],
+  "limitations": [
+    "Новый лист E08 и его исходная доска не утверждены автором; ожидается решение по точному показанному PNG/PDF.",
+    "Это один групповой эталон внешности трёх бандитов застройщика. Он не переименовывает их, не приписывает к людям Громова и не меняет счётчик уже утверждённых индивидуальных карточек.",
+    "Портреты, одежда и пустые руки не утверждают автоматически постановку сцены, оружие, хват, ранения или сверхъестественные события; эти элементы требуют отдельной сюжетной проверки."
+  ],
+  "source_pdf_pages": [
+    46,
+    47,
+    48,
+    49,
+    55
+  ],
+  "schema_version": "2.0",
+  "review_id": "E08",
+  "id": "E08",
+  "registry_id": "group_developer_thugs",
+  "name": "Трое бандитов застройщика",
+  "batch_id": "INK-B09",
+  "date": "2026-12-07",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "version": "xfiles_ink_v02_hostile",
+  "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+  "image": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+  "output_path": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+  "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "production_method": "built_in_image_gen",
+  "prompt_files": [
+    "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt"
+  ],
+  "prompt_file": "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt",
+  "prompt_sha256": "7f7a0272c8691ba88b8b873a300b7b7f98a7d5d6af6bff5526f385b47e514954",
+  "prompt_hashes": {
+    "prompts/style_tests/E08_xfiles_ink_v02_hostile.txt": "7f7a0272c8691ba88b8b873a300b7b7f98a7d5d6af6bff5526f385b47e514954"
+  },
+  "author_override": "Автор попросил усилить неприятность выражений лиц. Новые шрамы, биографии, оружие и этнические маркеры не вводятся.",
+  "revision_note": "Лица троих бандитов стали более жестокими и презрительными. Сохранены три разных человека, одежда и шесть видов.",
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_image": "review/assets/style_tests/E08_xfiles_ink_v01.png",
+  "source_image_sha256": "f3dc37c35a775abc6f21594729dcdf969345c4e15f1b34722013f0f1eeec1b39",
+  "historical_source_qa": "review/history/B09_qa_before_normalization/E08_revision_2026_12_07.json",
+  "historical_source_qa_role": "Historical generation and old approval only; not current prompts, output paths or approval.",
+  "current_generation_evidence": "qa/revision_2026_12_07/E08_revision_qa.json",
+  "visual_qa": {
+    "reviewed": true,
+    "blocking_issues": [],
+    "note": "Final selected image inspected by visual auditor and root; source and current files checked by SHA256."
+  }
+}

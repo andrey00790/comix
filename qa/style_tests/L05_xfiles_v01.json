@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L05",
+  "id": "L05",
+  "registry_id": "L05",
+  "stable_audit_id": "L05",
+  "name": "Отдел",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+  "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L05_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L05_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "52e534460dd9df899d3d2ea720fd700671c89b570b9c7c14ba179a36b1f46ea1",
+  "prompt_hashes": {
+    "prompts/style_tests/L05_xfiles_ink_v01.txt": "52e534460dd9df899d3d2ea720fd700671c89b570b9c7c14ba179a36b1f46ea1"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b2c07793-e153-4ccd-88e9-7dc3f2a70b49.png",
+  "source_board": "review/assets/locations/L05_department.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "f2941aa95a7ffc4cf4223c5b4f50503e54b1bec6857de0b374792dc025babc23",
+  "source_design_prompt": "prompts/assets/locations/L05_department.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L05_department.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "f2941aa95a7ffc4cf4223c5b4f50503e54b1bec6857de0b374792dc025babc23"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    36,
+    37,
+    55,
+    58,
+    81,
+    83,
+    84,
+    85,
+    86
+  ],
+  "source_pdf_pages_read": [
+    36,
+    37,
+    55,
+    58,
+    81,
+    83,
+    84,
+    85,
+    86
+  ],
+  "book_evidence": [
+    "PDF 36, 55: Здание похоже на старый советский НИИ: бетонная коробка с рядами одинаковых окон, вахта; почти все окна горят глубокой ночью. На пятом этаже коридор, потёртые стулья и кофемашина.",
+    "PDF 55, 58, 84: Кабинет Виталия: стол, папки, монитор, кружка; рамка с фотографией перевёрнута лицом вниз.",
+    "PDF 85-86: Архив в подвале: длинный коридор, низкий потолок, жёлтый свет, стойка заведующего, металлические шкафы и старый деревянный стол.",
+    "PDF 58, 81: Есть кафе в цоколе; изъятую книгу внесли в опись и заперли в сейф. Пространственная связь сейфа и архива не уточнена."
+  ],
+  "design_proposals": [
+    "Сухая позднесоветская административная эстетика: бетон, линолеум, крашеные стены, люминесцентный свет.",
+    "В лист включены четыре опорные зоны; кафе, медосмотр и сейф требуют отдельных деталей при раскадровке.",
+    "Положение стола и шкафа в кабинете — кандидатная сценография.",
+    "Пять надземных этажей, план мебели и расположение проходов сохраняют исходное дизайн-предложение; книга однозначно задаёт пятый этаж, но не полный архитектурный проект."
+  ],
+  "actual_views": [
+    "Верх слева: ночной фасад Отдела, пять надземных этажей.",
+    "Верх справа: коридор пятого этажа и кофемашина.",
+    "Низ слева: кабинет Виталия с рамкой лицом вниз.",
+    "Низ справа: подвальный архив."
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Фасад имеет пять ясных рядов окон; входная группа относится к нижнему этажу.",
+      "В кабинете рамка лежит плашмя лицом вниз, монитор потушен, документы без читаемого текста.",
+      "Коридор и архив имеют проходимые проходы, мебель и лампы с опорой и креплениями.",
+      "Сейф не придуман внутри архива, источник гула не визуализирован, людей и чудовищ нет."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+      "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-b2c07793-e153-4ccd-88e9-7dc3f2a70b49.png",
+      "prompt_file": "prompts/style_tests/L05_xfiles_ink_v01.txt",
+      "prompt_sha256": "52e534460dd9df899d3d2ea720fd700671c89b570b9c7c14ba179a36b1f46ea1",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Кафе, медосмотр и сейф требуют других средовых карточек; этот лист включает только четыре показанных зоны."
+  ],
+  "source_design_prompt_sha256": "67cb15970c03056a3a5ee61aecb2fe51db83a7368d4e856560159050cb5dfb31",
+  "resolved_registry_id": "loc_department",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

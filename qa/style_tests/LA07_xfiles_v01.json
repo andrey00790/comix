@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA07",
+  "id": "LA07",
+  "source_board_id": "LA07",
+  "registry_id": "LA07",
+  "name": "Квартира Макса: дополнительные ракурсы",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+  "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c601e158-1618-4d50-9791-061d7dffae06.png",
+  "prompt_file": "prompts/style_tests/LA07_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA07_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "11a980bfeeefa488eadf775794ca56093c7539d2c05beff93f62c472155f750a",
+  "prompt_hashes": {
+    "prompts/style_tests/LA07_xfiles_ink_v01.txt": "11a980bfeeefa488eadf775794ca56093c7539d2c05beff93f62c472155f750a"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA07.png",
+  "source_region": "whole board",
+  "source_board_sha256": "1dc90348b01787b49b57bdfd2b376fec2deebc24b1df35f653449f65790475e6",
+  "source_prompt_file": "prompts/assets/locations_additional/LA07.txt",
+  "source_prompt_sha256": "300799d354e4468614bc51a06c20ef8ee85393d8970adc11d9bdb28112f11249",
+  "legacy_prompt_locator": "prompts/assets/locations_additional/LA07.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA07.png",
+      "sha256": "1dc90348b01787b49b57bdfd2b376fec2deebc24b1df35f653449f65790475e6",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    11,
+    13,
+    14,
+    112,
+    113,
+    137,
+    138,
+    160,
+    161,
+    162,
+    163,
+    164,
+    169
+  ],
+  "source_pdf_pages_read": [
+    11,
+    13,
+    14,
+    112,
+    113,
+    137,
+    138,
+    160,
+    161,
+    162,
+    163,
+    164,
+    169
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 11,138,160:  — Квартира Макса в старой пятиэтажке у парка, третий этаж; обшарпанный подъезд и старая дверь.",
+    "PDF 13:  — Есть балкон и ночной городской двор; среда остаётся обычной городской квартирой.",
+    "PDF 14:  — Ванная/умывальник и зеркало относятся к бытовым действиям Артёма в квартире Макса.",
+    "PDF 160,161,162,163,164:  — Кухня: тайник под деревянной половицей у окна, свёрток с книгой; дверной проём и выключатель важны для встречи с Виталием. Позже упоминается плитка и щель между половицами; сочетание материалов не закреплено однозначно."
+  ],
+  "design_proposals": [
+    "План подъезда, балкона и ванной предложен для дополнительных ракурсов; существующий L03 не заменён.",
+    "Деревянная полоса у окна с тайником и плиточный проход — открытый вариант адаптации неоднозначного описания материалов. Это не новый утверждённый факт книги.",
+    "Обратный ракурс кухни должен сохранять материалы и предметный характер L03; книга в тайнике закрыта тканью.",
+    "В изображении тайник раскрыт как приподнятый щит из нескольких досок; исходный текст говорит о половице. Его точный размер — визуальное предложение, не изменение канона."
+  ],
+  "coverage_audit_ids": [
+    "variant_house_spirit"
+  ],
+  "actual_views": [
+    "Верх слева: площадка старого подъезда с деревянной дверью.",
+    "Верх справа: балкон с открытой дверью и мокрым двором.",
+    "Низ слева: ванная, умывальник и пустое зеркало.",
+    "Низ справа: кухня от окна и открытого тайника к входу; деревянная зона пола и плиточный проход."
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Лестница соединяется с площадкой, поручни имеют стойки; дверь по масштабу доступна взрослому.",
+      "Балкон ограничен перилами, дверь имеет петлевой край; горшки и лейка стоят на опорах.",
+      "Умывальник, смеситель и ванна имеют согласованное крепление; в зеркале нет непреднамеренного человека.",
+      "Кухонный проход свободен; свёрток книги лежит в напольном тайнике, крышка/поднятые доски имеют контакт с краем.",
+      "Сохранён старый бытовой интерьер, нет крови, выстрела и оккультного декора."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, читаемых логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+      "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-c601e158-1618-4d50-9791-061d7dffae06.png",
+      "prompt_file": "prompts/style_tests/LA07_xfiles_ink_v01.txt",
+      "prompt_sha256": "11a980bfeeefa488eadf775794ca56093c7539d2c05beff93f62c472155f750a",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Сочетание деревянного участка у окна с плиткой прохода требует отдельного авторского согласования из-за неоднозначности материалов в тексте.",
+    "Лист не устанавливает размеры квартиры и план всех комнат; подъезд, балкон и ванная — предлагаемые дополнительные ракурсы."
+  ],
+  "resolved_registry_id": "loc_la07",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

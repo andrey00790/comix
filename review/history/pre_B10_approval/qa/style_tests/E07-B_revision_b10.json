@@ -1,0 +1,113 @@
+{
+  "book_evidence": [
+    "PDF 190: за дверью слышны женский смех и детский голос; имена не приходят. В конце дороги дом с медовым светом в окнах и открытой дверью.",
+    "PDF 191: женский силуэт на пороге поднимает голову, маленькая тень рядом начинает бежать навстречу. Свет не позволяет разглядеть лиц. Имена, личности и пол ребёнка не раскрыты."
+  ],
+  "design_proposals": [
+    "Два постановочных этюда одной пары: почти фронтальный и с небольшим поворотом. Это не четыре разных человека и не новые события.",
+    "Точные пропорции, рост, собранные волосы женщины, длина волос ребёнка, свободные тёмные брюки и рубашки, обувь — предложения дизайна. Одежда ребёнка не устанавливает его пол.",
+    "Вертикальный светлый проём служит только схемой контрового света. Архитектуру дома или двери лист не утверждает."
+  ],
+  "actual_views": [
+    "Светлая анонимная пара почти фронтально",
+    "Та же пара под небольшим углом; ребёнок делает шаг из светлой двери"
+  ],
+  "source_pdf_pages": [
+    190,
+    191
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "E07-B",
+  "review_id": "E07-B",
+  "registry_id": "char_epilogue_silhouettes",
+  "name": "Женщина и ребёнок в эпилоге",
+  "category": "epilogue_pair",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v03_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+  "image": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+  "output_path": "review/assets/style_tests/E07-B_xfiles_ink_v03_style_locked.png",
+  "sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+  "image_sha256": "81f62ecb32e78b5e9267e00d5b0420983c8f12005fd718cb6dda24a24e70e185",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+  "source_image_sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+  "source_version_was_author_approved": false,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+    "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+    "version": "xfiles_ink_v02_light",
+    "author_approved": false
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/E07-B_style_locked_light.txt",
+  "prompt_files": [
+    "prompts/revision_b10/E07-B_style_locked_light.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/E07-B_style_locked_light.txt": "b017b8149046559d2eec3a1236e87116747fd94b87c455e6a7ec2cae9acbfea1"
+  },
+  "prompt_sha256": "b017b8149046559d2eec3a1236e87116747fd94b87c455e6a7ec2cae9acbfea1",
+  "historical_source_qa": "qa/style_tests/E07-B_revision_2026_12_07.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/E07-B_revision.json",
+    "sha256": "97ffcda58b8064248efe47d3d70d37ceb609e44d5c43ed2e162c5a5a2ff61969"
+  },
+  "limitations": [
+    "Лист является кандидатом и ещё не утверждён автором.",
+    "Он не раскрывает личность женщины и ребёнка и не устанавливает связь с другими семейными образами воспоминаний.",
+    "Точные костюмы, пропорции и постановка предложены художником. Будущая архитектура эпилогового дома и монтаж финала согласуются отдельно.",
+    "Показаны только два близких к фронтальным ракурса; неизвестные лица намеренно не проектируются."
+  ],
+  "visual_qa": {
+    "whole_sheet_reviewed": true,
+    "exactly_two_views": true,
+    "one_woman_and_one_child_per_view": true,
+    "same_poses_and_plain_clothes": true,
+    "bright_doorway_and_rim_light_retained": true,
+    "faces_unreadable_no_new_identity": true,
+    "child_gender_and_relationship_unspecified": true,
+    "hands_and_limbs_connected": true,
+    "feet_and_shadows_grounded": true,
+    "no_extra_props_or_symbols": true,
+    "no_identity_or_clothing_imported_from_style_refs": true,
+    "blocking_issues": []
+  },
+  "style_qa": {
+    "confident_dark_selective_contours": true,
+    "local_colour_planes": true,
+    "purposeful_broad_shadow_shapes": true,
+    "floor_light_is_graphic_not_photographic": true,
+    "image_wide_photographic_bloom_removed": true,
+    "sparse_intentional_hatching": true,
+    "judgment": "The new version uses the same graphic simplification and ink hierarchy as the pilot/C01/C11, while preserving the deliberately brighter epilogue lighting."
+  },
+  "revision_note": "Сохранён яркий дверной свет. Общая мягкая золотистая засветка заменена уверенными выборочными тушевыми контурами, локальными плоскостями ткани, графичными тенями и лучами на полу. Лица женщины и ребёнка остаются анонимными; два вида и позы сохранены.",
+  "author_override": "Сохранить больше света в эпилоге; все материалы должны соответствовать единому графичному стилю принятых пилотных страниц, Артёма и официантки.",
+  "reference_inputs": [
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style_only_not_identity_or_clothing"
+    },
+    {
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "role": "style_only_not_identity_or_clothing"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence."
+}

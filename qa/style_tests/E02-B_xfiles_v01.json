@@ -1,0 +1,79 @@
+{
+  "review_id": "E02-B",
+  "registry_id": "char_alyona",
+  "character": "Алёна",
+  "source_board_id": "E02",
+  "source_region": "top-right quadrant only",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ddec84b1-9bf0-475f-b5b1-c1f574c36902.png",
+  "sha256": "ad1efdc69ecfc70626bab1e6f63a56e970b4875d2b8688ee1bd7cb0a3c68e7c8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E02_alyona_age25_v02.png",
+      "role": "accepted_Alena_identity_and_clothes_top_right_only",
+      "sha256": "7bf014d14393462dd3e43d8f5ef7f2e46ad8bd3467b6cf55881aebe5a8084f46"
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E02-B_xfiles_ink_v01.txt",
+  "prompt_sha256": "8ad800f099767932249063d10aa7fe5fa34f0f6b529a3a62f118b2229fec84c9",
+  "prompt": "Use case: style-transfer and identity-preserving character-sheet expansion.\nAsset: ONE standalone reference card for the original Russian supernatural detective comic «Незакрытый счёт». Review ID E02-B: ALYONA, Igor's adult wife.\n\nINPUT ROLES:\nImage 1 is an approved four-character board. Use ONLY the ADULT WOMAN IN THE TOP-RIGHT QUADRANT as the identity/clothing reference: reddish chestnut hair loosely gathered into a low messy bun, youthful adult face with tired eyes, dark green knit top, pale flour-marked apron, hands holding a plain light ceramic mug. Do NOT include or borrow faces, ages or clothing from either man or from the little girl in the other cells.\nImage 2 is ONLY the approved ink, linework and flat-color style reference. Do NOT copy that man's face, haircut, body, jacket, tattoos or exact view composition.\n\nCreate a new landscape 3:2, 1536 by 1024 character MODEL SHEET with FIVE views of the SAME clearly adult woman, approximately 25: large three-quarter head-and-shoulders portrait upper-left, profile upper-middle, two smaller restrained expression studies lower-left/lower-middle, and a complete full-height figure on the right, with hands and feet fully inside the image. No panel dividers or lettering. Her face and costume must remain recognizable from the specific top-right source cell in every view.\n\nKeep the accepted facial proportions, nose, eyebrows, cheeks, chin, hair color and messy low bun. Beautiful but exhausted, slightly hollow cheeks and dark circles under the eyes. Reserved, guarded posture and eyes that tend to look aside; one small expression study can show quiet worry. She is a young adult mother, not a teenager, elderly woman, fashion model, supernatural monster or glamorized heroine. Keep the existing muted dark green sweater, pale beige flour-dusted apron and the plain off-white mug. Preserve natural traces of flour on hands. Do not copy the girl or add a child.\n\nThe source is cropped above the lower body. For the newly proposed lower-body design, use simple loose dark home trousers and plain brown flat slippers beneath an ordinary tied kitchen apron. These restrained practical details are a visual proposal for review, not a claim that the novel specifies them. Avoid jewellery, logos, decorations or extra props. Full-body pose: she stands with natural supported weight, holding the single mug with both hands near her upper abdomen, as in the source. Fingers have coherent anatomy, plausible contact and support; one consistent mug rim, body and handle, no fingers through the ceramic. No tray or kettle required on this sheet.\n\nRender decisively as hand-drawn colored INK COMIC art in the same medium as Image 2: tapered black pen/brush contours, bold coherent spot-black shadows, expressive economical facial marks, two or three mostly flat local values, selective purposeful hatching. Preserve the Russian everyday world and accepted specific costume colors. Opaque desaturated neutral-grey background. Restrained natural skin colors and cooler neutral shadow planes; no global orange/sepia wash. No photographic skin pores, painterly blur, 3D shine, grain or glossy plastic skin.\n\nThe novel's relevant traits are the worn beautiful face, dark under-eye circles, avoidance of guests' eyes and flour on hands; the approved sheet supplies the precise face and clothes. Her hair, face and body must never become Lada or the waitress. No new scars, injuries, witch symbols, magic effects, weapons, signs of possession or narrative events. No text, captions, labels, speech balloons, emblems, logos, watermarks or frames. Return the entire one-character sheet.\n",
+  "author_approved": true,
+  "review_status": "author_approved",
+  "source_pdf_pages_checked": [
+    58,
+    73
+  ],
+  "source_canon": [
+    "В досье возраст оценён около25 лет.",
+    "Красивое осунувшееся лицо, круги под глазами, избегает взгляда гостей.",
+    "На руках мука после домашней выпечки."
+  ],
+  "accepted_design_preserved": [
+    "Конкретное взрослое лицо из правой верхней ячейки E02v02.",
+    "Рыжевато-каштановые волосы в небрежном низком узле.",
+    "Тёмный зелёный вязаный верх, светлый фартук и светлая кружка."
+  ],
+  "new_design_proposals": [
+    "Новые профиль/эмоции и полный рост из ранее обрезанного портрета.",
+    "Простые тёмные домашние брюки, коричневые тапочки и нижняя конструкция фартука — предложение дизайна, не подробность текста."
+  ],
+  "visual_checks": [
+    "Все 5 видов одной взрослой женщины; другие люди с E02 не скопированы.",
+    "Лицо узнаваемо, взрослый молодой возраст сохранён, усталость передана без нового сверхъестественного состояния.",
+    "Кружка поддерживается обеими руками; стенки/ручка связны, явного проникновения пальцев нет.",
+    "Фартук и одежда висят от плеч/пояса, обувь имеет опору; фигура целиком без обрезки.",
+    "Тушевой контур, крупные тени, плоские приглушённые цвета соответствуют принятой манере."
+  ],
+  "limitations": [
+    "Утверждён исходный тушевой мастер с каштановыми волосами. Блондинистая альтернатива не выбрана."
+  ],
+  "status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "не верни алену как было\nсогласуй и приступай дальше",
+    "decision_id": "E02_B_ORIGINAL_INK_V01_RESTORED_APPROVED",
+    "review_id": "E02-B",
+    "accepted_scope": [
+      "Точный исходный тушевой лист E02-B ink_v01 с рыжевато-каштановыми волосами, показанный в исходном пакете INK-B03."
+    ],
+    "limitations": [
+      "Светловолосый ink_v02_blonde не выбран. Будущие карточки, локации и страницы этим сообщением не утверждены."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_03.pdf",
+    "review_document_sha256": "6d4db67e7d45007f2fab6af0647d007d0482fa36699afcaf399907d720db2384"
+  },
+  "revision_request_history": "алену блондинкой сделай а остальное - согласовано"
+}

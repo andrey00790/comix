@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "result": "passed",
+  "catalogue_items": 51,
+  "missing_images": 0,
+  "core_characters": 12,
+  "supplementary_character_entries": 23,
+  "supplementary_boards": 7,
+  "location_groups": 21,
+  "objects_and_symbols": 8,
+  "pdfs": {
+    "Review_Catalog.pdf": {
+      "pages": 56,
+      "bytes": 32332140,
+      "sha256": "ee58000d3d618a456f8f72388d00230045298f36081ef4dab745294758b12055"
+    },
+    "Characters.pdf": {
+      "pages": 21,
+      "bytes": 8917617,
+      "sha256": "894a43d5375eb9023a9b936f8850ce5b1158cf16adf425dd69c8ae30235a6c46"
+    },
+    "Locations.pdf": {
+      "pages": 25,
+      "bytes": 18163232,
+      "sha256": "d7a00432cf2ebffe97c3bc7c1677c4d47deea3c73b711c28174fe57c5be3e493"
+    },
+    "Objects.pdf": {
+      "pages": 10,
+      "bytes": 5352681,
+      "sha256": "3f2f71dfdfeadead49806dea4ebec686595ce98f8823bc8c16c5cfdbfed487b0"
+    }
+  },
+  "source_and_approved_images_unchanged": true,
+  "new_author_approvals_granted": false,
+  "final_codex_package_prepared": false,
+  "cloud_transfer": "cancelled_by_author"
+}

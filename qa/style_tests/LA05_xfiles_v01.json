@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "review_id": "LA05",
+  "id": "LA05",
+  "source_board_id": "LA05",
+  "registry_id": "LA05",
+  "name": "Малинск: расследование и больница",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+  "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9dfa6580-68db-444c-bfd8-4c3157f43267.png",
+  "prompt_file": "prompts/style_tests/LA05_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA05_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "d96213e993391e93c09e5070d668e77d1f894ffb07338538897fbc3e75be748d",
+  "prompt_hashes": {
+    "prompts/style_tests/LA05_xfiles_ink_v01.txt": "d96213e993391e93c09e5070d668e77d1f894ffb07338538897fbc3e75be748d"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "exact_prompts_saved_before_generation": true,
+  "source_board": "review/assets/locations_additional/LA05.png",
+  "source_region": "whole board",
+  "source_board_sha256": "d40200a3c543cc18a85333cb179930e2e62ebe2640e4b8f8823c3b0de0c68024",
+  "source_prompt_file": "prompts/assets/locations_additional/LA05.txt",
+  "source_prompt_sha256": "ac2b247fc950e1c11dda0ebed0b364edb213166240a0a7980831dd02cdf18621",
+  "legacy_prompt_locator": "prompts/assets/locations_additional/LA05.txt",
+  "legacy_prompt_sha256": null,
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations_additional/LA05.png",
+      "sha256": "d40200a3c543cc18a85333cb179930e2e62ebe2640e4b8f8823c3b0de0c68024",
+      "region": "whole board",
+      "role": "current corrected historical design board",
+      "author_approved": false
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "ink medium only, no identity transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    133
+  ],
+  "source_pdf_pages_read": [
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    133
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "PDF 118,119,121,124,125:  — Полицейский участок Малинска светлый, тесный, с входом, дежурной стойкой и коридорами; эпизод одинаковых лиц разыгрывается в этих проходах.",
+    "PDF 119,120,122,123:  — Записи просматриваются в тёмном кабинете на ноутбуке, используется флешка; курящий следователь, переполненная пепельница и остывший кофе связаны со служебной средой.",
+    "PDF 120,122:  — Алиби Димы связано с посещением бани; проверяют записи ресепшена и камеры у входа.",
+    "PDF 133:  — В местной больнице Малинска Антону зашивают бок, Артём ждёт в коридоре с бумажным кофейным стаканом."
+  ],
+  "design_proposals": [
+    "Точные планы комнат, стеклянная входная дверь, мебель, отделка и положение окон — постановочные предложения.",
+    "Ресепшен бани конкретизирует краткий монтаж проверки алиби; подробный интерьер книги не задан.",
+    "Тёмный кабинет просмотра отделён от светлой допросной старого L13, а больница относится к Малинску."
+  ],
+  "coverage_audit_ids": [],
+  "actual_views": [
+    "Вход и дежурный коридор участка Малинска",
+    "Тёмный кабинет просмотра банковской записи",
+    "Ресепшен бани для проверки алиби",
+    "Больничный коридор Малинска"
+  ],
+  "actual_panel_count": 4,
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bestiary_ink",
+    "checks": [
+      "Все четыре среды сохранены без людей, тел и сцен убийства.",
+      "На экране ноутбука пустой банковский зал; экран и клавиатура соединены, флешка, кофе, пепельница и бумаги опираются на стол.",
+      "У банного ресепшена экран показывает пустой входной коридор; полотенца и папки стоят на полках.",
+      "Двери, окна, плитка и стулья имеют совместимую перспективу; проходы остаются свободными.",
+      "Больничный стакан стоит на подоконнике, закрытая дверь процедурной не перекрывает проход; новая больница не подменяет Затонск."
+    ],
+    "style": "Выразительная тушь, цельные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "selected": true,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+      "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-9dfa6580-68db-444c-bfd8-4c3157f43267.png",
+      "prompt_file": "prompts/style_tests/LA05_xfiles_ink_v01.txt",
+      "prompt_sha256": "d96213e993391e93c09e5070d668e77d1f894ffb07338538897fbc3e75be748d",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Новый тушевой лист — кандидат на согласование, не авторское утверждение.",
+    "Сцена бани является постановочной конкретизацией краткой проверки алиби, не подробным планом из романа.",
+    "Экран показывает нейтральную среду; конкретное действие на видеозаписи и тайм-коды должны быть подготовлены в сценарии и наборном слое.",
+    "Точные интерьеры и масштаб остаются предложениями, без утверждения дополнительных сюжетных событий."
+  ],
+  "resolved_registry_id": "loc_la05",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

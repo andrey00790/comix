@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/книга/Nezakryty_Schet_Changes_Review.pdf",
+      "file_id": "file_00000000bde88210a4ce0f50204faedf",
+      "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+      "file_name": "Nezakryty_Schet_Changes_Review.pdf",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6a52acc4fcf081918b4795c495b5c119",
+      "mime_type": "application/pdf",
+      "library_artifact_type": "report",
+      "file_size_bytes": 4146497
+    },
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/книга/Nezakryty_Schet_Review_Updated.pdf",
+      "file_id": "file_00000000a0b4820a8725cdf52739c21e",
+      "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+      "file_name": "Nezakryty_Schet_Review_Updated.pdf",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6a52acc4fcf081918b4795c495b5c119",
+      "mime_type": "application/pdf",
+      "library_artifact_type": "report",
+      "file_size_bytes": 37199252
+    }
+  ],
+  "warnings": [],
+  "external_connectors_accessed": false
+}

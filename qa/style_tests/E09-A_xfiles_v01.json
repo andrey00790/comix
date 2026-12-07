@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "review_id": "E09-A",
+  "id": "E09-A",
+  "registry_id": "char_cafe_waitress",
+  "name": "Официантка обычного кафе",
+  "batch_id": "INK-B07",
+  "date": "2026-12-06",
+  "version": "xfiles_ink_v01",
+  "status": "author_approved",
+  "author_approved": true,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+  "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/E09-A_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/E09-A_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "cc176abd7563fe392e317d9b15fc2cfd4af065265879e4c8a76815b6e0afad82",
+  "prompt_hashes": {
+    "prompts/style_tests/E09-A_xfiles_ink_v01.txt": "cc176abd7563fe392e317d9b15fc2cfd4af065265879e4c8a76815b6e0afad82"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ec65b625-337b-489b-92ab-1fed720e7280.png",
+  "source_board": "review/assets/extra_characters/E09.png",
+  "source_region": "top-left quarter",
+  "source_board_sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+  "reference_inputs": [
+    {
+      "file": "review/assets/extra_characters/E09.png",
+      "region": "top-left quarter",
+      "sha256": "0f575f4c44e4043b585dc3b29732a989134cee8231ad4d3a3e37267559ae42b6",
+      "author_approved": false,
+      "role": "identity candidate, selected person only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "role": "drawing medium and muted flat colors only; no face/body/tattoo/costume transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    14,
+    15
+  ],
+  "source_pdf_pages_read": [
+    14,
+    15
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Официантка принимает заказ, улыбается, с помощью телефона находит Артёму водителя до Лихоборов.",
+    "Это отдельная обычная девушка, не официантка мистического бара. Детальный портрет и костюм в тексте отсутствуют."
+  ],
+  "design_proposals": [
+    "Возраст25–30, светло-русый хвост, округлое дружелюбное лицо, серая футболка и тёмный фартук перенесены из неутверждённой верхней левой ячейки E09.",
+    "Тёмные практичные брюки, плоская закрытая обувь, профиль и выражения — новые предложения полной карточки."
+  ],
+  "actual_views": [
+    "Крупный портрет3/4",
+    "Профиль",
+    "Первое выражение",
+    "Второе выражение",
+    "Полный рост"
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "remaining_cast_a",
+    "checks": [
+      "Пять видов: крупный портрет, профиль, два выражения и полный рост. Сохраняются взрослое лицо, хвост и одежда.",
+      "Телефон поддерживается левой кистью; другая рука находится в кармане фартука. Кисти не срастаются с телефоном.",
+      "Полный рост и обе ступни помещаются, опора читается; отсутствуют признаки официантки мистического бара."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/E09-A_xfiles_ink_v01.png",
+      "sha256": "ee0b4ca48d931f0c5b8e340ba8ed4d2eee49fd2058a0f7fe132b8672cd37ad2f",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ec65b625-337b-489b-92ab-1fed720e7280.png",
+      "prompt_file": "prompts/style_tests/E09-A_xfiles_ink_v01.txt",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Исходная групповая ячейка и этот новый отдельный лист ещё не утверждены автором. Решение ожидается по точному показанному PNG/PDF.",
+    "Нейтральный эталон внешности не утверждает автоматически будущие сюжетные состояния или сцены."
+  ],
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано\nчто дальше ?",
+    "author_message_id": null,
+    "decision_id": "INK_B07_ALL_21_APPROVED",
+    "review_id": "E09-A",
+    "accepted_scope": [
+      "Точный финальный тушевой лист E09-A из приложенного PDF INK-B07: внешний образ, одежда и показанные виды."
+    ],
+    "limitations": [
+      "Утверждение относится к 21 показанной карточке. Непоказанные состояния, группы, локации, реквизит и сюжетные страницы остаются в отдельной очереди."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Remaining_21_Characters.pdf",
+    "review_document_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+    "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448"
+  },
+  "approval_scope_note": "Принят точный показанный лист; исходные факты, предложения дизайна и ограничения будущих сцен сохранены."
+}

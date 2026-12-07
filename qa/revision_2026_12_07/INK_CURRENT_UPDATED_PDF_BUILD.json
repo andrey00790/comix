@@ -1,0 +1,2186 @@
+{
+  "date": "2026-12-07",
+  "batch_id": "CURRENT_REFERENCE_REVIEW",
+  "mode": "current_complete_catalogue",
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+  "pdf_sha256": "ea8c393987020218387dee06ed1ff4054a827d2760602bc90db514aca90449b6",
+  "bytes": 37199252,
+  "pages": 107,
+  "visual_sheets": 65,
+  "current_approved_in_pdf": 55,
+  "current_revisions_pending_in_pdf": 10,
+  "layout": [
+    {
+      "review_id": "C01",
+      "page": 6,
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "C11",
+      "page": 7,
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "sha256": "86ece6abf95ad489be38f18806000fd04ffa2fab0258a19203a5b16a617a6883",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "E07-B",
+      "page": 8,
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "sha256": "ac073557920646c1cdaa2f502ce06d8cb65f05bfc1c920d6d4cf885b44cd377d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "E13-D",
+      "page": 9,
+      "file": "review/assets/style_tests/E13-D_xfiles_ink_v01.png",
+      "sha256": "e6ef67286afc58942b657893a6c1814473bdf7e297d3259d5f8922a86f4aafc4",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "E08",
+      "page": 10,
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "sha256": "e9697ac619087e1b95ff8399afb7845c0ab19db371fcdefc4670cb4f5469dd71",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G01",
+      "page": 11,
+      "file": "review/assets/style_tests/G01_xfiles_ink_v01.png",
+      "sha256": "bfc2d99741fd0bee311c5bee566adb7375590c1b7914e3dbd827554054b28a79",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G02",
+      "page": 12,
+      "file": "review/assets/style_tests/G02_xfiles_ink_v01.png",
+      "sha256": "75a35bfec2e8284bddc9dfaf3daeae112dcaa0fdd6edb643c9f12642cdfc0143",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G03",
+      "page": 13,
+      "file": "review/assets/style_tests/G03_xfiles_ink_v01.png",
+      "sha256": "c4fc67bc4d091cc62a226072a9dbb039a25d48b043cd38891fec88238c749e9d",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "G04",
+      "page": 14,
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "sha256": "992f8f7bbf6fd92ba0548cff5224927e9e7df7f73f3a0e3b3afb0d2b964ac6b6",
+      "image_rect_bottom_pt": [
+        24.0,
+        183.63779527559058,
+        540.0,
+        270.0
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B01-A",
+      "page": 15,
+      "file": "review/assets/style_tests/B01-A_xfiles_ink_v01.png",
+      "sha256": "30179ccbe5e2137a110a019f2283699a089da9b1d07cec3ba4ab08abe0cd3710",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B01-B",
+      "page": 16,
+      "file": "review/assets/style_tests/B01-B_xfiles_ink_v01.png",
+      "sha256": "c02c0718b58c72cbd93259a24ec0497c862df26e0d80f291226feec74dc315a7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B01-C",
+      "page": 17,
+      "file": "review/assets/style_tests/B01-C_xfiles_ink_v01.png",
+      "sha256": "00eddfe3f568403c7b68d2f2bf7e4eebf20d2d10d2cb3e9390ffe20d56fbdade",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "B01-D",
+      "page": 18,
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "sha256": "b7e5f793280452a02c2211ee97e8c1538c23ff5a5b4aee7c7aa705a5cee3054c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "B02",
+      "page": 19,
+      "file": "review/assets/style_tests/B02_xfiles_ink_v01.png",
+      "sha256": "8dcef08fa77fef1b13c3ba108093e2aa7f9c8c4023fced170d493d5390cf0ea8",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "B03",
+      "page": 20,
+      "file": "review/assets/style_tests/B03_xfiles_ink_v01.png",
+      "sha256": "fcea1505dcf0ee0948945174de7c8ff473e86f9638fe02c95aa37f0b4642853b",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V01",
+      "page": 21,
+      "file": "review/assets/style_tests/V01_xfiles_ink_v01.png",
+      "sha256": "9fbda0dfac9e6347eafd292b925a0fd6899efc97dbb7370b840bbce59f84cfab",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V02",
+      "page": 22,
+      "file": "review/assets/style_tests/V02_xfiles_ink_v01.png",
+      "sha256": "406d36c5990faaa83092d1f3118709b4e5864b06a2bd6ead117c8299d3d351fe",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "V04",
+      "page": 23,
+      "file": "review/assets/style_tests/V04_xfiles_ink_v01.png",
+      "sha256": "6cd6dbf20e021237ffe0ad9114cbcd9e744bec57b3d9496effa4bada04b0924f",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V05",
+      "page": 24,
+      "file": "review/assets/style_tests/V05_xfiles_ink_v01.png",
+      "sha256": "3e403ca263f93b9aca99bb113ec32ea72cbc88e496543c4acf538cba99aedbf7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V06",
+      "page": 25,
+      "file": "review/assets/style_tests/V06_xfiles_ink_v01.png",
+      "sha256": "cd94bbcf224d653511ce3e150726e9cd4888a0d82ed0386e183d0f27103e1dd2",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "V07",
+      "page": 26,
+      "file": "review/assets/style_tests/V07_xfiles_ink_v01.png",
+      "sha256": "aad20f0d48e5997bc505cc56f8fb99c63b3a0c781fb29c936c0733c0e45f176b",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L01",
+      "page": 27,
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L01_plan",
+      "page": 28,
+      "file": "review/assets/style_tests/L01_plan_xfiles_ink_approved.png",
+      "sha256": "815f8e481cdd344d6bfd2403be9374d16f2d668b3cfbc302aaf8bba872b2b5bc",
+      "image_rect_bottom_pt": [
+        135.1476377952756,
+        54.0,
+        571.5944881889765,
+        457.27559055118115
+      ],
+      "source_size": [
+        1600,
+        1280
+      ],
+      "vector_pdf": "review/assets/style_tests/L01_plan_xfiles_ink_approved.pdf",
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L01b",
+      "page": 29,
+      "file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+      "sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L02",
+      "page": 30,
+      "file": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+      "sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L03",
+      "page": 31,
+      "file": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+      "sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L04",
+      "page": 32,
+      "file": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+      "sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L05",
+      "page": 33,
+      "file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+      "sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L06",
+      "page": 34,
+      "file": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+      "sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L07",
+      "page": 35,
+      "file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+      "sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L08",
+      "page": 36,
+      "file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+      "sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L09",
+      "page": 37,
+      "file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+      "sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L10",
+      "page": 38,
+      "file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+      "sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L11",
+      "page": 39,
+      "file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+      "sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L12",
+      "page": 40,
+      "file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+      "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L13",
+      "page": 41,
+      "file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+      "sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L14",
+      "page": 42,
+      "file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L15",
+      "page": 43,
+      "file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L16",
+      "page": 44,
+      "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L17",
+      "page": 45,
+      "file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+      "sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L18",
+      "page": 46,
+      "file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L19",
+      "page": 47,
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "L20",
+      "page": 48,
+      "file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "L21",
+      "page": 49,
+      "file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA01",
+      "page": 50,
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA02",
+      "page": 51,
+      "file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA03",
+      "page": 52,
+      "file": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+      "sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA04",
+      "page": 53,
+      "file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+      "sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "LA05",
+      "page": 54,
+      "file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+      "sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA06",
+      "page": 55,
+      "file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+      "sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA07",
+      "page": 56,
+      "file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+      "sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA08",
+      "page": 57,
+      "file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+      "sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA09",
+      "page": 58,
+      "file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+      "sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA10",
+      "page": 59,
+      "file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+      "sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "LA11",
+      "page": 60,
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "P01",
+      "page": 61,
+      "file": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+      "sha256": "43112ecf830ff34e288db7793d29870f8969aeb86e24de628e0551489a0f621d",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P02",
+      "page": 62,
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "sha256": "e637d1a6a308669b8f679908033d07804b7d01e7f4503d4aa4825d22f9016f02",
+      "image_rect_bottom_pt": [
+        142.1476377952756,
+        54.0,
+        557.5944881889765,
+        446.07559055118116
+      ],
+      "source_size": [
+        1800,
+        1440
+      ],
+      "vector_pdf": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.pdf",
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P03",
+      "page": 63,
+      "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+      "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+      "image_rect_bottom_pt": [
+        165.57480314960628,
+        126.0,
+        256.85039370078744,
+        385.27559055118115
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P04",
+      "page": 64,
+      "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "image_rect_bottom_pt": [
+        165.57480314960628,
+        126.0,
+        256.85039370078744,
+        385.27559055118115
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P05",
+      "page": 65,
+      "file": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "sha256": "d9f5dfc93b2e0cf5df442a09d0d16035dd1f1e564a014aae4eaf4cbaf78f2bd3",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P06",
+      "page": 66,
+      "file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+      "sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+      "image_rect_bottom_pt": [
+        117.95372215287111,
+        126.0,
+        352.0925556942578,
+        385.27559055118115
+      ],
+      "source_size": [
+        1199,
+        1312
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P07",
+      "page": 67,
+      "file": "review/assets/style_tests/P07_xfiles_ink_v01.png",
+      "sha256": "e051d494698fbc1ed17a87d15dbb2a1e7ef401fb7eab05eb86635b1841f04189",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P08",
+      "page": 68,
+      "file": "review/assets/style_tests/P08_xfiles_ink_v01.png",
+      "sha256": "eaca9b2717b92793877ad855c4e9cf7cdb5daa9e651d75daaca5abd918e5581b",
+      "image_rect_bottom_pt": [
+        24.0,
+        138.63779527559058,
+        540.0,
+        360.0
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    },
+    {
+      "review_id": "P09",
+      "page": 69,
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+      "image_rect_bottom_pt": [
+        117.95372215287111,
+        126.0,
+        352.0925556942578,
+        385.27559055118115
+      ],
+      "source_size": [
+        1199,
+        1312
+      ],
+      "vector_pdf": null,
+      "status": "НОВАЯ ВЕРСИЯ · на повторном просмотре",
+      "author_approved": false,
+      "has_notes_continuation": true
+    },
+    {
+      "review_id": "K01",
+      "page": 70,
+      "file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+      "sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+      "image_rect_bottom_pt": [
+        165.57480314960628,
+        126.0,
+        256.85039370078744,
+        385.27559055118115
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "vector_pdf": null,
+      "status": "УТВЕРЖДЕНО · текущий визуальный мастер",
+      "author_approved": true,
+      "has_notes_continuation": false
+    }
+  ],
+  "toc": [
+    [
+      1,
+      "Незакрытый счёт",
+      1
+    ],
+    [
+      1,
+      "Изменённые листы и проверка качества",
+      2
+    ],
+    [
+      1,
+      "Навигация · листы 1–22",
+      3
+    ],
+    [
+      1,
+      "Навигация · листы 23–44",
+      4
+    ],
+    [
+      1,
+      "Навигация · листы 45–65",
+      5
+    ],
+    [
+      1,
+      "C01 · Артём",
+      6
+    ],
+    [
+      1,
+      "C11 · Официантка бара",
+      7
+    ],
+    [
+      1,
+      "E07-B · Женщина и ребёнок в эпилоге",
+      8
+    ],
+    [
+      1,
+      "E13-D · Рыжий дворовый кот",
+      9
+    ],
+    [
+      1,
+      "E08 · Трое бандитов застройщика",
+      10
+    ],
+    [
+      1,
+      "G01 · Свидетели и выжившие",
+      11
+    ],
+    [
+      1,
+      "G02 · Группы Отдела, люди Семёна и медицинские типажи",
+      12
+    ],
+    [
+      1,
+      "G03 · Полиция, свидетели алиби и гражданские Малинска",
+      13
+    ],
+    [
+      1,
+      "G04 · Бар, кафе Отдела, сельская и городская массовка",
+      14
+    ],
+    [
+      1,
+      "B01-A · Русалка из прежнего дела Антона",
+      15
+    ],
+    [
+      1,
+      "B01-B · Волчья тварь с человеческими глазами",
+      16
+    ],
+    [
+      1,
+      "B01-C · Упыри: худой и широкий типы",
+      17
+    ],
+    [
+      1,
+      "B01-D · Навьи: прозрачные фигуры без лиц",
+      18
+    ],
+    [
+      1,
+      "B02 · Неопределённый тёмный силуэт и корнеподобная рука",
+      19
+    ],
+    [
+      1,
+      "B03 · Неназванная тварь на длинных локтях",
+      20
+    ],
+    [
+      1,
+      "V01 · Брат-перевёртыш — проявление и тело после смерти",
+      21
+    ],
+    [
+      1,
+      "V02 · Сестра-перевёртыш — маски и поведение тени",
+      22
+    ],
+    [
+      1,
+      "V04 · Возрастные варианты памяти Алексея и Ольги",
+      23
+    ],
+    [
+      1,
+      "V05 · Субъективные состояния Макса и Игоря",
+      24
+    ],
+    [
+      1,
+      "V06 · Вячеслав: пальцы-клинки и уход в тень",
+      25
+    ],
+    [
+      1,
+      "V07 · Хозяйка северного магазина: лесная одежда",
+      26
+    ],
+    [
+      1,
+      "L01 · Мистический бар — новая тушевая версия",
+      27
+    ],
+    [
+      1,
+      "L01_plan · Постановочная схема бара",
+      28
+    ],
+    [
+      1,
+      "L01b · Бар — дополнительные ракурсы и состояния",
+      29
+    ],
+    [
+      1,
+      "L02 · Затонск и выходной переулок",
+      30
+    ],
+    [
+      1,
+      "L03 · Квартира-кабинет Макса",
+      31
+    ],
+    [
+      1,
+      "L04 · Лихоборы",
+      32
+    ],
+    [
+      1,
+      "L05 · Отдел",
+      33
+    ],
+    [
+      1,
+      "L06 · Отель Артёма в Затонске",
+      34
+    ],
+    [
+      1,
+      "L07 · Места дела Вячеслава",
+      35
+    ],
+    [
+      1,
+      "L08 · Безымянный городок дела Игоря и Алёны",
+      36
+    ],
+    [
+      1,
+      "L09 · Северная деревня и магазин",
+      37
+    ],
+    [
+      1,
+      "L10 · Лес Лешего",
+      38
+    ],
+    [
+      1,
+      "L11 · Затон у старой мельницы",
+      39
+    ],
+    [
+      1,
+      "L12 · Дом под снос на Парковой",
+      40
+    ],
+    [
+      1,
+      "L13 · Малинск: банк, магазин, участок и гостиница",
+      41
+    ],
+    [
+      1,
+      "L14 · Стройка «Сосновый берег»",
+      42
+    ],
+    [
+      1,
+      "L15 · Городская квартира Лады на Витебской линии",
+      43
+    ],
+    [
+      1,
+      "L16 · Дом бабки Лады и вход в Навь",
+      44
+    ],
+    [
+      1,
+      "L17 · Навь",
+      45
+    ],
+    [
+      1,
+      "L18 · Лесная изба-убежище и река",
+      46
+    ],
+    [
+      1,
+      "L19 · Водонапорная башня: ориентир, видение и штурм",
+      47
+    ],
+    [
+      1,
+      "L20 · Дорога и дом эпилога",
+      48
+    ],
+    [
+      1,
+      "L21 · Сны и прошлое: наблюдение и коридор выстрела",
+      49
+    ],
+    [
+      1,
+      "LA01 · Затонск: три разных кафе и больница",
+      50
+    ],
+    [
+      1,
+      "LA02 · Лихоборы: гостевой домик, дом Семёна и дорога",
+      51
+    ],
+    [
+      1,
+      "LA03 · Чужая память: четыре среды Алексея",
+      52
+    ],
+    [
+      1,
+      "LA04 · Дело Игоря и Алёны: недостающие пространства",
+      53
+    ],
+    [
+      1,
+      "LA05 · Малинск: расследование и больница",
+      54
+    ],
+    [
+      1,
+      "LA06 · Сны Артёма: зал, круг, тепло и пустой мир",
+      55
+    ],
+    [
+      1,
+      "LA07 · Квартира Макса: дополнительные ракурсы",
+      56
+    ],
+    [
+      1,
+      "LA08 · У дома Лады: засада, побег и лесовозный карман",
+      57
+    ],
+    [
+      1,
+      "LA09 · Отдел: сейф, первый этаж и путь уцелевших",
+      58
+    ],
+    [
+      1,
+      "LA10 · Башня: поле, левый фланг и железная дверь",
+      59
+    ],
+    [
+      1,
+      "LA11 · Башня: лестница, галерея, зал и прерванный ритуал",
+      60
+    ],
+    [
+      1,
+      "P01 · Три книги",
+      61
+    ],
+    [
+      1,
+      "P02 · Метки и ритуальные знаки",
+      62
+    ],
+    [
+      1,
+      "P03 · Письмо, ключи и бумажные следы",
+      63
+    ],
+    [
+      1,
+      "P04 · Домовой и ритуальные предметы",
+      64
+    ],
+    [
+      1,
+      "P05 · Шесть ножей — клинки, рукояти и ножны",
+      65
+    ],
+    [
+      1,
+      "P06 · Транспорт",
+      66
+    ],
+    [
+      1,
+      "P07 · Нечисть и проявления границы",
+      67
+    ],
+    [
+      1,
+      "P08 · Предметы бара и счёт",
+      68
+    ],
+    [
+      1,
+      "P09 · Поздний транспорт и повторяющиеся салоны",
+      69
+    ],
+    [
+      1,
+      "K01 · Лицевая обложка — концепт 01",
+      70
+    ],
+    [
+      1,
+      "Дополнительные пояснения к листам",
+      71
+    ],
+    [
+      1,
+      "E07-B · Женщина и ребёнок в эпилоге",
+      71
+    ],
+    [
+      1,
+      "E13-D · Рыжий дворовый кот",
+      71
+    ],
+    [
+      1,
+      "E08 · Трое бандитов застройщика",
+      71
+    ],
+    [
+      1,
+      "G01 · Свидетели и выжившие",
+      71
+    ],
+    [
+      1,
+      "G02 · Группы Отдела, люди Семёна и медицинские типажи",
+      72
+    ],
+    [
+      1,
+      "G03 · Полиция, свидетели алиби и гражданские Малинска",
+      72
+    ],
+    [
+      1,
+      "G04 · Бар, кафе Отдела, сельская и городская массовка",
+      73
+    ],
+    [
+      1,
+      "B01-A · Русалка из прежнего дела Антона",
+      73
+    ],
+    [
+      1,
+      "B01-B · Волчья тварь с человеческими глазами",
+      74
+    ],
+    [
+      1,
+      "B02 · Неопределённый тёмный силуэт и корнеподобная рука",
+      74
+    ],
+    [
+      1,
+      "V02 · Сестра-перевёртыш — маски и поведение тени",
+      74
+    ],
+    [
+      1,
+      "L02 · Затонск и выходной переулок",
+      74
+    ],
+    [
+      1,
+      "L03 · Квартира-кабинет Макса",
+      75
+    ],
+    [
+      1,
+      "L04 · Лихоборы",
+      75
+    ],
+    [
+      1,
+      "L05 · Отдел",
+      75
+    ],
+    [
+      1,
+      "L06 · Отель Артёма в Затонске",
+      75
+    ],
+    [
+      1,
+      "L07 · Места дела Вячеслава",
+      75
+    ],
+    [
+      1,
+      "L08 · Безымянный городок дела Игоря и Алёны",
+      76
+    ],
+    [
+      1,
+      "L09 · Северная деревня и магазин",
+      76
+    ],
+    [
+      1,
+      "L10 · Лес Лешего",
+      76
+    ],
+    [
+      1,
+      "L11 · Затон у старой мельницы",
+      76
+    ],
+    [
+      1,
+      "L12 · Дом под снос на Парковой",
+      77
+    ],
+    [
+      1,
+      "L13 · Малинск: банк, магазин, участок и гостиница",
+      77
+    ],
+    [
+      1,
+      "L14 · Стройка «Сосновый берег»",
+      77
+    ],
+    [
+      1,
+      "L15 · Городская квартира Лады на Витебской линии",
+      77
+    ],
+    [
+      1,
+      "L16 · Дом бабки Лады и вход в Навь",
+      77
+    ],
+    [
+      1,
+      "L17 · Навь",
+      77
+    ],
+    [
+      1,
+      "L19 · Водонапорная башня: ориентир, видение и штурм",
+      78
+    ],
+    [
+      1,
+      "L21 · Сны и прошлое: наблюдение и коридор выстрела",
+      78
+    ],
+    [
+      1,
+      "LA05 · Малинск: расследование и больница",
+      78
+    ],
+    [
+      1,
+      "LA06 · Сны Артёма: зал, круг, тепло и пустой мир",
+      79
+    ],
+    [
+      1,
+      "LA07 · Квартира Макса: дополнительные ракурсы",
+      79
+    ],
+    [
+      1,
+      "LA08 · У дома Лады: засада, побег и лесовозный карман",
+      79
+    ],
+    [
+      1,
+      "LA09 · Отдел: сейф, первый этаж и путь уцелевших",
+      79
+    ],
+    [
+      1,
+      "LA10 · Башня: поле, левый фланг и железная дверь",
+      80
+    ],
+    [
+      1,
+      "LA11 · Башня: лестница, галерея, зал и прерванный ритуал",
+      80
+    ],
+    [
+      1,
+      "P09 · Поздний транспорт и повторяющиеся салоны",
+      81
+    ],
+    [
+      1,
+      "Индивидуальные образы: утверждённая основа",
+      82
+    ],
+    [
+      1,
+      "V03 · пять чужих лиц одного перевёртыша",
+      84
+    ],
+    [
+      1,
+      "Счёт на левом запястье",
+      85
+    ],
+    [
+      1,
+      "Непрерывность предметов, ран и костюма",
+      86
+    ],
+    [
+      1,
+      "16 сценических вставок",
+      88
+    ],
+    [
+      1,
+      "25 групповых тем: охват и ограничения",
+      90
+    ],
+    [
+      1,
+      "32 роли и образа из упоминаний",
+      93
+    ],
+    [
+      1,
+      "Редакционные решения D01–D16",
+      96
+    ],
+    [
+      1,
+      "T01 · реплики, внутренний голос и звуки",
+      101
+    ],
+    [
+      1,
+      "K01-T · текстовая подача комикса",
+      102
+    ],
+    [
+      1,
+      "Полный синопсис · со спойлерами",
+      103
+    ],
+    [
+      1,
+      "После согласования — проект для Codex",
+      107
+    ]
+  ],
+  "internal_links": 292,
+  "image_checks": [
+    {
+      "id": "C01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "C11",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "E07-B",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "E13-D",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "E08",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "G01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "G02",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "G03",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "G04",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B01-A",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B01-B",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B01-C",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B01-D",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B02",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "B03",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "V01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "V02",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "V04",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "V05",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "V06",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "V07",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L01_plan",
+      "vector_pdf_placed": true
+    },
+    {
+      "id": "L01b",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L02",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L03",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L04",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L05",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L06",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L07",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L08",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L09",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L10",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L11",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L12",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L13",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L14",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L15",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L16",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L17",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L18",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L19",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L20",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "L21",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA02",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA03",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA04",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA05",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA06",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA07",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA08",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA09",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA10",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "LA11",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P01",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P02",
+      "vector_pdf_placed": true
+    },
+    {
+      "id": "P03",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P04",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P05",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P06",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P07",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P08",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "P09",
+      "original_dimensions_preserved": true
+    },
+    {
+      "id": "K01",
+      "original_dimensions_preserved": true
+    }
+  ],
+  "compression": "JPEG quality90; no raster resampling; text, vectors, bookmarks and links retained",
+  "compression_text_toc_links_geometry_unchanged": true,
+  "all_pages_rendered": true,
+  "preview_directory": "exports/batches/INK_CURRENT_UPDATED",
+  "visual_layout_review": "passed",
+  "author_approvals_changed": false,
+  "visual_layout_qa": "qa/revision_2026_12_07/INK_REVISED_PDFS_VISUAL_QA.json"
+}

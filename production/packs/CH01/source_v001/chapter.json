@@ -1,0 +1,36 @@
+{
+  "id": "CH01",
+  "kind": "chapter",
+  "number": 1,
+  "title": "Глава 1",
+  "physical_pdf_range": [
+    3,
+    8
+  ],
+  "source_index_status": "indexed",
+  "production_status": "planned",
+  "stages": {
+    "source_index": "indexed",
+    "adaptation": "planned",
+    "script": "partial_pilot_draft",
+    "storyboard": "partial_pilot",
+    "art": "partial_pilot",
+    "lettering": "partial_pilot",
+    "qa": "pilot_only",
+    "author_review": "not_submitted",
+    "publishing": "not_ready"
+  },
+  "planned_comic_page_count": null,
+  "completed_full_chapter": false,
+  "publication_ready_comic_pages": 0,
+  "scene_files": [],
+  "panel_files": [],
+  "production_approval_records": [],
+  "pilot_comic_page_ids": [
+    "P001",
+    "P002",
+    "P003"
+  ],
+  "next_action": "Подготовить сценарий всей главы (PDF 3–8) с картой источников и миниатюрную раскадровку в одном PDF; сохранить исторический пилот. См. CODEX_FIRST_TASK.md.",
+  "notes": "Три страницы пробы показывают только начало главы; история и границы авторского согласования в текущих реестрах."
+}

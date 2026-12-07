@@ -1,0 +1,139 @@
+{
+  "review_id": "E04-A",
+  "registry_id": "char_kostya",
+  "character": "Костя",
+  "batch": "INK-B05",
+  "use_case": "style-transfer and expansion of an unapproved candidate identity",
+  "version": "xfiles_ink_v01",
+  "generation_tool": "built-in image_gen",
+  "image": "review/assets/style_tests/E04-A_xfiles_ink_v01.png",
+  "actual_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-30fb0000-4e5c-42a2-8e8a-0f6f9f53e125.png",
+  "sha256": "ef9fe76737352c24aebef946944b250f65da0aa91733cd2c38c531892be91268",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "opaque": true,
+  "references": [
+    {
+      "path": "review/assets/extra_characters/E04.png",
+      "role": "UNAPPROVED candidate board; selected TOP-LEFT Kostya only",
+      "sha256": "5a68f0b1bd2ac6a8df1e2d0faa4326f37efd311390eebd8fb44ea345a1f3631c",
+      "author_approved": false,
+      "source_region": {
+        "description": "TOP LEFT: anxious curly-haired young man in grey hoodie holding a closed grey computer; ignore three other cells.",
+        "normalized_bbox_approx": [
+          0,
+          0,
+          0.5,
+          0.5
+        ],
+        "board_pixels": [
+          1536,
+          1024
+        ]
+      }
+    },
+    {
+      "path": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "style_only_author_approved_ink",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "prompt_file": "prompts/style_tests/E04-A_xfiles_ink_v01.txt",
+  "prompt_sha256": "cdefa228341c634ef650176d497dfc52f2411791fd7794dd0879611afcc1f4df",
+  "prompt_saved_before_generation": true,
+  "prompt": "Use case: style-transfer. Asset type: one character model sheet for the original Russian supernatural detective comic «Незакрытый счёт».\n\nImage 1 is a FOUR-PANEL SOURCE CANDIDATE BOARD, not an author-approved identity. SELECT ONLY the one person in the source cell identified below. Preserve that specific proposed face, apparent age, hair, visible outfit and individual character, without copying any of the other people. Expand this one candidate into a NEW separate five-view sheet; the old group layout and seated cropping are not to be preserved. Image 2 is ONLY the approved drawing/inking/color-medium reference, Artyom C01_xfiles_ink_v01. Do NOT copy Artyom's face, buzz cut, body, clean-shaven rule, black biker jacket, wrist tattoos, props or sheet layout to a different character.\n\nRe-illustrate ONLY the selected person from Image 1 decisively as a DRAWN COLORED INK COMIC in the same graphic treatment as Image 2. Broad reference: grounded supernatural investigative-noir interior pages of The X-Files licensed comics, retaining the ORIGINAL RUSSIAN/SLAVIC world and these original characters. Deliberate tapering black pen/brush contours, bold coherent spot-black shadows, economical expressive facial lines, two or three large mostly flat local color values, selective purposeful hatching. Natural adult anatomy and sober facial acting. Materials are drawn through their construction, folds, seams and silhouette, not photographic microtexture. Keep the specific colors of the target character's costume and a plain light desaturated neutral-grey background; use restrained natural skin colors and cooler neutral shadow planes. Do not blanket-grade everything orange/sepia or blue.\n\nPreserve exact face and age, distinctive hair and facial hair if present in Image 1, every already-established scar and its anatomical side, clothing construction, body proportions and distinct expressions. Keep one recognizable person through every view. Create exactly FIVE views of the selected person on ONE landscape 3:2 sheet, requested size 1536 by 1024 pixels: a large three-quarter head-and-shoulders portrait upper left, a strict side profile in the upper middle, a full standing figure on the right, and two smaller distinct facial-expression studies at lower left and lower middle. Use clear space between views. All views show the SAME person, identical face, age, hair and outfit. Full standing figure, hands and feet must remain uncut. Background opaque.\n\nRemove photographic skin pores, overmodelled digital paint, glossy plastic/3D surfaces, lens blur, canvas/paper texture, random grain/speckles, muddy fuzzy contours and superfluous tiny detail. Do not merely apply a photo edge filter. No anime, caricature, superhero muscle enlargement or film-poster aesthetics. No faces, FBI/US badges, logos, characters or story-world details from The X-Files.\n\nNo additional scars, injuries, weapons, jewellery, ranks, symbols, magic effects or objects. Later altered states, injuries or supernatural powers are not added to a normal base sheet unless they are already explicitly present in Image 1. Hands have natural connected anatomy; props have physical support and plausible grips. Keep the selected candidate's inherited costume and distinctive facial character, not the style-reference man's body or clothes. Unseen lower-body details added below are modest design proposals, not book facts or pre-approved designs.\n\nNO TEXT: no captions, labels, titles, letters, dialogue balloons, sound effects, logos, watermarks or decorative frames. Return the entire sheet, not a crop.\n\nCHARACTER — E04-A, KOSTYA (КОСТЯ), registry char_kostya:\nSelect ONLY THE TOP-LEFT YOUNG MAN in Image 1. This is the anxious young civilian with slightly curly light-brown/dark-blond hair, wide attentive worried eyes, a slim young face, narrow clean jaw and an uncertain posture. Preserve HIS exact proposed nose, lips, eye spacing, hairstyle and individual face throughout all five views. He is about twenty-five, an adult tenant, not a child, not Artyom and not a combat hero. Do not copy the old woman top-right, heavy bald man bottom-left or mature woman bottom-right.\nKeep his loose contemporary grey hoodie with hood, drawstrings, rib cuffs and the same simple construction, and faded blue-grey jeans from the source. Keep a slim ordinary build, slightly drawn-in shoulders and natural hesitant posture. No muscles added, no uniform, tattoos, scars, weapons, jewellery, logos or fashion restyling. Plain worn grey low-top sneakers below the previously cropped jeans are a restrained NEW DESIGN PROPOSAL, not a book fact.\nOne closed, unbranded dark-grey LAPTOP is held close against his torso only in the full-body view, continuing the source candidate. It is a CLOSED CLAMSHELL COMPUTER, with a coherent rectangular lid/base seam and slight hinge structure, not a camera-equipped tablet or smartphone. One forearm supports its lower edge and the other hand lightly secures its side; each hand attaches visibly to the wrist/palm, thumbs and fingers have plausible contact and do not penetrate the casing. The laptop must not float or melt into the hoodie. No screen content, letters, decals, cameras, visible cables or second device. The book has a laptop used to view a corridor camera; do not infer a hacker profession or add technical gear.\nFull body: simple balanced standing pose with mildly inward shoulders, feet grounded and both sneakers fully visible. The four face studies are cropped above hands and computer. The two small expressions are worried attentive listening and a hesitant rueful half-smile, not shouting, terror caricature or a new dramatic scene. Natural sober acting, one consistent twenty-five-year-old face. Clear drawn ink, bold coherent shadow shapes and flat muted grey/blue local colours, no photography. No room background, landlord, ghost, house spirit, floating objects or new plot details. Entire sheet is an UNAPPROVED candidate for author review.\n",
+  "source_pdf_ranges": [
+    [
+      107,
+      110
+    ]
+  ],
+  "source_pdf_pages_read": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "book_evidence": [
+    {
+      "pages": [
+        107
+      ],
+      "fact": "Костя — новый жилец около25 лет, снимает недорого; установил камеру из-за пропадающих посылок и боится починенного домовым замка."
+    },
+    {
+      "pages": [
+        109
+      ],
+      "fact": "В комнате есть ноутбук с изображением подъездной камеры; Костя показывает запись Артёму. Профессия, одежда и подробный портрет не названы."
+    },
+    {
+      "pages": [
+        110
+      ],
+      "fact": "Удивлён возвращению вещей и уборке; отдельного нового человека или превращения нет."
+    }
+  ],
+  "audit_context": [
+    "qa/character_audit/part2.json: kostya; неназванный новый жилец106 и Костя107 — один человек."
+  ],
+  "design_proposals": [
+    "Кудрявые русые волосы, конкретное лицо, худощавость, серый худи и джинсы перенесены из ранее созданного НЕутверждённого кандидата E04.",
+    "Профиль, сдержанные выражения и полная стоящая фигура — новые ракурсы кандидата.",
+    "Нижняя часть джинсов и простые низкие серые кеды — новые предложения для ранее не показанных областей.",
+    "Закрытый серый ноутбук прижат к телу — постановочное предложение карточки, а не утверждение, что в сцене109 он закрыт. В книге там открыт экран с видеозаписью."
+  ],
+  "actual_views": [
+    "large_three_quarter_bust",
+    "right_facing_profile_bust",
+    "small_anxious_attention_bust",
+    "small_rueful_half_smile_bust",
+    "full_standing_figure_with_closed_computer"
+  ],
+  "author_approved": true,
+  "status": "author_approved",
+  "qa": {
+    "method": "Compared source cell and style reference with visible generated result; invoked view_image on copied PNG. Checked file size/mode/hash.",
+    "result": "pass_for_author_review",
+    "checks": {
+      "single_correct_character_only": true,
+      "five_views": true,
+      "drawn_ink_flat_muted_colour": true,
+      "young_adult_not_child_or_soldier": true,
+      "source_face_curly_hair_grey_hoodie_jeans_preserved": true,
+      "same_identity_across_views": true,
+      "hands_connected_and_computer_physically_supported": true,
+      "closed_computer_rigid_rectangle": true,
+      "feet_fully_visible_and_grounded": true,
+      "no_new_weapon_tattoo_magic_other_person_or_text": true
+    },
+    "notes": [
+      "Кисти и предплечья поддерживают и прижимают корпус устройства; нет зависания, проникновения рук или расплавленной геометрии.",
+      "Ноутбук закрыт; отдельные клавиатура и экран не показаны. Шарнир/стык корпуса на ростовом масштабе читается сдержанно — устройство не служит подробным техническим паспортом реквизита.",
+      "Пять ракурсов передают тревогу и робкую полуулыбку одного молодого человека; обувь имеет опорные тени. Оба дизайна, старый и новый, остаются кандидатами."
+    ]
+  },
+  "review_status": "author_approved",
+  "approval_record": {
+    "date": "2026-12-06",
+    "author_message_quote": "согласовано \nдальше",
+    "author_message_id": null,
+    "decision_id": "INK_B05_ALL_FIVE_APPROVED",
+    "review_id": "E04-A",
+    "accepted_scope": [
+      "Точный показанный тушевой лист E04-A ink_v01: внешность, одежда, показанные ракурсы и видимые детали."
+    ],
+    "limitations": [
+      "Решение относится только к пяти точным карточкам INK-B05, не к другим персонажам, состояниям, локациям, реквизиту или будущим страницам."
+    ],
+    "review_document": "exports/batches/Nezakryty_Schet_Review_Batch_05.pdf",
+    "review_document_sha256": "98163d4958c84c6f70238dcb409bdfc3827e89c115efc8edc4f150c46adb5fb6",
+    "attached_library_file_id": "libfile_fde3_f-537ac7b85eec8191b387d477590d0ca1_317ef82ee35c8191872b043b5cf52448"
+  },
+  "new_design_proposals_status": "Показанные детали и ракурсы приняты; их происхождение как художественного предложения, а не факта романа, сохраняется."
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P04",
+  "id": "P04",
+  "registry_id": null,
+  "audit_id": "variant_house_spirit",
+  "audit_ids": [
+    "variant_house_spirit"
+  ],
+  "name": "Домовой и ритуальные предметы",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "status": "generated_for_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "version": "xfiles_ink_v01",
+  "file": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+  "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+  "pixels": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6e2631e4-18c3-4565-a29b-0caeda24e931.png",
+  "prompt_file": "prompts/style_tests/P04_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/P04_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "e82af685534c3ab102affd9265532f8e345a79fd75e5423d2e3e71c4ea316dd7",
+  "prompt_hashes": {
+    "prompts/style_tests/P04_xfiles_ink_v01.txt": "e82af685534c3ab102affd9265532f8e345a79fd75e5423d2e3e71c4ea316dd7",
+    "prompts/assets/objects/P04.md": "33e2e545ce56c2fb1577efbc58b12d3a322128f09d6af34d107699cfa86fee02"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "source_prompt_files": [
+    "prompts/assets/objects/P04.md"
+  ],
+  "source_board_id": "P04",
+  "source_board": "review/assets/objects/P04.png",
+  "source_region": "whole board, six separate cells",
+  "source_board_sha256": "4756aed2f9a8b7fc2a688659fff4a0d3e1f5b7ace43eeaeb4eb52ddd4ea5e94b",
+  "reference_inputs": [
+    {
+      "file": "review/assets/objects/P04.png",
+      "sha256": "4756aed2f9a8b7fc2a688659fff4a0d3e1f5b7ace43eeaeb4eb52ddd4ea5e94b",
+      "author_approved": false,
+      "approved_master_id": null,
+      "role": "source design / indicated region",
+      "region": "whole board, six separate cells"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98",
+      "author_approved": true,
+      "approved_master_id": "C01",
+      "role": "ink medium only, no identity transfer",
+      "region": null
+    }
+  ],
+  "source_pdf_pages": [
+    15,
+    16,
+    26,
+    112,
+    147,
+    148,
+    183
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "book_evidence": [
+    "Тёплый уголёк с красной искрой в небольшой дорожной жестяной банке из-под чая.",
+    "Красная путеводная нить с тремя узлами.",
+    "Две склянки Лады с мутной серебристой жидкостью.",
+    "Чёрный амулет Серёги — знак солнца.",
+    "В ритуале Лады травы, чёрный воск, сухая глина, костяной нож и три деревянных колышка."
+  ],
+  "design_proposals": [
+    "Точная форма банки/склянок и рисунок солнечного амулета в книге не определены; предлагается простой круг с прямыми радиальными лучами."
+  ],
+  "actual_views": [
+    {
+      "position": "top_left",
+      "description": "Непрозрачная жестяная чайная банка с крышкой рядом и одним тёплым угольком с красным центром внутри."
+    },
+    {
+      "position": "top_right",
+      "description": "Одна красная нить с тремя отдельными узлами и двумя видимыми свободными концами."
+    },
+    {
+      "position": "middle_left",
+      "description": "Две стеклянные склянки с пробками и мутной серебристой жидкостью."
+    },
+    {
+      "position": "middle_right",
+      "description": "Чёрный солнечный амулет с круглым центром и прямыми лучами, шнур проходит через ушко."
+    },
+    {
+      "position": "bottom_left",
+      "description": "Мешок Семёна: склянки, сухие травы и мел."
+    },
+    {
+      "position": "bottom_right",
+      "description": "Травы Лады, чёрный воск, комок сухой глины и ровно три деревянных колышка."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "next_review_scope",
+    "checks": [
+      "В чайной банке находится уголёк, а не уменьшенное тело домового; металл непрозрачен, крышка лежит отдельно на поверхности.",
+      "Красная нить непрерывна: пересчитаны ровно три узла и два свободных конца.",
+      "В ячейке Лады ровно две склянки; оба уровня жидкости горизонтальны, пробки входят в горлышки, стенки и основания стекла непрерывны.",
+      "Солнечный амулет имеет простое связанное ушко и шнур; новых пентаграмм, букв или символов нет.",
+      "Ровно три колышка лежат отдельно, связки трав имеют стебли и крепление; мешок и содержимое поддерживаются поверхностью.",
+      "Ножи не перерисованы: отдельный существующий лист P05_blades_v03 сохраняет контроль клинков."
+    ],
+    "style": "Тушевые контуры, крупные чёрные тени, плоские приглушённые локальные цвета.",
+    "text": "Подписей, логотипов, реплик и водяных знаков не обнаружено.",
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "prompt_file": "prompts/style_tests/P04_xfiles_ink_v01.txt",
+      "generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-6e2631e4-18c3-4565-a29b-0caeda24e931.png",
+      "sha256": "9d32a90735ef08b3cb911790fe3ecda6f105a16d4abdc7c5e6b0c7301cd02a2c",
+      "prompt_sha256": "e82af685534c3ab102affd9265532f8e345a79fd75e5423d2e3e71c4ea316dd7",
+      "selected": true,
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Точный рисунок солнечного знака, форма жестянки и склянок — предложения по дизайну.",
+    "Костяной нож Лады и ритуальный нож Семёна намеренно вынесены на отдельный P05; комплект этой карточки не заменяет P05.",
+    "Дополнительные маленькие склянки в мешке Семёна — реквизит его мешка; они не обозначают дополнительные склянки Лады.",
+    "Новый лист является кандидатом; требуется авторское утверждение. Принятые ранее отдельные мастера не заменяются и не получают новых утверждений состояний автоматически."
+  ],
+  "resolved_registry_id": "prop_p04",
+  "current_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json"
+}

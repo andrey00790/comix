@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-07",
+  "task": "restore_missing_base_source_references_storyboards_only",
+  "archive": {
+    "path": "/workspace/scratch/89b0d549f118/recovered/codex_base/Nezakryty_Schet_Working_Project_2026-12-06.zip",
+    "sha256": "540b03fe453cacfca581a2fe885b88a0869ca740d5a09dc2e6d284910b0847f4",
+    "expected_sha256": "540b03fe453cacfca581a2fe885b88a0869ca740d5a09dc2e6d284910b0847f4",
+    "sha256_verified": true,
+    "library_file_id": "libfile_fde3_f-1ccc7b50e6f88191b597e323c4506447_317ef82ee35c8191872b043b5cf52448",
+    "library_version": 0,
+    "materialized_file_id": "file_00000000862481f4801c61631b1d5332",
+    "entry_count": 422
+  },
+  "current_source_manifest": {
+    "path": "source/manifest.json",
+    "sha256_before": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482",
+    "role": "Authoritative source checksums; never replaced with archive metadata",
+    "sha256_after": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482",
+    "unchanged": true
+  },
+  "allowed_directories": [
+    "storyboards/",
+    "source/",
+    "references/"
+  ],
+  "exclusions": [
+    "references/rejected/",
+    "all files outside allowed directories"
+  ],
+  "protected_current_files": [
+    "source/book.pdf",
+    "source/manifest.json"
+  ],
+  "policy": "Create only absent regular files. Never overwrite an existing destination, including when hashes differ. Never restore archived AGENTS, general manifests, status or approval records.",
+  "copied": [
+    {
+      "relative_path": "references/artem_v04_clean.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/references/artem_v04_clean.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/artem_v04_clean.png",
+      "bytes": 2433068,
+      "archive_entry_sha256": "1fe3c02fcce17267f07116268f445f80a2d85a229a72675cd91673a846691efa",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "1fe3c02fcce17267f07116268f445f80a2d85a229a72675cd91673a846691efa",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "references/artem_v05_veteran.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/references/artem_v05_veteran.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/artem_v05_veteran.png",
+      "bytes": 2254426,
+      "archive_entry_sha256": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "f362976d684e8e873d9618be24e68ced0e06286cdcd97ec05c699bf3610d5df2",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "references/bar_v01.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/references/bar_v01.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/bar_v01.png",
+      "bytes": 2717015,
+      "archive_entry_sha256": "1e528eb446d9890efcf4a3e100051bda3720aceb8cd3dab77538c8db9efaf996",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "1e528eb446d9890efcf4a3e100051bda3720aceb8cd3dab77538c8db9efaf996",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "references/bar_v02_author.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/references/bar_v02_author.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/bar_v02_author.png",
+      "bytes": 2692103,
+      "archive_entry_sha256": "c6cf4af2c7b6a1a3a31422006e9667802b97e304fb8bef15906c3cd1c361bae9",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "c6cf4af2c7b6a1a3a31422006e9667802b97e304fb8bef15906c3cd1c361bae9",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "source/author_bar_reference.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/author_bar_reference.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/author_bar_reference.png",
+      "bytes": 651632,
+      "archive_entry_sha256": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c",
+      "expected_from_current_source_manifest": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c",
+      "destination_sha256": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "source/author_face.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/author_face.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/author_face.png",
+      "bytes": 350195,
+      "archive_entry_sha256": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e",
+      "expected_from_current_source_manifest": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e",
+      "destination_sha256": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "source/chapter_01.txt",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/chapter_01.txt",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/chapter_01.txt",
+      "bytes": 16039,
+      "archive_entry_sha256": "f6ffbfbf919b751face45971d92ef361fc0c806c4fd2c4553bab089b54cee25d",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "f6ffbfbf919b751face45971d92ef361fc0c806c4fd2c4553bab089b54cee25d",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "source/cover.psd",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/cover.psd",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/cover.psd",
+      "bytes": 93173287,
+      "archive_entry_sha256": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8",
+      "expected_from_current_source_manifest": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8",
+      "destination_sha256": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "source/cover_preview.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/cover_preview.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/cover_preview.png",
+      "bytes": 17412735,
+      "archive_entry_sha256": "adb8d1ba1599ec8898e7925d2cf55f3a1492a325f1d8865867bfa8adb387f367",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "adb8d1ba1599ec8898e7925d2cf55f3a1492a325f1d8865867bfa8adb387f367",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "storyboards/pilot_layout.json",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/storyboards/pilot_layout.json",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/storyboards/pilot_layout.json",
+      "bytes": 12129,
+      "archive_entry_sha256": "f79dede2e49cb138c388012bbe505406e78f8b4a7e0d46e697df578b74084b1a",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "f79dede2e49cb138c388012bbe505406e78f8b4a7e0d46e697df578b74084b1a",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "storyboards/pilot_script.json",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/storyboards/pilot_script.json",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/storyboards/pilot_script.json",
+      "bytes": 46466,
+      "archive_entry_sha256": "ddcd27bfa54b4645b18f2856d8afb4d6ceaa6cd0c47bbf426e026ed1fffd072c",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "ddcd27bfa54b4645b18f2856d8afb4d6ceaa6cd0c47bbf426e026ed1fffd072c",
+      "verified_equal_to_archive": true,
+      "copied": true
+    },
+    {
+      "relative_path": "storyboards/pilot_script.md",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/storyboards/pilot_script.md",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/storyboards/pilot_script.md",
+      "bytes": 19084,
+      "archive_entry_sha256": "41c9e419f056c40db8cc924d971106c5dff7d5796ca4f6e6ceefbde954304618",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "41c9e419f056c40db8cc924d971106c5dff7d5796ca4f6e6ceefbde954304618",
+      "verified_equal_to_archive": true,
+      "copied": true
+    }
+  ],
+  "skipped": [
+    {
+      "relative_path": "references/bar_v03_no_paintings.png",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/references/bar_v03_no_paintings.png",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/bar_v03_no_paintings.png",
+      "bytes": 2358246,
+      "archive_entry_sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "same_content": true,
+      "reason": "already_exists_same_content",
+      "copied": false
+    },
+    {
+      "relative_path": "source/book.pdf",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/book.pdf",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/book.pdf",
+      "bytes": 1751042,
+      "archive_entry_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "expected_from_current_source_manifest": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "destination_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "same_content": true,
+      "reason": "protected_current_source_not_replaced",
+      "copied": false
+    },
+    {
+      "relative_path": "source/book_extracted.txt",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/book_extracted.txt",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/book_extracted.txt",
+      "bytes": 515194,
+      "archive_entry_sha256": "563ac6e3cff9660d1027a1e0846d52bad5a1aad13c547575265eb7daa9fb39fa",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "563ac6e3cff9660d1027a1e0846d52bad5a1aad13c547575265eb7daa9fb39fa",
+      "same_content": true,
+      "reason": "already_exists_same_content",
+      "copied": false
+    },
+    {
+      "relative_path": "source/manifest.json",
+      "destination_path": "/workspace/scratch/89b0d549f118/Nezakryty_Schet_Comic_Kit/source/manifest.json",
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/source/manifest.json",
+      "bytes": 973,
+      "archive_entry_sha256": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482",
+      "expected_from_current_source_manifest": null,
+      "destination_sha256": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482",
+      "same_content": true,
+      "reason": "protected_current_source_not_replaced",
+      "copied": false
+    }
+  ],
+  "excluded": [
+    {
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/rejected/artem_v01.png",
+      "relative_path": "references/rejected/artem_v01.png",
+      "bytes": 2996813,
+      "reason": "explicit_rejected_reference_exclusion"
+    },
+    {
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/rejected/artem_v02.png",
+      "relative_path": "references/rejected/artem_v02.png",
+      "bytes": 2404376,
+      "reason": "explicit_rejected_reference_exclusion"
+    },
+    {
+      "archive_entry": "Nezakryty_Schet_Comic_Kit/references/rejected/artem_v03_author.png",
+      "relative_path": "references/rejected/artem_v03_author.png",
+      "bytes": 2646569,
+      "reason": "explicit_rejected_reference_exclusion"
+    }
+  ],
+  "errors": [],
+  "historical_storyboard_notice": "Base pilot_layout.json and pilot_script files are historical and are not the current xfiles layout. Their restoration is not approval of their old art or an assertion that the current comic is build-ready. Xfiles layout is being restored separately.",
+  "outside_scope_file_entries_ignored": 403,
+  "selected_file_entries": 16,
+  "source_manifest_validation": [
+    {
+      "relative_path": "source/book.pdf",
+      "expected_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "actual_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "matches": true
+    },
+    {
+      "relative_path": "source/cover.psd",
+      "expected_sha256": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8",
+      "actual_sha256": "b8dea773d5ea19e850d534f555987d0f92558823fa7022187ef953d7c5a872a8",
+      "matches": true
+    },
+    {
+      "relative_path": "source/author_face.png",
+      "expected_sha256": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e",
+      "actual_sha256": "09f120a58856215ff99dc7a7db482da532f51bc32d737bc996405ac2c5e78d4e",
+      "matches": true
+    },
+    {
+      "relative_path": "source/author_bar_reference.png",
+      "expected_sha256": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c",
+      "actual_sha256": "70baff7a06c54f106324c69fcb3d2db42a5ded18cd98214cea4ea094ee7fbb4c",
+      "matches": true
+    }
+  ],
+  "existing_files_preserved": [
+    {
+      "relative_path": "source/manifest.json",
+      "sha256_before": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482",
+      "sha256_after": "88d89a44228d895f842b93167dbe9bcffc5b401ab954b0cfb47743c90d07c482",
+      "unchanged": true
+    },
+    {
+      "relative_path": "source/book.pdf",
+      "sha256_before": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "sha256_after": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+      "unchanged": true
+    },
+    {
+      "relative_path": "source/book_extracted.txt",
+      "sha256_before": "563ac6e3cff9660d1027a1e0846d52bad5a1aad13c547575265eb7daa9fb39fa",
+      "sha256_after": "563ac6e3cff9660d1027a1e0846d52bad5a1aad13c547575265eb7daa9fb39fa",
+      "unchanged": true
+    },
+    {
+      "relative_path": "references/bar_v03_no_paintings.png",
+      "sha256_before": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "sha256_after": "aaad6b173888f2c50d80724455e6943744492c244cc65d6184190cace16abd50",
+      "unchanged": true
+    },
+    {
+      "relative_path": "storyboards/pilot_layout_xfiles_v01.json",
+      "sha256_before": "0772345da9ae3da3126d36c758c59d7ae3cea837814e8d53045647346c774a26",
+      "sha256_after": "0772345da9ae3da3126d36c758c59d7ae3cea837814e8d53045647346c774a26",
+      "unchanged": true
+    },
+    {
+      "relative_path": "storyboards/pilot_script_xfiles_v01.json",
+      "sha256_before": "4740f37021b583696ebb0eeea1f129ab0b759185cec2b4c7e93db7b0bc23b309",
+      "sha256_after": "4740f37021b583696ebb0eeea1f129ab0b759185cec2b4c7e93db7b0bc23b309",
+      "unchanged": true
+    }
+  ],
+  "restored_json_validation": {
+    "storyboards/pilot_layout.json": {
+      "valid_json": true,
+      "top_level_type": "dict",
+      "role": "historical base pilot; not current xfiles layout"
+    },
+    "storyboards/pilot_script.json": {
+      "valid_json": true,
+      "top_level_type": "dict",
+      "role": "historical base pilot; not current xfiles layout"
+    }
+  },
+  "status": "completed",
+  "copied_file_count": 12,
+  "skipped_file_count": 4,
+  "excluded_file_count": 3,
+  "different_existing_files_skipped": [],
+  "outside_scope_mutations": false,
+  "images_edited_or_regenerated": false,
+  "author_approval_changed": false
+}

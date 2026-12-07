@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-07",
+  "id": "L12",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L12_xfiles_ink_v02_style_locked.png",
+  "sha256": "03b218b0856e84fac95b789d35a9a1e0485e9ba641004ed7ad3a85597b6423bd",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-5675d1d0-1cf7-4f78-8796-49c592aa1792.png",
+  "prompt_file": "prompts/style_tests/L12_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "e5f173402f5a0f82ed181e4a192599684c695872bce507bdb16f1029b4758f5d",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+    "sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Девятиэтажный расселяемый дом, заколоченные окна, контейнер с выброшенными вещами."
+    },
+    {
+      "panel": 2,
+      "position": "верхний средний",
+      "view": "Межэтажная площадка, камера, окно, герань."
+    },
+    {
+      "panel": 3,
+      "position": "верхний правый",
+      "view": "Комната Кости: матрас, чайник, ноутбук с пустой лестницей."
+    },
+    {
+      "panel": 4,
+      "position": "нижний левый",
+      "view": "Кухня Зои до переезда: жёлтый абажур, растения, занавески; хлеб и молоко на полке за короткой шторкой."
+    },
+    {
+      "panel": 5,
+      "position": "нижний правый",
+      "view": "Та же кухня после переезда: нет абажура и обстановки; горшочек с золой на оставшейся старой плите."
+    }
+  ],
+  "book_evidence": [
+    "PDF 106–107: девятиэтажный дом под снос; часть окон забита фанерой, выцветший баннер, контейнер со старой мебелью и вещами; облезлый подъезд, камера, мигающая лампа, повреждённые косяки.",
+    "PDF 108: кухня Зои на пятом этаже, выцветший жёлтый абажур, за занавеской на угловой полке чёрный хлеб и блюдце молока.",
+    "PDF 109: у Кости матрас, чайник и ноутбук с изображением подъездной камеры; почти пустая комната.",
+    "PDF 110: площадка между четвёртым и пятым этажами. PDF 112: у Зои нет печи; зола в горшке на старой чугунной плите.",
+    "Физическая с.111: Зоя снимает жёлтый абажур; с.112: квартира пустая, печи нет, горшочек с золой на старой чугунной плите."
+  ],
+  "design_proposals": [
+    "Серая бетонная отделка фасада, точное расположение лестницы и дверей, размеры кухни и окна — художественное предложение.",
+    "Показываем обжитую кухню Зои до отъезда; её пустое состояние после отъезда остаётся последующим вариантом.",
+    "Добавлена пятая контрольная ячейка: кухня после отъезда Зои.",
+    "Внешность старой плиты сохранена от исправленного sourceboard: эмалированный корпус и тёмные чугунные элементы варочной поверхности."
+  ],
+  "specific_invariants": "Exactly FIVE panels in the existing layout: three upper and two lower, with the same proportions. Preserve the NINE-storey house being emptied, boarded windows and container with discarded furnishings; stair landing with camera/window/geranium; Kostya sparse room with mattress, kettle, laptop displaying an EMPTY stairwell; Zoya inhabited kitchen BEFORE departure with yellow lampshade, curtains, plants and bread/milk behind the short shelf curtain; SAME kitchen AFTER departure, empty of those furnishings and with NO yellow lampshade, with a small ash pot on the remaining old cast-iron cooking stove. Do not replace the stove with a masonry fireplace or oven. Preserve chronological states and existing architecture.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Five panels retained with nine-storey exterior, landing, Kostya room and two successive kitchen states.",
+      "Inhabited kitchen retains yellow shade/plants/curtain; emptied kitchen lacks those and keeps ash pot on old cooking stove.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark.",
+      "Outdoor fresh yellow leaf carpet removed; mostly bare branches and sparse young buds retain cool rainy spring continuity. Indoor plants and geranium retained; inhabited and emptied kitchen states remain separate."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false,
+  "context_correction": "qa/revision_b10/L12_SEASON_CORRECTION.json",
+  "additional_source_pdf_pages": [
+    8
+  ]
+}

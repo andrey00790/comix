@@ -1,0 +1,140 @@
+{
+  "book_evidence": [
+    "Конверт без марки, размытый адрес и маслянистое пятно; ключи с магнитным брелоком.",
+    "Блокнот Макса, поздние записи Артёма.",
+    "Жёлтый мятый купон Вячеслава, реклама доставки и поздняя метка следа.",
+    "В начале в карманах есть мелкие бытовые вещи, но нет телефона или документов."
+  ],
+  "design_proposals": [
+    "Форма магнитного брелока, обложка блокнота, композиция будущей рекламы."
+  ],
+  "actual_views": [
+    {
+      "position": "top_left",
+      "description": "Конверт без марки с водными разводами и маслянистым пятном, рядом развёрнутый лист письма без читаемой надписи."
+    },
+    {
+      "position": "top_right",
+      "description": "Два современных ключа на кольце и тёмно-синий магнитный брелок с отдельным соединительным колечком."
+    },
+    {
+      "position": "middle_left",
+      "description": "Потёртый тёмный блокнот с бумажным блоком и цельным корешком."
+    },
+    {
+      "position": "middle_right",
+      "description": "Мятый жёлтый бумажный купон с красными полосами и рисованным изображением суши; место для набора текста оставлено."
+    },
+    {
+      "position": "bottom_left",
+      "description": "Закрытый кошелёк, пара наложенных друг на друга кожаных перчаток, клетчатый платок и зажигалка."
+    },
+    {
+      "position": "bottom_right",
+      "description": "Крупный план того же повреждённого конверта."
+    }
+  ],
+  "source_pdf_pages": [
+    5,
+    12,
+    130,
+    135
+  ],
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "id": "P03",
+  "review_id": "P03",
+  "registry_id": "prop_p03",
+  "name": "Письмо, ключи и бумажные следы",
+  "category": "prop",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "author_approved",
+  "review_status": "author_approved",
+  "author_approved": true,
+  "file": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+  "sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+  "image_sha256": "50d8ac5ccfd820c8c8dbc0bc710027d898965f7b7bc73edb19d3d95041f054c7",
+  "pixels": [
+    1024,
+    1536
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+  "source_image_sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+  "source_version_was_author_approved": true,
+  "previous_current_master": {
+    "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+    "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+    "version": "xfiles_ink_v01",
+    "author_approved": true
+  },
+  "source_book": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "generation_tool": "image_gen.imagegen",
+  "fallback_cli_used": false,
+  "image_editing_by_code": false,
+  "prompt_file": "prompts/revision_b10/P03_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/revision_b10/P03_v02_style_locked.txt"
+  ],
+  "prompt_hashes": {
+    "prompts/revision_b10/P03_v02_style_locked.txt": "7e704aff6fd9025b133a5c35d0c23eea2cba549c41c8fc0bca2cee0a68c0c475"
+  },
+  "prompt_sha256": "7e704aff6fd9025b133a5c35d0c23eea2cba549c41c8fc0bca2cee0a68c0c475",
+  "historical_source_qa": "qa/style_tests/P03_xfiles_v01.json",
+  "historical_source_qa_role": "Canonical source facts and previous drawing history; never proof of approval of this version.",
+  "current_generation_evidence": {
+    "file": "qa/revision_b10/P03_style_qa.json",
+    "sha256": "51a587e100bc31543f6a3c8b7b1de88eac638ecee1fb1ef296ab20b2a2e6b160"
+  },
+  "limitations": [
+    "Новая точная версия ожидает авторского просмотра; принятие исходного дизайна сохраняется.",
+    "Письмо, реклама купона и необходимые записи должны быть набраны отдельным текстовым слоем после сценарного отбора; рисунок не является финальной страницей с репликами.",
+    "Мелкие предметы в нижней ячейке — выборка из карманных вещей, а не утверждение полного перечня.",
+    "Часть пальцев перчаток закрыта наложенной второй перчаткой; лист не используется как анатомическая схема кисти."
+  ],
+  "visual_qa": {
+    "reviewed_by": "root",
+    "viewed_final_image": true,
+    "blocking_issues": [],
+    "notes": [
+      "Сохранены шесть ячеек: письмо и конверт без марки, два ключа с одним брелоком и соединительными кольцами, блокнот, жёлтый купон, бытовые предметы и крупный конверт. Водные и масляные следы остались, читаемый псевдотекст не появился; тени и цвет стали графичными."
+    ]
+  },
+  "style_qa": {
+    "anchors": [
+      "pilot001",
+      "C01"
+    ],
+    "criterion": "bible/STYLE_LOCK.md",
+    "result": "matches_unified_ink_direction_after_edit"
+  },
+  "revision_note": "Рисовка приведена к утверждённому барному пилоту: крупнее тени и цветовые плоскости, увереннее контур, меньше мелкой фактуры; принятые формы и предметы сохранены.",
+  "author_override": "Единая рисовка всего комикса по барным страницам, C01 и C11; содержание и принятую конструкцию сохранять.",
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+      "sha256": "05bee5090ecd09a35189e23dbe4ef27ada7d9d5bc5348b23c4b4463aabf9245d",
+      "role": "edit_target"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "accepted_style_reference_only"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "sha256": "2440f27b67a26044da8dbd3ae98543a85621ce1fa604e7ad13cb218407af7d74",
+      "role": "accepted_style_reference_only"
+    }
+  ],
+  "approval_note": "No new author approval. Preserve previously accepted design and all historical approval evidence.",
+  "technical_review_status_before_author_approval": "qa_checked_awaiting_author_review",
+  "author_approval_record": "review/approval_2026_12_07_B10.json",
+  "author_approval_decision_id": "INK_B10_ALL_43_APPROVED",
+  "author_quote": "согласовано",
+  "author_approval_date": "2026-12-07"
+}

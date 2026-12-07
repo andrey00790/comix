@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "review_id": "L16",
+  "id": "L16",
+  "registry_id": "L16",
+  "stable_audit_id": "L16",
+  "name": "Дом бабки Лады и вход в Навь",
+  "category": "locations",
+  "batch_id": "INK-B08",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v01",
+  "status": "ready_for_author_review",
+  "review_status": "ready_for_author_review",
+  "author_approved": false,
+  "source_design_author_approved": false,
+  "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+  "image": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+  "output_path": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+  "sha256": "1bcb6dc92017c1f1d5c476b7ece5a405a0649f17b4f8d143a5c2a76f80a97c38",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "transparent_background": false,
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "prompt_file": "prompts/style_tests/L16_xfiles_ink_v01.txt",
+  "prompt_files": [
+    "prompts/style_tests/L16_xfiles_ink_v01.txt"
+  ],
+  "prompt_sha256": "b8dd73a8de4c33a391520d26439b3d3fdc80916d3e999e30242d5d16963fcd94",
+  "prompt_hashes": {
+    "prompts/style_tests/L16_xfiles_ink_v01.txt": "b8dd73a8de4c33a391520d26439b3d3fdc80916d3e999e30242d5d16963fcd94"
+  },
+  "exact_prompts_saved_before_generation": true,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-635c25c6-614a-4518-99bf-0249a6fd7035.png",
+  "source_board": "review/assets/locations/L16_lada_ritual_house.png",
+  "source_region": "whole source board",
+  "source_board_sha256": "4516a227c2c4842f9d6a33a3b0dc04cb78ff6e54e3769768ff47a9acf780847c",
+  "source_design_prompt": "prompts/assets/locations/L16_lada_ritual_house.md",
+  "reference_inputs": [
+    {
+      "file": "review/assets/locations/L16_lada_ritual_house.png",
+      "role": "source environment and panel composition; style replaced",
+      "author_approved": false,
+      "sha256": "4516a227c2c4842f9d6a33a3b0dc04cb78ff6e54e3769768ff47a9acf780847c"
+    },
+    {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v01.png",
+      "role": "ink technique and flat muted colors only, no identity or character transfer",
+      "sha256": "df815034e02ba9548cd07533ba10180c59e3c4711f6dcdb8bd989e77032c2e98"
+    }
+  ],
+  "source_book_file": "source/book.pdf",
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    8,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+  ],
+  "source_pdf_pages_read": [
+    8,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+  ],
+  "book_evidence": [
+    "PDF 147: потемневший деревянный дом в низине у леса, провисшая крыша, резные наличники с облезлой краской; ведро, колун и дрова у крыльца.",
+    "PDF 147: на косяке вырезаны дуги, кресты и ломаные линии; внутри стол со склянками, солью, иглой и нитями, старая печь, железный треножник с котелком, меловой круг.",
+    "PDF 148–149: травы, чёрный воск, сухая глина, костяной нож, три колышка; три чёрные свечи треугольником, дым тянется к окну/лесу.",
+    "PDF 150,153: вход между двумя близкими старыми деревьями на кромке леса; рябь между стволами как на воде. Дом ниже среди деревьев."
+  ],
+  "design_proposals": [
+    "Точная геометрия дома, расположение печи/стола и конкретная композиция вырезанных знаков — дизайн-кандидат.",
+    "Показано спокойное ритуальное состояние до прихода Отдела; состояние со стрельбой и разбитым окном потребуется для соответствующей сцены."
+  ],
+  "actual_views": [
+    {
+      "panel": 1,
+      "position": "верхний левый",
+      "view": "Низкий бабушкин дом у леса, крыльцо, колода, колун, поленница и ведро."
+    },
+    {
+      "panel": 2,
+      "position": "верхний правый",
+      "view": "Комната до рейда: печь, тренога с котлом, стол с предметами, круг и три чёрные свечи."
+    },
+    {
+      "panel": 3,
+      "position": "нижний левый",
+      "view": "Зарубки на дверном косяке и открытая деревянная дверь."
+    },
+    {
+      "panel": 4,
+      "position": "нижний правый",
+      "view": "Пара близко растущих деревьев с зыбью воздуха; дом виден в низине позади."
+    }
+  ],
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "thugs_ink",
+    "review_method": "Visual inspection of supplied references and full generated image; PNG copied without retouching or resizing.",
+    "checks": [
+      "Все четыре исходных вида сохранены; дом с земным основанием, целым окном и крышей, без последствий более позднего рейда.",
+      "В комнате ровно три чёрные свечи образуют треугольник; на столе ровно три деревянных колышка.",
+      "Тренога стоит на трёх опорах, котёл подвешен к верхней связке; нет отдельного костра на деревянном полу.",
+      "Стол, сосуды, нож, игла и нитки имеют опору; дверной косяк и створка не срастаются с печью.",
+      "Зарубки состоят из дуг, крестов и простых черт, без читаемого алфавита и без татуировок Артёма.",
+      "Два дерева закреплены корнями в земле, между ними узкая воздушная зыбь; световая арка и водоём не добавлены.",
+      "Персонажи, кровь, последствия облавы и надписи отсутствуют; тушь и приглушённый цвет соблюдены."
+    ],
+    "blocking_issues": []
+  },
+  "generation_history": [
+    {
+      "attempt": 1,
+      "status": "selected_review_candidate",
+      "file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "sha256": "1bcb6dc92017c1f1d5c476b7ece5a405a0649f17b4f8d143a5c2a76f80a97c38",
+      "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-635c25c6-614a-4518-99bf-0249a6fd7035.png",
+      "prompt_file": "prompts/style_tests/L16_xfiles_ink_v01.txt",
+      "prompt_sha256": "b8dd73a8de4c33a391520d26439b3d3fdc80916d3e999e30242d5d16963fcd94",
+      "author_approved": false
+    }
+  ],
+  "limitations": [
+    "Это новый тушевой кандидат; одобрение исходного дизайна не заменяет авторского решения по точному показанному PNG/PDF.",
+    "Паспорт среды не утверждает автоматически будущие сюжетные кадры, действия, камеры или точные архитектурные размеры.",
+    "Показан спокойный этап перед облавой. Разбитое окно и разрушения после прихода Виталия в этот паспорт не включены.",
+    "Охристые листья унаследованы от исходного листа; сезон этой палитрой не утверждается. Физическая с.8 задаёт весеннее начало, и растительность кадров должна следовать согласованной хронологии.",
+    "Конкретные формы предметов, рисунок зарубок, план дома и точное расстояние до двух деревьев являются предложениями дизайна."
+  ],
+  "source_design_prompt_sha256": "035e3ef4f0ef1f88e812adcad86b134b94edf6bb02841e4b46140c9d39831cf8"
+}

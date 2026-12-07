@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "id": "LA01",
+  "review_id": "LA01",
+  "registry_id": "LA01",
+  "name": "Затонск: три разных кафе и больница",
+  "batch_id": "INK-B10",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "review_status": "awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+  "output_path": "review/assets/style_tests/LA01_xfiles_ink_v02_style_locked.png",
+  "sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+  "image_sha256": "2e4d61916b4439aee1a81813684b28f10d9c34458fb59e7ff6dde3a7f39208a4",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "mode": "RGB",
+  "source_image": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+  "source_image_sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+  "historical_source_qa": "qa/style_tests/LA01_xfiles_v01.json",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-2dd901ba-c167-4fc3-ad1e-891d1f4e096f.png",
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompts/style_tests/LA01_xfiles_ink_v02_style_locked.txt",
+  "prompt_files": [
+    "prompts/style_tests/LA01_xfiles_ink_v02_style_locked.txt"
+  ],
+  "prompt_sha256": "0381a09a380f7a0b7f4fe4c3d42cf21af382b217624dde327a694a16007d2e99",
+  "prompt_hashes": {
+    "prompts/style_tests/LA01_xfiles_ink_v02_style_locked.txt": "0381a09a380f7a0b7f4fe4c3d42cf21af382b217624dde327a694a16007d2e99"
+  },
+  "exact_prompt_saved_before_generation": true,
+  "reference_inputs": [
+    {
+      "file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "role": "exact structural edit target"
+    },
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "style only; content/palette not transferred"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "style only; content/palette not transferred"
+    }
+  ],
+  "source_book_sha256": "9348725c49db4594d132694b56b48d97550aa55c860dca1a087dfd9915d47f19",
+  "source_pdf_pages": [
+    14,
+    15,
+    41,
+    58,
+    114,
+    115,
+    116
+  ],
+  "book_evidence": [
+    "PDF 14–15: небольшое кафе возле квартиры Макса, стойка, выпечка и кофе, разговор о водителе.",
+    "PDF 40–41: суши-бар во дворах многоэтажек, стойка и работающие за ней повара; на листе показана пустая рабочая среда.",
+    "PDF 58: кафе в цоколе Отдела, столики, кофе и окно на город.",
+    "PDF 114–116: выписка у стойки больницы, кофейный автомат, крыльцо и камера над входом."
+  ],
+  "actual_views": [
+    "Утреннее кафе у квартиры Макса",
+    "Кафе в цоколе Отдела",
+    "Суши-бар с пустой рабочей зоной",
+    "Стойка выписки и вход больницы Затонска"
+  ],
+  "design_proposals": [
+    "Геометрия помещений, число столов, мебель, оборудование, окна и отделка — продолжение исторического кандидата, а не точные книжные планы."
+  ],
+  "limitations": [
+    "Кафе возле Макса, кафе в цоколе и суши-бар — отдельные заведения; больница относится к Затонску.",
+    "Окружения показаны без участников; это не утверждение отсутствия публики в будущих сценах.",
+    "Новая версия ожидает авторского просмотра.",
+    "Стилевое редактирование не является утверждением будущих сюжетных кадров или инженерным обмером."
+  ],
+  "revision_note": "Единая отделка по согласованным L01 и пилоту: крупные чёрные тени, плоские локальные цвета, экономный штрих; композиция и предметы сохранены.",
+  "author_override": "Все материалы должны соответствовать ранее согласованной манере барных страниц, Артёма и официантки.",
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "/root/b10_creature",
+    "blocking_issues": [],
+    "whole_output_reviewed": true,
+    "style_comparison": "Контур стал сильнее, фактура укрупнена, тени объединены. Сравнено с реальными L01 и пилотом 001, прикреплёнными к генерации.",
+    "checks": [
+      "Четыре разных учреждения сохранены: утреннее кафе, кафе Отдела, суши-бар, больница.",
+      "Сцены остаются пустыми паспортами среды; новые посетители/официантки не добавлены.",
+      "Витрины, полы и оборудование обобщены крупными тенями, выходы и проходы остаются доступны."
+    ],
+    "text": "Не добавлены подписи, логотипы или реплики."
+  },
+  "source_fact_context_correction": {
+    "book_pdf_page": 8,
+    "source_fact": "Стояло весеннее утро",
+    "reason": "Present-day Zatonsk sequence; original exterior view showed fresh autumn-yellow leaf fall.",
+    "actual_change": "Exterior trees now have sparse young leaves/buds; fresh yellow leaf carpet removed; indoor red decorative foliage retained.",
+    "scope": "Window and entrance glimpses only; no layout or scene light change."
+  }
+}

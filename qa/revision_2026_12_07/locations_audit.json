@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-07",
+  "scope": "All34 active location sheets plus K01 cover; current ink masters only",
+  "inspected_count": 35,
+  "location_count": 34,
+  "cover_count": 1,
+  "corrections_count": 2,
+  "corrected_ids": [
+    "L19",
+    "LA11"
+  ],
+  "unmodified_count": 33,
+  "remaining_blocking_defects": [],
+  "minor_nonblocking_ids": [
+    "L06"
+  ],
+  "art_direction_findings": "Тушевые контуры, крупные тени, архитектурная ясность и читаемость материалов в основном последовательны. Нет основания массово перерисовывать уже принятые локации; точечная коррекция2 листов достаточно обоснована конкретными знаками и разломом реквизита. Не даётся абсолютная гарантия отсутствия любых следов машинной генерации.",
+  "status": "visual_audit_complete_with_two_revised_candidates",
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "source_files_preserved": true,
+  "entries": [
+    {
+      "id": "L01",
+      "name": "Мистический бар — новая тушевая версия",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_01.jpg",
+      "observation": "Деревянные своды, опоры, столы, стулья и лестница читаются; лишних рам, хвостов и звёзд нет. Тушь и тени поддерживают объём.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L01_plan",
+      "name": "Постановочная схема бара",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L01_plan_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "fb14c64b97c49c0685e9d5a34be3dcb372dd6e1200c387b316f86f2226e1f529",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_01.jpg",
+      "observation": "Точная наборная схема; подписи, направления и примыкания читаемы. Не изображение, требующее живописной ретуши.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L01b",
+      "name": "Бар — дополнительные ракурсы и состояния",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L01b_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "b46760282556a9acacbb303db517ab43721ee427d2d4fa8564ea36049f20f03e",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_01.jpg",
+      "observation": "Ракурсы бара сохраняют архитектуру, поздняя дверь отделена от раннего состояния. Раковина, зеркало и опоры предметно читаются.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L02",
+      "name": "Затонск и выходной переулок",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L02_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "ee2ec5ea7afb53791ab624782041e16a9578b30cadb738b9fbdd6289cde371e4",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_01.jpg",
+      "observation": "Крупно проверены пожарная лестница, троллейбус/провода, качели и горка. Уверенного невозможного соединения не найдено; перспективные сокращения допустимы.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L03",
+      "name": "Квартира-кабинет Макса",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L03_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "f54a7d99f072aa28c0a06866c8de852e6d71fc7b840272edc132b5ec5c1416db",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_02.jpg",
+      "observation": "Крупно проверены мебель, ковёр, кухонная половица. Меловой круг с абстрактными узлами и диагоналями не является классической пентаграммой; это отдельный ритуальный рисунок, не телесная метка.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L04",
+      "name": "Лихоборы",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_02.jpg",
+      "observation": "Сельские строения, колодец, кровать, стол и подвесы на заборе имеют читаемые опоры. Круг и мешочки относятся к сюжету; не AI-ошибка.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L05",
+      "name": "Отдел",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L05_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "53711d380ee8cd506c6b9a4ac6de93c5e08e6d03b89bc55eaf41ca9397d4947f",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_02.jpg",
+      "observation": "Коридоры, стойки, офисная мебель и архивные полки согласованы по перспективе. Повторяемость папок и окон закономерна.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L06",
+      "name": "Отель Артёма в Затонске",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L06_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "32bdecbece044345f15dfa48f212d7f1d98aa742268c963f1aa1be9402f94097",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_02.jpg",
+      "observation": "Крупно проверены санузел, трамвай, кафе и окно. На стойке душа не показан смеситель: мелкая неполнота реквизита, а не подтверждённая невозможная конструкция; пометка для детализации крупного сюжетного кадра.",
+      "severity": "minor_nonblocking",
+      "author_approval_changed": false,
+      "follow_up": "При изготовлении отдельного крупного кадра санузла показать понятный орган управления душем. Перегенерация всего принятого листа сейчас не нужна."
+    },
+    {
+      "id": "L07",
+      "name": "Места дела Вячеслава",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L07_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "c05ac4e83cfd1e2f8721520dbbc714bb43e44802140c0e9f6c511beceaa69696",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_03.jpg",
+      "observation": "Опоры мебели, решётки, цепи и малые архитектурные формы читаются. Без уверенных анатомических/физических искажений; кадров с людьми нет.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L08",
+      "name": "Безымянный городок дела Игоря и Алёны",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L08_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "c9e1836e4ef275876016ad6a8b1084339f5d29b66dafadb6656be846330341ae",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_03.jpg",
+      "observation": "Крупно проверены велосипед, перевёрнутая тележка и машины. Детали опираются на землю/конструкцию; картины в доме мэра допустимы и не относятся к запрету для бара.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L09",
+      "name": "Северная деревня и магазин",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L09_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "9f8ee1f24b5a1c2132ede94a8b19090343b80e6485280a850fa449a6540835e4",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_03.jpg",
+      "observation": "Кухонная утварь, торговая мебель, банка, кровать и дверь имеют ясные силуэты. Линейная детализация не смешивает предметы.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L10",
+      "name": "Лес Лешего",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L10_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "5df5d1a58945e22db8659865317a1692a56b594d22030249a28c63089fc006ec",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_03.jpg",
+      "observation": "Различены этапы связанных/освобождённых лент. Ленты охватывают стволы и пень; руны не пятиконечные. Магическая сцена не проверяется как обычный ландшафт.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L11",
+      "name": "Затон у старой мельницы",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L11_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "4e7f558ba620ca4bb3f519e8749952a6e55252e4082ce8ab9a9a5e935039122c",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_04.jpg",
+      "observation": "Причал, сваи, канат, отражения и рыбы предметно читаются. Мокрый блеск соответствует воде, не случайному 3D-глянцу.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L12",
+      "name": "Дом под снос на Парковой",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L12_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "2812b70bd6bc6b8a938a23191514a4f7e0a42e7325084bd63f30b0995865485c",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_04.jpg",
+      "observation": "Лестничный марш, комнатная утварь и два состояния кухни читаемы; отражения и свет не конфликтуют с основными источниками.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L13",
+      "name": "Малинск: банк, магазин, участок и гостиница",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L13_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "3819b0e78d41094c2b6480c21a6c9d204c6724bfe61e624dccb24075664f466d",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_04.jpg",
+      "observation": "Банк, магазин, кабинет и гостиница ясно различимы. Ножки мебели, полки, входные двери и источники света согласованы.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L14",
+      "name": "Стройка «Сосновый берег»",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L14_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "b0ddaef58c98fc5ae4b9fb25f13ec21446fddd672c00c7d6627c7d4a70f2c342",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_04.jpg",
+      "observation": "Крупно проверены краны, стройка и вход в подвал. Опоры, контргрузы, арматура и спуск читаемы; корни в подвале — сюжетная мистика, не непреднамеренный артефакт.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L15",
+      "name": "Городская квартира Лады на Витебской линии",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L15_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "0bff53d6c3fdbece868a1ca9c442cb7b0b2f310f8dad3191dc7a54784e81564f",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_05.jpg",
+      "observation": "Ступени, перила, дверь и предметы прихожей имеют связную перспективу. Почтовые ящики неровные от износа, а не бесформенная масса.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L16",
+      "name": "Дом бабки Лады и вход в Навь",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L16_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "25cb929dd0a6b9cb72ad88d86a4a5b1ac056c72c52278b03555557bec5f19ea7",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_05.jpg",
+      "observation": "Изба, печь, тренога и стол читаемы. Дупло-проход и знаки на косяке намеренные. Пятиконечной звезды не найдено.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L17",
+      "name": "Навь",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L17_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "d1fdb41005abc2a3c249512886f6734c79d5c6a206b725a520580865ffade1b3",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_05.jpg",
+      "observation": "Единая фиолетовая палитра и выразительные силуэты. Следы, воронка и изменённая среда — намеренная Навь, не обычная физическая сцена.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L18",
+      "name": "Лесная изба-убежище и река",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L18_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "f4f1ebf31acd65c2e2861894a6cb08b12e06a2c46b3fbc0e819384f71d0c6bca",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_05.jpg",
+      "observation": "Мебель, печь, берег, костёр и карта сохраняют предметность. Текст карты отсутствует по назначению; нет псевдобукв.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L19",
+      "name": "Водонапорная башня: ориентир, видение и штурм",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L19_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "0be206566941451e75af488aee45865f857d8252aeeb3bca97a0233dcac6a22e",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review",
+        "edited_output_full_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_06.jpg",
+      "observation": "На ближней тёмной книге исходного нижнего правого кадра была оккультная звёздная сеть. В новой версии убрана; сохранены круг пола,3 книги, лестница и все остальные панели.",
+      "severity": "corrected",
+      "author_approval_changed": false,
+      "new_file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "new_version": "xfiles_ink_v02_radial_sign",
+      "new_sha256": "285ce707100439243232dd20acd231227039741a8225d7d03767a9b80526452c",
+      "new_pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/style_tests/L19_xfiles_ink_v02_radial_sign.txt",
+      "generation_method": "built_in_image_gen",
+      "new_visual_qa_passed": true,
+      "new_author_approved": false,
+      "remaining_blockers": [],
+      "discarded_variant": {
+        "file": "qa/revision_2026_12_07/locations/L19_draft_rejected_floor_redesign.png",
+        "reason": "Первый вариант изменял напольный круг по предварительной инструкции; после уточнения эта версия отвергнута. В выбранной версии правка ограничена обложкой книги."
+      }
+    },
+    {
+      "id": "L20",
+      "name": "Дорога и дом эпилога",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L20_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "6a5ff49743e2a1b0b27f3caf347381de20a96dccb03c8ca00c146e1ba033c4cd",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_06.jpg",
+      "observation": "Дверной проём и дом уже освещены тёплым светом; лица женщины и ребёнка в общем плане анонимны. Согласуется с усилением света E07-B без изменения локации.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "L21",
+      "name": "Сны и прошлое: наблюдение и коридор выстрела",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/L21_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "0e23b0b14c0aa9fd07d02840e34583cd59f952f14237dba4597d7970e3df7ff6",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_06.jpg",
+      "observation": "Автомобильный салон, дождь и коридор логичны. Силуэт через свет в дверном проёме намеренный, не дефект анатомии.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA01",
+      "name": "Затонск: три разных кафе и больница",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA01_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "6a4014d0a8f311c025c0eae10f16a06f85d00bb3b7eed4140a227982a053e990",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_06.jpg",
+      "observation": "Все4 среды разнесены; мебель и техника имеют читаемые формы. Блики на столе и полу связаны с освещением; псевдотекста нет.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA02",
+      "name": "Лихоборы: гостевой домик, дом Семёна и дорога",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA02_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "fc99ac8fc860e0666d796b7df60854243a47fea2f3095296c8b99d49e09935dd",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_07.jpg",
+      "observation": "Гостевой домик, жилой дом, склад и подношение различены. Посуда, полки и пища не сливаются в случайные детали.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA03",
+      "name": "Чужая память: четыре среды Алексея",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA03_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "3f01fdd96102f8f19c9fd87db07a6a9710fe088ad1d57d0458de2c112b3a01c1",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_07.jpg",
+      "observation": "Постель, миска, речной берег и кухня читаемы; складки ткани соотносятся с опорами. Избыточного пластика/аэрографической кожи нет.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA04",
+      "name": "Дело Игоря и Алёны: недостающие пространства",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA04_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "033799962deb3fd53a571d6d41b8cbb3b9b991d1c121c7701e7c64dfdfc1d1b8",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_07.jpg",
+      "observation": "Кабинет, дом, гостиная и спальня сохраняют архитектурную логику. Полицейская машина и ограждение без невозможных соединений.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA05",
+      "name": "Малинск: расследование и больница",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA05_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "b9ca6e609c061cab0a522ffd47240634b65732e428b408659c07a36cd6fd20cc",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_07.jpg",
+      "observation": "Кабинеты и коридоры, мониторы, стулья и решётки предметно читаемы; экранные изображения не содержат случайных букв.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA06",
+      "name": "Сны Артёма: зал, круг, тепло и пустой мир",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA06_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "e0c9fbd5e0e73c2045e7637b65312fb402970d09c5e54a4637eca31a3a0725f7",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_08.jpg",
+      "observation": "Намеренные пустые/сновидческие пространства сохранены. Образы чашки и трёх книг ясны; никаких дополнительных пятиконечных знаков нет.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA07",
+      "name": "Квартира Макса: дополнительные ракурсы",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA07_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "3b51f48f2b07d787f2d804dba27b1fc3eaf3dbb53f390f05a18a5e1c99cbd55d",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_08.jpg",
+      "observation": "Крупно проверены лестница, санузел, балкон и кухонный тайник. Соединения душевого шланга, опоры мебели и перспектива читаемы; уверенных AI-дефектов нет.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA08",
+      "name": "У дома Лады: засада, побег и лесовозный карман",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA08_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "c1e8189fb851b96e8df884bbc4c523301c1fe402f4cfb38ca9de51824801f208",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_08.jpg",
+      "observation": "Крупно проверены две служебные машины, открытые двери, направление фар, Шкода, разбитое окно и лес. Колёса и кузова согласованы; осколки привязаны к оконной сцене.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA09",
+      "name": "Отдел: сейф, первый этаж и путь уцелевших",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA09_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "a99aed0ed22e4eb2811e626d484ceb576dcec6e1c8c84002fc7c82601717e7ea",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_08.jpg",
+      "observation": "Коридор до/после, сейф, турникет и причал сохраняют логику. Провода/осколки после нападения намеренно повреждены; не ошибки генерации.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA10",
+      "name": "Башня: поле, левый фланг и железная дверь",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA10_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "7c051005ad783a3bfd0b3fd5294f33bb3eb4214f337faee33c679eab52f55535",
+      "method": [
+        "contact_sheet_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_09.jpg",
+      "observation": "Ландшафт, блоки, дверь и внутренняя лестница предметно ясны. Круговой знак двери не пятиконечный и не телесная звезда.",
+      "severity": "none",
+      "author_approval_changed": false
+    },
+    {
+      "id": "LA11",
+      "name": "Башня: лестница, галерея, зал и прерванный ритуал",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/LA11_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "ba36125e449ae5de8daa55aa7fd245fabf44a205b553c75746473bd2e60ca2a1",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review",
+        "edited_output_full_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_09.jpg",
+      "observation": "Исходные красные звёздные сети на третьей книге удалены. Две половины в последнем кадре теперь имеют встречные неровные края и разорванный бумажный блок. Число книг и их положение сохранены, ритуальный круг и архитектура не переработаны.",
+      "severity": "corrected",
+      "author_approval_changed": false,
+      "new_file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "new_version": "xfiles_ink_v02_radial_sign",
+      "new_sha256": "3125c8a897c11e079e807bd0722a92b36edd0379162ef9fbb815c7d99bc6f535",
+      "new_pixels": [
+        1536,
+        1024
+      ],
+      "prompt_file": "prompts/style_tests/LA11_xfiles_ink_v02_radial_sign.txt",
+      "generation_method": "built_in_image_gen",
+      "new_visual_qa_passed": true,
+      "new_author_approved": false,
+      "remaining_blockers": []
+    },
+    {
+      "id": "K01",
+      "name": "Лицевая обложка — концепт 01",
+      "inspected": true,
+      "source_file": "review/assets/style_tests/K01_xfiles_ink_v01.png",
+      "source_version": "xfiles_ink_v01",
+      "source_sha256": "8dcbe7a7c48bea9438d5f98c99f8f3bbc2e8ef14ba7193ccf3b1d2581270b827",
+      "method": [
+        "contact_sheet_visual_review",
+        "full_resolution_visual_review"
+      ],
+      "contact_sheet": "qa/revision_2026_12_07/locations/contact_09.jpg",
+      "observation": "Крупно проверены лицо Артёма, руки бармена со стаканом и тканью, фонари/цепи, лестница и мебель. Явных лишних пальцев/слияний/невозможных опор не обнаружено. Звёзд и хвостов нет.",
+      "severity": "none",
+      "author_approval_changed": false
+    }
+  ]
+}

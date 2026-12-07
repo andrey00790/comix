@@ -1,0 +1,100 @@
+[
+  {
+    "id": "P01",
+    "source": "review/assets/style_tests/P01_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/P01_xfiles_v01.json",
+    "target": "review/assets/style_tests/P01_xfiles_ink_v02_style_locked.png",
+    "version": "xfiles_ink_v02_style_locked",
+    "prompt": "prompts/revision_b10/P01_v02_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P01_xfiles_ink_v01.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P01_style_qa.json"
+  },
+  {
+    "id": "P03",
+    "source": "review/assets/style_tests/P03_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/P03_xfiles_v01.json",
+    "target": "review/assets/style_tests/P03_xfiles_ink_v02_style_locked.png",
+    "version": "xfiles_ink_v02_style_locked",
+    "prompt": "prompts/revision_b10/P03_v02_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P03_xfiles_ink_v01.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P03_style_qa.json"
+  },
+  {
+    "id": "P04",
+    "source": "review/assets/style_tests/P04_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/P04_xfiles_v01.json",
+    "target": "review/assets/style_tests/P04_xfiles_ink_v02_style_locked.png",
+    "version": "xfiles_ink_v02_style_locked",
+    "prompt": "prompts/revision_b10/P04_v02_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P04_xfiles_ink_v01.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P04_style_qa.json"
+  },
+  {
+    "id": "P05",
+    "source": "review/assets/style_tests/P05_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/P05_xfiles_v01.json",
+    "target": "review/assets/style_tests/P05_xfiles_ink_v02_style_locked.png",
+    "version": "xfiles_ink_v02_style_locked",
+    "prompt": "prompts/revision_b10/P05_v02_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P05_xfiles_ink_v01.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P05_style_qa.json"
+  },
+  {
+    "id": "P06",
+    "source": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+    "source_qa": "qa/style_tests/P06_xfiles_v01.json",
+    "target": "review/assets/style_tests/P06_xfiles_ink_v02_style_locked.png",
+    "version": "xfiles_ink_v02_style_locked",
+    "prompt": "prompts/revision_b10/P06_v02_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P06_xfiles_ink_v01.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P06_style_qa.json"
+  },
+  {
+    "id": "P07",
+    "source": "review/assets/style_tests/P07_xfiles_ink_v02_connected_anatomy.png",
+    "source_qa": "qa/revision_b10/P07_revision_qa.json",
+    "target": "review/assets/style_tests/P07_xfiles_ink_v03_style_locked.png",
+    "version": "xfiles_ink_v03_style_locked",
+    "prompt": "prompts/revision_b10/P07_v03_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P07_xfiles_ink_v02_connected_anatomy.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P07_style_qa.json"
+  },
+  {
+    "id": "P09",
+    "source": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+    "source_qa": "qa/style_tests/P09_revision_2026_12_07.json",
+    "target": "review/assets/style_tests/P09_xfiles_ink_v04_style_locked.png",
+    "version": "xfiles_ink_v04_style_locked",
+    "prompt": "prompts/revision_b10/P09_v04_style_locked.txt",
+    "refs": [
+      "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "review/assets/style_tests/C01_xfiles_ink_v02_stars.png"
+    ],
+    "qa": "qa/revision_b10/P09_style_qa.json"
+  }
+]

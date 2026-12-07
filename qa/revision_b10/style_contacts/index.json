@@ -1,0 +1,100 @@
+[
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_01.jpg",
+    "ids": [
+      "E07-B",
+      "E13-D",
+      "E08",
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "B01-A",
+      "B01-B"
+    ]
+  },
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_02.jpg",
+    "ids": [
+      "B01-C",
+      "B01-D",
+      "B02",
+      "B03",
+      "V01",
+      "V02",
+      "V04",
+      "V05",
+      "V06"
+    ]
+  },
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_03.jpg",
+    "ids": [
+      "V07",
+      "L01",
+      "L01_plan",
+      "L01b",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06"
+    ]
+  },
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_04.jpg",
+    "ids": [
+      "L07",
+      "L08",
+      "L09",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15"
+    ]
+  },
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_05.jpg",
+    "ids": [
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "LA01",
+      "LA02",
+      "LA03"
+    ]
+  },
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_06.jpg",
+    "ids": [
+      "LA04",
+      "LA05",
+      "LA06",
+      "LA07",
+      "LA08",
+      "LA09",
+      "LA10",
+      "LA11",
+      "P01"
+    ]
+  },
+  {
+    "contact": "qa/revision_b10/style_contacts/noncast_07.jpg",
+    "ids": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "K01"
+    ]
+  }
+]

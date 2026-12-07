@@ -1,0 +1,113 @@
+{
+  "batch_id": "INK-B04",
+  "date": "2026-12-06",
+  "status": "author_approved",
+  "author_approved": true,
+  "entries": [
+    {
+      "review_id": "E02-C",
+      "image": "review/assets/style_tests/E02-C_xfiles_ink_v01.png",
+      "sha256": "034c7ea6175335143ae7de274de694f95b4fffb0c3a7273a00b7d782804f2336",
+      "qa": "qa/style_tests/E02-C_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "4 вида; портрет, профиль, выражение, полная фигура с зайцем и ступнями в носках."
+    },
+    {
+      "review_id": "E02-D",
+      "image": "review/assets/style_tests/E02-D_xfiles_ink_v01.png",
+      "sha256": "89d343840b793131977f734af958370d8691b35fa9460a18c9549f93ba829da3",
+      "qa": "qa/style_tests/E02-D_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов; портрет, профиль, два выражения, центральная фигура до середины бёдер. Обувь и полный рост не предлагаются."
+    },
+    {
+      "review_id": "E03-A",
+      "image": "review/assets/style_tests/E03-A_xfiles_ink_v01.png",
+      "sha256": "cade2047c5c453cfc034acb61e5439268838facf3b8ebcb4fce8aee7556dd49d",
+      "qa": "qa/style_tests/E03-A_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, полная фигура."
+    },
+    {
+      "review_id": "E03-B",
+      "image": "review/assets/style_tests/E03-B_xfiles_ink_v01.png",
+      "sha256": "7f621e1701d8b53efadc6f160cf5abfd44b62d3027acf1cae7911e8b69868d71",
+      "qa": "qa/style_tests/E03-B_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "5 видов: портрет, профиль, два выражения, полная фигура."
+    },
+    {
+      "review_id": "E03-W",
+      "image": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "sha256": "918868cf064d26df40d9987a01aaf65784b7642f1fd4ca9c35baa1728ddbf2ef",
+      "qa": "qa/style_tests/E03-W_xfiles_v01.json",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "author_approved": true,
+      "root_visual_review": "passed_for_author_presentation",
+      "views": "4 состояния одного существа: портрет с отзвуком чужого лица, водная фигура, бревно, ослабленная сухая форма."
+    }
+  ],
+  "source_book_unchanged": true,
+  "historical_B03_pdf_unchanged": true,
+  "previous_alyona_master": "review/assets/style_tests/E02-B_xfiles_ink_v01.png",
+  "book_evidence": "Individual QA files list source pages and distinguish PDF facts from accepted designs or proposals.",
+  "root_visual_checks": [
+    "All five complete source artworks inspected by root and their generating agent (water by root).",
+    "Faces and clothing remain consistent across shown views.",
+    "Visible hands, mug support, toy support and feet checked; no obvious critical artifacts observed.",
+    "Water-spirit rootlike fingers and changing material are intentional supernatural properties from book; states remain distinct."
+  ],
+  "pdf": "exports/batches/Nezakryty_Schet_Review_Batch_04.pdf",
+  "pdf_sha256": "a3d1ee08ed6c64f85358bc2feb4ec902c962c5ca2518ba4958dd8178c810af26",
+  "build_receipt": "exports/batches/INK_B04/build_receipt.json",
+  "limitations": [
+    "All five exact new sheets approved. Other unseen assets and future scenes require their own decisions.",
+    "Review PDF remains a reference-sheet document, not a finished printed comic."
+  ],
+  "pdf_visual_review": {
+    "reviewer": "extra_characters",
+    "pages_viewed": 5,
+    "result": "All headers, IDs, images and status text inspected; no layout clipping or overlap."
+  },
+  "status_at_generation": "ready_for_author_review",
+  "approval_decision": {
+    "id": "INK_B04_ALL_FIVE_APPROVED",
+    "date": "2026-12-06",
+    "author_quote": "согласовано",
+    "scope": "All five exact displayed sheets INK-B04"
+  },
+  "approved_ink_master_count_before_decision": 17,
+  "approved_ink_master_count_after_decision": 22,
+  "limitations_at_generation": [
+    "These five new ink sheets are review candidates, not approved by earlier acceptance of old designs.",
+    "Reference-sheet PDF is not the final printed comic; current review snapshot is not the final Codex handoff."
+  ]
+}

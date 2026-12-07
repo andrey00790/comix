@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "review_mode": "one_unit_per_iteration",
+  "format_status": "author_approved",
+  "review_id": "C03",
+  "registry_id": "char_anton",
+  "name": "Антон",
+  "kind": "character",
+  "status": "superseded_by_explicit_batch_request",
+  "base_image": "review/assets/characters/C03_anton_v03_combat.png",
+  "next_after_confirmation": "C04",
+  "approved_new_review_ids": [
+    "C01",
+    "C02"
+  ],
+  "active_scope": "review/ACTIVE_REVIEW_BATCH.json"
+}

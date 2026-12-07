@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "id": "L04",
+  "version": "xfiles_ink_v02_style_locked",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "file": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+  "image": "review/assets/style_tests/L04_xfiles_ink_v02_style_locked.png",
+  "sha256": "b09de19c610fea18872ccc08c05abdd120bab6a29f741d7e742d852ed91633d8",
+  "pixels": [
+    1536,
+    1024
+  ],
+  "generation_tool": "built-in image_gen",
+  "generation_calls": 1,
+  "successful_generations": 1,
+  "transparent_background": false,
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-67a9072a-137b-4440-9678-4bf3c8f5c18d.png",
+  "prompt_file": "prompts/style_tests/L04_xfiles_ink_v02_style_locked.txt",
+  "prompt_sha256": "8f62726fba8fb77ee53b26c8da0b286c06d4cc1a6973ddab85fbcb763939fb72",
+  "prompt_saved_before_generation": true,
+  "source": {
+    "file": "review/assets/style_tests/L04_xfiles_ink_v01.png",
+    "sha256": "a028be457c0e021a815c2e9622c8e8e20085af25fcfc756d6f73edb7d108bcc0",
+    "unchanged": true
+  },
+  "style_references": [
+    {
+      "file": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+      "sha256": "893dcf41bf178220976d4952517531f6df3984669f9f78fcc34dd14ff9c4b6d6",
+      "role": "drawing method only, no content transfer"
+    },
+    {
+      "file": "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "sha256": "78c157c06c981aacdcad0c68d9a2a5fe7995a01e0d29b7739ed3336541a8dd8e",
+      "role": "drawing method only, no content transfer"
+    }
+  ],
+  "source_pdf_pages": [
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    25,
+    26,
+    27,
+    34
+  ],
+  "actual_views": [
+    "Верх слева: улица Лихоборов, дом Семёна и колодец.",
+    "Верх по центру: комната Алексея, нерастопленная печь и зеркало.",
+    "Верх справа: ранний ночной двор, мешочки с травами и соль, ещё без мелового круга.",
+    "Низ слева: тот же двор следующей ритуальной ночью, круг внутри ограды.",
+    "Низ справа: спокойный солнечный речной берег после событий."
+  ],
+  "book_evidence": [
+    "PDF 16-17, 19: Сельская деревня с магазином и электричеством; собак не видно. Дом Алексея последний у леса; дом Семёна возле колодца, рядом летний домик, во дворе колют дрова.",
+    "PDF 21, 26-27: У Алексея кровать, зеркало и печь; ночью огня в печи нет. Забор ограничивает двор; защитный круг чертят у входа в дом, за оградой. Ночь полнолуния.",
+    "PDF 34: После ритуала солнечный речной берег и чайный стол в доме Семёна.",
+    "PDF 20: плотные тканевые мешочки с сухими травами привязаны к ограде через равные промежутки; свежая соль вдоль земли полностью изолирует двор.",
+    "PDF 27: калитка закрывается; круг появляется лишь после входа Артёма во вторую ночь."
+  ],
+  "design_proposals": [
+    "Обычные сельские деревянные дома с современными электрическими столбами и простыми заборами, не сказочная деревня.",
+    "Для четырёх кадров объединены общий вид с домом Семёна, внутреннее место Алексея, отдельный ритуальный двор и берег после событий.",
+    "Форма защитного круга условная, не окончательный паспорт ритуального реквизита.",
+    "Добавлена пятая контрольная ячейка раннего двора.",
+    "Точная форма мешочков, узлов, трав, склянок и условного круга — постановочные предложения. Склянки на доске раннего двора являются фоновой предметной постановкой, а не указанием на уже проведённый ритуал."
+  ],
+  "specific_invariants": "Exactly FIVE panels in the existing layout: three upper panels and two lower panels, with their original proportions. Preserve village street/well; Alexey room with mirror and UNLIT stove; early night fenced yard with cloth herb pouches and salt line but NO chalk circle; later ritual night of the same fenced yard with chalk circle INSIDE the closed boundary; sunny riverbank after the events. Do not mix the two night states. Retain existing village electrical poles; no new dogs, supernatural beings or characters. Preserve daylight, full-moon night and sunny aftermath differences.",
+  "visual_review": {
+    "reviewed": true,
+    "reviewer_task": "/root/b10_tail_context_audit",
+    "method": "Full generated sheet viewed against the exact current source and approved style references before recording.",
+    "observations": [
+      "Five-panel layout retained: day village, room, early night yard without chalk circle, later night yard with circle, sunny riverbank.",
+      "Unlit stove, mirror, well, fence, herb pouches and salt line preserved; no people/dogs added.",
+      "Ink contours strengthened; broader connected shadow shapes and flat local colour; reduced incidental surface texture.",
+      "No transfer of bar objects, bar characters or uniform orange light; no new readable text/watermark."
+    ],
+    "blocking_issues_observed": []
+  },
+  "limitations": [
+    "New rendering requires author review; approved design is retained, but this exact file is not automatically approved.",
+    "Small texture, foliage and reflection marks are recomposed by graphic simplification; no pixel-identity claim.",
+    "This environment reference is not a finished narrative scene; populate only from the actual source scene at storyboard stage."
+  ],
+  "author_approvals_changed": false,
+  "shared_manifests_changed": false,
+  "pixels_manually_edited": false
+}

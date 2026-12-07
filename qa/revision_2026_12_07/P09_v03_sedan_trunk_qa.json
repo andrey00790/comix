@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "review_id": "P09",
+  "date": "2026-12-07",
+  "version": "xfiles_ink_v03_sedan_trunk",
+  "status": "qa_checked_awaiting_author_review",
+  "author_approved": false,
+  "original_file": "review/assets/style_tests/P09_xfiles_ink_v01.png",
+  "original_sha256": "8282b03233e8e7a9b8279c3984771fed1ed005c51c6d8bbcbd0407883fead636",
+  "edit_target": "review/assets/style_tests/P09_xfiles_ink_v02_clean_ink.png",
+  "edit_target_sha256": "50f2168505c3c665b6753c4440a78421394fb205f5986fcbd680bae119660ca3",
+  "reference_file": "review/assets/style_tests/P06_xfiles_ink_v01.png",
+  "reference_sha256": "15c4ed77c7b4f957a16e2a33b2497ea0c9ca8553a80fa721d8f9eaa30e4145bb",
+  "reference_scope": "Only middle-left sedan panel; all other parts excluded as references.",
+  "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+  "sha256": "b505f2ce24f643fd213e3c3011ed8747ff174f39cbaa09404415774055bb32f5",
+  "pixels": [
+    1199,
+    1312
+  ],
+  "mode": "RGB",
+  "source_generated_path": "/workspace/scratch/89b0d549f118/generated_images/exec-ea894bda-7db7-4cb9-9751-d380398514d7.png",
+  "production_method": "built_in_image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompts/style_tests/P09_xfiles_ink_v03_sedan_trunk.txt",
+  "prompt_sha256": "025f474f7afdd345660ea06c26044bcad5ffd65115f9956e2fee0de18183a24e",
+  "reason": "Remove visual ambiguity between a sedan boot lid and a liftback rear hatch in the lower-left panel; preserve the author-approved sedan choice rather than relabelling it.",
+  "visual_qa": {
+    "reviewed": true,
+    "reviewer": "bandits_remaining_revision",
+    "method": "Viewed both complete input files before editing, the complete generated result and an enlarged lower-left trunk-panel crop.",
+    "checks": [
+      "Нижний левый кадр теперь показывает больше левой C-стойки, крыши и неподвижного заднего стекла закрытого пассажирского салона.",
+      "Короткая поднятая крышка багажника непрозрачная, с металлической кромкой и внутренней обивкой; стекла в ней нет.",
+      "Два отдельных изогнутых шарнира соединяют крышку с кузовом у переднего края короткого багажного проёма; петли не идут к крыше.",
+      "Неподвижное заднее стекло читается отдельно, между C-стойками, частично перекрыто открытой крышкой; нити обогрева и центральный стоп-сигнал относятся к этому фиксированному стеклу.",
+      "Низкий скрытый отсек остаётся внутри самостоятельного багажника. Кодовая панель, два закрытых кейса, три мешочка, закреплённые травы и два флакона сохранены.",
+      "Остальные пять панелей сохраняют состав, композицию и очищенную тушевую манеру: хэтчбек, два седана, пикап, фургон и салон с семью местами.",
+      "Точная попиксельная идентичность остальных панелей не заявляется: генератор выдаёт новую целую растровую версию.",
+      "Новых букв, стрелок, подписей, оружия и персонажей нет."
+    ],
+    "remaining_blockers": []
+  },
+  "previous_v02_preserved": true,
+  "all_source_pngs_preserved": true,
+  "selected_master_switch_pending_root": false,
+  "root_independent_review": {
+    "result": "selected_after_visual_review",
+    "source": "Parent agent message",
+    "quote": "Выбрал P09v03 после собственного просмотра, новаягеометрияпрочиталась. Manifests+commonQA уже переключены, approved=False."
+  }
+}

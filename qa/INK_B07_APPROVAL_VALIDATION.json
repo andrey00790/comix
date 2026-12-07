@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "decision_id": "INK_B07_ALL_21_APPROVED",
+  "author_quote": "согласовано\nчто дальше ?",
+  "attached_library_file_id": "libfile_fde3_f-8bee22ded15c8191b49b7fbcb61a6491_317ef82ee35c8191872b043b5cf52448",
+  "attached_pdf_matches_exact_review_pdf": true,
+  "pdf_sha256": "8633bc5a34875f73f4886176bf450485992478855151d2b764059ed025ec848b",
+  "newly_approved": 21,
+  "total_approved_individual_masters": 53,
+  "all53_master_hashes_verified": true,
+  "source_book_unchanged": true,
+  "other_categories_approved_by_this_message": false
+}

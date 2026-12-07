@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0",
+  "project": "Незакрытый счёт — Comic Kit",
+  "version": "0.5.0",
+  "date": "2026-12-07",
+  "status": "revised_visual_package_delivered_awaiting_author_review",
+  "author": "Андрей Яров",
+  "scope": {
+    "novel_pdf": "source/book.pdf",
+    "novel_physical_pages": 194,
+    "pilot_source_pdf_pages": [
+      3,
+      4,
+      5
+    ],
+    "comic_pages_generated": 3,
+    "panels_generated": 12,
+    "lettering_blocks": 14,
+    "full_novel_adaptation_completed": false
+  },
+  "research": {
+    "primary_reports_merged": 2,
+    "supplementary_reports_read": 3,
+    "synthesis": "research/RESEARCH_SYNTHESIS.md",
+    "habr_coverage": "research/HABR_PROMPT_COVERAGE.md",
+    "ab_test_performed": false
+  },
+  "current_references": {
+    "artem_candidate": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+    "waitress_candidate": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+    "bar_approved": "review/assets/style_tests/L01_xfiles_ink_v01.png",
+    "anton_approved": "review/assets/style_tests/C03_xfiles_ink_v01.png",
+    "water_spirit_approved": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+    "bartender_approved": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png",
+    "all_current_versions": "review/INK_RESTYLE_MANIFEST.json"
+  },
+  "accepted_by_author": {
+    "artem_base_likeness_and_build": true,
+    "bar_base_architecture_and_atmosphere": true,
+    "style_direction": true,
+    "artem_v05_appearance": true,
+    "bar_v03_architecture_and_atmosphere": true,
+    "waitress_pilot_appearance": true,
+    "approval_plan": true,
+    "core_cast_C01_C12": true,
+    "anton_v03_combat": true,
+    "water_spirit_E03_W_v01": true,
+    "E01_alexey_olga_fever_sergey": true,
+    "E02_v02_igor_alyona_daughter_gromov": true
+  },
+  "latest_image_edits": {
+    "E07-B": {
+      "file": "review/assets/style_tests/E07-B_xfiles_ink_v02_light.png",
+      "status": "ready_for_author_review"
+    },
+    "E08": {
+      "file": "review/assets/style_tests/E08_xfiles_ink_v02_hostile.png",
+      "status": "ready_for_author_review"
+    },
+    "C01": {
+      "file": "review/assets/style_tests/C01_xfiles_ink_v02_stars.png",
+      "status": "ready_for_author_review"
+    },
+    "C11": {
+      "file": "review/assets/style_tests/C11_xfiles_ink_v04_no_tail_celestial.png",
+      "status": "ready_for_author_review"
+    },
+    "G04": {
+      "file": "review/assets/style_tests/G04_xfiles_ink_v02_no_tail.png",
+      "status": "ready_for_author_review"
+    },
+    "P02": {
+      "file": "review/assets/style_tests/P02_xfiles_ink_v02_celestial.png",
+      "status": "ready_for_author_review"
+    },
+    "L19": {
+      "file": "review/assets/style_tests/L19_xfiles_ink_v02_radial_sign.png",
+      "status": "ready_for_author_review"
+    },
+    "LA11": {
+      "file": "review/assets/style_tests/LA11_xfiles_ink_v02_radial_sign.png",
+      "status": "ready_for_author_review"
+    },
+    "P09": {
+      "file": "review/assets/style_tests/P09_xfiles_ink_v03_sedan_trunk.png",
+      "status": "ready_for_author_review"
+    },
+    "B01-D": {
+      "file": "review/assets/style_tests/B01-D_xfiles_ink_v02_hands.png",
+      "status": "ready_for_author_review"
+    }
+  },
+  "approval_files": {
+    "plan": "APPROVAL_PLAN.md",
+    "cast_and_locations": "bible/CAST_AND_LOCATIONS.md",
+    "registry": "bible/asset_registry.json",
+    "decisions": "bible/author_decisions.json"
+  },
+  "outputs": {
+    "pilot_pdf": "exports/comic_pilot.pdf",
+    "editable_pages": [
+      "pages/editable/page_001.svg",
+      "pages/editable/page_002.svg",
+      "pages/editable/page_003.svg"
+    ],
+    "previews": [
+      "exports/page_001_preview.png",
+      "exports/page_002_preview.png",
+      "exports/page_003_preview.png"
+    ],
+    "review_catalogue": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+    "review_index": "review/REVIEW_INDEX.md",
+    "review_manifest": "review/complete_manifest.json",
+    "core_character_review": "review/catalogue/Core_Characters.pdf",
+    "cast_coverage_audit": "review/COMPLETE_CAST_COVERAGE.json",
+    "cast_coverage_audit_data": "review/COMPLETE_CAST_COVERAGE.json",
+    "extra_character_review": "review/catalogue/Extra_Characters.pdf",
+    "approved_E01_review": "review/catalogue/E01_Characters.pdf",
+    "current_E02_review": "review/catalogue/E02_Characters.pdf",
+    "current_E03_review": "review/catalogue/E03_Characters.pdf",
+    "legacy_review_catalogue": "review/catalogue/Review_Catalog.pdf",
+    "compatibility_review_manifest": "review/catalogue_manifest.json",
+    "location_coverage_audit": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "complete_review_build_report": "review/complete_review_build.json",
+    "current_ink_batch_manifest": "review/ACTIVE_REVIEW_BATCH.json",
+    "current_ink_batch_pdf": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "approval_progress": "review/APPROVAL_PROGRESS.md",
+    "current_ink_full_review_pdf": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "current_ink_pilot_editable_pages": [
+      "pages/editable/xfiles_style_test/page_001.svg",
+      "pages/editable/xfiles_style_test/page_002.svg",
+      "pages/editable/xfiles_style_test/page_003.svg"
+    ],
+    "current_ink_pilot_sources": [
+      "pages/raw/xfiles/page_001_xfiles_v01.png",
+      "pages/raw/xfiles/page_002_xfiles_v01.png",
+      "pages/raw/xfiles/page_003_xfiles_v01.png"
+    ]
+  },
+  "validation": {
+    "technical_lettering": "passed",
+    "visual_review": "reviewed_with_notes",
+    "visual_notes": "qa/PILOT_REVIEW.md",
+    "author_approved_pilot": false,
+    "print_ready": false,
+    "format_mm": [
+      170,
+      255
+    ],
+    "colour": "RGB",
+    "source_dpi": 153.0
+  },
+  "open_visual_notes": [
+    {
+      "id": "QA_HAND",
+      "page": "p001",
+      "panel": 4,
+      "note": "Drinking hand may read as left, while script proposed right; settle before continuing. Left-wrist tattoo remains hidden."
+    },
+    {
+      "id": "QA_AXIS",
+      "pages": [
+        "p001",
+        "p002",
+        "p003"
+      ],
+      "note": "Fix bar floor plan and explicitly stage hero turn for room scan before extending scene."
+    },
+    {
+      "id": "QA_TONE",
+      "page": "p003",
+      "panel": 2,
+      "note": "Small smile and waitress pose read warmer/flirtier than initial dry-joke staging; author to choose intended tone."
+    }
+  ],
+  "generation": {
+    "built_in_tool": true,
+    "api_key_used": false,
+    "external_paid_service_used": false,
+    "calls": 12,
+    "log": "qa/generation_log.json",
+    "calls_scope": "Historical pilot/reference stage only; current visual batches are logged separately in review/*generation.json.",
+    "current_logs": [
+      "review/characters_generation.json",
+      "review/extra_characters_generation.json",
+      "review/locations_02_11_generation.json",
+      "review/locations_12_21_generation.json",
+      "review/root_generation.json",
+      "review/root_assisted_generation.json",
+      "review/design_diagrams.json",
+      "review/revision_2026_12_05_generation.json",
+      "review/revision_2026_12_06_generation.json",
+      "review/C03_anton_generation_history.json",
+      "review/location_physics_corrections_a_generation.json",
+      "review/new_creatures_states_generation.json",
+      "review/new_groups_generation_a.json",
+      "review/new_groups_generation_b.json",
+      "review/new_locations_generation_a.json",
+      "review/new_locations_generation_b.json",
+      "review/new_locations_generation_c.json",
+      "review/new_root_generation.json",
+      "review/new_supporting_cast_generation.json",
+      "review/physics_locations_creatures_generation_b.json",
+      "review/physics_root_generation.json"
+    ]
+  },
+  "next_action": "Получить комментарии или утверждение 10 новых версий INK-B09; сохранить прежние визуальные согласования. Затем закрыть отдельно отмеченные редакционные решения и подготовить финальный проект Codex.",
+  "generation_scope": "All visual reference candidates authorized; complete comic adaptation/print production not completed.",
+  "current_review_scope": "Остальные показанные визуальные материалы утверждены. На повторном просмотре 10 новых версий INK-B09; 106 текущих листов приняты.",
+  "coverage_audit": {
+    "completed": true,
+    "physical_pdf_pages_checked": 194,
+    "source_pdf_unchanged": true,
+    "report": "review/COMPLETE_CAST_COVERAGE.json",
+    "data": "review/COMPLETE_CAST_COVERAGE.json",
+    "finding": "The previous 35 character design entries were not the whole cast. Complete coverage separates people, groups, creatures, manifestations, disguises and mentions.79 visual cards are available; 16 identified scene inserts are not separately rendered.",
+    "future_material_status": "awaiting_full_package_author_review",
+    "location_data": "review/COMPLETE_LOCATION_COVERAGE.json",
+    "cast_rows": 133,
+    "location_rows": 126,
+    "remaining_scene_sketches_not_rendered": 16,
+    "all_scene_states_rendered": false
+  },
+  "full_review_document_ready": true,
+  "full_review_document": {
+    "sha256": "ea8c393987020218387dee06ed1ff4054a827d2760602bc90db514aca90449b6",
+    "bytes": 37199252,
+    "pages": 107,
+    "visual_sheets": 65,
+    "library_file_id": "libfile_fde3_f-610fa9bd5afc8191b00f5bd12986c887_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_00000000a0b4820a8725cdf52739c21e",
+    "version": 0,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_2026_12_07/INK_CURRENT_UPDATED_PDF_BUILD.json",
+    "path": "exports/batches/Nezakryty_Schet_Review_Updated.pdf",
+    "batch_id": "CURRENT_REFERENCE_REVIEW"
+  },
+  "visual_restyle": {
+    "direction": "xfiles_comic_ink_with_Russian_world_preserved",
+    "status": "targeted_revisions_ready_for_author_review",
+    "full_reference_catalogue_restyled": true,
+    "current_master_count": 116,
+    "approved_current_master_count": 106,
+    "pending_current_master_count": 10,
+    "individual_designs_approved": 53,
+    "current_manifest": "review/INK_RESTYLE_MANIFEST.json",
+    "active_batch": "INK-B09",
+    "comic_pages_generated": 3,
+    "full_comic_completed": false
+  },
+  "approval_progress_reference": "review/APPROVAL_PROGRESS.json",
+  "approval_dashboard": {
+    "reference": "review/APPROVAL_PROGRESS.json",
+    "individual_designs_approved": 53,
+    "individual_current_versions_approved": 51,
+    "individual_current_versions_pending": 2,
+    "current_batch_pending": 10,
+    "reference_sheets_total": 116,
+    "reference_sheets_approved": 106,
+    "location_sheets_pending": 2,
+    "prop_sheets_pending": 2,
+    "group_sheets_pending": 2,
+    "creature_sheets_pending": 1,
+    "epilogue_pairs_pending": 1,
+    "cover_concepts_pending": 0,
+    "animal_designs_pending": 0,
+    "scene_inserts_for_storyboard": 16,
+    "editorial_status_unchanged": true,
+    "overall_comic_completion_percentage": null
+  },
+  "remaining_review": {
+    "batch_id": "INK-B09",
+    "total": 63,
+    "rendered": 63,
+    "approved": 55,
+    "pending_review_ids": [
+      "E07-B",
+      "E08",
+      "G04",
+      "P02",
+      "L19",
+      "LA11",
+      "P09",
+      "B01-D"
+    ],
+    "status": "8updatedreferenceversionspending;2coreupdatestrackedseparately"
+  },
+  "new_ink_other_reference_materials": {
+    "batch_id": "INK-B09",
+    "total": 63,
+    "rendered": 63,
+    "approved": 55,
+    "pending_review_ids": [
+      "E07-B",
+      "E08",
+      "G04",
+      "P02",
+      "L19",
+      "LA11",
+      "P09",
+      "B01-D"
+    ],
+    "status": "8updatedreferenceversionspending;2coreupdatestrackedseparately"
+  },
+  "historical_review_documents": [
+    {
+      "path": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+      "pages": 211,
+      "status": "awaiting_author_comments"
+    },
+    {
+      "path": "exports/batches/Nezakryty_Schet_All_Remaining_Materials.pdf",
+      "pages": 104,
+      "sha256": "fcefb2cef858282814874783b7a47e62461277966466817d2fe569fc801533ec",
+      "status": "awaiting_author_review",
+      "batch_id": "INK-B08"
+    }
+  ],
+  "current_batch": "INK-B09",
+  "progress_summary": {
+    "prior_individual_designs_approved": 53,
+    "b08_original_sheets": 63,
+    "b08_original_versions_approved": 59,
+    "current_reference_sheets_total": 116,
+    "current_reference_sheets_approved": 106,
+    "current_revisions_pending": 10,
+    "artwork_audited": 116,
+    "pilot_pages_audited": 3
+  },
+  "new_ink_individual_masters": {
+    "total": 53,
+    "approved": 51,
+    "designs_approved": 53,
+    "pending_review_ids": [
+      "C01",
+      "C11"
+    ],
+    "rendered": 53
+  },
+  "historical_pre_B09": {
+    "approval_progress": {
+      "counting_method": "Current exact individual ink approvals:12 core plus41 additional,53/53. Historical grouped-board counts remain history; other categories are tracked separately.",
+      "principal_character_designs": {
+        "total": 12,
+        "base_direction_accepted": 12,
+        "with_existing_visual_material": 12,
+        "latest_standalone_master_explicitly_approved": 12,
+        "identity_approved_from_pilot": 0,
+        "revision_requested": 0
+      },
+      "location_design_groups": {
+        "total": 21,
+        "base_direction_accepted": 1,
+        "with_existing_visual_material": 21,
+        "latest_location_master_explicitly_approved": 1
+      },
+      "pilot_pages": {
+        "created_and_lettered": 3,
+        "reviewed_technically": 3,
+        "author_approved": 0
+      },
+      "full_adaptation_script": "not_created; chapter map exists",
+      "publication_package": "not_started; review PDF only",
+      "new_ink_core_masters": {
+        "total": 12,
+        "approved": 12,
+        "pending_review_ids": []
+      },
+      "new_ink_additional_masters": {
+        "rendered": 41,
+        "approved": 41,
+        "pending_review_ids": [],
+        "total": 41
+      }
+    },
+    "review_set": {
+      "core_character_designs": {
+        "total": 12,
+        "visual_material": 12,
+        "final_approved": 12,
+        "identity_approved_from_pilot": 0,
+        "not_created": 0
+      },
+      "additional_character_entries": {
+        "total": 23,
+        "visual_material": 23,
+        "boards_created": 7,
+        "boards_total": 7,
+        "final_approved": 8
+      },
+      "location_groups": {
+        "total": 21,
+        "visual_material": 21,
+        "final_approved": 1,
+        "not_created": 0
+      },
+      "objects": {
+        "total": 8,
+        "visual_material": 8,
+        "final_approved": 0
+      },
+      "bar_spatial_plan": "candidate_created",
+      "meaning": "Generated files are candidates. Only previously recorded approvals remain accepted.",
+      "scope_note": "Legacy registry grouping retained for compatibility; it is not the complete novel census or the current number of review sheets. Current 79-card counts are in complete_review and review/complete_manifest.json."
+    },
+    "complete_review": {
+      "visual_cards": 79,
+      "approved_review_ids": 16,
+      "pending_review_cards": 63,
+      "approved_registry_records": 21,
+      "new_approvals": 0,
+      "categories": {
+        "characters": 26,
+        "locations": 34,
+        "objects": 9,
+        "cover": 1,
+        "variants": 2,
+        "bestiary": 3,
+        "groups": 4
+      },
+      "cast_coverage_rows": 133,
+      "location_coverage_rows": 126,
+      "remaining_scene_sketches_not_rendered": 16,
+      "all_scene_states_rendered": false,
+      "manifest": "review/complete_manifest.json",
+      "pdf": "review/catalogue/Nezakryty_Schet_Complete_Review.pdf",
+      "build_report": "review/complete_review_build.json"
+    },
+    "current_references": {
+      "artem": "references/artem_v05_veteran.png",
+      "bar": "references/bar_v03_no_paintings.png",
+      "waitress_limited_role": "references/bar_v01.png (historical secondary only)",
+      "waitress_identity": [
+        "pages/raw/page_001.png",
+        "pages/raw/page_003.png"
+      ],
+      "anton": "review/assets/characters/C03_anton_v03_combat.png",
+      "water_spirit": "review/assets/style_tests/E03-W_xfiles_ink_v01.png",
+      "bartender": "review/assets/style_tests/C12_xfiles_ink_v02_mystic.png"
+    }
+  },
+  "final_review_document": {
+    "sha256": "fb2778d647dbc90100b878208d581ed30acdb80339e11553b1dc147df7945373",
+    "bytes": 4146497,
+    "pages": 12,
+    "visual_sheets": 10,
+    "library_file_id": "libfile_fde3_f-337362fd243481919bfd9c78f3606a96_317ef82ee35c8191872b043b5cf52448",
+    "file_id": "file_00000000bde88210a4ce0f50204faedf",
+    "version": 0,
+    "status": "available_for_author_review",
+    "build_report": "qa/revision_2026_12_07/INK_B09_CHANGES_PDF_BUILD.json",
+    "path": "exports/batches/Nezakryty_Schet_Changes_Review.pdf",
+    "batch_id": "INK-B09"
+  },
+  "final_codex_package_ready": false,
+  "delivery_record": "review/INK_B09_DELIVERY.json",
+  "current_visual_audit": "qa/revision_2026_12_07/FINAL_VISUAL_AUDIT.json",
+  "current_integration_audit": "qa/revision_2026_12_07/INDEPENDENT_STATE_AUDIT.json"
+}
